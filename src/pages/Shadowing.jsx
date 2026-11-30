@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import './Shadowing.css'
 
 const TAGS = [
@@ -74,6 +75,24 @@ const sentences = [
 
 const STORE_STATS = 'sayit-speaking-stats'
 const STORE_VOICE = 'sayit-voice'
+const STORE_DAYS = 'sayit-days' // { 'YYYY-MM-DD': seconds spoken that day } (used by the dashboard streak)
+
+function dayKey(d = new Date()) {
+  const m = String(d.getMonth() + 1).padStart(2, '0')
+  const day = String(d.getDate()).padStart(2, '0')
+  return `${d.getFullYear()}-${m}-${day}`
+}
+
+function addDaySeconds(sec) {
+  try {
+    const days = JSON.parse(localStorage.getItem(STORE_DAYS)) || {}
+    const k = dayKey()
+    days[k] = (Number(days[k]) || 0) + sec
+    localStorage.setItem(STORE_DAYS, JSON.stringify(days))
+  } catch {
+    /* ignore */
+  }
+}
 
 function loadStats() {
   try {
@@ -184,7 +203,12 @@ function formatTime(sec) {
 }
 
 export default function Shadowing() {
-  const [tag, setTag] = useState('all')
+  const [params] = useSearchParams()
+  // the dashboard opens a level with ?tag=everyday / connected / keep
+  const [tag, setTag] = useState(() => {
+    const t = params.get('tag')
+    return TAGS.some((x) => x.id === t) ? t : 'all'
+  })
   const [idx, setIdx] = useState(0)
   const [voices, setVoices] = useState([])
   const [voiceName, setVoiceName] = useState(() => {
@@ -335,6 +359,7 @@ export default function Shadowing() {
         mineRef.current = url
         setMine(url)
         setResult(null)
+        addDaySeconds(dur)
         setStats((s) => ({
           sec: s.sec + dur,
           tries: { ...s.tries, [sid]: (s.tries[sid] || 0) + 1 },

@@ -26,8 +26,12 @@
 - **Working:** Home page (hero, marquees, torn-paper sections, tilt cards, step illustrations, CTA), Vocabulary page (filters, search, known tracker, audio), routing (`/`, `/app`, `/vocabulary`), 52 images in `public/images/`.
 - **Verified by the user (screenshots):** the hero (TALK OUT LOUD! with flying pieces) renders well and fits the first screen; after the second position fix the K of TALK and the top bubble are clear.
 - **Product direction:** speaking-first (`PSYCHOLOGY.md`).
-- **New, untested by the user:** Shadowing page (`/shadowing`, also `/app`). Needs mic permission and Chrome/Edge.
-- **Temporary:** `/app` shows the Shadowing page until the dashboard exists.
+- **Shadowing page** (`/shadowing`): the user ran it and tried at least one recording; no detailed feedback yet.
+- **New, untested by the user:** Speaking Studio (`/speaking`, also `/app`). Needs mic permission and Chrome/Edge. Checked only by syntax/type checks and a synthetic-audio test of the pause analysis; the real browser behavior (recording + recognition at the same time, audio decoding) is unverified.
+- **New, untested by the user (2026-11-17):** Studio (`/studio`) and the library filters (search, category, level, length). Tested with a 15-point engine test on dirty Gemini-style input built from his real SRT, a 16-point simulated-browser test of the Studio flow and a 24-point test of the Shadowing page; ZIP verified with `unzip -t`. Not yet run in a real browser.
+- **Earlier, untested by the user:** Video Shadowing v2 (`/shadowing`): curated library, subtitles under the video, yellow/pink highlights with matching Arabic, tap-a-word card, My words drawer, icon rail, mascots. First lesson: "Killing the Commander" (Key & Peele, 22 sentences, 32 hard words). The old "+ Add video" panel was removed.
+- **Moved:** the old sentence page is now `/drills` (file `Shadowing.jsx`).
+- **Temporary:** `/app` shows the Speaking Studio page until the dashboard exists.
 - **Repo:** GitHub, branch `main`. Latest pushed commit: run `git log -1` (do not trust a hash written here; see the Log for recorded ones).
 
 ## Open items
@@ -35,8 +39,29 @@
 Priority order. Mark `[x]` when done and leave the line in place; add a matching entry to the Log.
 
 **Next**
+- [ ] User adds 5 to 10 videos through Studio (different categories) and reports friction: the paste flow, confusing messages, anything the checks missed or got wrong.
+- [ ] Check the new library filters with several videos (category, level, length, search, Show more).
+- [ ] When the library reaches about 100 videos: lazy loading + a small index; later move the records to a real database and let Studio publish directly.
+- [ ] Protect `/studio` before a public launch (it only builds files in the browser, but should not be public).
+- [ ] User checks Shadowing v2.1: highlights stay inside the line, the video and both rectangles fit on his screen (calculated: video about 520 px wide on a 636 px tall window), tap a word, Add to my words, Repeat after with the microphone. Tells Claude if the video is too small or anything else looks off.
+- [ ] Shorter lines for future lessons (2 to 6 s, at most about 12 words) so each fits on one or two screen lines; prompt 1 in `docs/VIDEO_PIPELINE.md` was updated. Optionally re-split the first lesson.
+- [x] User tests Shadowing v2 in the browser. Found two problems (highlights breaking lines; having to scroll away from the video to read). Fixed on 2026-11-14 (see the Log).
+- [x] Merge helper: built as the hidden `/studio` page (2026-11-17).
+- [ ] Add the 2nd and 3rd lessons (ideally a street interview and a science clip) and check the category filter with more than one category.
+- [ ] Describe the Scene section (the six large scene images) in Speaking.
+- [ ] Mascots on the other pages (Speaking, Drills, Vocabulary, Home) and install the rest of `optimized-images.zip`.
+- [ ] Pick a friendlier, licensed trial video; "Killing the Commander" is copyrighted, dark comedy with exaggerated accents (not a General American model).
+- [x] User adds a real video (link + transcript) in the page. Superseded on 2026-11-14 by the curated pipeline (`docs/VIDEO_PIPELINE.md`).
+- [x] Translate the English lines to Arabic. Superseded: Gemini does it (prompt 1), Claude validates.
+- [ ] Decide the video sources for a public launch (license check per video) and move chosen ones into `src/data/videos.js`.
+- [x] Look at `optimized-images.zip`: 65 sticker images in the same style (topics, levels, scenes, states, wins, badges, sounds). Reviewed on 2026-11-14; not installed in the project yet (only the pieces needed by Shadowing were added).
+- [ ] User tests Speaking Studio (mic, a Quick round, a Mini 4/3/2, playback, delete) and reports what felt wrong.
+- [ ] Guided 10-minute daily workout that chains the pieces (warm-up, sound, retrieval, shadowing, fluency, reflection).
+- [ ] Higher-resolution character art (2000 px or more) and mobile layout of the hero.
+- [ ] Reference audio: choose a TTS provider/key, pre-render the shadowing sentences in one American voice (key in `.env`, never in git).
+- [ ] Add `CURRICULUM.md` (lessons and content) and `PRODUCT_SPEC.md` (technical spec) when the content plan starts.
 - [ ] User tests Shadowing (mic permission, voice quality, did the check work?) and reports what felt wrong.
-- [ ] Level 6 page: free speaking with a timer, pause counter and the 4/3/2 routine (no-stop mode).
+- [x] Level 6 page: free speaking with a timer and the 4/3/2 routine. Built as Speaking Studio (no live pause counter; breaks are shown after the session).
 - [ ] Level 1 page: sounds for Arabic speakers (minimal pairs with audio).
 - [ ] Privacy note about speech recognition (audio goes to the browser vendor).
 - [x] User sends hero screenshot; Claude tunes `heroPieces` positions and `.word` sizes. (Hero approved by the user; no tuning requested.)
@@ -71,6 +96,34 @@ _(Claude fills this at the start of each session after reading the diff. Write "
 ---
 
 ## Log (newest first)
+
+### 2026-11-17 (Studio and library filters)
+- **User:** said the layout result was excellent; asked for a large and varied database with filters, and for Claude to explain how adding works and how Studio works, then build the Studio.
+- **Claude:** built `/studio` (`Studio.jsx`, `Studio.css`, `lib/lesson.js`, `lib/zip.js`): paste the link, SRT, lesson JSON and card JSON; it validates, cleans and builds the final file with times from the SRT; batch + ZIP download; database overview. Added library filters (search that ignores punctuation, category, level, length, Show more) and computed per-video stats (`enrichVideo`: sentences, hard words, duration, words per minute, speed, difficulty, length) in the loader. Tested on dirty input built from his real SRT. **Process note:** the build sandbox was reset mid-session and the unpublished work was rebuilt from the delivered zips and re-tested. Suggested commit: `studio and library filters`.
+- **Fixes found while testing:** two-letter Arabic words (for example ظن) were wrongly dropped as fragments (now only known suffixes and prepositions are dropped); modal verbs (can, could, should...) added to the function-word list; a repeated Arabic match picked the wrong occurrence (now picks the one nearest to the English word's position); the library search failed on punctuation ("key peele" vs "Key & Peele").
+
+### 2026-11-14 (layout fix after the first real test)
+- **User:** sent two screenshots and said the result was a pleasant surprise, but: (1) the highlighted words broke the line (each yellow word on its own line, with a full-width underline in the Arabic); he wants the highlight to stay inside the line, for yellow and pink, with one rectangle for English and one for Arabic; (2) to read the text he had to scroll down and lose the video; he wants to watch, listen and read at the same time, so the video should shrink to fit with the text.
+- **Claude:** found the cause of (1): the highlight classes were named `.word` and `.slang`, and `.word` already exists in the global `index.css` (the hero words: `display: block`, nowrap, rotation), so every highlight inherited block display. Renamed to `hl-word` / `hl-slang` and made words plain inline spans. For (2): rebuilt the page as a stage that fits one screen: the video width is derived from the viewport height, two separate rectangles under the video (English with the arrows, Arabic), a fixed-height status row (credit, recording, compare), a slim icon rail (EN, AR, Speed, Repeat, Loop, Words), no header; the library and the About box moved below the stage; the notice became a small toast; the last watched video is remembered. Mascots moved to places that do not cover the stage (above the library, on the About box, in the word card, the drawer and the empty state). Re-ran the 25-point behavior test. Suggested commit: `shadowing: inline highlights and one-screen layout`.
+- **Note for future pages:** see the new "Do not" rule about global class names in `HANDOFF.md`.
+
+### 2026-11-14 (Shadowing v2 and the first lesson)
+- **User:** approved the plan (curated library, SRT timing, Gemini for translation and words, yellow/pink highlights, no level labels, tap-a-word with an Add button, previous/next arrows instead of the list, icons beside the video). Chose a Key & Peele sketch as the trial video, produced the SRT, Gemini's lesson and review JSON, the card JSON and a sheet of mascot art (prompt 4). Confirmed the player works on his machine.
+- **Claude:** checked his files (62 SRT blocks covered exactly once in 22 lines; all Arabic matches found); cleaned junk word meanings (pronoun suffixes, wrong glosses), turned two English notes into Arabic, disambiguated one Arabic match, corrected the connected-speech list (Gemini listed "gonna" and "can't" which are not in the video), and computed the times from the SRT. Cut the 10 mascot and prop pieces from his sheet (it had a dark background and labels instead of green; one piece had a black pocket that was removed). Rebuilt the page and wrote `docs/VIDEO_PIPELINE.md` (prompts v2, file format, validation rules). Suggested commit: `shadowing v2 with first lesson`.
+- **Note:** the images from Gemini are about 180 px wide: fine for small stickers, soft on sharp screens. Ask for the highest resolution next time.
+
+### 2026-11-12 (parser fix)
+- **User:** tried to add his first video; Preview/Save did nothing useful. His pasted transcript used timestamps in parentheses on the same line as the text, like `(0:09) Hey, as far as...`.
+- **Claude:** found the cause (the parser only knew `0:09` alone on a line or inline without brackets, so it found no cues and showed the "no timestamps" notice). Fixed `lib/transcript.js` to accept `(0:09)`, `[0:09]`, plain, and a fallback that splits at every timestamp when line breaks are lost; tested with his text (4 cues found). Suggested commit: `transcript parser: accept timestamps in parentheses`.
+
+### 2026-11-10 (real videos)
+- **User:** asked for Shadowing with real videos like YouGlish: the video with subtitles under it. Uploaded `optimized-images.zip` and said to leave it for later.
+- **Claude:** built Video Shadowing (`VideoShadowing.jsx` and `.css`, `lib/transcript.js`, `data/videos.js`); the old sentence page moved to `/drills`; Nav and routes updated. Parser tested on YouTube-style text, inline timestamps and SRT. Suggested commit: `video shadowing with youtube player and timed subtitles`.
+
+### 2026-11-10 (PSYCHOLOGY v2 and Speaking Studio)
+- **User:** shared a long philosophy document for "TALK OUT LOUD" (written with another AI) and asked to adopt it as the foundation, keeping the same visual identity, aiming for the best quality; images, videos, links and API keys are available when needed. Approved Claude's adjustments.
+- **Claude:** rewrote `PSYCHOLOGY.md` as v2 (seven engines, confidence ladder, 10-minute workout, selective feedback, measurement limits, privacy, phases, decisions). Built Speaking Studio (`Speaking.jsx`, `Speaking.css`, `lib/speechAnalysis.js`, `lib/recordings.js`); `/app` now opens it; Nav got a Speaking link. Updated `HANDOFF.md` and this file. Suggested commit: `speaking studio and psychology v2`.
+- **Note:** a pause counter during recording was dropped on purpose (it would make people obsess over silence).
 
 ### 2026-11-10 (handoff to another Claude account)
 - **User:** extracted the update zip, ran the Shadowing page and tried at least one recording (the sentence "I'm gonna grab a coffee." shows the practiced check mark). Is now continuing in a different Claude account using `project.zip` from GitHub and this file set.
