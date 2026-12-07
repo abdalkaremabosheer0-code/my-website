@@ -21,6 +21,10 @@ export const SYNC_KEYS = [
   'sayit-expressions-favs',
   'sayit-reading-favs',
   'sayit-reading-done',
+  'sayit-reading-highlights-v1',
+  'sayit-last-episode',
+  'sayit-series-progress',
+  'sayit-series-favs',
   'sayit-daily-goal',
   'sayit-voice-rate',
 ]
@@ -34,17 +38,20 @@ const UNION_ARRAY_KEYS = new Set([
   'sayit-known-hard-words',
   'sayit-video-favs',
   'sayit-music-favs',
+  'sayit-series-favs',
   'sayit-expressions-favs',
   'sayit-reading-favs',
   'sayit-reading-done',
-  'sayit-daily-goal',
-  'sayit-voice-rate',
 ])
 
 const MAX_NUMBER_MAP_KEYS = new Set([
   'sayit-days',
+])
+
+const MEDIA_PROGRESS_KEYS = new Set([
   'sayit-video-progress',
   'sayit-music-progress',
+  'sayit-series-progress',
 ])
 
 function safeParse(raw) {
@@ -100,17 +107,102 @@ function mergeSpeakingStats(localVal, cloudVal) {
   }
 }
 
+function validDailyGoal(val) {
+  if (val == null || Array.isArray(val) || typeof val === 'object') return null
+  const n = Number(val)
+  return [5, 10, 15].includes(n) ? n : null
+}
+
+function validVoiceRate(val) {
+  if (val == null || Array.isArray(val) || typeof val === 'object') return null
+  const n = Number(val)
+  return [0.8, 0.9, 1.0].includes(n) ? n : null
+}
+
+function normalizeMediaProgEntry(entry) {
+  if (typeof entry === 'number' && Number.isFinite(entry) && entry > 0) {
+    return { lastIdx: entry, maxIdx: entry, practiced: [] }
+  }
+  if (!entry || typeof entry !== 'object' || Array.isArray(entry)) return null
+  const lastIdx = typeof entry.lastIdx === 'number' && Number.isFinite(entry.lastIdx) ? entry.lastIdx : -1
+  const maxIdx = typeof entry.maxIdx === 'number' && Number.isFinite(entry.maxIdx) ? entry.maxIdx : lastIdx
+  const practiced = Array.isArray(entry.practiced)
+    ? entry.practiced.filter((i) => typeof i === 'number' && Number.isInteger(i) && i >= 0)
+    : []
+  const norm = { lastIdx, maxIdx, practiced }
+  if (entry.lastTime !== undefined) {
+    norm.lastTime = Math.max(0, Number(entry.lastTime) || 0)
+  }
+  return norm
+}
+
+function mergeMediaProgressMaps(localVal, cloudVal) {
+  const aMap = localVal && typeof localVal === 'object' && !Array.isArray(localVal) ? localVal : {}
+  const bMap = cloudVal && typeof cloudVal === 'object' && !Array.isArray(cloudVal) ? cloudVal : {}
+  const keys = new Set([...Object.keys(aMap), ...Object.keys(bMap)])
+  const out = {}
+
+  for (const id of keys) {
+    const a = normalizeMediaProgEntry(aMap[id])
+    const b = normalizeMediaProgEntry(bMap[id])
+    if (!a && !b) continue
+    if (!a) {
+      out[id] = b
+      continue
+    }
+    if (!b) {
+      out[id] = a
+      continue
+    }
+    const maxIdx = Math.max(a.maxIdx, b.maxIdx)
+    const lastIdx = a.maxIdx > b.maxIdx
+      ? (a.lastIdx >= 0 ? a.lastIdx : b.lastIdx)
+      : (b.lastIdx >= 0 ? b.lastIdx : a.lastIdx)
+    const practiced = Array.from(new Set([...a.practiced, ...b.practiced])).sort((x, y) => x - y)
+    const mergedEntry = { lastIdx, maxIdx, practiced }
+    if (a.lastTime !== undefined || b.lastTime !== undefined) {
+      mergedEntry.lastTime = Math.max(a.lastTime || 0, b.lastTime || 0)
+    }
+    out[id] = mergedEntry
+  }
+  return out
+}
+
+function mergeReadingHighlights(localVal, cloudVal) {
+  const aMap = localVal && typeof localVal === 'object' && !Array.isArray(localVal) ? localVal : {}
+  const bMap = cloudVal && typeof cloudVal === 'object' && !Array.isArray(cloudVal) ? cloudVal : {}
+  const keys = new Set([...Object.keys(aMap), ...Object.keys(bMap)])
+  const out = {}
+  for (const storyId of keys) {
+    const a = aMap[storyId] && typeof aMap[storyId] === 'object' ? aMap[storyId] : {}
+    const b = bMap[storyId] && typeof bMap[storyId] === 'object' ? bMap[storyId] : {}
+    out[storyId] = {
+      added: {
+        ...(b.added && typeof b.added === 'object' ? b.added : {}),
+        ...(a.added && typeof a.added === 'object' ? a.added : {}),
+      },
+      removed: mergeArrayUnion(a.removed, b.removed),
+    }
+  }
+  return out
+}
+
 function mergeMyWords(localVal, cloudVal) {
   const listA = Array.isArray(localVal) ? localVal : []
   const listB = Array.isArray(cloudVal) ? cloudVal : []
   const seen = new Set()
   const merged = []
-  for (const item of [...listB, ...listA]) {
+  for (const item of [...listA, ...listB]) {
     if (!item || typeof item !== 'object') continue
-    const id = String(item.en || '').trim().toLowerCase()
-    if (!id || seen.has(id)) continue
-    seen.add(id)
-    merged.push(item)
+    const cleanEn = String(item.en || '').trim()
+    if (!cleanEn) continue
+    const stableId =
+      String(item.id || '').trim() ||
+      `${String(item.source || 'reading').toLowerCase()}:${String(item.videoId || '').toLowerCase()}:${cleanEn.toLowerCase()}`
+    const dedupeKey = stableId.toLowerCase()
+    if (seen.has(dedupeKey)) continue
+    seen.add(dedupeKey)
+    merged.push(item.id ? item : { ...item, id: stableId })
   }
   return merged
 }
@@ -139,6 +231,30 @@ export function mergeProgress(localData, cloudData) {
     const hasLocal = Object.prototype.hasOwnProperty.call(local, key)
     const hasCloud = Object.prototype.hasOwnProperty.call(cloud, key)
     if (!hasLocal && !hasCloud) continue
+
+    if (key === 'sayit-daily-goal') {
+      const goal = validDailyGoal(cloud[key]) ?? validDailyGoal(local[key])
+      if (goal !== null) merged[key] = goal
+      continue
+    }
+    if (key === 'sayit-voice-rate') {
+      const rate = validVoiceRate(cloud[key]) ?? validVoiceRate(local[key])
+      if (rate !== null) merged[key] = rate
+      continue
+    }
+    if (MEDIA_PROGRESS_KEYS.has(key)) {
+      merged[key] = mergeMediaProgressMaps(local[key], cloud[key])
+      continue
+    }
+    if (key === 'sayit-reading-highlights-v1') {
+      merged[key] = mergeReadingHighlights(local[key], cloud[key])
+      continue
+    }
+    if (key === 'sayit-my-words') {
+      merged[key] = mergeMyWords(local[key], cloud[key])
+      continue
+    }
+
     if (!hasLocal) {
       merged[key] = cloud[key]
       continue
@@ -154,8 +270,6 @@ export function mergeProgress(localData, cloudData) {
       merged[key] = mergeNumberMaps(local[key], cloud[key])
     } else if (key === 'sayit-speaking-stats') {
       merged[key] = mergeSpeakingStats(local[key], cloud[key])
-    } else if (key === 'sayit-my-words') {
-      merged[key] = mergeMyWords(local[key], cloud[key])
     } else if (key === 'sayit-studio-history') {
       merged[key] = mergeStudioHistory(local[key], cloud[key])
     } else if (key === 'sayit-vocab-user-sentences') {
@@ -175,6 +289,16 @@ export function mergeProgress(localData, cloudData) {
 }
 
 let suppressPatch = false
+let suppressTimer = null
+
+export function dispatchSyncedEvent() {
+  suppressPatch = true
+  clearTimeout(suppressTimer)
+  window.dispatchEvent(new CustomEvent('sayit:synced'))
+  suppressTimer = setTimeout(() => {
+    suppressPatch = false
+  }, 150)
+}
 
 export function applyProgressToLocal(data) {
   if (!data || typeof data !== 'object') return
@@ -191,7 +315,7 @@ export function applyProgressToLocal(data) {
   } finally {
     suppressPatch = false
   }
-  window.dispatchEvent(new CustomEvent('sayit:synced'))
+  dispatchSyncedEvent()
 }
 
 export async function pushProgress(userId) {
@@ -254,8 +378,13 @@ function ensureStorageHook() {
   const origSetItem = Storage.prototype.setItem
   Storage.prototype.setItem = function patchedSetItem(key, value) {
     origSetItem.call(this, key, value)
-    if (this === window.localStorage && !suppressPatch && SYNC_KEY_SET.has(key)) {
-      schedulePush()
+    if (this === window.localStorage) {
+      if (key === 'sayit-my-words') {
+        window.dispatchEvent(new CustomEvent('sayit:words'))
+      }
+      if (!suppressPatch && SYNC_KEY_SET.has(key)) {
+        schedulePush()
+      }
     }
   }
   document.addEventListener('visibilitychange', () => {
@@ -264,6 +393,8 @@ function ensureStorageHook() {
     }
   })
 }
+
+ensureStorageHook()
 
 export function setAutoSyncUser(userId, onStatus) {
   ensureStorageHook()

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { CURATED } from '../data/videos.js'
 import { MUSIC_TRACKS } from '../data/music.js'
 import { categoryOf } from '../data/categories.js'
@@ -8,8 +8,6 @@ import './VideoShadowing.css'
 
 const WORDS_KEY = 'sayit-my-words'
 const KNOWN_KEY = 'sayit-known-hard-words'
-const STATS_KEY = 'sayit-speaking-stats'
-const DAYS_KEY = 'sayit-days'
 const LAST_KEY = 'sayit-last-video'
 const PROG_KEY = 'sayit-video-progress'
 const FAVS_KEY = 'sayit-video-favs'
@@ -35,35 +33,17 @@ function saveJson(key, value) {
   }
 }
 
-function dayKey(d = new Date()) {
-  const m = String(d.getMonth() + 1).padStart(2, '0')
-  const day = String(d.getDate()).padStart(2, '0')
-  return `${d.getFullYear()}-${m}-${day}`
-}
-
-function addSpoken(sec) {
-  const v = loadJson(STATS_KEY, {})
-  saveJson(STATS_KEY, { sec: (Number(v.sec) || 0) + sec, tries: v.tries || {} })
-  const days = loadJson(DAYS_KEY, {})
-  const k = dayKey()
-  days[k] = (Number(days[k]) || 0) + sec
-  saveJson(DAYS_KEY, days)
-}
-
 function videoStatus(video, progressMap) {
   const p = progressMap[video.id]
   const total = video.stats.sentences || 0
-  if (!p || !total) return { state: 'new', practiced: 0, pct: 0, label: '' }
+  if (!p || !total) return { state: 'new', pct: 0, label: '' }
   const rawPracticed = Array.isArray(p.practiced) ? p.practiced.filter((i) => i >= 0 && i < total).length : 0
-  const practiced = Math.min(total, rawPracticed)
   const rawMax = typeof p.maxIdx === 'number' ? p.maxIdx + 1 : 0
-  const maxSeen = Math.min(total, Math.max(0, rawMax))
-  const pracPct = Math.min(100, Math.round((practiced / total) * 100))
-  const seenPct = Math.min(100, Math.round((maxSeen / total) * 100))
-  if (pracPct >= 80) return { state: 'done', practiced, pct: 100, label: `Done · ${practiced}/${total}` }
-  if (practiced > 0) return { state: 'progress', practiced, pct: pracPct, label: `${practiced}/${total} practiced` }
-  if (maxSeen > 0) return { state: 'progress', practiced: 0, pct: seenPct, label: `Watched ${maxSeen}/${total}` }
-  return { state: 'new', practiced: 0, pct: 0, label: '' }
+  const seen = Math.min(total, Math.max(0, rawMax, rawPracticed))
+  if (seen <= 0) return { state: 'new', pct: 0, label: '' }
+  const pct = Math.min(100, Math.round((seen / total) * 100))
+  if (seen >= total || pct >= 90) return { state: 'done', pct: 100, label: `Done · ${seen}/${total}` }
+  return { state: 'progress', pct, label: `Watched ${seen}/${total}` }
 }
 
 let ytPromise = null
@@ -94,12 +74,20 @@ function pickVoice() {
   return voices[0] || null
 }
 
+function readVoiceRate(fallback = 0.85) {
+  try {
+    const r = Number(localStorage.getItem('sayit-voice-rate'))
+    if (r >= 0.5 && r <= 1.5) return r
+  } catch { /* ignore */ }
+  return fallback
+}
+
 function hear(text) {
   if (!('speechSynthesis' in window)) return
   window.speechSynthesis.cancel()
   const u = new SpeechSynthesisUtterance(text)
   u.lang = 'en-US'
-  u.rate = 0.85
+  u.rate = readVoiceRate(0.85)
   const v = pickVoice()
   if (v) u.voice = v
   window.speechSynthesis.speak(u)
@@ -196,20 +184,16 @@ export default function VideoShadowing() {
   const [active, setActive] = useState(-1) // الجملة المنطوقة الآن فقط (-1 أثناء الصمت)
   const [cursor, setCursor] = useState(-1) // آخر جملة وصلها المستخدم (للأسهم والإعادة حتى أثناء الصمت)
   const [started, setStarted] = useState(false)
-  const [mode, setMode] = useState('watch') // watch | repeat
   const [loopIdx, setLoopIdx] = useState(null)
   const [speed, setSpeed] = useState(1)
   const [showEn, setShowEn] = useState(true)
   const [showAr, setShowAr] = useState(true)
   const [peekEn, setPeekEn] = useState(false)
   const [peekAr, setPeekAr] = useState(false)
-  const [recPhase, setRecPhase] = useState('idle') // idle | recording | done
-  const [mine, setMine] = useState(null)
   const [notice, setNotice] = useState('')
   const [pop, setPop] = useState(null)
   const [drawer, setDrawer] = useState(false)
   const [linesDrawer, setLinesDrawer] = useState(false)
-  const [autoPause, setAutoPause] = useState(false)
   const [retryKey, setRetryKey] = useState(0)
   const [myWords, setMyWords] = useState(() => loadJson(WORDS_KEY, []))
   const [known, setKnown] = useState(() => new Set(loadJson(KNOWN_KEY, [])))
@@ -225,24 +209,15 @@ export default function VideoShadowing() {
   const activeRef = useRef(-1)
   const cursorRef = useRef(-1)
   const activeVidRef = useRef(current ? current.id : '')
-  const pausedLineRef = useRef(-1)
   const jumpRef = useRef((() => {
     const at = Number(new URLSearchParams(window.location.search).get('at'))
     return Number.isFinite(at) && at >= 0 ? { start: at } : null
   })())
-  const mrRef = useRef(null)
-  const streamRef = useRef(null)
-  const chunksRef = useRef([])
-  const startRef = useRef(0)
-  const recTimerRef = useRef(0)
-  const mineRef = useRef('')
-  const audioRef = useRef(null)
-  const discardRef = useRef(false)
   const actionsRef = useRef({})
 
   const ytId = current ? current.ytId : ''
-  // أثناء التسجيل أو المقارنة أو فتح بطاقة كلمة، نُبقي الجملة ظاهرة ولا نخفيها
-  const holdIdx = recPhase !== 'idle' || pop ? cursor : -1
+  // أثناء فتح بطاقة كلمة، نُبقي الجملة ظاهرة ولا نخفيها
+  const holdIdx = pop ? cursor : -1
   const displayIdx = active >= 0 ? active : holdIdx
   const line = displayIdx >= 0 ? lines[displayIdx] : null
   const isSilent = started && displayIdx === -1
@@ -277,7 +252,18 @@ export default function VideoShadowing() {
   })
   const hasActiveFilter = cat !== 'all' || diff !== 'all' || len !== 'all' || statusFilter !== 'all' || Boolean(needle) || sortBy !== 'default'
 
-  liveRef.current = { lines, loopIdx, ytId, speed, autoPause, mode, videoId: current ? current.id : '' }
+  liveRef.current = { lines, loopIdx, ytId, speed, videoId: current ? current.id : '' }
+
+  useEffect(() => {
+    const refresh = () => {
+      setMyWords(loadJson(WORDS_KEY, []))
+      setKnown(new Set(loadJson(KNOWN_KEY, [])))
+      setProgress(loadJson(PROG_KEY, {}))
+      setFavs(new Set(loadJson(FAVS_KEY, [])))
+    }
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
+  }, [])
 
   useEffect(() => saveJson(WORDS_KEY, myWords), [myWords])
   useEffect(() => saveJson(KNOWN_KEY, Array.from(known)), [known])
@@ -369,16 +355,11 @@ export default function VideoShadowing() {
     activeRef.current = -1
     cursorRef.current = -1
     activeVidRef.current = current ? current.id : ''
-    pausedLineRef.current = -1
     setActive(-1)
     setCursor(-1)
     setStarted(false)
     setLoopIdx(null)
-    setRecPhase('idle')
     setPop(null)
-    if (mineRef.current) URL.revokeObjectURL(mineRef.current)
-    mineRef.current = ''
-    setMine(null)
   }, [ytId, current])
 
   // سرعة التشغيل
@@ -401,8 +382,7 @@ export default function VideoShadowing() {
         const p = playerRef.current
         const ln = L[i]
         if (p && p.loadVideoById && liveRef.current.ytId) {
-          pausedLineRef.current = -1
-          segRef.current = { idx: i, end: ln.end, then: null }
+          segRef.current = { idx: i, end: ln.end }
           activeRef.current = i
           cursorRef.current = i
           activeVidRef.current = liveRef.current.videoId
@@ -411,7 +391,7 @@ export default function VideoShadowing() {
           setStarted(true)
           p.loadVideoById({ videoId: liveRef.current.ytId, startSeconds: Math.max(0, ln.start - LEAD) })
         } else {
-          liveRef.current.playLine(i, null)
+          liveRef.current.playLine(i)
         }
       }
     }, 350)
@@ -463,22 +443,11 @@ export default function VideoShadowing() {
       if (seg && playingNow && t >= seg.end + TAIL) {
         p.pauseVideo()
         segRef.current = null
-        if (seg.then === 'record') L.startRecord(seg.idx)
-        else if (seg.then === 'mine') L.playMine()
         return
       }
       if (!seg && L.loopIdx != null && playingNow) {
         const ln = L.lines[L.loopIdx]
         if (ln && t >= ln.end + TAIL) p.seekTo(Math.max(0, ln.start - LEAD), true)
-      }
-      if (!seg && L.loopIdx == null && L.mode === 'repeat' && playingNow && idx >= 0) {
-        const ln = L.lines[idx]
-        if (ln && t >= ln.end - 0.06 && pausedLineRef.current !== idx) {
-          pausedLineRef.current = idx
-          p.pauseVideo()
-          L.startRecord(idx)
-          return
-        }
       }
     }, 100)
     return () => clearInterval(id)
@@ -491,10 +460,12 @@ export default function VideoShadowing() {
       const tag = t && t.tagName
       return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)
     }
+    const isInteractive = (e) => Boolean(e.target && e.target.closest && e.target.closest('button, a, [role="button"]'))
     const down = (e) => {
       if (skip(e) || e.ctrlKey || e.metaKey || e.altKey) return
       const A = actionsRef.current
       if (e.code === 'Space') {
+        if (isInteractive(e)) return
         e.preventDefault()
         A.togglePlay()
       } else if (e.key === 'ArrowRight') A.next()
@@ -504,7 +475,7 @@ export default function VideoShadowing() {
       else if (e.key === 'Escape') A.close()
     }
     const up = (e) => {
-      if (!skip(e) && e.code === 'Space') e.preventDefault()
+      if (!skip(e) && !isInteractive(e) && e.code === 'Space') e.preventDefault()
     }
     window.addEventListener('keydown', down)
     window.addEventListener('keyup', up)
@@ -517,12 +488,6 @@ export default function VideoShadowing() {
   // تنظيف عند مغادرة الصفحة
   useEffect(() => {
     return () => {
-      discardRef.current = true
-      clearTimeout(recTimerRef.current)
-      if (mrRef.current && mrRef.current.state !== 'inactive') mrRef.current.stop()
-      if (streamRef.current) streamRef.current.getTracks().forEach((t) => t.stop())
-      if (audioRef.current) audioRef.current.pause()
-      if (mineRef.current) URL.revokeObjectURL(mineRef.current)
       if ('speechSynthesis' in window) window.speechSynthesis.cancel()
       if (playerRef.current && playerRef.current.destroy) {
         try {
@@ -537,104 +502,12 @@ export default function VideoShadowing() {
   }, [])
 
   // ---------- التحكم ----------
-  const stopAudio = () => {
-    if (audioRef.current) audioRef.current.pause()
-  }
-
-  const stopRecord = () => {
-    clearTimeout(recTimerRef.current)
-    if (mrRef.current && mrRef.current.state !== 'inactive') mrRef.current.stop()
-  }
-
-  const markPracticed = (vid, idx) => {
-    if (!vid || idx < 0) return
-    setProgress((prev) => {
-      const cur = prev[vid] || { lastIdx: idx, maxIdx: idx, practiced: [] }
-      const set = new Set(Array.isArray(cur.practiced) ? cur.practiced : [])
-      if (set.has(idx)) return prev
-      set.add(idx)
-      return {
-        ...prev,
-        [vid]: {
-          ...cur,
-          lastIdx: idx,
-          maxIdx: Math.max(cur.maxIdx ?? -1, idx),
-          practiced: Array.from(set).sort((a, b) => a - b),
-        },
-      }
-    })
-  }
-
-  const startRecord = async (idx) => {
-    stopAudio()
-    setNotice('')
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
-      setNotice('rec-unsupported')
-      return
-    }
-    let stream
-    try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-    } catch {
-      setNotice('mic-blocked')
-      return
-    }
-    const vid = liveRef.current.videoId
-    streamRef.current = stream
-    const mr = new MediaRecorder(stream)
-    chunksRef.current = []
-    discardRef.current = false
-    mr.ondataavailable = (e) => {
-      if (e.data && e.data.size) chunksRef.current.push(e.data)
-    }
-    mr.onstop = () => {
-      stream.getTracks().forEach((t) => t.stop())
-      clearTimeout(recTimerRef.current)
-      if (discardRef.current) return
-      const dur = (Date.now() - startRef.current) / 1000
-      if (dur < 0.5) {
-        setRecPhase('idle')
-        return
-      }
-      const blob = new Blob(chunksRef.current, { type: mr.mimeType || 'audio/webm' })
-      if (mineRef.current) URL.revokeObjectURL(mineRef.current)
-      const url = URL.createObjectURL(blob)
-      mineRef.current = url
-      setMine({ idx, url, dur })
-      addSpoken(dur)
-      markPracticed(vid, idx)
-      setRecPhase('done')
-    }
-    mrRef.current = mr
-    startRef.current = Date.now()
-    mr.start()
-    setRecPhase('recording')
-    const ln = liveRef.current.lines[idx]
-    const recLimit = ln ? Math.min(15000, Math.max(3000, ((ln.end - ln.start) * 1.8 + 1) * 1000)) : 8000
-    recTimerRef.current = setTimeout(stopRecord, recLimit)
-  }
-
-  const playMine = () => {
-    if (!mineRef.current) return
-    const p = playerRef.current
-    if (p && p.pauseVideo) p.pauseVideo()
-    stopAudio()
-    const a = new Audio(mineRef.current)
-    audioRef.current = a
-    a.play()
-  }
-
-  // تشغيل جملة. then = 'record' | 'mine' | null (ماذا نفعل عند نهايتها)
-  const playLine = (i, then = null) => {
+  const playLine = (i) => {
     const p = playerRef.current
     const ln = liveRef.current.lines[i]
     if (!p || !readyRef.current || !ln) return
-    stopAudio()
-    stopRecord()
-    setRecPhase('idle')
     setPop(null)
-    pausedLineRef.current = -1
-    segRef.current = { idx: i, end: ln.end, then }
+    segRef.current = { idx: i, end: ln.end }
     activeRef.current = i
     cursorRef.current = i
     activeVidRef.current = liveRef.current.videoId
@@ -648,17 +521,9 @@ export default function VideoShadowing() {
   const goTo = (i) => {
     const L = liveRef.current.lines
     if (i < 0 || i >= L.length) return
-    if (mode === 'repeat') {
-      playLine(i, 'record')
-      return
-    }
     const p = playerRef.current
     if (!p || !readyRef.current) return
-    pausedLineRef.current = -1
     segRef.current = null
-    stopAudio()
-    stopRecord()
-    setRecPhase('idle')
     setPop(null)
     activeRef.current = i
     cursorRef.current = i
@@ -673,7 +538,7 @@ export default function VideoShadowing() {
   const replay = () => {
     const base = activeRef.current >= 0 ? activeRef.current : cursorRef.current >= 0 ? cursorRef.current : 0
     if (!lines[base]) return
-    playLine(base, mode === 'repeat' ? 'record' : null)
+    playLine(base)
   }
 
   const togglePlay = () => {
@@ -691,8 +556,6 @@ export default function VideoShadowing() {
 
   const cycleSpeed = () => setSpeed((s) => SPEEDS[(SPEEDS.indexOf(s) + 1) % SPEEDS.length])
 
-  liveRef.current.startRecord = startRecord
-  liveRef.current.playMine = playMine
   liveRef.current.playLine = playLine
   actionsRef.current = {
     togglePlay,
@@ -739,6 +602,7 @@ export default function VideoShadowing() {
     setMyWords((list) => [
       {
         id: savedId, en: pop.entry.en, ar: pop.entry.ar, kind: pop.entry.kind, hard: pop.entry.hard,
+        source: 'shadowing',
         sentence: line.en, sentenceAr: line.ar, videoId: current.id, videoTitle: current.title,
         start: line.start, end: line.end, ts: Date.now(),
       },
@@ -756,7 +620,11 @@ export default function VideoShadowing() {
     })
   }
 
-  const removeWord = (id) => setMyWords((list) => list.filter((w) => w.id !== id))
+  const removeWord = (target) =>
+    setMyWords((list) => list.filter((w) => (target.id ? w.id !== target.id : w !== target)))
+
+  const canJumpToWord = (w) =>
+    Boolean(w && w.videoId && (videos.some((v) => v.id === w.videoId) || MUSIC_TRACKS.some((m) => m.id === w.videoId)))
 
   const jumpTo = (w) => {
     setDrawer(false)
@@ -778,7 +646,7 @@ export default function VideoShadowing() {
     } else {
       let i = lines.findIndex((l) => Math.abs(l.start - w.start) < 0.15)
       if (i < 0) i = lines.findIndex((l) => w.start >= l.start && w.start <= l.end)
-      if (i >= 0) playLine(i, null)
+      if (i >= 0) playLine(i)
     }
   }
 
@@ -811,7 +679,6 @@ export default function VideoShadowing() {
     setLimit(12)
   }
 
-  const hasMine = mine && mine.idx === displayIdx
   const enSegs = line ? englishSegments(line, known) : []
   const arSegs = line ? arabicSegments(line, known) : []
   const navBase = active >= 0 ? active : cursor
@@ -831,17 +698,6 @@ export default function VideoShadowing() {
       setNotice('link-copied')
       setTimeout(() => setNotice((n) => (n === 'link-copied' ? '' : n)), 2500)
     } catch { /* ignore */ }
-  }
-  const toggleAutoPause = () => {
-    setAutoPause((v) => {
-      const next = !v
-      pausedLineRef.current = -1
-      if (next) {
-        setNotice('auto-pause-on')
-        setTimeout(() => setNotice((n) => (n === 'auto-pause-on' ? '' : n)), 3200)
-      }
-      return next
-    })
   }
   const handleNoticeClick = () => {
     const cur = notice
@@ -872,6 +728,22 @@ export default function VideoShadowing() {
 
       {current && (
         <div className="vs-main">
+          {/* الحافة اليسرى: التشغيل والترجمة */}
+          <aside className="vs-rail vs-rail-left" aria-label="Playback and subtitle controls">
+            <button className={`vs-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
+              <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
+            </button>
+            <button className={`vs-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
+              <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
+            </button>
+            <button className="vs-tool on" onClick={cycleSpeed} title="Speed">
+              <b>{speed}x</b><span>Speed</span>
+            </button>
+            <button className={`vs-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
+              <Icon name="loop" /><span>Loop</span>
+            </button>
+          </aside>
+
           <div className="vs-left">
             <div className="vs-player-card">
               <div className="vs-player" ref={wrapRef} />
@@ -965,22 +837,10 @@ export default function VideoShadowing() {
               </div>
             </section>
 
-            {/* سطر الحالة: المصدر، أو التسجيل والمقارنة (لا يغيّر ارتفاع الصفحة) */}
+            {/* سطر الحالة: المصدر أو الاستئناف */}
             <div className="vs-status">
-              {recPhase === 'recording' ? (
-                <div className="vs-rec">
-                  <span className="vs-dot" /> Your turn. Say it now.
-                  <button className="vs-pill pink" onClick={stopRecord}>Done</button>
-                </div>
-              ) : recPhase === 'done' && hasMine ? (
-                <div className="vs-compare">
-                  <button className="vs-pill" onClick={() => playLine(displayIdx, null)}>Model</button>
-                  <button className="vs-pill" onClick={playMine}>Mine</button>
-                  <button className="vs-pill" onClick={() => playLine(displayIdx, 'mine')}>Model, then mine</button>
-                  <button className="vs-pill" onClick={() => playLine(displayIdx, 'record')}>Again</button>
-                </div>
-              ) : canResume ? (
-                <button className="vs-pill pink" onClick={() => playLine(savedLastIdx, null)} dir="rtl">
+              {canResume ? (
+                <button className="vs-pill pink" onClick={() => playLine(savedLastIdx)} dir="rtl">
                   أكمل من السطر #{savedLastIdx + 1} ↵
                 </button>
               ) : (
@@ -993,21 +853,16 @@ export default function VideoShadowing() {
             </div>
           </div>
 
-          <aside className="vs-rail">
-            <button className={`vs-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
-              <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
-            </button>
-            <button className={`vs-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
-              <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
-            </button>
-            <button className="vs-tool on" onClick={cycleSpeed} title="Speed">
-              <b>{speed}x</b><span>Speed</span>
-            </button>
-            <button className={`vs-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
-              <Icon name="loop" /><span>Loop</span>
+          {/* الحافة اليمنى: التفاعل والمحتوى */}
+          <aside className="vs-rail vs-rail-right" aria-label="Content and saved words">
+            <button className={`vs-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full transcript">
+              <Icon name="list" /><span>Script</span>
             </button>
             <button className={`vs-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
               <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
+            </button>
+            <button className="vs-tool" onClick={shareCurrent} title="Share link">
+              <Icon name="share" /><span>Share</span>
             </button>
             <button className="vs-tool words" onClick={() => setDrawer(true)} title="My words">
               <img src="/images/prop-notebook.png" alt="" />
@@ -1220,7 +1075,7 @@ export default function VideoShadowing() {
               type="button"
               className={`vs-script-row ${displayIdx === idx ? 'on' : ''}`}
               onClick={() => {
-                playLine(idx, null)
+                playLine(idx)
                 setLinesDrawer(false)
               }}
             >
@@ -1240,7 +1095,7 @@ export default function VideoShadowing() {
           <img src="/images/mascot-notebook.png" alt="" />
           <div>
             <h2>My words</h2>
-            <small>{myWords.length} saved</small>
+            <small>{myWords.length} saved · <Link to="/my-words" onClick={() => setDrawer(false)} style={{ color: 'var(--yellow)' }}>Open full page →</Link></small>
           </div>
           <button className="vs-pop-x" onClick={() => setDrawer(false)} aria-label="Close"><Icon name="close" /></button>
         </div>
@@ -1248,17 +1103,19 @@ export default function VideoShadowing() {
           <p className="vs-drawer-empty" dir="rtl">قائمتك فارغة. اضغط على أي كلمة في الترجمة ثم «Add to my words».</p>
         ) : (
           <div className="vs-drawer-list">
-            {myWords.map((w) => (
-              <div className="vs-saved" key={w.id}>
+            {myWords.map((w, idx) => (
+              <div className="vs-saved" key={w.id || `${w.en}-${w.at || w.ts || idx}`}>
                 <div className="vs-saved-top">
                   <b className={w.hard ? popClass(w.kind) : ''}>{w.en}</b>
                   <span dir="rtl">{w.ar}</span>
                 </div>
-                <p>{w.sentence}</p>
+                {w.sentence && <p>{w.sentence}</p>}
                 <div className="vs-saved-actions">
-                  <button className="vs-pill" onClick={() => jumpTo(w)}><img src="/images/prop-play.png" alt="" /> Play the moment</button>
+                  {canJumpToWord(w) && (
+                    <button className="vs-pill" onClick={() => jumpTo(w)}><img src="/images/prop-play.png" alt="" /> Play the moment</button>
+                  )}
                   <button className="vs-pill" onClick={() => hear(w.en)}><Icon name="speaker" /></button>
-                  <button className="vs-pill ghost" onClick={() => removeWord(w.id)}>Remove</button>
+                  <button className="vs-pill ghost" onClick={() => removeWord(w)}>Remove</button>
                 </div>
               </div>
             ))}

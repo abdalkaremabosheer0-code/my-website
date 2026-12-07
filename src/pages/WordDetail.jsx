@@ -69,12 +69,24 @@ export default function WordDetail() {
   const { slug } = useParams()
   const navigate = useNavigate()
   const entry = findWordBySlug(slug)
-  const [known] = useState(() => loadList(KNOWN_KEY))
+  const [known, setKnown] = useState(() => loadList(KNOWN_KEY))
   const [favs, setFavs] = useState(() => loadList(FAVS_KEY))
   const [studied, setStudied] = useState(() => loadList(STUDIED_KEY))
   const [selected, setSelected] = useState(() => loadList(DECK_KEY).slice(0, MAX_STUDY))
   const [allSent, setAllSent] = useState(() => loadObj(SENT_KEY))
   const [draftSent, setDraftSent] = useState('')
+
+  useEffect(() => {
+    const refresh = () => {
+      setKnown(loadList(KNOWN_KEY))
+      setFavs(loadList(FAVS_KEY))
+      setStudied(loadList(STUDIED_KEY))
+      setSelected(loadList(DECK_KEY).slice(0, MAX_STUDY))
+      setAllSent(loadObj(SENT_KEY))
+    }
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
+  }, [])
 
   useEffect(() => saveList(FAVS_KEY, favs), [favs])
   useEffect(() => saveList(STUDIED_KEY, studied), [studied])
@@ -219,7 +231,7 @@ export default function WordDetail() {
               <div className="vb-hero-ar" dir="rtl">{entry.ar}</div>
             </div>
             <div className="vb-hear-group">
-              <button type="button" className="vb-hear-big" onClick={() => speakWord(entry.word, 0.88)}>
+              <button type="button" className="vb-hear-big" onClick={() => speakWord(entry.word)}>
                 <SpeakIcon size={22} />
                 <span>Hear</span>
               </button>
@@ -335,7 +347,7 @@ export default function WordDetail() {
               <div className="vb-ex-card" key={i}>
                 <div className="vb-ex-top">
                   <span className="vb-ex-num">0{i + 1}</span>
-                  <button type="button" className="vb-ex-hear" onClick={() => speakWord(ex.en, 0.88)}>
+                  <button type="button" className="vb-ex-hear" onClick={() => speakWord(ex.en)}>
                     <SpeakIcon size={15} /> Hear sentence
                   </button>
                 </div>
@@ -370,7 +382,7 @@ export default function WordDetail() {
                 <div className="vb-my-sent" key={s.id}>
                   <p><HighlightWord text={s.text} forms={matchForms} /></p>
                   <div className="vb-my-sent-actions">
-                    <button type="button" className="vb-ex-hear" onClick={() => speakWord(s.text, 0.88)}>
+                    <button type="button" className="vb-ex-hear" onClick={() => speakWord(s.text)}>
                       <SpeakIcon size={14} /> Hear
                     </button>
                     <button type="button" className="vb-sent-del" onClick={() => deleteSentence(s.id)} aria-label="Delete sentence">

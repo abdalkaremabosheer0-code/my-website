@@ -6,10 +6,9 @@ import './Series.css'
 
 const WORDS_KEY = 'sayit-my-words'
 const KNOWN_KEY = 'sayit-known-hard-words'
-const STATS_KEY = 'sayit-speaking-stats'
-const DAYS_KEY = 'sayit-days'
 const LAST_KEY = 'sayit-last-episode'
 const PROG_KEY = 'sayit-series-progress'
+const FAVS_KEY = 'sayit-series-favs'
 const SPEEDS = [0.5, 0.75, 1, 1.25]
 const LEAD = 0.08
 const TAIL = 0.1
@@ -32,21 +31,6 @@ function saveJson(key, value) {
   }
 }
 
-function dayKey(d = new Date()) {
-  const m = String(d.getMonth() + 1).padStart(2, '0')
-  const day = String(d.getDate()).padStart(2, '0')
-  return `${d.getFullYear()}-${m}-${day}`
-}
-
-function addSpoken(sec) {
-  const v = loadJson(STATS_KEY, {})
-  saveJson(STATS_KEY, { sec: (Number(v.sec) || 0) + sec, tries: v.tries || {} })
-  const days = loadJson(DAYS_KEY, {})
-  const k = dayKey()
-  days[k] = (Number(days[k]) || 0) + sec
-  saveJson(DAYS_KEY, days)
-}
-
 function fmtClock(sec) {
   const s = Math.max(0, Math.floor(sec || 0))
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
@@ -59,16 +43,15 @@ function epCode(ep) {
 function episodeStatus(ep, progressMap) {
   const p = progressMap[ep.id]
   const total = ep.stats.sentences || 0
-  if (!p || !total) return { state: 'new', practiced: 0, pct: 0, label: '', lastTime: 0 }
-  const practiced = Math.min(total, Array.isArray(p.practiced) ? p.practiced.filter((i) => i >= 0 && i < total).length : 0)
-  const maxSeen = Math.min(total, Math.max(0, typeof p.maxIdx === 'number' ? p.maxIdx + 1 : 0))
-  const pracPct = Math.min(100, Math.round((practiced / total) * 100))
-  const seenPct = Math.min(100, Math.round((maxSeen / total) * 100))
+  if (!p || !total) return { state: 'new', pct: 0, label: '', lastTime: 0 }
+  const rawPracticed = Array.isArray(p.practiced) ? p.practiced.filter((i) => i >= 0 && i < total).length : 0
+  const rawMax = typeof p.maxIdx === 'number' ? p.maxIdx + 1 : 0
+  const seen = Math.min(total, Math.max(0, rawMax, rawPracticed))
   const lastTime = Number(p.lastTime) || 0
-  if (pracPct >= 80) return { state: 'done', practiced, pct: 100, label: `Done · ${practiced}/${total}`, lastTime }
-  if (practiced > 0) return { state: 'progress', practiced, pct: pracPct, label: `${practiced}/${total} practiced`, lastTime }
-  if (maxSeen > 0) return { state: 'progress', practiced: 0, pct: seenPct, label: `Watched ${maxSeen}/${total}`, lastTime }
-  return { state: 'new', practiced: 0, pct: 0, label: '', lastTime }
+  if (seen <= 0) return { state: 'new', pct: 0, label: '', lastTime }
+  const pct = Math.min(100, Math.round((seen / total) * 100))
+  if (seen >= total || pct >= 90) return { state: 'done', pct: 100, label: `Done · ${seen}/${total}`, lastTime }
+  return { state: 'progress', pct, label: `Watched ${seen}/${total}`, lastTime }
 }
 
 function pickVoice() {
@@ -82,12 +65,20 @@ function pickVoice() {
   return voices[0] || null
 }
 
+function readVoiceRate(fallback = 0.85) {
+  try {
+    const r = Number(localStorage.getItem('sayit-voice-rate'))
+    if (r >= 0.5 && r <= 1.5) return r
+  } catch { /* ignore */ }
+  return fallback
+}
+
 function hear(text) {
   if (!('speechSynthesis' in window)) return
   window.speechSynthesis.cancel()
   const u = new SpeechSynthesisUtterance(text)
   u.lang = 'en-US'
-  u.rate = 0.85
+  u.rate = readVoiceRate(0.85)
   const v = pickVoice()
   if (v) u.voice = v
   window.speechSynthesis.speak(u)
@@ -95,10 +86,8 @@ function hear(text) {
 
 function noticeText(code) {
   switch (code) {
-    case 'mic-blocked':
-      return 'المايك مغلق. اضغط على رمز القفل بجانب الرابط وفعّل الميكروفون، ثم جرّب.'
-    case 'rec-unsupported':
-      return 'متصفحك لا يدعم التسجيل. جرّب Chrome أو Edge.'
+    case 'link-copied':
+      return 'تم نسخ رابط هذه الحلقة للمشاركة ✓'
     default:
       return code ? 'حصل خطأ. جرّب مرة ثانية.' : ''
   }
@@ -114,8 +103,6 @@ function Icon({ name }) {
       return <svg {...c}><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>
     case 'eye-off':
       return <svg {...c}><path d="M3 3l18 18" /><path d="M10.6 6.1A10 10 0 0 1 12 6c6.4 0 10 6 10 6a17 17 0 0 1-3.2 3.9" /><path d="M6.6 6.6A17 17 0 0 0 2 12s3.6 7 10 7a9.7 9.7 0 0 0 4-.9" /></svg>
-    case 'mic':
-      return <svg {...c}><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0" /><path d="M12 18v3" /></svg>
     case 'loop':
       return <svg {...c}><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 0 1 3-3h15" /><path d="M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 0 1-3 3H3" /></svg>
     case 'prev':
@@ -130,6 +117,14 @@ function Icon({ name }) {
       return <svg {...c} width="18" height="18"><path d="M6 6l12 12M18 6L6 18" /></svg>
     case 'folder':
       return <svg {...c} width="18" height="18"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>
+    case 'list':
+      return <svg {...c}><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg>
+    case 'heart':
+      return <svg {...c}><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z" /></svg>
+    case 'heart-fill':
+      return <svg {...c}><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z" fill="currentColor" /></svg>
+    case 'share':
+      return <svg {...c}><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" /></svg>
     default:
       return null
   }
@@ -138,13 +133,15 @@ function Icon({ name }) {
 export default function Series() {
   const episodes = SERIES_EPISODES
   const [currentId, setCurrentId] = useState(() => {
+    const fromUrl = new URLSearchParams(window.location.search).get('ep')
+    if (fromUrl && episodes.find((e) => e.id === fromUrl)) return fromUrl
     const last = loadJson(LAST_KEY, '')
     return episodes.find((e) => e.id === last) ? last : episodes[0] ? episodes[0].id : ''
   })
   const [seriesFilter, setSeriesFilter] = useState('all')
   const [seasonFilter, setSeasonFilter] = useState('all')
   const current = episodes.find((e) => e.id === currentId) || episodes[0] || null
-  const lines = current ? current.lines : []
+  const lines = useMemo(() => (current ? current.lines : []), [current])
 
   // روابط ملفات الفيديو المختارة يدوياً من جهاز المستخدم أثناء الجلسة
   const [pickedUrls, setPickedUrls] = useState({})
@@ -153,21 +150,20 @@ export default function Series() {
   const [cursor, setCursor] = useState(-1)
   const [started, setStarted] = useState(false)
   const [curTime, setCurTime] = useState(0)
-  const [mode, setMode] = useState('watch')
   const [loopIdx, setLoopIdx] = useState(null)
   const [speed, setSpeed] = useState(1)
   const [showEn, setShowEn] = useState(true)
   const [showAr, setShowAr] = useState(true)
   const [peekEn, setPeekEn] = useState(false)
   const [peekAr, setPeekAr] = useState(false)
-  const [recPhase, setRecPhase] = useState('idle')
-  const [mine, setMine] = useState(null)
   const [notice, setNotice] = useState('')
   const [pop, setPop] = useState(null)
   const [drawer, setDrawer] = useState(false)
+  const [linesDrawer, setLinesDrawer] = useState(false)
   const [myWords, setMyWords] = useState(() => loadJson(WORDS_KEY, []))
   const [known, setKnown] = useState(() => new Set(loadJson(KNOWN_KEY, [])))
   const [progress, setProgress] = useState(() => loadJson(PROG_KEY, {}))
+  const [favs, setFavs] = useState(() => new Set(loadJson(FAVS_KEY, [])))
 
   const videoRef = useRef(null)
   const subRef = useRef(null)
@@ -176,14 +172,10 @@ export default function Series() {
   const activeRef = useRef(-1)
   const cursorRef = useRef(-1)
   const activeEpRef = useRef(current ? current.id : '')
-  const mrRef = useRef(null)
-  const streamRef = useRef(null)
-  const chunksRef = useRef([])
-  const startRef = useRef(0)
-  const recTimerRef = useRef(0)
-  const mineRef = useRef('')
-  const audioRef = useRef(null)
-  const discardRef = useRef(false)
+  const jumpRef = useRef((() => {
+    const at = Number(new URLSearchParams(window.location.search).get('at'))
+    return Number.isFinite(at) && at >= 0 ? { start: at } : null
+  })())
   const actionsRef = useRef({})
   const liveRef = useRef({})
   const pickedRef = useRef({})
@@ -192,7 +184,7 @@ export default function Series() {
     ? pickedUrls[current.id] || (current.videoFile ? `/local-videos/${encodeURIComponent(current.videoFile)}` : '')
     : ''
 
-  const holdIdx = recPhase !== 'idle' || pop ? cursor : -1
+  const holdIdx = pop ? cursor : -1
   const displayIdx = active >= 0 ? active : holdIdx
   const line = displayIdx >= 0 ? lines[displayIdx] : null
   const isSilent = started && displayIdx === -1
@@ -232,10 +224,30 @@ export default function Series() {
   liveRef.current = { lines, loopIdx, speed, epId: current ? current.id : '' }
   pickedRef.current = pickedUrls
 
+  useEffect(() => {
+    const refresh = () => {
+      setMyWords(loadJson(WORDS_KEY, []))
+      setKnown(new Set(loadJson(KNOWN_KEY, [])))
+      setProgress(loadJson(PROG_KEY, {}))
+      setFavs(new Set(loadJson(FAVS_KEY, [])))
+    }
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
+  }, [])
+
   useEffect(() => saveJson(WORDS_KEY, myWords), [myWords])
   useEffect(() => saveJson(KNOWN_KEY, Array.from(known)), [known])
   useEffect(() => saveJson(LAST_KEY, currentId), [currentId])
   useEffect(() => saveJson(PROG_KEY, progress), [progress])
+  useEffect(() => saveJson(FAVS_KEY, Array.from(favs)), [favs])
+  useEffect(() => {
+    if (!currentId) return
+    const url = new URL(window.location.href)
+    if (url.searchParams.get('ep') !== currentId) {
+      url.searchParams.set('ep', currentId)
+      window.history.replaceState(null, '', url.pathname + url.search)
+    }
+  }, [currentId])
 
   // إعادة ضبط الحالة عند تبديل الحلقة
   useEffect(() => {
@@ -248,12 +260,8 @@ export default function Series() {
     setStarted(false)
     setCurTime(0)
     setLoopIdx(null)
-    setRecPhase('idle')
     setPop(null)
     setVideoMissing(false)
-    if (mineRef.current) URL.revokeObjectURL(mineRef.current)
-    mineRef.current = ''
-    setMine(null)
   }, [currentId, current])
 
   // سرعة التشغيل
@@ -318,8 +326,6 @@ export default function Series() {
       if (seg && playingNow && t >= seg.end + TAIL) {
         v.pause()
         segRef.current = null
-        if (seg.then === 'record') L.startRecord(seg.idx)
-        else if (seg.then === 'mine') L.playMine()
         return
       }
       if (!seg && L.loopIdx != null && playingNow) {
@@ -337,10 +343,12 @@ export default function Series() {
       const tag = t && t.tagName
       return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)
     }
+    const isInteractive = (e) => Boolean(e.target && e.target.closest && e.target.closest('button, a, [role="button"]'))
     const down = (e) => {
       if (skip(e) || e.ctrlKey || e.metaKey || e.altKey) return
       const A = actionsRef.current
       if (e.code === 'Space') {
+        if (isInteractive(e)) return
         e.preventDefault()
         A.togglePlay()
       } else if (e.key === 'ArrowRight') A.next()
@@ -350,7 +358,7 @@ export default function Series() {
       else if (e.key === 'Escape') A.close()
     }
     const up = (e) => {
-      if (!skip(e) && e.code === 'Space') e.preventDefault()
+      if (!skip(e) && !isInteractive(e) && e.code === 'Space') e.preventDefault()
     }
     window.addEventListener('keydown', down)
     window.addEventListener('keyup', up)
@@ -363,113 +371,18 @@ export default function Series() {
   // تنظيف عند المغادرة
   useEffect(() => {
     return () => {
-      discardRef.current = true
-      clearTimeout(recTimerRef.current)
-      if (mrRef.current && mrRef.current.state !== 'inactive') mrRef.current.stop()
-      if (streamRef.current) streamRef.current.getTracks().forEach((t) => t.stop())
-      if (audioRef.current) audioRef.current.pause()
-      if (mineRef.current) URL.revokeObjectURL(mineRef.current)
       Object.values(pickedRef.current).forEach((u) => URL.revokeObjectURL(u))
       if ('speechSynthesis' in window) window.speechSynthesis.cancel()
     }
   }, [])
 
   // ---------- التحكم ----------
-  const stopAudio = () => {
-    if (audioRef.current) audioRef.current.pause()
-  }
-
-  const stopRecord = () => {
-    clearTimeout(recTimerRef.current)
-    if (mrRef.current && mrRef.current.state !== 'inactive') mrRef.current.stop()
-  }
-
-  const markPracticed = (epId, idx) => {
-    if (!epId || idx < 0) return
-    setProgress((prev) => {
-      const cur = prev[epId] || { lastIdx: idx, maxIdx: idx, practiced: [], lastTime: 0 }
-      const set = new Set(Array.isArray(cur.practiced) ? cur.practiced : [])
-      if (set.has(idx)) return prev
-      set.add(idx)
-      return {
-        ...prev,
-        [epId]: {
-          ...cur,
-          lastIdx: idx,
-          maxIdx: Math.max(cur.maxIdx ?? -1, idx),
-          practiced: Array.from(set).sort((a, b) => a - b),
-        },
-      }
-    })
-  }
-
-  const startRecord = async (idx) => {
-    stopAudio()
-    setNotice('')
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
-      setNotice('rec-unsupported')
-      return
-    }
-    let stream
-    try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-    } catch {
-      setNotice('mic-blocked')
-      return
-    }
-    const epId = liveRef.current.epId
-    streamRef.current = stream
-    const mr = new MediaRecorder(stream)
-    chunksRef.current = []
-    discardRef.current = false
-    mr.ondataavailable = (e) => {
-      if (e.data && e.data.size) chunksRef.current.push(e.data)
-    }
-    mr.onstop = () => {
-      stream.getTracks().forEach((t) => t.stop())
-      clearTimeout(recTimerRef.current)
-      if (discardRef.current) return
-      const dur = (Date.now() - startRef.current) / 1000
-      if (dur < 0.5) {
-        setRecPhase('idle')
-        return
-      }
-      const blob = new Blob(chunksRef.current, { type: mr.mimeType || 'audio/webm' })
-      if (mineRef.current) URL.revokeObjectURL(mineRef.current)
-      const url = URL.createObjectURL(blob)
-      mineRef.current = url
-      setMine({ idx, url, dur })
-      addSpoken(dur)
-      markPracticed(epId, idx)
-      setRecPhase('done')
-    }
-    mrRef.current = mr
-    startRef.current = Date.now()
-    mr.start()
-    setRecPhase('recording')
-    const ln = liveRef.current.lines[idx]
-    const recLimit = ln ? Math.min(15000, Math.max(3000, ((ln.end - ln.start) * 1.8 + 1) * 1000)) : 8000
-    recTimerRef.current = setTimeout(stopRecord, recLimit)
-  }
-
-  const playMine = () => {
-    if (!mineRef.current) return
-    if (videoRef.current) videoRef.current.pause()
-    stopAudio()
-    const a = new Audio(mineRef.current)
-    audioRef.current = a
-    a.play()
-  }
-
-  const playLine = (i, then = null) => {
+  const playLine = (i) => {
     const v = videoRef.current
     const ln = liveRef.current.lines[i]
     if (!v || !ln) return
-    stopAudio()
-    stopRecord()
-    setRecPhase('idle')
     setPop(null)
-    segRef.current = { idx: i, end: ln.end, then }
+    segRef.current = { idx: i, end: ln.end }
     activeRef.current = i
     cursorRef.current = i
     activeEpRef.current = liveRef.current.epId
@@ -483,16 +396,9 @@ export default function Series() {
   const goTo = (i) => {
     const L = liveRef.current.lines
     if (i < 0 || i >= L.length) return
-    if (mode === 'repeat') {
-      playLine(i, 'record')
-      return
-    }
     const v = videoRef.current
     if (!v) return
     segRef.current = null
-    stopAudio()
-    stopRecord()
-    setRecPhase('idle')
     setPop(null)
     activeRef.current = i
     cursorRef.current = i
@@ -507,7 +413,7 @@ export default function Series() {
   const replay = () => {
     const base = activeRef.current >= 0 ? activeRef.current : cursorRef.current >= 0 ? cursorRef.current : 0
     if (!lines[base]) return
-    playLine(base, mode === 'repeat' ? 'record' : null)
+    playLine(base)
   }
 
   const togglePlay = () => {
@@ -544,8 +450,6 @@ export default function Series() {
     videoRef.current.play().catch(() => {})
   }
 
-  liveRef.current.startRecord = startRecord
-  liveRef.current.playMine = playMine
   actionsRef.current = {
     togglePlay,
     next: () => goTo(cursorRef.current + 1),
@@ -555,6 +459,7 @@ export default function Series() {
     close: () => {
       setPop(null)
       setDrawer(false)
+      setLinesDrawer(false)
     },
   }
 
@@ -592,6 +497,7 @@ export default function Series() {
     setMyWords((list) => [
       {
         id: savedId, en: pop.entry.en, ar: pop.entry.ar, kind: pop.entry.kind, hard: pop.entry.hard,
+        source: 'series',
         sentence: line.en, sentenceAr: line.ar, videoId: current.id, videoTitle: `${current.series} ${epCode(current)}`,
         start: line.start, end: line.end, ts: Date.now(),
       },
@@ -609,16 +515,38 @@ export default function Series() {
     })
   }
 
-  const removeWord = (id) => setMyWords((list) => list.filter((w) => w.id !== id))
+  const removeWord = (target) =>
+    setMyWords((list) => list.filter((w) => (target.id ? w.id !== target.id : w !== target)))
 
   const jumpTo = (w) => {
     setDrawer(false)
     if (!current || current.id !== w.videoId) {
-      if (episodes.some((e) => e.id === w.videoId)) setCurrentId(w.videoId)
+      if (episodes.some((e) => e.id === w.videoId)) {
+        jumpRef.current = w
+        setCurrentId(w.videoId)
+      }
       return
     }
-    const i = lines.findIndex((l) => Math.abs(l.start - w.start) < 0.05)
-    if (i >= 0) playLine(i, null)
+    let i = lines.findIndex((l) => Math.abs(l.start - w.start) < 0.15)
+    if (i < 0) i = lines.findIndex((l) => w.start >= l.start && w.start <= l.end)
+    if (i >= 0) playLine(i)
+  }
+
+  const toggleFav = (id) => {
+    setFavs((prev) => {
+      const next = new Set(prev)
+      if (next.has(id)) next.delete(id)
+      else next.add(id)
+      return next
+    })
+  }
+
+  const shareCurrent = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href)
+      setNotice('link-copied')
+      setTimeout(() => setNotice((n) => (n === 'link-copied' ? '' : n)), 2500)
+    } catch { /* ignore */ }
   }
 
   const selectEpisode = (id) => {
@@ -632,7 +560,6 @@ export default function Series() {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
-  const hasMine = mine && mine.idx === displayIdx
   const enSegs = line ? englishSegments(line, known) : []
   const arSegs = line ? arabicSegments(line, known) : []
   const navBase = active >= 0 ? active : cursor
@@ -667,6 +594,22 @@ export default function Series() {
         <>
           {current && (
             <div className="sr-main">
+              {/* الحافة اليسرى: التشغيل والترجمة */}
+              <aside className="sr-rail sr-rail-left" aria-label="Playback and subtitle controls">
+                <button className={`sr-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
+                  <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
+                </button>
+                <button className={`sr-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
+                  <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
+                </button>
+                <button className="sr-tool on" onClick={cycleSpeed} title="Speed">
+                  <b>{speed}x</b><span>Speed</span>
+                </button>
+                <button className={`sr-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
+                  <Icon name="loop" /><span>Loop</span>
+                </button>
+              </aside>
+
               <div className="sr-left">
                 <div className="sr-player-card">
                   <div className="sr-player">
@@ -680,6 +623,14 @@ export default function Series() {
                       onLoadedMetadata={() => {
                         setVideoMissing(false)
                         if (videoRef.current) videoRef.current.playbackRate = speed
+                        if (jumpRef.current) {
+                          const w = jumpRef.current
+                          jumpRef.current = null
+                          const L = liveRef.current.lines
+                          let i = L.findIndex((l) => Math.abs(l.start - w.start) < 0.15)
+                          if (i < 0) i = L.findIndex((l) => w.start >= l.start && w.start <= l.end)
+                          if (i >= 0) playLine(i)
+                        }
                       }}
                     />
                     {videoMissing && (
@@ -787,29 +738,15 @@ export default function Series() {
 
                 {/* سطر الحالة */}
                 <div className="sr-status">
-                  {recPhase === 'recording' ? (
-                    <div className="sr-rec">
-                      <span className="sr-dot" /> Your turn. Say it now.
-                      <button className="sr-pill pink" onClick={stopRecord}>Done</button>
-                    </div>
-                  ) : recPhase === 'done' && hasMine ? (
-                    <div className="sr-compare">
-                      <button className="sr-pill" onClick={() => playLine(displayIdx, null)}>Model</button>
-                      <button className="sr-pill" onClick={playMine}>Mine</button>
-                      <button className="sr-pill" onClick={() => playLine(displayIdx, 'mine')}>Model, then mine</button>
-                      <button className="sr-pill" onClick={() => playLine(displayIdx, 'record')}>Again</button>
-                    </div>
-                  ) : (
-                    <div className="sr-meta-bar">
-                      <span className="sr-ep-tag">{current.series} · {epCode(current)}</span>
-                      {curSavedTime > 15 && curTime < 5 && (
-                        <button className="sr-mini-btn" onClick={resumeSaved}>Resume {fmtClock(curSavedTime)}</button>
-                      )}
-                      <button className="sr-mini-btn ghost" onClick={() => fileInputRef.current && fileInputRef.current.click()}>
-                        Switch file
-                      </button>
-                    </div>
-                  )}
+                  <div className="sr-meta-bar">
+                    <span className="sr-ep-tag">{current.series} · {epCode(current)}</span>
+                    {curSavedTime > 15 && curTime < 5 && (
+                      <button className="sr-mini-btn" onClick={resumeSaved}>Resume {fmtClock(curSavedTime)}</button>
+                    )}
+                    <button className="sr-mini-btn ghost" onClick={() => fileInputRef.current && fileInputRef.current.click()}>
+                      Switch file
+                    </button>
+                  </div>
                 </div>
 
                 {/* فصول الحلقة الطويلة (كل 5 دقائق) */}
@@ -828,21 +765,16 @@ export default function Series() {
                 )}
               </div>
 
-              <aside className="sr-rail">
-                <button className={`sr-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
-                  <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
+              {/* الحافة اليمنى: التفاعل والمحتوى */}
+              <aside className="sr-rail sr-rail-right" aria-label="Transcript and saved words">
+                <button className={`sr-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full transcript">
+                  <Icon name="list" /><span>Script</span>
                 </button>
-                <button className={`sr-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
-                  <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
+                <button className={`sr-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
+                  <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
                 </button>
-                <button className="sr-tool on" onClick={cycleSpeed} title="Speed">
-                  <b>{speed}x</b><span>Speed</span>
-                </button>
-                <button className={`sr-tool ${mode === 'repeat' ? 'on' : ''}`} onClick={() => setMode((m) => (m === 'repeat' ? 'watch' : 'repeat'))} title="Repeat after">
-                  <Icon name="mic" /><span>Repeat</span>
-                </button>
-                <button className={`sr-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
-                  <Icon name="loop" /><span>Loop</span>
+                <button className="sr-tool" onClick={shareCurrent} title="Share link">
+                  <Icon name="share" /><span>Share</span>
                 </button>
                 <button className="sr-tool words" onClick={() => setDrawer(true)} title="My words">
                   <img src="/images/prop-notebook.png" alt="" />
@@ -919,13 +851,43 @@ export default function Series() {
         </>
       )}
 
-      {drawer && <div className="sr-scrim" onClick={() => setDrawer(false)} />}
+      {(drawer || linesDrawer) && <div className="sr-scrim" onClick={() => { setDrawer(false); setLinesDrawer(false) }} />}
+      <aside className={`sr-drawer sr-script-drawer ${linesDrawer ? 'open' : ''}`} aria-hidden={!linesDrawer}>
+        <div className="sr-drawer-head">
+          <div>
+            <h2>Transcript</h2>
+            <small>{lines.length} lines · tap any line to jump</small>
+          </div>
+          <button className="sr-pop-x" onClick={() => setLinesDrawer(false)} aria-label="Close"><Icon name="close" /></button>
+        </div>
+        <div className="sr-script-list">
+          {lines.map((ln, idx) => (
+            <button
+              key={idx}
+              type="button"
+              className={`sr-script-row ${displayIdx === idx ? 'on' : ''}`}
+              onClick={() => {
+                playLine(idx)
+                setLinesDrawer(false)
+              }}
+            >
+              <span className="sr-script-meta">
+                <b>#{idx + 1}</b>
+                <span>{fmtClock(ln.start)}</span>
+                {ln.speaker && <em>{ln.speaker}</em>}
+              </span>
+              <span className="sr-script-en">{ln.en}</span>
+              {ln.ar && <span className="sr-script-ar" dir="rtl">{ln.ar}</span>}
+            </button>
+          ))}
+        </div>
+      </aside>
       <aside className={`sr-drawer ${drawer ? 'open' : ''}`} aria-hidden={!drawer}>
         <div className="sr-drawer-head">
           <img src="/images/mascot-notebook.png" alt="" />
           <div>
             <h2>My words</h2>
-            <small>{myWords.length} saved</small>
+            <small>{myWords.length} saved · <Link to="/my-words" onClick={() => setDrawer(false)} style={{ color: 'var(--yellow)' }}>Open full page →</Link></small>
           </div>
           <button className="sr-pop-x" onClick={() => setDrawer(false)} aria-label="Close"><Icon name="close" /></button>
         </div>
@@ -933,19 +895,19 @@ export default function Series() {
           <p className="sr-drawer-empty" dir="rtl">قائمتك فارغة. اضغط على أي كلمة في الترجمة ثم «Add to my words».</p>
         ) : (
           <div className="sr-drawer-list">
-            {myWords.map((w) => (
-              <div className="sr-saved" key={w.id}>
+            {myWords.map((w, idx) => (
+              <div className="sr-saved" key={w.id || `${w.en}-${w.at || w.ts || idx}`}>
                 <div className="sr-saved-top">
                   <b className={w.hard ? popClass(w.kind) : ''}>{w.en}</b>
                   <span dir="rtl">{w.ar}</span>
                 </div>
-                <p>{w.sentence}</p>
+                {w.sentence && <p>{w.sentence}</p>}
                 <div className="sr-saved-actions">
                   {episodes.some((e) => e.id === w.videoId) && (
                     <button className="sr-pill" onClick={() => jumpTo(w)}><img src="/images/prop-play.png" alt="" /> Play the moment</button>
                   )}
                   <button className="sr-pill" onClick={() => hear(w.en)}><Icon name="speaker" /></button>
-                  <button className="sr-pill ghost" onClick={() => removeWord(w.id)}>Remove</button>
+                  <button className="sr-pill ghost" onClick={() => removeWord(w)}>Remove</button>
                 </div>
               </div>
             ))}

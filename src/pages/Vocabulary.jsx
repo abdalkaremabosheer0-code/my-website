@@ -213,6 +213,18 @@ export default function Vocabulary() {
   const [qzHint, setQzHint] = useState(false)
   const [qzCorrect, setQzCorrect] = useState([])
 
+  useEffect(() => {
+    const refresh = () => {
+      setKnown(loadList(KNOWN_KEY))
+      setFavs(loadList(FAVS_KEY))
+      setStudied(loadList(STUDIED_KEY))
+      setSelected(loadList(DECK_KEY).slice(0, MAX_STUDY))
+      setFreeSlugs(loadList(FREE_KEY))
+    }
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
+  }, [])
+
   useEffect(() => saveList(KNOWN_KEY, known), [known])
   useEffect(() => saveList(FAVS_KEY, favs), [favs])
   useEffect(() => saveList(STUDIED_KEY, studied), [studied])
@@ -351,9 +363,11 @@ export default function Vocabulary() {
   useEffect(() => {
     if (tab !== 'flashcards' || !canUseFlashcards || !activeDeck.length) return undefined
     const onKey = (e) => {
-      const tag = e.target && e.target.tagName
-      if (tag === 'INPUT' || tag === 'TEXTAREA') return
+      const t = e.target
+      const tag = t && t.tagName
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return
       if (e.code === 'Space') {
+        if (t && t.closest && t.closest('button, a, [role="button"]')) return
         e.preventDefault()
         setFcFlipped((f) => !f)
       } else if (e.key === 'ArrowRight') {
@@ -578,7 +592,7 @@ export default function Vocabulary() {
             <p className="vb-wotd-def">{wotd.definition}</p>
           </div>
           <div className="vb-wotd-actions">
-            <button type="button" className="vb-ico-btn" onClick={() => speakWord(wotd.word, 0.88)} title="Normal speed">
+            <button type="button" className="vb-ico-btn" onClick={() => speakWord(wotd.word)} title="Normal speed">
               <SpeakIcon />
             </button>
             <button type="button" className="vb-slow-btn" onClick={() => speakWord(wotd.word, 0.62)} title="Slow pronunciation">
@@ -848,7 +862,7 @@ export default function Vocabulary() {
                       <span className="vb-pos-pill">{fcCard.pos}</span>
                     </div>
                     <div className="vb-card-icons" onClick={(e) => e.stopPropagation()}>
-                      <button type="button" className="vb-ico-btn" onClick={() => speakWord(fcCard.word, 0.88)} title="Hear">
+                      <button type="button" className="vb-ico-btn" onClick={() => speakWord(fcCard.word)} title="Hear">
                         <SpeakIcon />
                       </button>
                       <button type="button" className="vb-slow-btn" onClick={() => speakWord(fcCard.word, 0.62)} title="Slow">
@@ -983,7 +997,7 @@ export default function Vocabulary() {
                     <div className="vb-qz-audio">
                       {qzCurrent.allowAudio && (
                         <>
-                          <button type="button" className="vb-ex-hear" onClick={() => speakWord(qzCurrent.target.word, 0.88)}>
+                          <button type="button" className="vb-ex-hear" onClick={() => speakWord(qzCurrent.target.word)}>
                             <SpeakIcon size={15} /> Hear
                           </button>
                           <button type="button" className="vb-slow-btn" onClick={() => speakWord(qzCurrent.target.word, 0.62)}>

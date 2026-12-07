@@ -10,6 +10,7 @@ const APP_LINKS = [
   { to: '/reading', label: 'Reading' },
   { to: '/expressions', label: 'Expressions' },
   { to: '/vocabulary', label: 'Vocabulary' },
+  { to: '/my-words', label: 'My Words', showCount: true },
 ]
 
 const HOME_LINKS = [
@@ -17,15 +18,37 @@ const HOME_LINKS = [
   { to: '/#how', label: 'How it works' },
 ]
 
+function readSavedWordsCount() {
+  try {
+    const raw = JSON.parse(localStorage.getItem('sayit-my-words'))
+    return Array.isArray(raw) ? raw.filter((w) => w && String(w.en || '').trim()).length : 0
+  } catch {
+    return 0
+  }
+}
+
 export default function Nav() {
   const { pathname } = useLocation()
   const home = pathname === '/'
   const [open, setOpen] = useState(false)
+  const [wordsCount, setWordsCount] = useState(readSavedWordsCount)
   const { user, openAccountModal, openSettingsModal } = useAuth()
 
   useEffect(() => {
     setOpen(false)
   }, [pathname])
+
+  useEffect(() => {
+    const refresh = () => setWordsCount(readSavedWordsCount())
+    window.addEventListener('sayit:words', refresh)
+    window.addEventListener('sayit:synced', refresh)
+    window.addEventListener('storage', refresh)
+    return () => {
+      window.removeEventListener('sayit:words', refresh)
+      window.removeEventListener('sayit:synced', refresh)
+      window.removeEventListener('storage', refresh)
+    }
+  }, [])
 
   const desktopLinks = home ? HOME_LINKS : APP_LINKS
 
@@ -37,7 +60,10 @@ export default function Nav() {
           {desktopLinks.map((item) => (
             <li key={item.to}>
               <Link className={pathname === item.to ? 'active' : ''} to={item.to}>
-                {item.label}
+                <span>{item.label}</span>
+                {item.showCount && wordsCount > 0 && (
+                  <b className="nav-count">{wordsCount}</b>
+                )}
               </Link>
             </li>
           ))}
@@ -71,7 +97,10 @@ export default function Nav() {
                 to={item.to}
                 onClick={() => setOpen(false)}
               >
-                {item.label}
+                <span>{item.label}</span>
+                {item.showCount && wordsCount > 0 && (
+                  <b className="nav-count">{wordsCount}</b>
+                )}
               </Link>
             ))}
             <button

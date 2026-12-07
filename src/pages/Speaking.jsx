@@ -195,12 +195,20 @@ function pickVoice() {
   return voices[0] || null
 }
 
+function readVoiceRate(fallback = 0.9) {
+  try {
+    const r = Number(localStorage.getItem('sayit-voice-rate'))
+    if (r >= 0.5 && r <= 1.5) return r
+  } catch { /* ignore */ }
+  return fallback
+}
+
 function hear(text) {
   if (!('speechSynthesis' in window)) return
   window.speechSynthesis.cancel()
   const u = new SpeechSynthesisUtterance(text.replace('...', ''))
   u.lang = 'en-US'
-  u.rate = 0.9
+  u.rate = readVoiceRate(0.9)
   const v = pickVoice()
   if (v) u.voice = v
   window.speechSynthesis.speak(u)
@@ -265,12 +273,22 @@ export default function Speaking() {
   const urlRef = useRef('')
   const audioRef = useRef(null)
   const savedUrlRef = useRef('')
+  const customPhotoUrlRef = useRef('')
 
   const allPhotos = customPhoto ? [customPhoto, ...PHOTO_SCENES] : PHOTO_SCENES
   const selectedPhoto = allPhotos.find((p) => p.id === photoId) || PHOTO_SCENES[0]
   const topic = practiceType === 'photo' ? selectedPhoto : (TOPICS.find((t) => t.id === topicId) || TOPICS[0])
   const mode = MODES.find((m) => m.id === modeId) || MODES[0]
   const shown = cat === 'All' ? TOPICS : TOPICS.filter((t) => t.cat === cat)
+
+  useEffect(() => {
+    const refresh = () => {
+      setHistory(loadHistory())
+      setTotalSec(readStats().sec)
+    }
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
+  }, [])
 
   useEffect(() => {
     try {
@@ -302,6 +320,7 @@ export default function Speaking() {
       if ('speechSynthesis' in window) window.speechSynthesis.cancel()
       if (urlRef.current) URL.revokeObjectURL(urlRef.current)
       if (savedUrlRef.current) URL.revokeObjectURL(savedUrlRef.current)
+      if (customPhotoUrlRef.current) URL.revokeObjectURL(customPhotoUrlRef.current)
     }
   }, [])
 
@@ -567,7 +586,9 @@ export default function Speaking() {
   const onUploadPhoto = (e) => {
     const file = e.target.files && e.target.files[0]
     if (!file) return
+    if (customPhotoUrlRef.current) URL.revokeObjectURL(customPhotoUrlRef.current)
     const url = URL.createObjectURL(file)
+    customPhotoUrlRef.current = url
     const entry = {
       id: 'photo-custom',
       cat: 'Photo',

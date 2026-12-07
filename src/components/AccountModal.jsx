@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useAuth } from '../context/AuthContext.jsx'
 import { speakWord } from '../data/vocabulary.js'
-import { SYNC_KEYS } from '../lib/sync.js'
+import { clearBlobs } from '../lib/recordings.js'
+import { SYNC_KEYS, dispatchSyncedEvent } from '../lib/sync.js'
 import './AccountModal.css'
 
 const GOAL_OPTIONS = [5, 10, 15]
@@ -13,7 +14,9 @@ const SPEED_OPTIONS = [
 
 function readSavedGoal() {
   try {
-    const v = Number(JSON.parse(localStorage.getItem('sayit-daily-goal')))
+    const parsed = JSON.parse(localStorage.getItem('sayit-daily-goal'))
+    if (Array.isArray(parsed)) return 5
+    const v = Number(parsed)
     return GOAL_OPTIONS.includes(v) ? v : 5
   } catch {
     return 5
@@ -22,7 +25,9 @@ function readSavedGoal() {
 
 function readSavedRate() {
   try {
-    const v = Number(localStorage.getItem('sayit-voice-rate'))
+    const raw = localStorage.getItem('sayit-voice-rate')
+    if (!raw || raw.trim().startsWith('[')) return 0.9
+    const v = Number(raw)
     return [0.8, 0.9, 1.0].includes(v) ? v : 0.9
   } catch {
     return 0.9
@@ -99,9 +104,10 @@ export default function AccountModal() {
         }
       }
     } catch { /* ignore */ }
+    clearBlobs().catch(() => {})
     setConfirmReset(false)
     setMessage({ type: 'ok', text: 'تم مسح التقدّم المحلي على هذا الجهاز.' })
-    window.dispatchEvent(new CustomEvent('sayit:synced'))
+    dispatchSyncedEvent()
   }
 
   const handleSubmit = async (e) => {

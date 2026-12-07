@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useState } from 'react'
+import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react'
 import { supabase, isSupabaseConfigured } from '../lib/supabase.js'
 import { pullAndMergeProgress, pushProgress, setAutoSyncUser } from '../lib/sync.js'
 
@@ -11,6 +11,8 @@ export function AuthProvider({ children }) {
   const [lastSyncedAt, setLastSyncedAt] = useState(null)
   const [modalOpen, setModalOpen] = useState(false)
   const [modalTab, setModalTab] = useState('settings') // settings | account
+  const activeSyncUidRef = useRef(null)
+  const inFlightSyncRef = useRef(null)
 
   const handleStatus = useCallback((status, at) => {
     setSyncStatus(status)
@@ -20,26 +22,42 @@ export function AuthProvider({ children }) {
   const runInitialSync = useCallback(
     async (u) => {
       if (!u) {
+        activeSyncUidRef.current = null
+        inFlightSyncRef.current = null
         setAutoSyncUser(null, null)
         setSyncStatus('idle')
         return
       }
       setAutoSyncUser(u.id, handleStatus)
-      setSyncStatus('syncing')
-      const res = await pullAndMergeProgress(u.id)
-      if (res.ok) {
-        setSyncStatus('synced')
-        if (res.at) setLastSyncedAt(res.at)
-      } else {
-        setSyncStatus('error')
+      if (inFlightSyncRef.current?.uid === u.id) {
+        return inFlightSyncRef.current.promise
       }
+      activeSyncUidRef.current = u.id
+      setSyncStatus('syncing')
+      const promise = pullAndMergeProgress(u.id)
+        .then((res) => {
+          if (activeSyncUidRef.current !== u.id) return res
+          if (res.ok) {
+            setSyncStatus('synced')
+            if (res.at) setLastSyncedAt(res.at)
+          } else {
+            setSyncStatus('error')
+          }
+          return res
+        })
+        .finally(() => {
+          if (inFlightSyncRef.current?.promise === promise) {
+            inFlightSyncRef.current = null
+          }
+        })
+      inFlightSyncRef.current = { uid: u.id, promise }
+      return promise
     },
     [handleStatus]
   )
 
   useEffect(() => {
     if (!isSupabaseConfigured || !supabase) {
-      setLoading(false)
       return undefined
     }
 
@@ -52,12 +70,20 @@ export function AuthProvider({ children }) {
       if (currentUser) runInitialSync(currentUser)
     })
 
-    const { data: sub } = supabase.auth.onAuthStateChange((_event, session) => {
+    const { data: sub } = supabase.auth.onAuthStateChange((event, session) => {
+      if (!mounted) return
+      if (event === 'INITIAL_SESSION') return
       const nextUser = session?.user || null
       setUser(nextUser)
       if (nextUser) {
-        runInitialSync(nextUser)
+        if (event === 'SIGNED_IN' && activeSyncUidRef.current !== nextUser.id) {
+          runInitialSync(nextUser)
+        } else {
+          setAutoSyncUser(nextUser.id, handleStatus)
+        }
       } else {
+        activeSyncUidRef.current = null
+        inFlightSyncRef.current = null
         setAutoSyncUser(null, null)
         setSyncStatus('idle')
       }
@@ -67,7 +93,7 @@ export function AuthProvider({ children }) {
       mounted = false
       sub?.subscription?.unsubscribe()
     }
-  }, [runInitialSync])
+  }, [runInitialSync, handleStatus])
 
   const signInWithEmail = async (email, password) => {
     if (!supabase) return { error: new Error('Supabase is not configured yet.') }

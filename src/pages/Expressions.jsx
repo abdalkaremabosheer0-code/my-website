@@ -65,6 +65,12 @@ export default function Expressions() {
   const [activeSlug, setActiveSlug] = useState(null)
   const [copiedSlug, setCopiedSlug] = useState('')
 
+  useEffect(() => {
+    const refresh = () => setFavs(loadList(FAVS_KEY))
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
+  }, [])
+
   useEffect(() => saveList(FAVS_KEY, favs), [favs])
 
   const toggleFav = (slug) =>
@@ -155,7 +161,7 @@ export default function Expressions() {
             <p className="ex-daily-ar" dir="rtl">{daily.ar}</p>
           </div>
           <div className="ex-daily-actions" onClick={(e) => e.stopPropagation()}>
-            <button type="button" className="ex-ico-btn" onClick={() => speakWord(daily.en, 0.88)} title="Hear">
+            <button type="button" className="ex-ico-btn" onClick={() => speakWord(daily.en)} title="Hear">
               <SpeakIcon />
             </button>
             <button type="button" className="ex-open-pill" onClick={() => setActiveSlug(daily.slug)}>
@@ -238,7 +244,7 @@ export default function Expressions() {
                       <button
                         type="button"
                         className="ex-ico-btn"
-                        onClick={() => speakWord(item.en, 0.88)}
+                        onClick={() => speakWord(item.en)}
                         aria-label="Hear"
                         title="Hear"
                       >
@@ -294,7 +300,7 @@ export default function Expressions() {
             <div className="ex-modal-hero">
               <h2>“{activeItem.en}”</h2>
               <div className="ex-modal-audio">
-                <button type="button" className="ex-hear-pill" onClick={() => speakWord(activeItem.en, 0.88)}>
+                <button type="button" className="ex-hear-pill" onClick={() => speakWord(activeItem.en)}>
                   <SpeakIcon size={16} /> Hear
                 </button>
                 <button type="button" className="ex-slow-btn" onClick={() => speakWord(activeItem.en, 0.62)}>
@@ -327,7 +333,7 @@ export default function Expressions() {
                 <div className="ex-msec example" dir="ltr">
                   <div className="ex-example-head">
                     <span>EXAMPLE IN CONTEXT</span>
-                    <button type="button" className="ex-mini-hear" onClick={() => speakWord(activeItem.example.en, 0.88)}>
+                    <button type="button" className="ex-mini-hear" onClick={() => speakWord(activeItem.example.en)}>
                       <SpeakIcon size={14} /> Hear sentence
                     </button>
                   </div>

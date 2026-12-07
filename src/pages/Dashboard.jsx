@@ -9,7 +9,9 @@ import './Dashboard.css'
 
 function getGoalSec() {
   try {
-    const mins = Number(JSON.parse(localStorage.getItem('sayit-daily-goal')))
+    const parsed = JSON.parse(localStorage.getItem('sayit-daily-goal'))
+    if (Array.isArray(parsed)) return 5 * 60
+    const mins = Number(parsed)
     if ([5, 10, 15].includes(mins)) return mins * 60
   } catch { /* ignore */ }
   return 5 * 60
@@ -86,6 +88,14 @@ function formatTime(sec) {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 }
 
+function extractLastLine(entry) {
+  if (typeof entry === 'number' && Number.isFinite(entry) && entry >= 0) return entry
+  if (entry && typeof entry === 'object' && typeof entry.lastIdx === 'number' && entry.lastIdx >= 0) {
+    return entry.lastIdx
+  }
+  return 0
+}
+
 function loadDashboardState() {
   const stats = readJSON(KEYS.STATS, {})
   const days = readJSON(KEYS.DAYS, {})
@@ -110,10 +120,10 @@ function loadDashboardState() {
   const readingDoneCount = Array.isArray(readingDone) ? readingDone.length : 0
 
   const lastVideo = CURATED.find((v) => v.id === lastVideoId) || null
-  const lastVideoLine = lastVideo && videoProg[lastVideo.id] ? Number(videoProg[lastVideo.id]) : 0
+  const lastVideoLine = lastVideo ? extractLastLine(videoProg[lastVideo.id]) : 0
 
   const lastSong = MUSIC_TRACKS.find((t) => t.id === lastSongId) || null
-  const lastSongLine = lastSong && musicProg[lastSong.id] ? Number(musicProg[lastSong.id]) : 0
+  const lastSongLine = lastSong ? extractLastLine(musicProg[lastSong.id]) : 0
 
   return {
     totalSec: Number(stats.sec) || 0,
@@ -390,7 +400,7 @@ export default function Dashboard() {
               <button
                 type="button"
                 className="db-hear-btn"
-                onClick={() => speakWord(wotd.word, 0.88)}
+                onClick={() => speakWord(wotd.word)}
                 aria-label={`Hear ${wotd.word}`}
               >
                 🔊 Hear
@@ -415,7 +425,7 @@ export default function Dashboard() {
               <button
                 type="button"
                 className="db-hear-btn"
-                onClick={() => speakWord(eotd.en, 0.9)}
+                onClick={() => speakWord(eotd.en)}
                 aria-label="Hear expression"
               >
                 🔊 Hear
@@ -429,12 +439,14 @@ export default function Dashboard() {
         </div>
       </section>
 
-      {/* Saved Words from Shadowing & Music */}
+      {/* Saved Words from Shadowing, Music & Reading */}
       {recentSaved.length > 0 && (
         <section className="db-section">
           <div className="db-sec-head">
             <h2 className="db-h">Recently Saved Words</h2>
-            <span className="db-sec-sub" dir="rtl">آخر الكلمات المحفوظة من الفيديوهات والأغاني</span>
+            <Link className="db-daily-link" to="/my-words">
+              Open My Words ({d.savedWords.length}) →
+            </Link>
           </div>
           <div className="db-saved-grid">
             {recentSaved.map((w, idx) => (
@@ -442,7 +454,7 @@ export default function Dashboard() {
                 <button
                   type="button"
                   className="db-saved-word"
-                  onClick={() => speakWord(w.en, 0.88)}
+                  onClick={() => speakWord(w.en)}
                   title="Tap to hear"
                 >
                   <strong>{w.en}</strong>

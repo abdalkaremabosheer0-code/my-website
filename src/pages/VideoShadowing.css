@@ -25,8 +25,8 @@
 }
 
 /* ---------- stage: video + two rectangles ---------- */
-.vs-main { display: flex; justify-content: center; align-items: flex-start; gap: 18px; max-width: 1240px; margin: 0 auto; }
-.vs-left { width: clamp(360px, var(--vid-w), 1000px); flex: 0 1 auto; min-width: 0; }
+.vs-main { display: flex; justify-content: center; align-items: flex-start; gap: 18px; max-width: 1320px; margin: 0 auto; }
+.vs-left { width: clamp(360px, var(--vid-w), 980px); flex: 0 1 auto; min-width: 0; }
 
 .vs-player-card { position: relative; border: 2px solid var(--yellow); border-radius: 20px; background: #000; }
 .vs-player-card::before {
@@ -399,13 +399,15 @@
 
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
-  .vs-main { flex-direction: column; align-items: center; }
-  .vs-left { width: 100%; }
-  .vs-rail { flex-direction: row; flex-wrap: wrap; justify-content: center; width: auto; position: static; }
-  .vs-tool { width: 62px; height: 56px; }
+  .vs-main { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; }
+  .vs-left { width: 100%; flex: 0 0 100%; order: 1; margin-bottom: 6px; }
+  .vs-rail { display: contents; }
+  .vs-rail .vs-tool { order: 2; width: 62px; height: 56px; }
 }
 @media (max-width: 600px) {
   .page.vs-page { padding: 78px 12px 54px; }
+  .vs-main { gap: 6px; }
+  .vs-left { margin-bottom: 4px; }
   .vs-box { padding: 12px 6px; gap: 4px; border-radius: 16px; }
   .vs-box.en { height: auto; min-height: 92px; }
   .vs-box.ar { height: auto; min-height: 78px; }
@@ -414,8 +416,7 @@
   .vs-arrow { width: 34px; height: 34px; }
   .vs-arrow svg { width: 18px; height: 18px; }
   .vs-status { height: auto; min-height: 36px; margin-top: 8px; }
-  .vs-rail { gap: 6px; }
-  .vs-tool { width: 58px; height: 52px; border-radius: 14px; }
+  .vs-rail .vs-tool { width: calc(25% - 6px); max-width: 76px; height: 52px; border-radius: 14px; }
   .vs-library, .vs-aboutbox { padding: 24px 14px 20px; margin-top: 56px; border-radius: 20px; }
   .vs-lib-head { padding-right: 0; gap: 12px; }
   .vs-lib-title h2 { font-size: 1.65rem; }

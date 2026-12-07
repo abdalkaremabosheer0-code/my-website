@@ -224,7 +224,8 @@ export default function Reading() {
       if (prev.some((w) => String(w.en || '').toLowerCase() === clean.toLowerCase())) {
         return prev
       }
-      const next = [{ en: clean, ar: ar || '', source: 'reading', at: Date.now() }, ...prev]
+      const id = `reading:${clean.toLowerCase()}`
+      const next = [{ id, en: clean, ar: ar || '', source: 'reading', at: Date.now() }, ...prev]
       saveList(MY_WORDS_KEY, next)
       return next
     })
@@ -531,9 +532,12 @@ function StoryReader({
   const [showPlates, setShowPlates] = useState(true)
   const [lightboxPlate, setLightboxPlate] = useState(null)
   const [hlState, setHlState] = useState(() => loadStoryHighlights(story.id))
+  const [quizOpen, setQuizOpen] = useState(false)
 
   useEffect(() => {
-    setHlState(loadStoryHighlights(story.id))
+    const refresh = () => setHlState(loadStoryHighlights(story.id))
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
   }, [story.id])
 
   const activeGlossary = useMemo(() => {
@@ -763,6 +767,7 @@ function StoryReader({
 
   const progressPct = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0
   const glossaryEntries = Object.entries(activeGlossary)
+  const quizEntries = glossaryEntries.filter(([, info]) => String(info?.ar || '').trim())
   const hasPlates = timedParagraphs.some((p) => Boolean(p.plate))
 
   return (
@@ -995,7 +1000,19 @@ function StoryReader({
       {glossaryEntries.length > 0 && (
         <section className="rd-glossary">
           <div className="rd-gloss-head">
-            <h2>Key Words in This Reading</h2>
+            <div className="rd-gloss-title-row">
+              <h2>Key Words in This Reading</h2>
+              {quizEntries.length > 0 && (
+                <button
+                  type="button"
+                  className="rd-quiz-launch"
+                  onClick={() => setQuizOpen(true)}
+                  dir="rtl"
+                >
+                  🎯 اختبر نفسك في الكلمات
+                </button>
+              )}
+            </div>
             <span dir="rtl">أهم الكلمات الأدبية في هذا الجزء</span>
           </div>
           <div className="rd-gloss-grid">
@@ -1202,7 +1219,210 @@ function StoryReader({
           </div>
         </div>
       )}
+
+      {/* Quick Vocab Quiz Modal */}
+      {quizOpen && quizEntries.length > 0 && (
+        <VocabQuizModal
+          entries={quizEntries}
+          accentLang={accentLang}
+          onClose={() => setQuizOpen(false)}
+        />
+      )}
     </main>
+  )
+}
+
+/* ---------- Quick Vocab Quiz ---------- */
+
+function shuffleArray(list) {
+  const arr = [...list]
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[arr[i], arr[j]] = [arr[j], arr[i]]
+  }
+  return arr
+}
+
+const normalizeAr = (s) => String(s || '').trim().replace(/\s+/g, ' ')
+
+function buildVocabQuiz(entries) {
+  // Distractor pool: other words in this part first, then the site vocab bank as a fallback.
+  const localPool = entries.map(([, info]) => normalizeAr(info.ar)).filter(Boolean)
+  const bankPool = VOCAB_WORDS.map((v) => normalizeAr(v.ar)).filter(Boolean)
+
+  return shuffleArray(entries).map(([word, info]) => {
+    const correct = normalizeAr(info.ar)
+    const used = new Set([correct])
+    const distractors = []
+    for (const pool of [shuffleArray(localPool), shuffleArray(bankPool)]) {
+      for (const candidate of pool) {
+        if (distractors.length >= 3) break
+        if (used.has(candidate)) continue
+        used.add(candidate)
+        distractors.push(candidate)
+      }
+      if (distractors.length >= 3) break
+    }
+    return {
+      word,
+      correct,
+      note: info.note || '',
+      options: shuffleArray([correct, ...distractors]),
+    }
+  })
+}
+
+function VocabQuizModal({ entries, accentLang, onClose }) {
+  const [questions, setQuestions] = useState(() => buildVocabQuiz(entries))
+  const [index, setIndex] = useState(0)
+  const [picked, setPicked] = useState(null)
+  const [score, setScore] = useState(0)
+  const [finished, setFinished] = useState(false)
+
+  const onCloseRef = useRef(onClose)
+  useEffect(() => {
+    onCloseRef.current = onClose
+  }, [onClose])
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'Escape') onCloseRef.current()
+    }
+    window.addEventListener('keydown', onKey)
+    const prevOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      document.body.style.overflow = prevOverflow
+    }
+  }, [])
+
+  const total = questions.length
+  const current = questions[index]
+  const answered = picked !== null
+  const progress = finished ? 100 : ((index + (answered ? 1 : 0)) / total) * 100
+
+  const choose = (option) => {
+    if (answered) return
+    setPicked(option)
+    if (option === current.correct) setScore((s) => s + 1)
+  }
+
+  const next = () => {
+    if (index + 1 >= total) {
+      setFinished(true)
+      return
+    }
+    setIndex((i) => i + 1)
+    setPicked(null)
+  }
+
+  const restart = () => {
+    setQuestions(buildVocabQuiz(entries))
+    setIndex(0)
+    setPicked(null)
+    setScore(0)
+    setFinished(false)
+  }
+
+  const pct = total ? Math.round((score / total) * 100) : 0
+  const verdict =
+    pct === 100 ? 'ممتاز! أتقنت كل كلمات هذا الجزء 🏆'
+      : pct >= 75 ? 'رائع جداً! أنت قريب من الإتقان 🌟'
+        : pct >= 50 ? 'جيد! راجع الكلمات التي أخطأت فيها وحاول مجدداً 💪'
+          : 'لا بأس، اقرأ الجزء مرة أخرى ثم أعد المحاولة 📖'
+
+  return (
+    <div className="rd-quiz-overlay" onClick={onClose} role="dialog" aria-modal="true" aria-label="Quick vocab quiz">
+      <div className="rd-quiz" onClick={(e) => e.stopPropagation()}>
+        <div className="rd-quiz-top">
+          <span className="rd-quiz-kicker">🎯 Quick Vocab Quiz</span>
+          <button type="button" className="rd-quiz-close" onClick={onClose} aria-label="Close quiz">
+            ✕
+          </button>
+        </div>
+
+        <div className="rd-quiz-progress" aria-hidden="true">
+          <span style={{ width: `${progress}%` }} />
+        </div>
+        <div className="rd-quiz-count">
+          {finished ? `${total} / ${total}` : `${index + 1} / ${total}`}
+          <span>· Score {score}</span>
+        </div>
+
+        {!finished && current && (
+          <>
+            <div className="rd-quiz-word-row">
+              <h3 className="rd-quiz-word">{current.word}</h3>
+              <button
+                type="button"
+                className="rd-quiz-speak"
+                onClick={() => speakReadingWord(current.word, accentLang)}
+                aria-label={`Hear ${current.word}`}
+              >
+                🔊
+              </button>
+            </div>
+            <p className="rd-quiz-ask" dir="rtl">ما معنى هذه الكلمة؟</p>
+
+            <div className="rd-quiz-options" dir="rtl">
+              {current.options.map((opt) => {
+                let state = ''
+                if (answered) {
+                  if (opt === current.correct) state = 'correct'
+                  else if (opt === picked) state = 'wrong'
+                  else state = 'dim'
+                }
+                return (
+                  <button
+                    key={opt}
+                    type="button"
+                    className={`rd-quiz-opt ${state}`}
+                    onClick={() => choose(opt)}
+                    disabled={answered}
+                  >
+                    {opt}
+                  </button>
+                )
+              })}
+            </div>
+
+            {answered && (
+              <div className={`rd-quiz-feedback ${picked === current.correct ? 'ok' : 'bad'}`} dir="rtl">
+                <strong>
+                  {picked === current.correct ? '✓ إجابة صحيحة!' : `✕ الإجابة الصحيحة: ${current.correct}`}
+                </strong>
+                {current.note && <p>{current.note}</p>}
+              </div>
+            )}
+
+            <div className="rd-quiz-actions">
+              <button type="button" className="rd-quiz-next" onClick={next} disabled={!answered}>
+                {index + 1 >= total ? 'عرض النتيجة' : 'التالي ←'}
+              </button>
+            </div>
+          </>
+        )}
+
+        {finished && (
+          <div className="rd-quiz-result" dir="rtl">
+            <div className={`rd-quiz-ring ${pct >= 50 ? 'good' : 'low'}`}>
+              <strong>{score}/{total}</strong>
+              <span>{pct}%</span>
+            </div>
+            <p className="rd-quiz-verdict">{verdict}</p>
+            <div className="rd-quiz-actions center">
+              <button type="button" className="rd-quiz-next" onClick={restart}>
+                ↻ إعادة المحاولة
+              </button>
+              <button type="button" className="rd-quiz-ghost" onClick={onClose}>
+                العودة للقراءة
+              </button>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
   )
 }
 
