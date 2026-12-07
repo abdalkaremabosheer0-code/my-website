@@ -12,6 +12,18 @@ dist
 dist-ssr
 *.local
 
+# Environment variables (never commit real keys)
+.env
+.env.*
+!.env.example
+
+# Local episode videos (never push large/copyrighted videos to GitHub)
+public/local-videos/
+
+# Local snapshots & scratch files
+project.zip
+recent-changes.txt
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

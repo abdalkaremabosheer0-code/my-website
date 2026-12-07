@@ -18,6 +18,69 @@ const TOPICS = [
 ]
 const CATS = ['All', 'Daily life', 'Opinions', 'Stories', 'Entertainment', 'Travel']
 
+const PHOTO_SCENES = [
+  {
+    id: 'photo-cafe',
+    cat: 'Photo',
+    title: 'At the Cafe',
+    titleAr: 'في المقهى',
+    img: '/images/scene-cafe.webp',
+    text: 'Describe what is happening in this cafe scene.',
+    help: ['Who is in the cafe and what are they doing?', 'What details do you notice on the tables and in the background?', 'How does the atmosphere feel? Would you study here?'],
+    words: ['cozy atmosphere', 'steaming cup', 'barista', 'chatting', 'in the background'],
+  },
+  {
+    id: 'photo-airport',
+    cat: 'Photo',
+    title: 'At the Airport',
+    titleAr: 'في المطار',
+    img: '/images/scene-airport.webp',
+    text: 'Describe this busy airport scene and the travelers.',
+    help: ['Where are the people heading and what are they carrying?', 'What emotions can you imagine they feel?', 'Have you ever been in a busy terminal like this?'],
+    words: ['departure gate', 'rolling luggage', 'boarding pass', 'heading to', 'busy terminal'],
+  },
+  {
+    id: 'photo-classroom',
+    cat: 'Photo',
+    title: 'In the Classroom',
+    titleAr: 'في الصف الدراسي',
+    img: '/images/scene-classroom.webp',
+    text: 'Describe this classroom and what the students are doing.',
+    help: ['What is the teacher explaining?', 'How engaged do the students look?', 'What reminds you of your own classes?'],
+    words: ['taking notes', 'paying attention', 'raising a hand', 'whiteboard', 'focused'],
+  },
+  {
+    id: 'photo-interview',
+    cat: 'Photo',
+    title: 'Job Interview',
+    titleAr: 'مقابلة عمل',
+    img: '/images/scene-interview.webp',
+    text: 'Describe this job interview scene and the body language.',
+    help: ['Who is the interviewer and who is the candidate?', 'What does their body language tell you?', 'What question do you think is being asked right now?'],
+    words: ['making eye contact', 'confident posture', 'resume', 'first impression', 'professional'],
+  },
+  {
+    id: 'photo-kitchen',
+    cat: 'Photo',
+    title: 'In the Kitchen',
+    titleAr: 'في المطبخ',
+    img: '/images/scene-kitchen.webp',
+    text: 'Describe what is being prepared in this kitchen.',
+    help: ['What ingredients and tools can you see?', 'What meal do you think they are making?', 'Do you enjoy cooking or prefer eating out?'],
+    words: ['chopping vegetables', 'home-cooked meal', 'countertop', 'simmering', 'warm lighting'],
+  },
+  {
+    id: 'photo-park',
+    cat: 'Photo',
+    title: 'At the Park',
+    titleAr: 'في الحديقة',
+    img: '/images/scene-park.webp',
+    text: 'Describe this outdoor park scene and the people in it.',
+    help: ['What is the weather and time of day like?', 'What activities are people enjoying?', 'What do you like doing outdoors to unwind?'],
+    words: ['shaded path', 'gentle breeze', 'unwinding', 'lush trees', 'peaceful vibe'],
+  },
+]
+
 const MODES = [
   { id: 'quick', label: 'Quick', sub: '1 minute', rounds: [60] },
   { id: 'mini', label: 'Mini 4/3/2', sub: '60s · 45s · 30s', rounds: [60, 45, 30] },
@@ -27,6 +90,7 @@ const MODES = [
 const CHUNKS = ['The thing is...', 'What I mean is...', 'It depends on...', 'As far as I know...', 'To be honest...', 'Let me think about it...']
 
 const STATS_KEY = 'sayit-speaking-stats'
+const DAYS_KEY = 'sayit-days'
 const HISTORY_KEY = 'sayit-studio-history'
 const PREP_SECONDS = 15
 
@@ -45,6 +109,11 @@ function addSpoken(sec) {
     const s = readStats()
     s.sec += sec
     localStorage.setItem(STATS_KEY, JSON.stringify(s))
+    const d = new Date()
+    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+    const days = JSON.parse(localStorage.getItem(DAYS_KEY) || '{}') || {}
+    days[key] = (Number(days[key]) || 0) + sec
+    localStorage.setItem(DAYS_KEY, JSON.stringify(days))
   } catch {
     /* ignore */
   }
@@ -147,12 +216,12 @@ function MicIcon() {
   )
 }
 
-function Chips({ listenable }) {
+function Chips({ listenable, items = CHUNKS }) {
   return (
     <div className="sp-chips">
-      {CHUNKS.map((c) =>
+      {items.map((c) =>
         listenable ? (
-          <button key={c} className="sp-chip" onClick={() => hear(c)}>{c}</button>
+          <button key={c} type="button" className="sp-chip" onClick={() => hear(c)}>{c}</button>
         ) : (
           <span key={c} className="sp-chip static">{c}</span>
         )
@@ -163,8 +232,11 @@ function Chips({ listenable }) {
 
 export default function Speaking() {
   const [phase, setPhase] = useState('setup') // setup | prep | rec | analyzing | review | summary
+  const [practiceType, setPracticeType] = useState('topics') // topics | photo
   const [cat, setCat] = useState('All')
   const [topicId, setTopicId] = useState(TOPICS[0].id)
+  const [photoId, setPhotoId] = useState(PHOTO_SCENES[0].id)
+  const [customPhoto, setCustomPhoto] = useState(null)
   const [modeId, setModeId] = useState('quick')
   const [help, setHelp] = useState(true)
   const [think, setThink] = useState(true)
@@ -192,8 +264,11 @@ export default function Speaking() {
   const discardRef = useRef(false)
   const urlRef = useRef('')
   const audioRef = useRef(null)
+  const savedUrlRef = useRef('')
 
-  const topic = TOPICS.find((t) => t.id === topicId) || TOPICS[0]
+  const allPhotos = customPhoto ? [customPhoto, ...PHOTO_SCENES] : PHOTO_SCENES
+  const selectedPhoto = allPhotos.find((p) => p.id === photoId) || PHOTO_SCENES[0]
+  const topic = practiceType === 'photo' ? selectedPhoto : (TOPICS.find((t) => t.id === topicId) || TOPICS[0])
   const mode = MODES.find((m) => m.id === modeId) || MODES[0]
   const shown = cat === 'All' ? TOPICS : TOPICS.filter((t) => t.cat === cat)
 
@@ -226,6 +301,7 @@ export default function Speaking() {
       if (audioRef.current) audioRef.current.pause()
       if ('speechSynthesis' in window) window.speechSynthesis.cancel()
       if (urlRef.current) URL.revokeObjectURL(urlRef.current)
+      if (savedUrlRef.current) URL.revokeObjectURL(savedUrlRef.current)
     }
   }, [])
 
@@ -477,7 +553,10 @@ export default function Speaking() {
       const blob = await getBlob(id)
       if (!blob) return
       if (audioRef.current) audioRef.current.pause()
-      const a = new Audio(URL.createObjectURL(blob))
+      if (savedUrlRef.current) URL.revokeObjectURL(savedUrlRef.current)
+      const u = URL.createObjectURL(blob)
+      savedUrlRef.current = u
+      const a = new Audio(u)
       audioRef.current = a
       a.play()
     } catch {
@@ -485,12 +564,38 @@ export default function Speaking() {
     }
   }
 
+  const onUploadPhoto = (e) => {
+    const file = e.target.files && e.target.files[0]
+    if (!file) return
+    const url = URL.createObjectURL(file)
+    const entry = {
+      id: 'photo-custom',
+      cat: 'Photo',
+      title: 'Your Photo',
+      titleAr: 'صورتك الخاصة',
+      img: url,
+      text: 'Describe everything you see in your photo.',
+      help: ['What is the main subject in the photo?', 'What is happening in the background?', 'What story or feeling does this photo bring to mind?'],
+      words: ['in the foreground', 'in the background', 'it looks like', 'on the left', 'the overall mood'],
+    }
+    setCustomPhoto(entry)
+    setPhotoId('photo-custom')
+  }
+
+  const surprisePhoto = () => {
+    const pool = allPhotos.filter((p) => p.id !== photoId)
+    const pick = pool[Math.floor(Math.random() * pool.length)] || allPhotos[0]
+    if (pick) setPhotoId(pick.id)
+  }
+
   const limit = mode.rounds[roundIdx] || 60
   const tip = review ? tipFor(review.metrics, review.wpm, review.limit) : null
 
   return (
     <main className="page grid-bg">
-      <header className="page-head fade-up">
+      <header className="page-head fade-up sp-hero-head">
+        <img className="sp-mascot-head" src="/images/mascot-pointing.png" alt="" draggable="false" />
+        <img className="sp-sticker-star" src="/images/star-yellow-1.png" alt="" draggable="false" />
         <div className="label">think less. speak more.</div>
         <h1 className="title-xl">Speaking Studio</h1>
         <p className="ar-sub" dir="rtl">اختر موضوعاً وتكلم. لا أحد يحكم عليك. الهدف أن تستمر في الكلام.</p>
@@ -506,23 +611,82 @@ export default function Speaking() {
               <span className="sp-stat">Recordings: <b>{history.length}</b></span>
             </div>
 
-            <section className="sp-block">
-              <h2><span className="sp-n">1</span> Pick a topic</h2>
-              <div className="filters">
-                {CATS.map((c) => (
-                  <button key={c} className={`chip-btn ${c === cat ? 'on' : ''}`} onClick={() => setCat(c)}>{c}</button>
-                ))}
-              </div>
-              <div className="sp-topics">
-                {shown.map((t) => (
-                  <button key={t.id} className={`sp-topic ${t.id === topicId ? 'on' : ''}`} onClick={() => setTopicId(t.id)}>
-                    <small>{t.cat}</small>
-                    {t.text}
-                  </button>
-                ))}
-              </div>
-              <button className="sp-btn" onClick={surprise}>Surprise me</button>
-            </section>
+            {/* Mode switcher: Free Topics vs Describe the Photo */}
+            <div className="sp-tabs" role="tablist">
+              <button
+                type="button"
+                className={`sp-tab ${practiceType === 'topics' ? 'on' : ''}`}
+                onClick={() => setPracticeType('topics')}
+              >
+                <span>Free Topics</span>
+                <b>{TOPICS.length}</b>
+              </button>
+              <button
+                type="button"
+                className={`sp-tab photo ${practiceType === 'photo' ? 'on' : ''}`}
+                onClick={() => setPracticeType('photo')}
+              >
+                <span>Describe the Photo</span>
+                <b>{allPhotos.length}</b>
+              </button>
+            </div>
+
+            {practiceType === 'topics' ? (
+              <section className="sp-block">
+                <div className="sp-block-head">
+                  <h2><span className="sp-n">1</span> Pick a topic</h2>
+                  <button type="button" className="sp-btn small" onClick={surprise}>🎲 Surprise me</button>
+                </div>
+                <div className="filters">
+                  {CATS.map((c) => (
+                    <button key={c} type="button" className={`chip-btn ${c === cat ? 'on' : ''}`} onClick={() => setCat(c)}>{c}</button>
+                  ))}
+                </div>
+                <div className="sp-topics">
+                  {shown.map((t) => (
+                    <button key={t.id} type="button" className={`sp-topic ${t.id === topicId ? 'on' : ''}`} onClick={() => setTopicId(t.id)}>
+                      <small>{t.cat}</small>
+                      {t.text}
+                    </button>
+                  ))}
+                </div>
+              </section>
+            ) : (
+              <section className="sp-block sp-photo-block">
+                <div className="sp-block-head">
+                  <h2><span className="sp-n">1</span> Pick a photo to describe</h2>
+                  <div className="sp-photo-head-actions">
+                    <button type="button" className="sp-btn small" onClick={surprisePhoto}>🎲 Random photo</button>
+                    <label className="sp-upload-btn">
+                      + Upload photo
+                      <input type="file" accept="image/*" onChange={onUploadPhoto} hidden />
+                    </label>
+                  </div>
+                </div>
+                <p className="sp-hint sp-photo-sub" dir="rtl">
+                  اختر صورة وتكلم عنها بصوت عالٍ — الصورة ستبقى ظاهرة أمامك أثناء التحضير والتسجيل مع كلمات مساعدة.
+                </p>
+                <div className="sp-photos">
+                  {allPhotos.map((p) => (
+                    <button
+                      key={p.id}
+                      type="button"
+                      className={`sp-photo-card ${p.id === photoId ? 'on' : ''}`}
+                      onClick={() => setPhotoId(p.id)}
+                    >
+                      <span className="sp-photo-thumb">
+                        <img src={p.img} alt={p.title} />
+                        {p.id === photoId && <span className="sp-photo-picked">Selected ✓</span>}
+                      </span>
+                      <span className="sp-photo-meta">
+                        <b>{p.title}</b>
+                        <small dir="rtl">{p.titleAr}</small>
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
 
             <section className="sp-block">
               <h2><span className="sp-n">2</span> How long?</h2>
@@ -590,13 +754,18 @@ export default function Speaking() {
           <section className="sp-stage">
             <div className="sp-kicker">Think for a moment</div>
             <h2 className="sp-topic-title">{topic.text}</h2>
+            {topic.img && (
+              <div className="sp-stage-photo">
+                <img src={topic.img} alt={topic.title || 'Scene'} />
+              </div>
+            )}
             <div className="sp-big-time">{prepLeft}</div>
             {help && (
               <>
                 <ul className="sp-guide">
                   {topic.help.map((q) => <li key={q}>{q}</li>)}
                 </ul>
-                <Chips listenable />
+                <Chips listenable items={topic.words || CHUNKS} />
               </>
             )}
             <div className="sp-actions">
@@ -612,6 +781,11 @@ export default function Speaking() {
               {mode.rounds.length > 1 ? `Round ${roundIdx + 1} of ${mode.rounds.length}` : 'Speaking'}
             </div>
             <h2 className="sp-topic-title">{topic.text}</h2>
+            {topic.img && (
+              <div className="sp-stage-photo rec">
+                <img src={topic.img} alt={topic.title || 'Scene'} />
+              </div>
+            )}
             <div className="sp-ring" ref={ringRef}>
               <MicIcon />
             </div>
@@ -622,7 +796,7 @@ export default function Speaking() {
                 <ul className="sp-guide">
                   {topic.help.map((q) => <li key={q}>{q}</li>)}
                 </ul>
-                <Chips />
+                <Chips items={topic.words || CHUNKS} />
               </>
             )}
             <p className="sp-hint" dir="rtl">لا تتوقف لتصحح نفسك. إذا علقت، كمّل بكلمات أبسط.</p>
@@ -640,10 +814,16 @@ export default function Speaking() {
 
         {phase === 'review' && review && (
           <section className="sp-stage">
+            <img className="sp-mascot-win" src="/images/pose-thumbs.png" alt="" draggable="false" />
             <div className="sp-kicker">
               {review.rounds > 1 ? `Round ${review.round} of ${review.rounds}` : 'Done'}
             </div>
             <h2 className="sp-topic-title">{review.topic}</h2>
+            {topic.img && (
+              <div className="sp-stage-photo mini">
+                <img src={topic.img} alt={topic.title || 'Scene'} />
+              </div>
+            )}
 
             <audio className="sp-audio" controls src={review.url} />
 

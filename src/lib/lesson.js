@@ -1,4 +1,4 @@
-// محرّك الاستوديو: يحوّل (SRT + درس Gemini + بطاقة Gemini) إلى ملف فيديو نهائي،
+// محرّك الاستوديو: يحوّل (SRT + درس Gemini + بطاقة Gemini) إلى ملف فيديو أو أغنية أو حلقة مسلسل نهائي،
 // بعد فحصه وتنظيفه. دوال نقية (لا تلمس الصفحة) حتى يسهل اختبارها.
 import { parseYouTubeId, toSeconds } from './transcript.js'
 import { CATEGORIES } from '../data/categories.js'
@@ -21,7 +21,51 @@ const AR_RE = /[\u0600-\u06FF]/
 const stripMarks = (s) => String(s || '').replace(/[\u064B-\u0652\u0640]/g, '')
 const norm = (s) => String(s || '').replace(/[’]/g, "'").replace(/\s+/g, ' ').trim()
 
-// ---------- SRT ----------
+// ---------- SRT & LRC ----------
+function fmtSrtTime(sec) {
+  const ms = Math.max(0, Math.round(sec * 1000))
+  const h = Math.floor(ms / 3600000)
+  const m = Math.floor((ms % 3600000) / 60000)
+  const s = Math.floor((ms % 60000) / 1000)
+  const f = ms % 1000
+  const p = (n, w = 2) => String(n).padStart(w, '0')
+  return `${p(h)}:${p(m)}:${p(s)},${p(f, 3)}`
+}
+
+function parseLrc(raw) {
+  const rows = []
+  const re = /\[(\d{1,2}:\d{2}(?:[.,]\d{1,3})?)\]/g
+  raw.split('\n').forEach((line) => {
+    const times = []
+    let m
+    re.lastIndex = 0
+    while ((m = re.exec(line)) !== null) {
+      const t = toSeconds(m[1])
+      if (!Number.isNaN(t)) times.push(t)
+    }
+    if (!times.length) return
+    const text = line.replace(re, '').trim()
+    times.forEach((t) => rows.push({ start: t, text }))
+  })
+  rows.sort((a, b) => a.start - b.start)
+  const blocks = []
+  rows.forEach((r, i) => {
+    if (!r.text) return // empty timestamped row marks silence / end of previous line
+    const next = rows[i + 1]
+    const rawEnd = next ? next.start : r.start + 5
+    const end = Math.max(r.start + 0.8, Math.min(rawEnd, r.start + 8))
+    const n = blocks.length + 1
+    blocks.push({
+      n,
+      start: r.start,
+      end,
+      text: r.text,
+      raw: `${n}\n${fmtSrtTime(r.start)} --> ${fmtSrtTime(end)}\n${r.text}`,
+    })
+  })
+  return blocks
+}
+
 export function parseSrt(text) {
   const raw = String(text || '').replace(/^\uFEFF/, '').replace(/\r/g, '')
   const blocks = []
@@ -34,22 +78,48 @@ export function parseSrt(text) {
     const start = toSeconds(a)
     const end = toSeconds(b2)
     if (Number.isNaN(start) || Number.isNaN(end)) return
-    blocks.push({ n, start, end, text: lines.slice(ai + 1).join(' ').replace(/<[^>]+>/g, '').trim() })
+    blocks.push({ n, start, end, text: lines.slice(ai + 1).join(' ').replace(/<[^>]+>/g, '').trim(), raw: b.trim() })
   })
-  return blocks
+  return blocks.length ? blocks : parseLrc(raw)
 }
 
-// نزيل أصوات الخلفية وإعلانات أدوات النسخ
+export function blocksToSrt(blocks) {
+  return blocks.map((b) => b.raw).join('\n\n')
+}
+
+// تقسيم ملف SRT طويل (مثل حلقة 25 دقيقة) إلى أجزاء متساوية لـ Gemini
+export function splitSrtChunks(text, size = 40) {
+  const blocks = parseSrt(text)
+  const chunks = []
+  for (let i = 0; i < blocks.length; i += size) {
+    const slice = blocks.slice(i, i + size)
+    chunks.push({
+      index: chunks.length + 1,
+      from: slice[0].n,
+      to: slice[slice.length - 1].n,
+      count: slice.length,
+      start: slice[0].start,
+      end: slice[slice.length - 1].end,
+      text: slice.map((b) => b.raw).join('\n\n'),
+    })
+  }
+  return chunks
+}
+
+// نزيل أصوات الخلفية وإعلانات أدوات النسخ ومقاطع الأغاني
 export function stripCredits(text) {
   let t = String(text || '')
   t = t.replace(/\(?\s*transcribed by[^)]*\)?\.?/gi, ' ')
   t = t.replace(/\(?[^()]*turboscribe[^()]*\)?/gi, ' ')
   t = t.replace(/go unlimited to remove this message\.?/gi, ' ')
-  t = t.replace(/\[[^\]]*\]/g, ' ').replace(/\([^)]*(music|applause|laughter|laughs)[^)]*\)/gi, ' ').replace(/[♪♫]/g, ' ')
+  t = t.replace(/(?:sync(?:ed)?\s*(?:&|and)\s*corrections|subtitles?\s*by|encoded\s*by|captions?\s*by)[^.\n]*/gi, ' ')
+  t = t.replace(/https?:\/\/\S+|www\.\S+|opensubtitles\S*|addic7ed\S*/gi, ' ')
+  t = t.replace(/♪[^♪]*♪|♫[^♫]*♫/g, ' ')
+  t = t.replace(/\[[^\]]*\]/g, ' ').replace(/\([^)]*(music|applause|laughter|laughs|cheering|theme)[^)]*\)/gi, ' ').replace(/[♪♫]/g, ' ')
   return t.replace(/\s+/g, ' ').trim()
 }
 
-// ---------- JSON لاصق من Gemini ----------
+// ---------- JSON لاصق من Gemini (يدعم JSON واحد أو عدة أجزاء ملصوقة وراء بعضها) ----------
 export function parseJsonLoose(text, label, errors) {
   const s = String(text || '').trim()
   if (!s) {
@@ -68,6 +138,57 @@ export function parseJsonLoose(text, label, errors) {
     errors.push(`${label}: invalid JSON (${e.message})`)
     return null
   }
+}
+
+export function parseLessonChunks(text, errors) {
+  const s = String(text || '').trim()
+  if (!s) {
+    errors.push('Lesson JSON: empty')
+    return null
+  }
+  const singleErr = []
+  const one = parseJsonLoose(s, 'Lesson JSON', singleErr)
+  if (one && Array.isArray(one.lines)) return one
+
+  const objs = []
+  let depth = 0
+  let inStr = false
+  let esc = false
+  let start = -1
+  for (let i = 0; i < s.length; i++) {
+    const ch = s[i]
+    if (inStr) {
+      if (esc) esc = false
+      else if (ch === '\\') esc = true
+      else if (ch === '"') inStr = false
+      continue
+    }
+    if (ch === '"') {
+      inStr = true
+      continue
+    }
+    if (ch === '{') {
+      if (depth === 0) start = i
+      depth++
+    } else if (ch === '}') {
+      depth--
+      if (depth === 0 && start !== -1) {
+        try {
+          const parsed = JSON.parse(s.slice(start, i + 1))
+          if (parsed && Array.isArray(parsed.lines)) objs.push(parsed)
+        } catch (e) {
+          errors.push(`Lesson JSON chunk ${objs.length + 1}: invalid JSON (${e.message})`)
+          return null
+        }
+        start = -1
+      }
+    }
+  }
+  if (!objs.length) {
+    errors.push(singleErr[0] || 'Lesson JSON: no valid {"lines":[...]} objects found')
+    return null
+  }
+  return { lines: objs.flatMap((o) => o.lines) }
 }
 
 function locate(text, needle) {
@@ -140,51 +261,52 @@ export function readCard(text) {
   }
 }
 
-// ---------- التركيب الكامل ----------
-export function buildVideo({ url, srtText, lessonText, cardText, title, titleAr, category, credit, license, existing = [], order }) {
-  const errors = []
-  const warnings = []
-  const fixes = []
-
-  const ytId = parseYouTubeId(url)
-  if (!ytId) errors.push('Video link: could not find a YouTube video id')
-  const dup = ytId && existing.find((v) => v.ytId === ytId)
-  if (dup) warnings.push(`This YouTube video is already in the library as "${dup.title}"`)
-
-  const blocks = parseSrt(srtText)
-  if (blocks.length < 3) errors.push(`SRT: found only ${blocks.length} blocks`)
-  const lesson = parseJsonLoose(lessonText, 'Lesson JSON', errors)
-  const cardRes = readCard(cardText)
-  if (!cardRes.ok) errors.push(...cardRes.errors)
-  if (lesson && !Array.isArray(lesson.lines)) errors.push('Lesson JSON: there is no "lines" list')
-
-  const cardData = cardRes.ok ? cardRes.data : {}
-  const finalTitle = String(title || cardData.title || '').trim()
-  const finalTitleAr = String(titleAr || cardData.titleAr || '').trim()
-  const finalCategory = String(category || cardData.category || '').trim()
-  if (!finalTitle) errors.push('Title is missing')
-  if (!CATEGORIES[finalCategory]) errors.push(`Category "${finalCategory}" is not valid. Choose one from the list`)
-  if (!String(credit || '').trim()) errors.push('Credit (channel name) is missing')
-  if (errors.length) return { errors, warnings, fixes, video: null }
-
+// ---------- تنظيف وبناء الجمل المشترك بين YouTube و Music و Series ----------
+function processLines(blocks, lesson, errors, warnings, fixes, { warnOnUnused = false } = {}) {
   const byN = new Map(blocks.map((b) => [b.n, b]))
   const covered = new Set()
   let prevTo = 0
   const lines = []
 
+  const minN = blocks.length ? blocks[0].n : 1
+  const maxN = blocks.length ? blocks[blocks.length - 1].n : 1
+
   lesson.lines.forEach((ln, i) => {
     const label = `Line ${i + 1}`
-    const from = Number(ln.from)
-    const to = Number(ln.to)
-    if (!Number.isInteger(from) || !Number.isInteger(to) || from > to) {
+    let from = Number(ln.from)
+    let to = Number(ln.to)
+    if (!Number.isInteger(from) || !Number.isInteger(to)) {
       errors.push(`${label}: from/to are not valid block numbers`)
       return
+    }
+    if (from > to) {
+      const tmp = from
+      from = to
+      to = tmp
+      fixes.push(`${label}: swapped reversed block range (${to}-${from})`)
+    }
+    if (to > maxN) {
+      fixes.push(`${label}: clamped end block ${to} -> ${maxN}`)
+      to = maxN
+      if (from > maxN) from = maxN
+    }
+    if (from < minN) {
+      fixes.push(`${label}: clamped start block ${from} -> ${minN}`)
+      from = minN
+      if (to < minN) to = minN
     }
     if (!byN.has(from) || !byN.has(to)) {
       errors.push(`${label}: SRT block ${!byN.has(from) ? from : to} does not exist`)
       return
     }
-    if (from <= prevTo) errors.push(`${label}: blocks ${from}-${to} overlap the previous line`)
+    if (from <= prevTo) {
+      if (to > prevTo && byN.has(prevTo + 1)) {
+        fixes.push(`${label}: shifted start block ${from} -> ${prevTo + 1} to fix overlap`)
+        from = prevTo + 1
+      } else {
+        warnings.push(`${label}: blocks ${from}-${to} overlap the previous line`)
+      }
+    }
     prevTo = Math.max(prevTo, to)
     for (let k = from; k <= to; k++) covered.add(k)
 
@@ -207,6 +329,8 @@ export function buildVideo({ url, srtText, lessonText, cardText, title, titleAr,
       fixes.push(`${label}: removed the note because it was not in Arabic ("${note.slice(0, 40)}")`)
       note = ''
     }
+
+    const speaker = String(ln.speaker || '').trim()
 
     const seen = new Set()
     const words = []
@@ -246,7 +370,6 @@ export function buildVideo({ url, srtText, lessonText, cardText, title, titleAr,
           fixes.push(`${label}: "${w.en}": used its Arabic meaning as the highlight`)
         }
         if (cnt > 1) {
-          // نختار التكرار الأقرب لموضع الكلمة في الجملة الإنجليزية، ثم نوسّعه بكلمة مجاورة ليصير فريداً
           const occ = []
           let p0 = -1
           while ((p0 = ar.indexOf(m, p0 + 1)) !== -1) occ.push(p0)
@@ -286,26 +409,79 @@ export function buildVideo({ url, srtText, lessonText, cardText, title, titleAr,
     const hardN = words.filter((w) => w.hard).length
     if (hardN > 4) warnings.push(`${label}: ${hardN} hard words (more than 4)`)
 
-    lines.push({
-      start: Math.round(byN.get(from).start * 100) / 100,
-      end: Math.round(byN.get(to).end * 100) / 100,
+    let startBlock = byN.get(from)
+    for (let k = from; k <= to; k++) {
+      const b = byN.get(k)
+      if (b && stripCredits(b.text)) {
+        startBlock = b
+        break
+      }
+    }
+    let endBlock = byN.get(to)
+    for (let k = to; k >= from; k--) {
+      const b = byN.get(k)
+      if (b && stripCredits(b.text)) {
+        endBlock = b
+        break
+      }
+    }
+
+    const lineObj = {
+      start: Math.round(startBlock.start * 100) / 100,
+      end: Math.round(endBlock.end * 100) / 100,
       en, ar, note, words,
-    })
+    }
+    if (speaker) lineObj.speaker = speaker
+    lines.push(lineObj)
   })
 
-  // كتل SRT غير مغطاة (نتجاهل ما كان صوتاً أو إعلاناً فقط)
-  const missing = blocks.filter((b) => !covered.has(b.n) && stripCredits(b.text)).map((b) => b.n)
+  const missing = blocks.filter((b) => !covered.has(b.n) && stripCredits(b.text))
   if (missing.length) {
     const ranges = []
-    missing.forEach((n) => {
+    missing.forEach((b) => {
       const last = ranges[ranges.length - 1]
-      if (last && n === last[1] + 1) last[1] = n
-      else ranges.push([n, n])
+      if (last && b.n === last[1] + 1) last[1] = b.n
+      else ranges.push([b.n, b.n, b.text])
     })
-    errors.push('SRT blocks not used by any line: ' + ranges.map((r) => (r[0] === r[1] ? r[0] : `${r[0]}-${r[1]}`)).join(', '))
+    const summary = ranges
+      .map((r) => (r[0] === r[1] ? `${r[0]} ("${r[2].slice(0, 28)}")` : `${r[0]}-${r[1]} ("${r[2].slice(0, 28)}")`))
+      .join(', ')
+    const msg = `SRT blocks skipped (not in any line): ${summary}`
+    if (warnOnUnused || missing.length <= 3) warnings.push(msg)
+    else errors.push(msg)
   }
+  return lines
+}
 
-  // القائمة المتصلة: نبقي ما يظهر فعلاً في النص فقط
+// ---------- تركيب فيديو YouTube ----------
+export function buildVideo({ url, srtText, lessonText, cardText, title, titleAr, category, credit, license, existing = [], order }) {
+  const errors = []
+  const warnings = []
+  const fixes = []
+
+  const ytId = parseYouTubeId(url)
+  if (!ytId) errors.push('Video link: could not find a YouTube video id')
+  const dup = ytId && existing.find((v) => v.ytId === ytId)
+  if (dup) warnings.push(`This YouTube video is already in the library as "${dup.title}"`)
+
+  const blocks = parseSrt(srtText)
+  if (blocks.length < 3) errors.push(`SRT: found only ${blocks.length} blocks`)
+  const lesson = parseLessonChunks(lessonText, errors)
+  const cardRes = readCard(cardText)
+  if (!cardRes.ok) errors.push(...cardRes.errors)
+  if (lesson && !Array.isArray(lesson.lines)) errors.push('Lesson JSON: there is no "lines" list')
+
+  const cardData = cardRes.ok ? cardRes.data : {}
+  const finalTitle = String(title || cardData.title || '').trim()
+  const finalTitleAr = String(titleAr || cardData.titleAr || '').trim()
+  const finalCategory = String(category || cardData.category || '').trim()
+  if (!finalTitle) errors.push('Title is missing')
+  if (!CATEGORIES[finalCategory]) errors.push(`Category "${finalCategory}" is not valid. Choose one from the list`)
+  if (!String(credit || '').trim()) errors.push('Credit (channel name) is missing')
+  if (errors.length) return { errors, warnings, fixes, video: null }
+
+  const lines = processLines(blocks, lesson, errors, warnings, fixes)
+
   const allText = lines.map((l) => l.en).join(' ')
   const connected = (cardData.connected || []).filter((c) => {
     const ok = c && c.en && c.ar && locate(allText, String(c.en).replace(/\s*→.*$/, '')) !== -1
@@ -337,4 +513,199 @@ export function buildVideo({ url, srtText, lessonText, cardText, title, titleAr,
     lines,
   }
   return { errors, warnings, fixes, video, stats: enrichVideo(video).stats }
+}
+
+// ---------- تركيب أغنية (/music) ----------
+export function buildSong({ url, srtText, lessonText, cardText = '', title, titleAr, artist, genre = 'Pop', credit, license, existing = [], order }) {
+  const errors = []
+  const warnings = []
+  const fixes = []
+
+  const ytId = parseYouTubeId(url)
+  if (!ytId) errors.push('YouTube link: could not find a video id')
+  const dup = ytId && existing.find((v) => v.ytId === ytId)
+  if (dup) warnings.push(`This song is already in the music library as "${dup.title}"`)
+
+  const blocks = parseSrt(srtText)
+  if (blocks.length < 3) errors.push(`SRT: found only ${blocks.length} blocks`)
+  const lesson = parseLessonChunks(lessonText, errors)
+  const cardRes = cardText.trim() ? readCard(cardText) : { ok: true, data: {} }
+  if (!cardRes.ok) errors.push(...cardRes.errors)
+  if (lesson && !Array.isArray(lesson.lines)) errors.push('Lesson JSON: there is no "lines" list')
+
+  const cardData = cardRes.ok ? cardRes.data : {}
+  const finalTitle = String(title || cardData.title || '').trim()
+  const finalTitleAr = String(titleAr || cardData.titleAr || '').trim()
+  const finalArtist = String(artist || credit || '').trim()
+  if (!finalTitle) errors.push('Song title is missing')
+  if (!finalArtist) errors.push('Artist name is missing')
+  if (errors.length) return { errors, warnings, fixes, video: null }
+
+  const lines = processLines(blocks, lesson, errors, warnings, fixes, { warnOnUnused: true })
+
+  const allText = lines.map((l) => l.en).join(' ')
+  const connected = (cardData.connected || []).filter((c) => {
+    const ok = c && c.en && c.ar && locate(allText, String(c.en).replace(/\s*→.*$/, '')) !== -1
+    if (!ok && c && c.en) fixes.push(`Connected speech: removed "${c.en}" because it does not appear in the text`)
+    return ok
+  })
+
+  let id = slugify(`${finalArtist}-${finalTitle}`) || ytId
+  const taken = new Set(existing.map((v) => v.id))
+  let n = 2
+  const base = id
+  while (taken.has(id)) id = `${base}-${n++}`
+
+  const nextOrder = order != null ? order : existing.reduce((m, v) => Math.max(m, v.order || 0), 0) + 1
+  if (errors.length) return { errors, warnings, fixes, video: null }
+
+  const song = {
+    id,
+    kind: 'music',
+    order: nextOrder,
+    ytId,
+    title: finalTitle,
+    titleAr: finalTitleAr,
+    artist: finalArtist,
+    genre: String(genre || 'Pop').trim(),
+    credit: String(credit || finalArtist).trim(),
+    license: String(license || '').trim() || 'All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.',
+    summaryAr: cardData.summaryAr || '',
+    learnAr: cardData.learnAr || [],
+    keyPhrases: (cardData.keyPhrases || []).filter((k) => k && k.en && k.ar),
+    connected,
+    tags: cardData.tags || [],
+    lines,
+  }
+  return { errors, warnings, fixes, video: song, stats: enrichVideo(song).stats }
+}
+
+// ---------- تركيب حلقة مسلسل محلية (/series) ----------
+export function buildEpisode({ series, season = 1, episode = 1, videoFile, srtText, lessonText, cardText = '', title, titleAr, existing = [] }) {
+  const errors = []
+  const warnings = []
+  const fixes = []
+
+  const finalSeries = String(series || '').trim()
+  const finalFile = String(videoFile || '').trim().replace(/^.*[/\\]/, '')
+  const sNum = Math.max(1, parseInt(season, 10) || 1)
+  const eNum = Math.max(1, parseInt(episode, 10) || 1)
+  if (!finalSeries) errors.push('Series name is missing')
+  if (!finalFile) errors.push('Local video filename is missing (e.g. episode-01.mp4)')
+
+  const blocks = parseSrt(srtText)
+  if (blocks.length < 3) errors.push(`SRT: found only ${blocks.length} blocks`)
+  const lesson = parseLessonChunks(lessonText, errors)
+  const cardRes = cardText.trim() ? readCard(cardText) : { ok: true, data: {} }
+  if (!cardRes.ok) errors.push(...cardRes.errors)
+  if (lesson && !Array.isArray(lesson.lines)) errors.push('Lesson JSON: there is no "lines" list')
+
+  const cardData = cardRes.ok ? cardRes.data : {}
+  const epCode = `S${String(sNum).padStart(2, '0')}E${String(eNum).padStart(2, '0')}`
+  const finalTitle = String(title || cardData.title || `${finalSeries} ${epCode}`).trim()
+  const finalTitleAr = String(titleAr || cardData.titleAr || '').trim()
+  if (errors.length) return { errors, warnings, fixes, video: null }
+
+  const lines = processLines(blocks, lesson, errors, warnings, fixes, { warnOnUnused: true })
+
+  const allText = lines.map((l) => l.en).join(' ')
+  const connected = (cardData.connected || []).filter((c) => {
+    const ok = c && c.en && c.ar && locate(allText, String(c.en).replace(/\s*→.*$/, '')) !== -1
+    if (!ok && c && c.en) fixes.push(`Connected speech: removed "${c.en}" because it does not appear in the text`)
+    return ok
+  })
+
+  let id = slugify(`${finalSeries}-${epCode}`) || slugify(finalTitle) || `ep-${Date.now()}`
+  const taken = new Set(existing.map((v) => v.id))
+  let n = 2
+  const base = id
+  while (taken.has(id)) id = `${base}-${n++}`
+
+  if (errors.length) return { errors, warnings, fixes, video: null }
+
+  const ep = {
+    id,
+    kind: 'series',
+    series: finalSeries,
+    season: sNum,
+    episode: eNum,
+    videoFile: finalFile,
+    title: finalTitle,
+    titleAr: finalTitleAr,
+    summaryAr: cardData.summaryAr || '',
+    learnAr: cardData.learnAr || [],
+    keyPhrases: (cardData.keyPhrases || []).filter((k) => k && k.en && k.ar),
+    connected,
+    tags: cardData.tags || [],
+    lines,
+  }
+  return { errors, warnings, fixes, video: ep, stats: enrichVideo(ep).stats }
+}
+
+// ---------- بناء أغنية مباشرة من ملف LRC/SRT بدون Gemini ----------
+export function buildSongFromTiming({ url, srtText, title, titleAr = '', artist, genre = 'Pop', credit, license, existing = [], order }) {
+  const errors = []
+  const warnings = []
+  const fixes = []
+
+  const ytId = parseYouTubeId(url)
+  if (!ytId) errors.push('YouTube link: could not find a video id')
+  const dup = ytId && existing.find((v) => v.ytId === ytId)
+  if (dup) warnings.push(`This song is already in the music library as "${dup.title}"`)
+
+  const blocks = parseSrt(srtText)
+  if (blocks.length < 3) errors.push(`SRT / LRC: found only ${blocks.length} lines`)
+
+  const finalTitle = String(title || '').trim()
+  const finalArtist = String(artist || credit || '').trim()
+  if (!finalTitle) errors.push('Song title is missing (fill Step 5)')
+  if (!finalArtist) errors.push('Artist name is missing (fill Step 5)')
+  if (errors.length) return { errors, warnings, fixes, video: null }
+
+  const lines = []
+  blocks.forEach((b) => {
+    const en = stripCredits(b.text)
+    if (!en) return
+    lines.push({
+      start: Math.round(b.start * 100) / 100,
+      end: Math.round(b.end * 100) / 100,
+      en,
+      ar: '',
+      note: '',
+      words: [],
+    })
+  })
+
+  if (!lines.length) {
+    errors.push('No lyrics lines remained after cleaning')
+    return { errors, warnings, fixes, video: null }
+  }
+
+  let id = slugify(`${finalArtist}-${finalTitle}`) || ytId
+  const taken = new Set(existing.map((v) => v.id))
+  let n = 2
+  const base = id
+  while (taken.has(id)) id = `${base}-${n++}`
+
+  const nextOrder = order != null ? order : existing.reduce((m, v) => Math.max(m, v.order || 0), 0) + 1
+  const song = {
+    id,
+    kind: 'music',
+    order: nextOrder,
+    ytId,
+    title: finalTitle,
+    titleAr: String(titleAr || '').trim(),
+    artist: finalArtist,
+    genre: String(genre || 'Pop').trim(),
+    credit: String(credit || finalArtist).trim(),
+    license: String(license || '').trim() || 'All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.',
+    summaryAr: '',
+    learnAr: [],
+    keyPhrases: [],
+    connected: [],
+    tags: [],
+    lines,
+  }
+  fixes.push(`Built ${lines.length} timed lyric lines directly from LRC/SRT. Use Edit on any line to add Arabic or highlights.`)
+  return { errors, warnings, fixes, video: song, stats: enrichVideo(song).stats }
 }

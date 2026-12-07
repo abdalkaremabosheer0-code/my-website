@@ -1,23 +1,69 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 
-const words = ['Vocabulary', 'Reading', 'Listening', 'Writing', 'Grammar', 'Speaking']
+const words = ['Shadowing', 'Music', 'Vocabulary', 'Speaking', 'Expressions']
 const loop = [...words, ...words, ...words]
 
 const slogans = ['No boring', 'No stress', 'Just English', 'Say it right']
 const sloganLoop = [...slogans, ...slogans, ...slogans, ...slogans]
 
 const cards = [
-  { num: '01', title: 'Vocabulary', text: 'Words with sound, examples and real context. Learn less, remember more.', r: '-2deg', pose: 'pose-cards' },
-  { num: '02', title: 'Reading', text: 'Short stories where new words live. Tap any word to hear it and see it.', r: '1.5deg', pose: 'pose-reading' },
-  { num: '03', title: 'Listening', text: 'Hear it, say it, repeat it. Shadow native speakers line by line.', r: '-1deg', pose: 'pose-listening' },
-  { num: '04', title: 'Writing', text: 'Build sentences that flow. Learn connectors, fix mistakes, sound natural.', r: '2deg', pose: 'pose-writing' },
+  {
+    num: '01',
+    title: 'Speaking',
+    to: '/speaking',
+    text: 'Talk through real topics or describe photos out loud. Record yourself and hear your progress.',
+    r: '-2deg',
+    pose: 'pose-writing',
+  },
+  {
+    num: '02',
+    title: 'Shadowing & Music',
+    to: '/shadowing',
+    text: 'Shadow real clips and songs line by line with bilingual highlights, speed control, and saved words.',
+    r: '1.5deg',
+    pose: 'pose-listening',
+  },
+  {
+    num: '03',
+    title: 'Expressions',
+    to: '/expressions',
+    text: 'Real American idioms, proverbs, and quotes — with true meanings, literal translations, and examples.',
+    r: '-1deg',
+    pose: 'pose-reading',
+  },
+  {
+    num: '04',
+    title: 'Vocabulary',
+    to: '/vocabulary',
+    text: 'Deep word pages with families, collocations, and examples. Study 5–10 words, flip cards, and pass the quiz.',
+    r: '2deg',
+    pose: 'pose-cards',
+  },
 ]
 
 const steps = [
-  { num: '01', title: 'Learn it', text: 'Meet new words and rules in a clear, bite-sized way.', art: 'step-learn', r: '-3deg' },
-  { num: '02', title: 'Use it', text: 'Practice in sentences, stories and real situations.', art: 'step-use', r: '2deg' },
-  { num: '03', title: 'Own it', text: 'Test yourself until it sticks and feels natural.', art: 'step-own', r: '-2deg' },
+  {
+    num: '01',
+    title: 'Shadow & Listen',
+    text: 'Follow real clips, songs, and native expressions with synced highlights and natural rhythm.',
+    art: 'step-learn',
+    r: '-3deg',
+  },
+  {
+    num: '02',
+    title: 'Speak Out Loud',
+    text: 'Talk through real topics, describe photos, and study 5–10 focused words at a time.',
+    art: 'step-use',
+    r: '2deg',
+  },
+  {
+    num: '03',
+    title: 'Master It',
+    text: 'Review with flashcards, pass quick quizzes, and turn what you learned into natural speech.',
+    art: 'step-own',
+    r: '-2deg',
+  },
 ]
 
 // قطع الهيرو: l/t/w بنسبة من المسرح، fx/fy نقطة بداية الطيران
@@ -104,7 +150,6 @@ export default function Home() {
 
   useEffect(() => {
     // ظهور العناصر + طيران القطع عند الوصول إليها
-    // (نراقب الأب لأن القطعة تبدأ خارج الشاشة)
     const io = new IntersectionObserver(
       (entries) =>
         entries.forEach((e) => {
@@ -121,7 +166,7 @@ export default function Home() {
           })
           io.unobserve(t)
         }),
-      { threshold: 0.15 }
+      { threshold: 0.05 }
     )
     const targets = new Set()
     document.querySelectorAll('.reveal').forEach((el) => targets.add(el))
@@ -163,6 +208,10 @@ export default function Home() {
     }
   }, [])
 
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   return (
     <>
       <div className="scroll-bar" ref={barRef} />
@@ -183,7 +232,6 @@ export default function Home() {
 
         <div className="actions fade-up">
           <Link className="btn btn-pink btn-big" to="/app">Start Talking! →</Link>
-          <Link className="btn btn-yellow" to="/app">Play Word Game</Link>
         </div>
       </section>
 
@@ -211,18 +259,20 @@ export default function Home() {
           <div className="cards">
             {cards.map((c, i) => (
               <div className="reveal" key={c.num} style={{ '--delay': `${i * 0.12}s` }}>
-                <TiltCard r={c.r}>
-                  <img
-                    className="pose fly"
-                    src={`/images/${c.pose}.png`}
-                    alt=""
-                    draggable="false"
-                    style={{ '--r': '5deg', '--fx': '30px', '--fy': '-40px', '--spin': '0deg', '--delay': `${0.2 + i * 0.12}s` }}
-                  />
-                  <div className="num">{c.num}</div>
-                  <h3>{c.title}</h3>
-                  <p>{c.text}</p>
-                </TiltCard>
+                <Link to={c.to} style={{ textDecoration: 'none', color: 'inherit', display: 'block', height: '100%' }}>
+                  <TiltCard r={c.r}>
+                    <img
+                      className="pose fly"
+                      src={`/images/${c.pose}.png`}
+                      alt=""
+                      draggable="false"
+                      style={{ '--r': '5deg', '--fx': '30px', '--fy': '-40px', '--spin': '0deg', '--delay': `${0.2 + i * 0.12}s` }}
+                    />
+                    <div className="num">{c.num}</div>
+                    <h3>{c.title}</h3>
+                    <p>{c.text}</p>
+                  </TiltCard>
+                </Link>
               </div>
             ))}
           </div>
@@ -269,7 +319,9 @@ export default function Home() {
             <Letters text="READY?" />
           </h2>
           <div className="actions">
-            <Link className="btn btn-pink btn-big" to="/app">Start Talking! →</Link>
+            <button type="button" className="btn btn-pink btn-big" onClick={scrollToTop} aria-label="Back to top">
+              Back to Top ↑
+            </button>
           </div>
         </div>
 

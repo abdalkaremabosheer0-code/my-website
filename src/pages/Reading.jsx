@@ -1,0 +1,1563 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import {
+  READINGS,
+  READING_LEVELS,
+  READING_TYPES,
+  READING_WORD_DICT,
+  readingTypeLabel,
+} from '../data/reading.js'
+import { VOCAB_WORDS } from '../data/vocabulary.js'
+import './Reading.css'
+
+const FAVS_KEY = 'sayit-reading-favs'
+const DONE_KEY = 'sayit-reading-done'
+const MY_WORDS_KEY = 'sayit-my-words'
+const THEME_KEY = 'sayit-reading-theme'
+const SIZE_KEY = 'sayit-reading-fontsize'
+const HL_KEY = 'sayit-reading-highlights-v1'
+
+function loadStoryHighlights(storyId) {
+  try {
+    const all = JSON.parse(localStorage.getItem(HL_KEY) || '{}')
+    const entry = all?.[storyId]
+    return {
+      added: entry && typeof entry.added === 'object' && entry.added ? entry.added : {},
+      removed: Array.isArray(entry?.removed) ? entry.removed : [],
+    }
+  } catch {
+    return { added: {}, removed: [] }
+  }
+}
+
+function saveStoryHighlights(storyId, state) {
+  try {
+    const all = JSON.parse(localStorage.getItem(HL_KEY) || '{}')
+    all[storyId] = state
+    localStorage.setItem(HL_KEY, JSON.stringify(all))
+  } catch { /* ignore */ }
+}
+
+const SPEEDS = [0.75, 0.9, 1.0, 1.15]
+const FONT_SIZES = [1.08, 1.22, 1.36, 1.5]
+const THEMES = [
+  { id: 'midnight', label: 'Midnight', swatch: '#14141a' },
+  { id: 'sepia', label: 'Sepia', swatch: '#f3ead6' },
+  { id: 'ivory', label: 'Ivory', swatch: '#faf9f5' },
+]
+
+function loadList(key) {
+  try {
+    const v = JSON.parse(localStorage.getItem(key))
+    return Array.isArray(v) ? v : []
+  } catch {
+    return []
+  }
+}
+
+function saveList(key, val) {
+  try {
+    localStorage.setItem(key, JSON.stringify(val))
+  } catch { /* ignore */ }
+}
+
+function loadPref(key, fallback) {
+  try {
+    const v = localStorage.getItem(key)
+    return v ?? fallback
+  } catch {
+    return fallback
+  }
+}
+
+function speakReadingWord(text, lang = 'en-US', customRate = null) {
+  if (typeof window === 'undefined' || !window.speechSynthesis || !text) return
+  try {
+    window.speechSynthesis.cancel()
+    const u = new SpeechSynthesisUtterance(text)
+    u.lang = lang
+    const savedRate = Number(localStorage.getItem('sayit-voice-rate')) || 0.95
+    u.rate = customRate || savedRate
+    const voices = window.speechSynthesis.getVoices() || []
+    const match =
+      voices.find((v) => v.lang?.toLowerCase() === lang.toLowerCase()) ||
+      voices.find((v) => v.lang?.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()))
+    if (match) u.voice = match
+    window.speechSynthesis.speak(u)
+  } catch { /* ignore */ }
+}
+
+function cleanWord(token) {
+  return token.replace(/^[^a-zA-Zé']+|[^a-zA-Zé']+$/g, '').toLowerCase()
+}
+
+function formatClock(sec) {
+  const s = Math.max(0, Math.floor(sec || 0))
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+}
+
+function buildTimedParagraphs(story, accentKey = null) {
+  const rawParagraphs = Array.isArray(story.paragraphs)
+    ? story.paragraphs
+    : [{ ar: story.sentences?.map((s) => s.ar).filter(Boolean).join(' ') || '', sentences: story.sentences || [] }]
+
+  const accentTimings = accentKey && story.accents?.[accentKey]?.timings
+    ? story.accents[accentKey].timings
+    : null
+
+  return rawParagraphs.map((para, pIdx) => {
+    const words = []
+    let pStart = Infinity
+    let pEnd = 0
+    ;(para.sentences || []).forEach((sent, sIdx) => {
+      const tokens = sent.en.split(/\s+/).filter(Boolean)
+      const override = accentTimings?.[pIdx]?.[sIdx]
+      const start = Number(override?.start ?? sent.start) || 0
+      const end = Number(override?.end ?? sent.end) || start + tokens.length * 0.42
+      if (start < pStart) pStart = start
+      if (end > pEnd) pEnd = end
+      const span = Math.max(0.2, end - start)
+
+      const weights = tokens.map((tok) => {
+        const len = Math.max(2, tok.replace(/[^a-zA-Zé]/g, '').length)
+        const pauseBonus = /[,;:—]$/.test(tok) ? 2.6 : /[.!?]$/.test(tok) ? 3.8 : 0
+        return len + pauseBonus
+      })
+      const totalWeight = weights.reduce((a, b) => a + b, 0) || 1
+
+      let cursor = start
+      tokens.forEach((tok, wIdx) => {
+        const dur = (weights[wIdx] / totalWeight) * span
+        const wStart = cursor
+        const wEnd = wIdx === tokens.length - 1 ? end : cursor + dur
+        cursor = wEnd
+        words.push({
+          id: `${pIdx}-${sIdx}-${wIdx}`,
+          raw: tok,
+          clean: cleanWord(tok),
+          start: wStart,
+          end: wEnd,
+          sentStart: start,
+        })
+      })
+    })
+    return {
+      pIdx,
+      ar: para.ar || '',
+      plate: para.plate || null,
+      start: pStart === Infinity ? 0 : pStart,
+      end: pEnd,
+      sentencesMeta: (para.sentences || []).map((sent, sIdx) => {
+        const override = accentTimings?.[pIdx]?.[sIdx]
+        return {
+          sIdx,
+          start: Number(override?.start ?? sent.start) || 0,
+          end: Number(override?.end ?? sent.end) || 0,
+        }
+      }),
+      words,
+    }
+  })
+}
+
+export default function Reading() {
+  const [type, setType] = useState('all')
+  const [level, setLevel] = useState('All')
+  const [query, setQuery] = useState('')
+  const [onlyFavs, setOnlyFavs] = useState(false)
+  const [favs, setFavs] = useState(() => loadList(FAVS_KEY))
+  const [doneIds, setDoneIds] = useState(() => loadList(DONE_KEY))
+  const [myWords, setMyWords] = useState(() => loadList(MY_WORDS_KEY))
+  const [activeId, setActiveId] = useState(null)
+  const [activeBookId, setActiveBookId] = useState(null)
+
+  const activeStory = useMemo(
+    () => READINGS.find((r) => r.id === activeId) || null,
+    [activeId]
+  )
+
+  const activeBookGroup = useMemo(() => {
+    if (!activeBookId) return null
+    const chapters = READINGS
+      .filter((r) => r.book?.id === activeBookId)
+      .sort((a, b) => (a.chapterNumber || 0) - (b.chapterNumber || 0))
+    if (!chapters.length) return null
+    return { book: chapters[0].book, chapters }
+  }, [activeBookId])
+
+  const storyBookChapters = useMemo(() => {
+    if (!activeStory?.book?.id) return []
+    return READINGS
+      .filter((r) => r.book?.id === activeStory.book.id)
+      .sort((a, b) => (a.chapterNumber || 0) - (b.chapterNumber || 0))
+  }, [activeStory])
+
+  useEffect(() => {
+    const refresh = () => {
+      setFavs(loadList(FAVS_KEY))
+      setDoneIds(loadList(DONE_KEY))
+      setMyWords(loadList(MY_WORDS_KEY))
+    }
+    window.addEventListener('sayit:synced', refresh)
+    return () => window.removeEventListener('sayit:synced', refresh)
+  }, [])
+
+  const toggleFav = (id) => {
+    setFavs((prev) => {
+      const next = prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
+      saveList(FAVS_KEY, next)
+      return next
+    })
+  }
+
+  const toggleDone = (id) => {
+    setDoneIds((prev) => {
+      const next = prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
+      saveList(DONE_KEY, next)
+      return next
+    })
+  }
+
+  const saveWordToBank = (word, ar = '') => {
+    const clean = String(word || '').trim()
+    if (!clean) return
+    setMyWords((prev) => {
+      if (prev.some((w) => String(w.en || '').toLowerCase() === clean.toLowerCase())) {
+        return prev
+      }
+      const next = [{ en: clean, ar: ar || '', source: 'reading', at: Date.now() }, ...prev]
+      saveList(MY_WORDS_KEY, next)
+      return next
+    })
+  }
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    return READINGS.filter((r) => {
+      if (onlyFavs && !favs.includes(r.id)) return false
+      if (type !== 'all' && r.type !== type) return false
+      if (level !== 'All' && r.level !== level) return false
+      if (!q) return true
+      return (
+        r.title.toLowerCase().includes(q) ||
+        (r.arTitle && r.arTitle.includes(q)) ||
+        (r.summaryAr && r.summaryAr.includes(q)) ||
+        (r.book?.title && r.book.title.toLowerCase().includes(q)) ||
+        (r.book?.arTitle && r.book.arTitle.includes(q))
+      )
+    })
+  }, [type, level, query, onlyFavs, favs])
+
+  const libraryItems = useMemo(() => {
+    const items = []
+    const bookMap = new Map()
+    filtered.forEach((r) => {
+      if (r.book?.id) {
+        if (!bookMap.has(r.book.id)) {
+          const group = { kind: 'book', book: r.book, chapters: [] }
+          bookMap.set(r.book.id, group)
+          items.push(group)
+        }
+        bookMap.get(r.book.id).chapters.push(r)
+      } else {
+        items.push({ kind: 'story', story: r })
+      }
+    })
+    items.forEach((item) => {
+      if (item.kind === 'book') {
+        item.chapters.sort((a, b) => (a.chapterNumber || 0) - (b.chapterNumber || 0))
+      }
+    })
+    return items
+  }, [filtered])
+
+  if (activeStory) {
+    const chIdx = storyBookChapters.findIndex((c) => c.id === activeStory.id)
+    const prevChapter = chIdx > 0 ? storyBookChapters[chIdx - 1] : null
+    const nextChapter = chIdx >= 0 && chIdx < storyBookChapters.length - 1 ? storyBookChapters[chIdx + 1] : null
+    return (
+      <StoryReader
+        key={activeStory.id}
+        story={activeStory}
+        isFav={favs.includes(activeStory.id)}
+        isDone={doneIds.includes(activeStory.id)}
+        myWords={myWords}
+        onToggleFav={() => toggleFav(activeStory.id)}
+        onToggleDone={() => toggleDone(activeStory.id)}
+        onSaveWord={saveWordToBank}
+        backLabel={activeStory.book?.title ? `← ${activeStory.book.title}` : '← Reading Room'}
+        onBack={() => {
+          if (activeStory.book?.id) setActiveBookId(activeStory.book.id)
+          setActiveId(null)
+        }}
+        prevChapter={prevChapter}
+        nextChapter={nextChapter}
+        onSelectChapter={(id) => {
+          setActiveId(id)
+          window.scrollTo({ top: 0, behavior: 'smooth' })
+        }}
+      />
+    )
+  }
+
+  if (activeBookGroup) {
+    return (
+      <BookView
+        book={activeBookGroup.book}
+        chapters={activeBookGroup.chapters}
+        favs={favs}
+        doneIds={doneIds}
+        onToggleFav={toggleFav}
+        onSelectChapter={(id) => {
+          setActiveId(id)
+          window.scrollTo({ top: 0, behavior: 'smooth' })
+        }}
+        onBack={() => setActiveBookId(null)}
+      />
+    )
+  }
+
+  return (
+    <main className="page grid-bg rd-page">
+      <header className="page-head fade-up rd-head">
+        <div className="rd-head-copy">
+          <div className="label">read &amp; listen along</div>
+          <h1 className="title-xl">Reading Room</h1>
+          <p className="ar-sub" dir="rtl">
+            اقرأ قصصاً وروايات بصوت استوديو طبيعي مع تتبّع الكلمة لحظياً — واضغط على أي كلمة لمعناها ونطقها فوراً.
+          </p>
+        </div>
+        <img className="rd-mascot" src="/images/mascot-notebook.png" alt="" draggable="false" />
+      </header>
+
+      <section className="rd-controls">
+        <div className="rd-tabs">
+          {READING_TYPES.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              className={`rd-tab ${!onlyFavs && type === t.id ? 'active' : ''}`}
+              onClick={() => { setOnlyFavs(false); setType(t.id) }}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="rd-toolbar">
+          <input
+            type="search"
+            className="rd-search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search stories, articles, novels... ابحث هنا"
+          />
+          <button
+            type="button"
+            className={`rd-fav-toggle ${onlyFavs ? 'active' : ''}`}
+            onClick={() => setOnlyFavs((v) => !v)}
+          >
+            ♥ Favorites ({favs.length})
+          </button>
+        </div>
+
+        <div className="rd-levels">
+          <span className="rd-lvl-label">LEVEL</span>
+          {READING_LEVELS.map((lv) => (
+            <button
+              key={lv}
+              type="button"
+              className={`rd-lvl-pill ${level === lv ? 'active' : ''}`}
+              onClick={() => setLevel(lv)}
+            >
+              {lv}
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="rd-grid">
+        {libraryItems.length === 0 ? (
+          <div className="rd-empty" dir="rtl">
+            ما في قصص مطابقة للفلتر الحالي — جرّب تغيّر التصنيف أو البحث.
+          </div>
+        ) : (
+          libraryItems.map((item) => {
+            if (item.kind === 'book') {
+              const { book, chapters } = item
+              const doneCount = chapters.filter((c) => doneIds.includes(c.id)).length
+              const totalDur = chapters.reduce((acc, c) => acc + (c.duration || 0), 0)
+              const hasDualAccent = chapters.some((c) => c.accents && Object.keys(c.accents).length > 1)
+              return (
+                <article
+                  key={`book-${book.id}`}
+                  className={`rd-card rd-book-card rd-accent-pink ${doneCount === chapters.length && chapters.length > 0 ? 'rd-done' : ''}`}
+                  onClick={() => {
+                    setActiveBookId(book.id)
+                    window.scrollTo({ top: 0, behavior: 'smooth' })
+                  }}
+                >
+                  {book.cover && (
+                    <div className="rd-cover-wrap">
+                      <img className="rd-cover-img" src={book.cover} alt={book.title} loading="lazy" />
+                      <div className="rd-cover-overlay" />
+                      <span className="rd-book-pill">
+                        📚 {chapters.length} {chapters.length === 1 ? 'Part' : 'Parts'}
+                      </span>
+                      <div className="rd-cover-badges">
+                        <span className="rd-badge-type">{readingTypeLabel(book.type || 'novel')}</span>
+                        <span className="rd-badge-lvl">{book.level || 'C1'}</span>
+                        {hasDualAccent && <span className="rd-badge-dual">UK · US</span>}
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="rd-card-body">
+                    <h2 className="rd-card-title">{book.title}</h2>
+                    {book.arTitle && <p className="rd-card-ar-title" dir="rtl">{book.arTitle}</p>}
+                    {book.author && <p className="rd-book-author">by {book.author}</p>}
+                    <p className="rd-card-desc" dir="rtl">{book.summaryAr}</p>
+
+                    <div className="rd-card-foot">
+                      <span className="rd-card-meta">
+                        📖 {doneCount}/{chapters.length} read · 🎧 {formatClock(totalDur)}
+                      </span>
+                      <span className="rd-card-go">Open Book →</span>
+                    </div>
+                  </div>
+                </article>
+              )
+            }
+
+            const r = item.story
+            const isFav = favs.includes(r.id)
+            const isDone = doneIds.includes(r.id)
+            const hardCount = Object.keys(r.glossary || {}).length
+            return (
+              <article
+                key={r.id}
+                className={`rd-card rd-accent-${r.accent || 'yellow'} ${isDone ? 'rd-done' : ''}`}
+                onClick={() => setActiveId(r.id)}
+              >
+                {r.cover && (
+                  <div className="rd-cover-wrap">
+                    <img className="rd-cover-img" src={r.cover} alt={r.title} loading="lazy" />
+                    <div className="rd-cover-overlay" />
+                    <button
+                      type="button"
+                      className={`rd-heart rd-heart-over ${isFav ? 'on' : ''}`}
+                      onClick={(e) => { e.stopPropagation(); toggleFav(r.id) }}
+                      aria-label="Toggle favorite"
+                    >
+                      {isFav ? '♥' : '♡'}
+                    </button>
+                    <div className="rd-cover-badges">
+                      <span className="rd-badge-type">{readingTypeLabel(r.type)}</span>
+                      <span className="rd-badge-lvl">{r.level}</span>
+                    </div>
+                  </div>
+                )}
+
+                <div className="rd-card-body">
+                  <h2 className="rd-card-title">{r.title}</h2>
+                  {r.arTitle && <p className="rd-card-ar-title" dir="rtl">{r.arTitle}</p>}
+                  <p className="rd-card-desc" dir="rtl">{r.summaryAr}</p>
+
+                  <div className="rd-card-foot">
+                    <span className="rd-card-meta">
+                      🎧 {formatClock(r.duration)} · {hardCount} key words
+                    </span>
+                    <span className="rd-card-go">
+                      {isDone ? '✓ Read again →' : 'Read & Listen →'}
+                    </span>
+                  </div>
+                </div>
+              </article>
+            )
+          })
+        )}
+      </section>
+    </main>
+  )
+}
+
+function StoryReader({
+  story,
+  isFav,
+  isDone,
+  myWords,
+  onToggleFav,
+  onToggleDone,
+  onSaveWord,
+  onBack,
+  backLabel = '← Reading Room',
+  prevChapter = null,
+  nextChapter = null,
+  onSelectChapter = null,
+}) {
+  const accentKeys = useMemo(
+    () => (story.accents ? Object.keys(story.accents) : []),
+    [story]
+  )
+  const [accent, setAccent] = useState(() => story.defaultAccent || accentKeys[0] || null)
+  const activeAccent = accent && story.accents?.[accent] ? story.accents[accent] : null
+  const audioSrc = activeAccent?.audio || story.audio
+  const voiceLabel = activeAccent?.voice || story.voice
+  const accentLang = activeAccent?.lang || 'en-US'
+
+  const timedParagraphs = useMemo(
+    () => buildTimedParagraphs(story, accent),
+    [story, accent]
+  )
+
+  const audioRef = useRef(null)
+  const rafRef = useRef(0)
+  const pendingSeekRef = useRef(null)
+  const paraRefs = useRef({})
+
+  const [playing, setPlaying] = useState(false)
+  const [currentTime, setCurrentTime] = useState(0)
+  const [duration, setDuration] = useState(activeAccent?.duration || story.duration || 0)
+  const [speed, setSpeed] = useState(1.0)
+  const [showAr, setShowAr] = useState(false)
+  const [selectedWord, setSelectedWord] = useState(null)
+
+  // Editorial luxury reader preferences
+  const [theme, setTheme] = useState(() => loadPref(THEME_KEY, 'midnight'))
+  const [sizeIdx, setSizeIdx] = useState(() => {
+    const saved = Number(loadPref(SIZE_KEY, '1'))
+    return Number.isFinite(saved) && saved >= 0 && saved < FONT_SIZES.length ? saved : 1
+  })
+  const [focusMode, setFocusMode] = useState(false)
+  const [showPlates, setShowPlates] = useState(true)
+  const [lightboxPlate, setLightboxPlate] = useState(null)
+  const [hlState, setHlState] = useState(() => loadStoryHighlights(story.id))
+
+  useEffect(() => {
+    setHlState(loadStoryHighlights(story.id))
+  }, [story.id])
+
+  const activeGlossary = useMemo(() => {
+    const base = story.glossary || {}
+    const wordNotes = story.wordNotes || {}
+    const removedSet = new Set(hlState.removed || [])
+    const merged = {}
+    for (const [k, v] of Object.entries(base)) {
+      if (!removedSet.has(k)) {
+        merged[k] = {
+          ...v,
+          note: v.note || wordNotes[k] || '',
+        }
+      }
+    }
+    for (const [k, v] of Object.entries(hlState.added || {})) {
+      if (!removedSet.has(k)) {
+        const storedNote = v.note && !String(v.note).startsWith('في النص:') ? v.note : ''
+        merged[k] = {
+          ar: v.ar || story.wordDict?.[k] || READING_WORD_DICT[k] || '',
+          note: wordNotes[k] || storedNote || '',
+        }
+      }
+    }
+    return merged
+  }, [story, hlState])
+
+  const toggleHighlight = (word, ar = '', note = '') => {
+    const key = cleanWord(word)
+    if (!key) return
+    setHlState((prev) => {
+      const removedSet = new Set(prev.removed || [])
+      const nextAdded = { ...(prev.added || {}) }
+      const isCurrentlyOn = Boolean(activeGlossary[key])
+      if (isCurrentlyOn) {
+        if (story.glossary?.[key]) {
+          removedSet.add(key)
+        }
+        delete nextAdded[key]
+      } else {
+        removedSet.delete(key)
+        if (!story.glossary?.[key]) {
+          const fallbackAr = ar || story.wordDict?.[key] || READING_WORD_DICT[key] || ''
+          const fallbackNote = note || story.wordNotes?.[key] || ''
+          nextAdded[key] = { ar: fallbackAr, note: fallbackNote }
+        }
+      }
+      const next = { added: nextAdded, removed: Array.from(removedSet) }
+      saveStoryHighlights(story.id, next)
+      return next
+    })
+  }
+
+  const changeTheme = (t) => {
+    setTheme(t)
+    try { localStorage.setItem(THEME_KEY, t) } catch { /* ignore */ }
+  }
+
+  const stepFontSize = (delta) => {
+    setSizeIdx((prev) => {
+      const next = Math.min(FONT_SIZES.length - 1, Math.max(0, prev + delta))
+      try { localStorage.setItem(SIZE_KEY, String(next)) } catch { /* ignore */ }
+      return next
+    })
+  }
+
+  // Smooth rAF time tracking
+  useEffect(() => {
+    if (!playing) {
+      cancelAnimationFrame(rafRef.current)
+      return
+    }
+    const tick = () => {
+      const el = audioRef.current
+      if (el) setCurrentTime(el.currentTime)
+      rafRef.current = requestAnimationFrame(tick)
+    }
+    rafRef.current = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(rafRef.current)
+  }, [playing])
+
+  useEffect(() => {
+    const el = audioRef.current
+    if (el) el.playbackRate = speed
+  }, [speed, audioSrc])
+
+  // Determine active paragraph index while playing
+  const activeParaIdx = useMemo(() => {
+    if (!playing && currentTime <= 0.1) return -1
+    const found = timedParagraphs.find(
+      (p) => currentTime >= p.start - 0.1 && currentTime <= p.end + 0.35
+    )
+    return found ? found.pIdx : -1
+  }, [playing, currentTime, timedParagraphs])
+
+  // Gentle auto-scroll to active paragraph in Focus Mode
+  useEffect(() => {
+    if (!playing || !focusMode || activeParaIdx < 0) return
+    const node = paraRefs.current[activeParaIdx]
+    if (node) {
+      node.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    }
+  }, [activeParaIdx, playing, focusMode])
+
+  const switchAccent = (nextCode) => {
+    if (nextCode === accent || !story.accents?.[nextCode]) return
+    const el = audioRef.current
+    const wasPlaying = playing
+    const curT = el ? el.currentTime : currentTime
+
+    // Map exact current (pIdx, sIdx, frac) into the target accent's sentence timings
+    let targetTime = 0
+    const nextTimings = story.accents[nextCode]?.timings
+    if (nextTimings && curT > 0.1) {
+      let found = false
+      for (const para of timedParagraphs) {
+        for (const sm of para.sentencesMeta || []) {
+          if (curT >= sm.start - 0.5 && curT <= sm.end + 0.8) {
+            const span = Math.max(0.2, sm.end - sm.start)
+            const frac = Math.max(0, Math.min(1, (curT - sm.start) / span))
+            const dest = nextTimings[para.pIdx]?.[sm.sIdx]
+            if (dest) {
+              targetTime = dest.start + frac * Math.max(0.2, dest.end - dest.start)
+              found = true
+              break
+            }
+          }
+        }
+        if (found) break
+      }
+      if (!found && duration > 0) {
+        const nextDur = story.accents[nextCode].duration || duration
+        targetTime = (curT / duration) * nextDur
+      }
+    }
+
+    if (el) el.pause()
+    setPlaying(false)
+    pendingSeekRef.current = { targetTime, resume: wasPlaying }
+    setAccent(nextCode)
+    setCurrentTime(targetTime)
+    setDuration(story.accents[nextCode].duration || story.duration || 0)
+  }
+
+  const handleLoadedMetadata = (e) => {
+    const el = e.currentTarget
+    const realDur = el.duration || activeAccent?.duration || story.duration || 0
+    setDuration(realDur)
+    el.playbackRate = speed
+    if (pendingSeekRef.current) {
+      const { targetTime, resume } = pendingSeekRef.current
+      pendingSeekRef.current = null
+      const clamped = Math.max(0, Math.min(realDur - 0.2, targetTime))
+      el.currentTime = clamped
+      setCurrentTime(clamped)
+      if (resume) {
+        el.play().then(() => setPlaying(true)).catch(() => {})
+      }
+    }
+  }
+
+  const togglePlay = () => {
+    const el = audioRef.current
+    if (!el) return
+    if (playing) {
+      el.pause()
+      setPlaying(false)
+    } else {
+      setSelectedWord(null)
+      el.playbackRate = speed
+      el.play().then(() => setPlaying(true)).catch(() => {})
+    }
+  }
+
+  const seekTo = (t) => {
+    const el = audioRef.current
+    if (!el) return
+    const clamped = Math.max(0, Math.min(duration || 999, t))
+    el.currentTime = clamped
+    setCurrentTime(clamped)
+  }
+
+  const playFromTime = (t) => {
+    const el = audioRef.current
+    if (!el) return
+    const target = Math.max(0, t)
+    if (el.readyState < 1) {
+      pendingSeekRef.current = { targetTime: target, resume: true }
+      setCurrentTime(target)
+      el.load()
+      return
+    }
+    pendingSeekRef.current = null
+    el.currentTime = target
+    setCurrentTime(target)
+    el.playbackRate = speed
+    el.play().then(() => setPlaying(true)).catch(() => {})
+  }
+
+  const lookupWord = (wObj) => {
+    const clean = wObj.clean
+    if (!clean) return
+    const el = audioRef.current
+    if (el && playing) {
+      el.pause()
+      setPlaying(false)
+    }
+    speakReadingWord(clean, accentLang)
+
+    const gloss = story.glossary?.[clean]
+    const vocabMatch = VOCAB_WORDS.find(
+      (v) => v.word.toLowerCase() === clean || v.slug === clean
+    )
+    const dictAr = story.wordDict?.[clean] || READING_WORD_DICT[clean] || ''
+
+    setSelectedWord({
+      id: wObj.id,
+      word: clean,
+      ar: gloss?.ar || dictAr || vocabMatch?.ar || '',
+      note: gloss?.note || story.wordNotes?.[clean] || vocabMatch?.definition || '',
+      start: wObj.start,
+    })
+  }
+
+  const isSavedWord = (word) =>
+    myWords.some((w) => String(w.en || '').toLowerCase() === String(word || '').toLowerCase())
+
+  const progressPct = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0
+  const glossaryEntries = Object.entries(activeGlossary)
+  const hasPlates = timedParagraphs.some((p) => Boolean(p.plate))
+
+  return (
+    <main className={`page grid-bg rd-reader-page rd-theme-${theme}`}>
+      {audioSrc && (
+        <audio
+          ref={audioRef}
+          src={audioSrc}
+          preload="auto"
+          onLoadedMetadata={handleLoadedMetadata}
+          onEnded={() => {
+            setPlaying(false)
+            setCurrentTime(0)
+          }}
+        />
+      )}
+
+      {/* Top Navigation */}
+      <div className="rd-reader-top">
+        <button type="button" className="rd-back-btn" onClick={onBack}>
+          {backLabel}
+        </button>
+        <div className="rd-top-actions">
+          <button type="button" className={`rd-done-btn ${isDone ? 'on' : ''}`} onClick={onToggleDone}>
+            {isDone ? '✓ Completed' : 'Mark as Read'}
+          </button>
+          <button
+            type="button"
+            className={`rd-heart-btn ${isFav ? 'on' : ''}`}
+            onClick={onToggleFav}
+            aria-label="Favorite story"
+          >
+            {isFav ? '♥' : '♡'}
+          </button>
+        </div>
+      </div>
+
+      {/* Cinematic Illustrated Banner */}
+      <header className="rd-hero-banner">
+        {story.cover && (
+          <>
+            <img className="rd-hero-bg" src={story.cover} alt="" aria-hidden="true" />
+            <div className="rd-hero-scrim" />
+          </>
+        )}
+        <div className="rd-hero-content">
+          <div className="rd-hero-badges">
+            <span className="rd-badge-type">{readingTypeLabel(story.type)}</span>
+            <span className="rd-badge-lvl">{story.level}</span>
+            {story.chapterLabel && <span className="rd-badge-ch">{story.chapterLabel}</span>}
+            {voiceLabel && <span className="rd-badge-voice">🎙 {voiceLabel}</span>}
+          </div>
+          <h1 className="rd-reader-title">{story.title}</h1>
+          {story.arTitle && <p className="rd-reader-ar-title" dir="rtl">{story.arTitle}</p>}
+          {story.author && <p className="rd-hero-author">by {story.author}</p>}
+        </div>
+      </header>
+
+      {/* Editorial Atmosphere Toolbar (Theme, Font Size, Focus, Plates) */}
+      <div className="rd-atmo-bar">
+        <div className="rd-atmo-group" role="group" aria-label="Reading theme">
+          {THEMES.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              className={`rd-theme-pill ${theme === t.id ? 'active' : ''}`}
+              onClick={() => changeTheme(t.id)}
+            >
+              <span className="rd-swatch" style={{ background: t.swatch }} />
+              {t.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="rd-atmo-group">
+          <div className="rd-font-step">
+            <button
+              type="button"
+              onClick={() => stepFontSize(-1)}
+              disabled={sizeIdx === 0}
+              aria-label="Decrease font size"
+            >
+              A−
+            </button>
+            <button
+              type="button"
+              onClick={() => stepFontSize(1)}
+              disabled={sizeIdx === FONT_SIZES.length - 1}
+              aria-label="Increase font size"
+            >
+              A+
+            </button>
+          </div>
+
+          <button
+            type="button"
+            className={`rd-atmo-toggle ${focusMode ? 'active' : ''}`}
+            onClick={() => setFocusMode((v) => !v)}
+            title="Dim other paragraphs while listening"
+          >
+            ✦ Focus
+          </button>
+
+          {hasPlates && (
+            <button
+              type="button"
+              className={`rd-atmo-toggle ${showPlates ? 'active' : ''}`}
+              onClick={() => setShowPlates((v) => !v)}
+              title="Show or hide vintage scene illustrations"
+            >
+              🖼 Plates
+            </button>
+          )}
+        </div>
+      </div>
+
+      {/* Collector's Edition Book Page */}
+      <article
+        className={`rd-book-sheet ${focusMode && activeParaIdx >= 0 ? 'rd-focus-active' : ''}`}
+        style={{ '--rd-font-size': `${FONT_SIZES[sizeIdx]}rem` }}
+      >
+        <img className="rd-sheet-mascot" src="/images/mascot-peeking.png" alt="" draggable="false" />
+        <div className="rd-sheet-progress" aria-hidden="true">
+          <div className="rd-sheet-progress-fill" style={{ width: `${progressPct}%` }} />
+        </div>
+
+        <header className="rd-sheet-folio">
+          <span className="rd-folio-kicker">
+            {story.book?.title || 'SAYIT LITERARY EDITION'}
+          </span>
+          <div className="rd-folio-ornament" aria-hidden="true">
+            <span />
+            <em>❦</em>
+            <span />
+          </div>
+          <p className="rd-book-hint" dir="rtl">
+            اضغط على أي كلمة لمعناها الفوري ونطقها — أو شغّل القارئ الصوتي من الأسفل للمتابعة كلمة بكلمة.
+          </p>
+        </header>
+
+        <div className="rd-paragraphs">
+          {timedParagraphs.map((para) => {
+            const isParaActive = activeParaIdx === para.pIdx
+            return (
+              <section
+                key={para.pIdx}
+                ref={(el) => { paraRefs.current[para.pIdx] = el }}
+                className={`rd-para-block ${isParaActive ? 'is-active' : ''} ${para.pIdx === 0 ? 'is-opening' : ''}`}
+              >
+                <p className="rd-para-en">
+                  {para.words.map((w, wIdx) => {
+                    const isHard = Boolean(activeGlossary[w.clean])
+                    const isSpoken = playing && currentTime >= w.start && currentTime <= w.end + 0.08
+                    const isPicked = selectedWord?.word === w.clean
+                    const isDropCap = para.pIdx === 0 && wIdx === 0
+                    return (
+                      <span key={w.id}>
+                        <span
+                          role="button"
+                          tabIndex={0}
+                          className={`rd-w ${isHard ? 'hard' : ''} ${isSpoken ? 'spoken' : ''} ${isPicked ? 'picked' : ''} ${isDropCap ? 'dropcap' : ''}`}
+                          onClick={() => lookupWord(w)}
+                          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lookupWord(w) } }}
+                        >
+                          {w.raw}
+                        </span>{' '}
+                      </span>
+                    )
+                  })}
+                </p>
+
+                {showAr && para.ar && (
+                  <p className="rd-para-ar" dir="rtl">{para.ar}</p>
+                )}
+
+                {showPlates && para.plate && (
+                  <figure
+                    className="rd-plate"
+                    onClick={() => setLightboxPlate(para.plate)}
+                    title="Click to enlarge illustration"
+                  >
+                    <div className="rd-plate-frame">
+                      <img
+                        className="rd-plate-img"
+                        src={para.plate.image}
+                        alt={para.plate.captionEn || ''}
+                        loading="lazy"
+                      />
+                    </div>
+                    <figcaption className="rd-plate-cap">
+                      <span className="rd-plate-no">{para.plate.plateNo}</span>
+                      <span className="rd-plate-en">{para.plate.captionEn}</span>
+                      {para.plate.captionAr && (
+                        <span className="rd-plate-ar" dir="rtl">{para.plate.captionAr}</span>
+                      )}
+                    </figcaption>
+                  </figure>
+                )}
+              </section>
+            )
+          })}
+        </div>
+
+        <footer className="rd-sheet-end" aria-hidden="true">
+          <span>✦</span>
+          <span>FINIS PART {story.chapterNumber || 1}</span>
+          <span>✦</span>
+        </footer>
+      </article>
+
+      {/* Chapter Prev / Next Navigation */}
+      {(prevChapter || nextChapter) && onSelectChapter && (
+        <nav className="rd-ch-nav">
+          {prevChapter ? (
+            <button type="button" className="rd-ch-nav-btn" onClick={() => onSelectChapter(prevChapter.id)}>
+              <span>← Previous Part</span>
+              <strong>{prevChapter.title}</strong>
+            </button>
+          ) : <div />}
+          {nextChapter && (
+            <button type="button" className="rd-ch-nav-btn next" onClick={() => onSelectChapter(nextChapter.id)}>
+              <span>Next Part →</span>
+              <strong>{nextChapter.title}</strong>
+            </button>
+          )}
+        </nav>
+      )}
+
+      {/* Key Words Glossary */}
+      {glossaryEntries.length > 0 && (
+        <section className="rd-glossary">
+          <div className="rd-gloss-head">
+            <h2>Key Words in This Reading</h2>
+            <span dir="rtl">أهم الكلمات الأدبية في هذا الجزء</span>
+          </div>
+          <div className="rd-gloss-grid">
+            {glossaryEntries.map(([word, info]) => {
+              const saved = isSavedWord(word)
+              return (
+                <div key={word} className="rd-gloss-card">
+                  <div className="rd-gloss-top">
+                    <button
+                      type="button"
+                      className="rd-gloss-word"
+                      onClick={() => speakReadingWord(word, accentLang)}
+                    >
+                      🔊 {word}
+                    </button>
+                    <div className="rd-gloss-btns">
+                      <button
+                        type="button"
+                        className={`rd-gloss-save ${saved ? 'saved' : ''}`}
+                        onClick={() => onSaveWord(word, info.ar)}
+                      >
+                        {saved ? '✓ Saved' : '+ Save'}
+                      </button>
+                      <button
+                        type="button"
+                        className="rd-gloss-remove"
+                        onClick={() => toggleHighlight(word)}
+                        title="Remove highlight"
+                        aria-label={`Remove ${word} highlight`}
+                      >
+                        ✕
+                      </button>
+                    </div>
+                  </div>
+                  <p className="rd-gloss-ar" dir="rtl">{info.ar}</p>
+                  {info.note && <small className="rd-gloss-note" dir="rtl">{info.note}</small>}
+                </div>
+              )
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* Floating Word Inspector (sits cleanly above the bottom audio dock) */}
+      {selectedWord && (
+        <aside className="rd-inspector" role="dialog">
+          <img className="rd-insp-mascot" src="/images/mascot-idea.png" alt="" draggable="false" />
+          <div className="rd-insp-head">
+            <div className="rd-insp-title-row">
+              <strong>{selectedWord.word}</strong>
+              <span className="rd-insp-accent-tag">{accentLang === 'en-GB' ? 'British' : 'American'}</span>
+              {selectedWord.ar && <span className="rd-insp-ar" dir="rtl">{selectedWord.ar}</span>}
+            </div>
+            <button
+              type="button"
+              className="rd-insp-close"
+              onClick={() => setSelectedWord(null)}
+              aria-label="Close word card"
+            >
+              ✕
+            </button>
+          </div>
+          {selectedWord.note && <p className="rd-insp-note" dir="rtl">{selectedWord.note}</p>}
+          <div className="rd-insp-actions">
+            <button
+              type="button"
+              className="rd-insp-btn"
+              onClick={() => speakReadingWord(selectedWord.word, accentLang)}
+            >
+              🔊 Hear
+            </button>
+            <button
+              type="button"
+              className="rd-insp-btn"
+              onClick={() => speakReadingWord(selectedWord.word, accentLang, 0.7)}
+            >
+              Slow 0.7x
+            </button>
+            <button
+              type="button"
+              className="rd-insp-btn"
+              onClick={() => {
+                let targetStart = selectedWord.start
+                if (selectedWord.id) {
+                  for (const para of timedParagraphs) {
+                    const hit = para.words.find((w) => w.id === selectedWord.id)
+                    if (hit) {
+                      targetStart = hit.start
+                      break
+                    }
+                  }
+                }
+                setSelectedWord(null)
+                playFromTime(Math.max(0, targetStart - 0.15))
+              }}
+            >
+              ▶ Play from here
+            </button>
+            <button
+              type="button"
+              className={`rd-insp-btn hl ${activeGlossary[selectedWord.word] ? 'hl-on' : ''}`}
+              onClick={() => toggleHighlight(selectedWord.word, selectedWord.ar, selectedWord.note)}
+            >
+              {activeGlossary[selectedWord.word] ? '✕ Unhighlight' : '✦ Highlight'}
+            </button>
+            <button
+              type="button"
+              className={`rd-insp-btn save ${isSavedWord(selectedWord.word) ? 'saved' : ''}`}
+              onClick={() => onSaveWord(selectedWord.word, selectedWord.ar)}
+            >
+              {isSavedWord(selectedWord.word) ? '✓ Saved' : '+ Save Word'}
+            </button>
+          </div>
+        </aside>
+      )}
+
+      {/* Floating Bottom Cinema Audio Dock */}
+      <div className={`rd-dock ${playing ? 'is-playing' : ''}`}>
+        <button type="button" className="rd-dock-play" onClick={togglePlay}>
+          {playing ? '❚❚' : '▶'}
+        </button>
+
+        <div className={`rd-wave ${playing ? 'on' : ''}`} aria-hidden="true">
+          <span /><span /><span /><span /><span />
+        </div>
+
+        {/* British / American Accent Switcher */}
+        {accentKeys.length > 1 && (
+          <div className="rd-accent-switch" role="group" aria-label="Narration accent">
+            {accentKeys.map((code) => {
+              const item = story.accents[code]
+              return (
+                <button
+                  key={code}
+                  type="button"
+                  className={`rd-accent-btn ${accent === code ? 'active' : ''}`}
+                  onClick={() => switchAccent(code)}
+                  title={item.voice}
+                >
+                  <span>{code === 'uk' ? 'UK' : 'US'}</span>
+                </button>
+              )
+            })}
+          </div>
+        )}
+
+        <div className="rd-scrub-wrap">
+          <span className="rd-time">{formatClock(currentTime)}</span>
+          <input
+            type="range"
+            className="rd-scrub"
+            min={0}
+            max={duration || 1}
+            step={0.1}
+            value={Math.min(currentTime, duration || 1)}
+            onChange={(e) => seekTo(Number(e.target.value))}
+            aria-label="Audio progress"
+          />
+          <span className="rd-time">{formatClock(duration)}</span>
+        </div>
+
+        <div className="rd-dock-right">
+          <div className="rd-speeds">
+            {SPEEDS.map((s) => (
+              <button
+                key={s}
+                type="button"
+                className={`rd-speed ${speed === s ? 'active' : ''}`}
+                onClick={() => setSpeed(s)}
+              >
+                {s}x
+              </button>
+            ))}
+          </div>
+
+          <button
+            type="button"
+            className={`rd-ar-toggle ${showAr ? 'active' : ''}`}
+            onClick={() => setShowAr((v) => !v)}
+          >
+            {showAr ? 'إخفاء العربي' : 'ترجمة الفقرات'}
+          </button>
+        </div>
+      </div>
+
+      {/* Artwork Lightbox Modal */}
+      {lightboxPlate && (
+        <div className="rd-lightbox" onClick={() => setLightboxPlate(null)} role="dialog" aria-modal="true">
+          <div className="rd-lightbox-inner" onClick={(e) => e.stopPropagation()}>
+            <button
+              type="button"
+              className="rd-lightbox-close"
+              onClick={() => setLightboxPlate(null)}
+              aria-label="Close artwork"
+            >
+              ✕
+            </button>
+            <img src={lightboxPlate.image} alt={lightboxPlate.captionEn || ''} />
+            <div className="rd-lightbox-cap">
+              <strong>{lightboxPlate.plateNo}</strong>
+              <p>{lightboxPlate.captionEn}</p>
+              {lightboxPlate.captionAr && <p dir="rtl">{lightboxPlate.captionAr}</p>}
+            </div>
+          </div>
+        </div>
+      )}
+    </main>
+  )
+}
+
+function toRoman(num) {
+  const map = [
+    [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I'],
+  ]
+  let n = Math.max(1, Number(num) || 1)
+  let out = ''
+  for (const [val, sym] of map) {
+    while (n >= val) {
+      out += sym
+      n -= val
+    }
+  }
+  return out
+}
+
+function parseChapterMeta(ch, idx) {
+  const rawTitle = String(ch.title || '')
+  const rawAr = String(ch.arTitle || '')
+  const rawLbl = String(ch.chapterLabel || '')
+
+  const storyMatch = rawLbl.match(/Story\s+(\d+)/i)
+  const storyNum = ch.storyNumber || (storyMatch ? Number(storyMatch[1]) : 1)
+
+  const titleParts = rawTitle.split(/\s+—\s+/)
+  const arParts = rawAr.split(/\s+—\s+/)
+
+  const storyTitle = ch.storyTitle || (titleParts.length > 1 ? titleParts[0] : rawTitle)
+  const storyArTitle = ch.storyArTitle || (arParts.length > 1 ? arParts[0] : '')
+
+  const partLabelEn = titleParts.length > 1 ? titleParts.slice(1).join(' — ') : (rawLbl || `Part ${idx + 1}`)
+  const partLabelAr = arParts.length > 1 ? arParts.slice(1).join(' — ') : rawAr
+  const isFinale = /finale|خاتمة/i.test(rawTitle + ' ' + rawAr + ' ' + rawLbl)
+
+  const firstPlate = (ch.paragraphs || []).find((p) => p?.plate?.image)?.plate
+  const thumb = firstPlate?.image || ch.cover || ''
+
+  return {
+    storyKey: `story-${storyNum}-${storyTitle.toLowerCase()}`,
+    storyNum,
+    storyTitle,
+    storyArTitle,
+    partLabelEn,
+    partLabelAr,
+    isFinale,
+    thumb,
+  }
+}
+
+function BookView({ book, chapters, favs, doneIds, onToggleFav, onSelectChapter, onBack }) {
+  const [viewMode, setViewMode] = useState('grid') // 'grid' | 'list'
+  const [filterMode, setFilterMode] = useState('all') // 'all' | 'unread' | 'done' | 'favs'
+  const [collapsedStories, setCollapsedStories] = useState({})
+
+  const doneCount = chapters.filter((c) => doneIds.includes(c.id)).length
+  const totalDur = chapters.reduce((acc, c) => acc + (c.duration || 0), 0)
+  const pct = chapters.length ? Math.round((doneCount / chapters.length) * 100) : 0
+
+  const nextUnread = useMemo(
+    () => chapters.find((c) => !doneIds.includes(c.id)) || chapters[0] || null,
+    [chapters, doneIds]
+  )
+
+  const storyGroups = useMemo(() => {
+    const groups = []
+    const byKey = new Map()
+    chapters.forEach((ch, idx) => {
+      const meta = parseChapterMeta(ch, idx)
+      if (!byKey.has(meta.storyKey)) {
+        const g = {
+          key: meta.storyKey,
+          storyNum: meta.storyNum,
+          title: meta.storyTitle,
+          arTitle: meta.storyArTitle,
+          allChapters: [],
+          visibleChapters: [],
+        }
+        byKey.set(meta.storyKey, g)
+        groups.push(g)
+      }
+      const g = byKey.get(meta.storyKey)
+      const enriched = { ...ch, _meta: meta, _order: idx + 1 }
+      g.allChapters.push(enriched)
+
+      const isDone = doneIds.includes(ch.id)
+      const isFav = favs.includes(ch.id)
+      const keep =
+        filterMode === 'all' ||
+        (filterMode === 'unread' && !isDone) ||
+        (filterMode === 'done' && isDone) ||
+        (filterMode === 'favs' && isFav)
+      if (keep) g.visibleChapters.push(enriched)
+    })
+    return groups
+  }, [chapters, doneIds, favs, filterMode])
+
+  const totalVisible = storyGroups.reduce((acc, g) => acc + g.visibleChapters.length, 0)
+
+  const toggleStory = (key) => {
+    setCollapsedStories((prev) => ({ ...prev, [key]: !prev[key] }))
+  }
+
+  return (
+    <main className="page grid-bg rd-reader-page rd-book-page">
+      <div className="rd-reader-top rd-book-top">
+        <button type="button" className="rd-back-btn" onClick={onBack}>
+          ← Back to Reading
+        </button>
+        <div className="rd-book-progress-pill">
+          ✓ {doneCount} / {chapters.length} Parts Read ({pct}%)
+        </div>
+      </div>
+
+      <header className="rd-hero-banner rd-book-hero">
+        {book.cover && (
+          <>
+            <img className="rd-hero-bg" src={book.cover} alt="" aria-hidden="true" />
+            <div className="rd-hero-scrim" />
+          </>
+        )}
+        <div className="rd-hero-content">
+          <div className="rd-hero-badges">
+            <span className="rd-badge-type">{readingTypeLabel(book.type || 'novel')}</span>
+            <span className="rd-badge-lvl">{book.level || 'C1'}</span>
+            {book.author && <span className="rd-badge-voice">✍️ {book.author}</span>}
+            <span className="rd-badge-voice">📚 {storyGroups.length} {storyGroups.length === 1 ? 'Story' : 'Stories'} · {chapters.length} Parts</span>
+            <span className="rd-badge-voice">🎧 {formatClock(totalDur)} total</span>
+          </div>
+          <h1 className="rd-reader-title">{book.title}</h1>
+          {book.arTitle && <p className="rd-reader-ar-title" dir="rtl">{book.arTitle}</p>}
+          {book.summaryAr && <p className="rd-book-hero-desc" dir="rtl">{book.summaryAr}</p>}
+
+          <div className="rd-book-hero-footer">
+            <div className="rd-book-bar-wrap">
+              <div className="rd-book-bar-meta">
+                <span>Reading Progress</span>
+                <strong>{doneCount} of {chapters.length} completed · {pct}%</strong>
+              </div>
+              <div className="rd-book-bar-track">
+                <div className="rd-book-bar-fill" style={{ width: `${pct}%` }} />
+              </div>
+            </div>
+            {nextUnread && (
+              <button
+                type="button"
+                className="rd-book-resume-btn"
+                onClick={() => onSelectChapter(nextUnread.id)}
+              >
+                ▶ {doneCount > 0 && doneCount < chapters.length ? `Continue · ${parseChapterMeta(nextUnread, 0).partLabelEn}` : 'Start Reading · Part 1'}
+              </button>
+            )}
+          </div>
+        </div>
+      </header>
+
+      <section className="rd-chapters-wrap">
+        <div className="rd-chapters-toolbar">
+          <div className="rd-chapters-filters" role="tablist" aria-label="Filter chapters">
+            {[
+              { id: 'all', label: `All (${chapters.length})` },
+              { id: 'unread', label: `Unread (${chapters.length - doneCount})` },
+              { id: 'done', label: `Completed (${doneCount})` },
+              { id: 'favs', label: `♥ Saved (${chapters.filter((c) => favs.includes(c.id)).length})` },
+            ].map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                className={`rd-ch-filter ${filterMode === tab.id ? 'active' : ''}`}
+                onClick={() => setFilterMode(tab.id)}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+
+          <div className="rd-view-switch" aria-label="Layout view">
+            <button
+              type="button"
+              className={`rd-view-btn ${viewMode === 'grid' ? 'active' : ''}`}
+              onClick={() => setViewMode('grid')}
+              title="Grid View"
+            >
+              ▦ Grid
+            </button>
+            <button
+              type="button"
+              className={`rd-view-btn ${viewMode === 'list' ? 'active' : ''}`}
+              onClick={() => setViewMode('list')}
+              title="Compact List View"
+            >
+              ☰ List
+            </button>
+          </div>
+        </div>
+
+        {totalVisible === 0 ? (
+          <div className="rd-empty" dir="rtl">
+            لا توجد أجزاء مطابقة لهذا الفلتر حالياً.
+          </div>
+        ) : (
+          <div className="rd-story-groups">
+            {storyGroups.map((group) => {
+              if (group.visibleChapters.length === 0) return null
+              const groupDone = group.allChapters.filter((c) => doneIds.includes(c.id)).length
+              const groupDur = group.allChapters.reduce((acc, c) => acc + (c.duration || 0), 0)
+              const isCollapsed = Boolean(collapsedStories[group.key])
+              const groupComplete = groupDone === group.allChapters.length && group.allChapters.length > 0
+
+              return (
+                <div key={group.key} className={`rd-story-section ${groupComplete ? 'is-complete' : ''}`}>
+                  <button
+                    type="button"
+                    className="rd-story-header"
+                    onClick={() => toggleStory(group.key)}
+                    aria-expanded={!isCollapsed}
+                  >
+                    <div className="rd-story-head-left">
+                      <span className="rd-story-roman">{toRoman(group.storyNum)}</span>
+                      <div className="rd-story-titles">
+                        <div className="rd-story-kicker">
+                          <span>STORY {group.storyNum}</span>
+                          <span>·</span>
+                          <span>{group.allChapters.length} Parts</span>
+                          <span>·</span>
+                          <span>🎧 {formatClock(groupDur)}</span>
+                        </div>
+                        <h2 className="rd-story-title">{group.title}</h2>
+                        {group.arTitle && <p className="rd-story-ar" dir="rtl">{group.arTitle}</p>}
+                      </div>
+                    </div>
+                    <div className="rd-story-head-right">
+                      <span className={`rd-story-count ${groupComplete ? 'done' : ''}`}>
+                        {groupComplete ? '✓ Completed' : `${groupDone} / ${group.allChapters.length}`}
+                      </span>
+                      <span className={`rd-story-chevron ${isCollapsed ? 'collapsed' : ''}`}>▾</span>
+                    </div>
+                  </button>
+
+                  {!isCollapsed && (
+                    <div className={viewMode === 'grid' ? 'rd-parts-grid' : 'rd-parts-list'}>
+                      {group.visibleChapters.map((ch) => {
+                        const isDone = doneIds.includes(ch.id)
+                        const isFav = favs.includes(ch.id)
+                        const isNext = nextUnread && nextUnread.id === ch.id && !isDone
+                        const keyWordsCount = Object.keys(ch.glossary || {}).length
+                        const hasDual = ch.accents && Object.keys(ch.accents).length > 1
+                        const partNumStr = String(ch.chapterNumber || ch._order).padStart(2, '0')
+                        const { partLabelEn, partLabelAr, isFinale, thumb } = ch._meta
+
+                        if (viewMode === 'list') {
+                          return (
+                            <article
+                              key={ch.id}
+                              className={`rd-part-row ${isDone ? 'done' : ''} ${isNext ? 'is-next' : ''}`}
+                              onClick={() => onSelectChapter(ch.id)}
+                            >
+                              <div className="rd-part-row-num">
+                                {isDone ? '✓' : partNumStr}
+                              </div>
+                              {thumb && (
+                                <img className="rd-part-row-thumb" src={thumb} alt="" loading="lazy" />
+                              )}
+                              <div className="rd-part-row-body">
+                                <div className="rd-part-row-top">
+                                  <h3 className="rd-part-row-title">{partLabelEn}</h3>
+                                  {partLabelAr && <span className="rd-part-row-ar" dir="rtl">{partLabelAr}</span>}
+                                  {isNext && <span className="rd-pill-next">Up Next</span>}
+                                  {isFinale && <span className="rd-pill-finale">Finale</span>}
+                                </div>
+                                {ch.summaryAr && <p className="rd-part-row-desc" dir="rtl">{ch.summaryAr}</p>}
+                                <div className="rd-part-meta-strip">
+                                  <span>🎧 {formatClock(ch.duration)}</span>
+                                  {hasDual && <span>UK · US</span>}
+                                  <span>{keyWordsCount} key words</span>
+                                </div>
+                              </div>
+                              <div className="rd-part-row-actions">
+                                <button
+                                  type="button"
+                                  className={`rd-heart ${isFav ? 'on' : ''}`}
+                                  onClick={(e) => { e.stopPropagation(); onToggleFav(ch.id) }}
+                                  aria-label="Favorite chapter"
+                                >
+                                  {isFav ? '♥' : '♡'}
+                                </button>
+                                <span className="rd-chapter-cta">
+                                  {isDone ? 'Again →' : 'Read →'}
+                                </span>
+                              </div>
+                            </article>
+                          )
+                        }
+
+                        return (
+                          <article
+                            key={ch.id}
+                            className={`rd-part-card ${isDone ? 'done' : ''} ${isNext ? 'is-next' : ''}`}
+                            onClick={() => onSelectChapter(ch.id)}
+                          >
+                            <div className="rd-part-thumb-wrap">
+                              {thumb && (
+                                <img className="rd-part-thumb" src={thumb} alt={partLabelEn} loading="lazy" />
+                              )}
+                              <div className="rd-part-thumb-scrim" />
+                              <div className="rd-part-thumb-top">
+                                <span className={`rd-part-num-badge ${isDone ? 'done' : ''}`}>
+                                  {isDone ? '✓ Done' : `PART ${partNumStr}`}
+                                </span>
+                                <div className="rd-part-top-right">
+                                  {isNext && <span className="rd-pill-next">Up Next</span>}
+                                  {isFinale && <span className="rd-pill-finale">Finale</span>}
+                                  <button
+                                    type="button"
+                                    className={`rd-heart rd-part-heart ${isFav ? 'on' : ''}`}
+                                    onClick={(e) => { e.stopPropagation(); onToggleFav(ch.id) }}
+                                    aria-label="Favorite chapter"
+                                  >
+                                    {isFav ? '♥' : '♡'}
+                                  </button>
+                                </div>
+                              </div>
+                              <div className="rd-part-thumb-bottom">
+                                <span className="rd-part-dur">🎧 {formatClock(ch.duration)}</span>
+                                {hasDual && <span className="rd-part-dual">UK · US</span>}
+                              </div>
+                            </div>
+
+                            <div className="rd-part-card-body">
+                              <div className="rd-part-titles-row">
+                                <h3 className="rd-part-card-title">{partLabelEn}</h3>
+                                {partLabelAr && <span className="rd-part-card-ar" dir="rtl">{partLabelAr}</span>}
+                              </div>
+                              {ch.summaryAr && (
+                                <p className="rd-part-card-desc" dir="rtl">{ch.summaryAr}</p>
+                              )}
+                              <div className="rd-part-card-foot">
+                                <span className="rd-part-words">{keyWordsCount} key words</span>
+                                <span className="rd-part-go">
+                                  {isDone ? 'Read again →' : 'Read & Listen →'}
+                                </span>
+                              </div>
+                            </div>
+                          </article>
+                        )
+                      })}
+                    </div>
+                  )}
+                </div>
+              )
+            })}
+          </div>
+        )}
+      </section>
+    </main>
+  )
+}

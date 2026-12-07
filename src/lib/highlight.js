@@ -6,23 +6,24 @@ const IN_WORD = /[A-Za-z0-9'’]/
 function findEntry(line, word) {
   const w = word.toLowerCase()
   return (
-    line.words.find((e) => !e.hard && e.en.toLowerCase() === w) ||
-    line.words.find((e) => e.en.toLowerCase() === w) ||
+    line.words.find((e) => !e.hard && e.en && e.en.toLowerCase() === w) ||
+    line.words.find((e) => e.en && e.en.toLowerCase() === w) ||
     null
   )
 }
 
-// مواضع الكلمات الصعبة داخل الجملة الإنجليزية (يتجاهل ما وضعه المستخدم في "أعرفها")
+// مواضع الكلمات الصعبة داخل الجملة الإنجليزية (يتجاهل ما وضعه المستخدم في "أعرفها" وأي كلمة فارغة)
 function hardRanges(line, known) {
-  const lower = line.en.toLowerCase()
+  const lower = String(line.en || '').toLowerCase()
   const used = []
   const out = []
-  line.words
-    .filter((w) => w.hard && !known.has(w.en.toLowerCase()))
+  ;(line.words || [])
+    .filter((w) => w && w.hard && w.en && w.en.trim() && !known.has(w.en.trim().toLowerCase()))
     .forEach((w) => {
-      const needle = w.en.toLowerCase()
+      const needle = w.en.trim().toLowerCase()
+      if (!needle) return
       let from = 0
-      for (;;) {
+      while (from <= lower.length) {
         const i = lower.indexOf(needle, from)
         if (i === -1) break
         const j = i + needle.length
@@ -66,23 +67,26 @@ export function englishSegments(line, known) {
 
 // أجزاء الجملة العربية: النص العادي، وما يقابل الكلمات المظللة (بنفس لونها)
 export function arabicSegments(line, known) {
+  const ar = String(line.ar || '')
   const marks = []
-  line.words.forEach((w) => {
-    if (!w.hard || !w.arMatch || known.has(w.en.toLowerCase())) return
-    const i = line.ar.indexOf(w.arMatch)
+  ;(line.words || []).forEach((w) => {
+    if (!w || !w.hard || !w.en || !w.en.trim() || known.has(w.en.trim().toLowerCase())) return
+    const needle = String(w.arMatch || '').trim()
+    if (!needle) return
+    const i = ar.indexOf(needle)
     if (i === -1) return
-    const end = i + w.arMatch.length
+    const end = i + needle.length
     if (marks.some((m) => i < m.end && end > m.start)) return
-    marks.push({ start: i, end, kind: w.kind })
+    marks.push({ start: i, end, kind: w.kind || 'word' })
   })
   marks.sort((a, b) => a.start - b.start)
   const segs = []
   let pos = 0
   marks.forEach((m) => {
-    if (m.start > pos) segs.push({ text: line.ar.slice(pos, m.start) })
-    segs.push({ text: line.ar.slice(m.start, m.end), kind: m.kind })
+    if (m.start > pos) segs.push({ text: ar.slice(pos, m.start) })
+    segs.push({ text: ar.slice(m.start, m.end), kind: m.kind })
     pos = m.end
   })
-  if (pos < line.ar.length) segs.push({ text: line.ar.slice(pos) })
+  if (pos < ar.length) segs.push({ text: ar.slice(pos) })
   return segs
 }

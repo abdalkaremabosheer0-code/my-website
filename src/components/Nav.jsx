@@ -1,29 +1,124 @@
+import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { useAuth } from '../context/AuthContext.jsx'
+
+const APP_LINKS = [
+  { to: '/app', label: 'Dashboard' },
+  { to: '/speaking', label: 'Speaking' },
+  { to: '/shadowing', label: 'Shadowing' },
+  { to: '/music', label: 'Music' },
+  { to: '/reading', label: 'Reading' },
+  { to: '/expressions', label: 'Expressions' },
+  { to: '/vocabulary', label: 'Vocabulary' },
+]
+
+const HOME_LINKS = [
+  { to: '/#start', label: 'What you get' },
+  { to: '/#how', label: 'How it works' },
+]
 
 export default function Nav() {
   const { pathname } = useLocation()
   const home = pathname === '/'
+  const [open, setOpen] = useState(false)
+  const { user, openAccountModal, openSettingsModal } = useAuth()
+
+  useEffect(() => {
+    setOpen(false)
+  }, [pathname])
+
+  const desktopLinks = home ? HOME_LINKS : APP_LINKS
 
   return (
-    <nav className="nav">
-      <Link className="logo" to="/">sayit.</Link>
-      <ul>
-        {home ? (
-          <>
-            <li><Link to="/#start">What you get</Link></li>
-            <li><Link to="/#how">How it works</Link></li>
-          </>
-        ) : (
-          <>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/speaking">Speaking</Link></li>
-            <li><Link to="/shadowing">Shadowing</Link></li>
-            <li><Link to="/drills">Drills</Link></li>
-            <li><Link to="/vocabulary">Vocabulary</Link></li>
-          </>
+    <>
+      <nav className={`nav ${open ? 'open' : ''}`}>
+        <Link className="logo" to="/">sayit.</Link>
+        <ul>
+          {desktopLinks.map((item) => (
+            <li key={item.to}>
+              <Link className={pathname === item.to ? 'active' : ''} to={item.to}>
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div className="nav-right">
+          <button
+            type="button"
+            className="nav-toggle"
+            aria-label={open ? 'Close menu' : 'Open menu'}
+            aria-expanded={open}
+            onClick={() => setOpen((v) => !v)}
+          >
+            {open ? (
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round">
+                <path d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            ) : (
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            )}
+          </button>
+        </div>
+
+        {open && (
+          <div className="nav-drawer">
+            {APP_LINKS.map((item) => (
+              <Link
+                key={item.to}
+                className={`nav-drawer-link ${pathname === item.to ? 'active' : ''}`}
+                to={item.to}
+                onClick={() => setOpen(false)}
+              >
+                {item.label}
+              </Link>
+            ))}
+            <button
+              type="button"
+              className="nav-drawer-link nav-drawer-auth"
+              onClick={() => {
+                setOpen(false)
+                openSettingsModal()
+              }}
+            >
+              Settings &amp; Account
+            </button>
+          </div>
         )}
-      </ul>
-      {home ? <Link className="cta" to="/app">Start</Link> : <span />}
-    </nav>
+      </nav>
+
+      {!home && (
+        <div className="nav-float-wrap">
+          {!user && (
+            <button
+              type="button"
+              className="nav-auth-float"
+              onClick={() => openAccountModal('account')}
+              title="Sign in to sync your progress"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+              <span>Sign In</span>
+            </button>
+          )}
+
+          <button
+            type="button"
+            className="nav-gear-float"
+            onClick={openSettingsModal}
+            title="Settings"
+            aria-label="Open Settings"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+            </svg>
+          </button>
+        </div>
+      )}
+    </>
   )
 }

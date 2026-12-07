@@ -21,18 +21,14 @@
 
 ---
 
-## Status (updated 2026-11-10)
+## Status (updated 2026-11-30)
 
-- **Working:** Home page (hero, marquees, torn-paper sections, tilt cards, step illustrations, CTA), Vocabulary page (filters, search, known tracker, audio), routing (`/`, `/app`, `/vocabulary`), 52 images in `public/images/`.
-- **Verified by the user (screenshots):** the hero (TALK OUT LOUD! with flying pieces) renders well and fits the first screen; after the second position fix the K of TALK and the top bubble are clear.
-- **Product direction:** speaking-first (`PSYCHOLOGY.md`).
-- **Shadowing page** (`/shadowing`): the user ran it and tried at least one recording; no detailed feedback yet.
-- **New, untested by the user:** Speaking Studio (`/speaking`, also `/app`). Needs mic permission and Chrome/Edge. Checked only by syntax/type checks and a synthetic-audio test of the pause analysis; the real browser behavior (recording + recognition at the same time, audio decoding) is unverified.
-- **New, untested by the user (2026-11-17):** Studio (`/studio`) and the library filters (search, category, level, length). Tested with a 15-point engine test on dirty Gemini-style input built from his real SRT, a 16-point simulated-browser test of the Studio flow and a 24-point test of the Shadowing page; ZIP verified with `unzip -t`. Not yet run in a real browser.
-- **Earlier, untested by the user:** Video Shadowing v2 (`/shadowing`): curated library, subtitles under the video, yellow/pink highlights with matching Arabic, tap-a-word card, My words drawer, icon rail, mascots. First lesson: "Killing the Commander" (Key & Peele, 22 sentences, 32 hard words). The old "+ Add video" panel was removed.
-- **Moved:** the old sentence page is now `/drills` (file `Shadowing.jsx`).
-- **Temporary:** `/app` shows the Speaking Studio page until the dashboard exists.
-- **Repo:** GitHub, branch `main`. Latest pushed commit: run `git log -1` (do not trust a hash written here; see the Log for recorded ones).
+- **Working:** Home page (hero, marquees, torn-paper sections, tilt cards, step illustrations, CTA), Vocabulary page (filters, search, known tracker, audio), Speaking Studio (`/speaking`, temporary `/app`), Video Shadowing (`/shadowing`) with 2 curated lessons (`killing-the-commander.json`, `the-most-gullible-prison-guard-ever.json`), Drills (`/drills`), Studio (`/studio`), 82 images in `public/images/`.
+- **Verified by the user:** Home hero, Video Shadowing v2.1 layout, and Studio v1 workflow (successfully added the 2nd video lesson).
+- **New (2026-11-30), ready to test:** Studio v2 (one-click Gemini prompt copy bar with auto-attached SRT/JSON, inline YouTube embed test, live inline editor for lines/words/`arMatch`, edit existing videos from database overview) + Library v2 in Video Shadowing (per-video progress tracking & thumbnail progress bars, status badges, Status filter, Sort selector, Surprise me button, Reset filters, and unified `sayit-days` logging).
+- **Unwired draft:** `Dashboard.jsx` / `Dashboard.css` exist in `src/pages/` but are outdated and not routed in `App.jsx` yet; root `images/` folder (65 `.webp` files) sits outside `public/images/`.
+- **Temporary:** `/app` shows Speaking Studio until the updated Dashboard is wired.
+- **Repo:** GitHub, branch `main`. Latest pushed commit: run `git log -1`.
 
 ## Open items
 
@@ -40,14 +36,14 @@ Priority order. Mark `[x]` when done and leave the line in place; add a matching
 
 **Next**
 - [ ] User adds 5 to 10 videos through Studio (different categories) and reports friction: the paste flow, confusing messages, anything the checks missed or got wrong.
-- [ ] Check the new library filters with several videos (category, level, length, search, Show more).
+- [ ] Check the new library filters, sorting, status badges, and Surprise me with several videos across categories.
 - [ ] When the library reaches about 100 videos: lazy loading + a small index; later move the records to a real database and let Studio publish directly.
 - [ ] Protect `/studio` before a public launch (it only builds files in the browser, but should not be public).
-- [ ] User checks Shadowing v2.1: highlights stay inside the line, the video and both rectangles fit on his screen (calculated: video about 520 px wide on a 636 px tall window), tap a word, Add to my words, Repeat after with the microphone. Tells Claude if the video is too small or anything else looks off.
+- [x] User checks Shadowing v2.1: highlights stay inside the line, the video and both rectangles fit on his screen, tap a word, Add to my words, Repeat after with the microphone. (Confirmed working on 2026-11-30.)
 - [ ] Shorter lines for future lessons (2 to 6 s, at most about 12 words) so each fits on one or two screen lines; prompt 1 in `docs/VIDEO_PIPELINE.md` was updated. Optionally re-split the first lesson.
 - [x] User tests Shadowing v2 in the browser. Found two problems (highlights breaking lines; having to scroll away from the video to read). Fixed on 2026-11-14 (see the Log).
 - [x] Merge helper: built as the hidden `/studio` page (2026-11-17).
-- [ ] Add the 2nd and 3rd lessons (ideally a street interview and a science clip) and check the category filter with more than one category.
+- [ ] Add the 3rd+ lessons in other categories (ideally a street interview and a science clip) and check the category filter with more than one category. (2nd lesson added in `humor`.)
 - [ ] Describe the Scene section (the six large scene images) in Speaking.
 - [ ] Mascots on the other pages (Speaking, Drills, Vocabulary, Home) and install the rest of `optimized-images.zip`.
 - [ ] Pick a friendlier, licensed trial video; "Killing the Commander" is copyrighted, dark comedy with exaggerated accents (not a General American model).
@@ -67,7 +63,7 @@ Priority order. Mark `[x]` when done and leave the line in place; add a matching
 - [x] User sends hero screenshot; Claude tunes `heroPieces` positions and `.word` sizes. (Hero approved by the user; no tuning requested.)
 - [x] Optional: separate OUT a little from TALK and show more of the L in LOUD! (the character's hand covers it). Done in `Home.jsx` (new word sizes/positions, LOUD! above the character).
 - [ ] Mobile layout for the hero (it only shrinks now).
-- [ ] Dashboard at `/app` (sidebar, progress ring, stats, "continue", section cards).
+- [ ] Dashboard at `/app` (update existing unwired draft, unify `sayit-days` in `Speaking.jsx`, wire route).
 
 **Soon**
 - [ ] Reading page (highlighted words, tap for Arabic + audio).
@@ -89,13 +85,17 @@ Priority order. Mark `[x]` when done and leave the line in place; add a matching
 
 ## User changes since the last Claude session
 
-_(Claude fills this at the start of each session after reading the diff. Write "none detected" if nothing changed.)_
-
-- none yet
+- Added 2nd video lesson: `src/data/videos/the-most-gullible-prison-guard-ever.json` (Key & Peele, 40 sentences, 20 hard words).
+- Placed 65 `.webp` sticker images in root `images/` folder (outside `public/images/`).
+- Kept an older unwired `src/pages/Dashboard.jsx` and `src/pages/Dashboard.css` draft in the repo.
 
 ---
 
 ## Log (newest first)
+
+### 2026-11-30 (Studio v2 and Library v2)
+- **User:** uploaded the project snapshot, confirmed Video Shadowing and Studio work well, and asked to upgrade Studio and the Library first.
+- **Assistant:** upgraded `/studio` (`Studio.jsx`, `Studio.css`) with one-click Gemini Prompt 1/2/3 copy buttons (auto-attaching pasted SRT/JSON), inline YouTube embed tester, live inline editing for lines/words/`arMatch` in the preview, and an Edit loader in the Database overview. Upgraded the Library in `VideoShadowing.jsx` and `VideoShadowing.css` with per-video progress tracking (`sayit-video-progress`), thumbnail progress bars, status badges, Status filter, Sort selector, Surprise me button, Reset filters, and unified `sayit-days` logging. Suggested commit: `studio v2 and library progress/sort upgrades`.
 
 ### 2026-11-17 (Studio and library filters)
 - **User:** said the layout result was excellent; asked for a large and varied database with filters, and for Claude to explain how adding works and how Studio works, then build the Studio.

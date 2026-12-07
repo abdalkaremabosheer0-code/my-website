@@ -1,0 +1,305 @@
+import { supabase, isSupabaseConfigured } from './supabase.js'
+
+export const SYNC_KEYS = [
+  'sayit-speaking-stats',
+  'sayit-days',
+  'sayit-studio-history',
+  'sayit-known-words',
+  'sayit-vocab-favs',
+  'sayit-vocab-study-set',
+  'sayit-vocab-studied',
+  'sayit-vocab-free-set',
+  'sayit-vocab-user-sentences',
+  'sayit-my-words',
+  'sayit-known-hard-words',
+  'sayit-last-video',
+  'sayit-video-progress',
+  'sayit-video-favs',
+  'sayit-last-song',
+  'sayit-music-progress',
+  'sayit-music-favs',
+  'sayit-expressions-favs',
+  'sayit-reading-favs',
+  'sayit-reading-done',
+  'sayit-daily-goal',
+  'sayit-voice-rate',
+]
+
+const SYNC_KEY_SET = new Set(SYNC_KEYS)
+
+const UNION_ARRAY_KEYS = new Set([
+  'sayit-known-words',
+  'sayit-vocab-favs',
+  'sayit-vocab-studied',
+  'sayit-known-hard-words',
+  'sayit-video-favs',
+  'sayit-music-favs',
+  'sayit-expressions-favs',
+  'sayit-reading-favs',
+  'sayit-reading-done',
+  'sayit-daily-goal',
+  'sayit-voice-rate',
+])
+
+const MAX_NUMBER_MAP_KEYS = new Set([
+  'sayit-days',
+  'sayit-video-progress',
+  'sayit-music-progress',
+])
+
+function safeParse(raw) {
+  if (raw == null) return undefined
+  try {
+    return JSON.parse(raw)
+  } catch {
+    return raw
+  }
+}
+
+export function collectLocalProgress() {
+  const data = {}
+  for (const key of SYNC_KEYS) {
+    try {
+      const raw = localStorage.getItem(key)
+      if (raw !== null) {
+        data[key] = safeParse(raw)
+      }
+    } catch {
+      /* ignore */
+    }
+  }
+  return data
+}
+
+function mergeArrayUnion(a, b) {
+  const listA = Array.isArray(a) ? a : []
+  const listB = Array.isArray(b) ? b : []
+  return Array.from(new Set([...listA, ...listB]))
+}
+
+function mergeNumberMaps(a, b) {
+  const out = { ...(a && typeof a === 'object' ? a : {}) }
+  if (b && typeof b === 'object') {
+    for (const [k, v] of Object.entries(b)) {
+      const numB = Number(v) || 0
+      const numA = Number(out[k]) || 0
+      out[k] = Math.max(numA, numB)
+    }
+  }
+  return out
+}
+
+function mergeSpeakingStats(localVal, cloudVal) {
+  const a = localVal && typeof localVal === 'object' ? localVal : {}
+  const b = cloudVal && typeof cloudVal === 'object' ? cloudVal : {}
+  return {
+    ...a,
+    ...b,
+    sec: Math.max(Number(a.sec) || 0, Number(b.sec) || 0),
+    tries: mergeNumberMaps(a.tries, b.tries),
+  }
+}
+
+function mergeMyWords(localVal, cloudVal) {
+  const listA = Array.isArray(localVal) ? localVal : []
+  const listB = Array.isArray(cloudVal) ? cloudVal : []
+  const seen = new Set()
+  const merged = []
+  for (const item of [...listB, ...listA]) {
+    if (!item || typeof item !== 'object') continue
+    const id = String(item.en || '').trim().toLowerCase()
+    if (!id || seen.has(id)) continue
+    seen.add(id)
+    merged.push(item)
+  }
+  return merged
+}
+
+function mergeStudioHistory(localVal, cloudVal) {
+  const listA = Array.isArray(localVal) ? localVal : []
+  const listB = Array.isArray(cloudVal) ? cloudVal : []
+  const seen = new Set()
+  const merged = []
+  for (const item of [...listB, ...listA]) {
+    if (!item || typeof item !== 'object') continue
+    const id = item.id || `${item.topic || ''}-${item.date || item.at || ''}`
+    if (seen.has(id)) continue
+    seen.add(id)
+    merged.push(item)
+  }
+  return merged.slice(0, 40)
+}
+
+export function mergeProgress(localData, cloudData) {
+  const merged = {}
+  const local = localData && typeof localData === 'object' ? localData : {}
+  const cloud = cloudData && typeof cloudData === 'object' ? cloudData : {}
+
+  for (const key of SYNC_KEYS) {
+    const hasLocal = Object.prototype.hasOwnProperty.call(local, key)
+    const hasCloud = Object.prototype.hasOwnProperty.call(cloud, key)
+    if (!hasLocal && !hasCloud) continue
+    if (!hasLocal) {
+      merged[key] = cloud[key]
+      continue
+    }
+    if (!hasCloud) {
+      merged[key] = local[key]
+      continue
+    }
+
+    if (UNION_ARRAY_KEYS.has(key)) {
+      merged[key] = mergeArrayUnion(local[key], cloud[key])
+    } else if (MAX_NUMBER_MAP_KEYS.has(key)) {
+      merged[key] = mergeNumberMaps(local[key], cloud[key])
+    } else if (key === 'sayit-speaking-stats') {
+      merged[key] = mergeSpeakingStats(local[key], cloud[key])
+    } else if (key === 'sayit-my-words') {
+      merged[key] = mergeMyWords(local[key], cloud[key])
+    } else if (key === 'sayit-studio-history') {
+      merged[key] = mergeStudioHistory(local[key], cloud[key])
+    } else if (key === 'sayit-vocab-user-sentences') {
+      merged[key] = {
+        ...(local[key] && typeof local[key] === 'object' ? local[key] : {}),
+        ...(cloud[key] && typeof cloud[key] === 'object' ? cloud[key] : {}),
+      }
+    } else {
+      // Active decks & last-opened items: prefer non-empty cloud, else local
+      const c = cloud[key]
+      const emptyCloud =
+        c == null || c === '' || (Array.isArray(c) && c.length === 0)
+      merged[key] = emptyCloud ? local[key] : c
+    }
+  }
+  return merged
+}
+
+let suppressPatch = false
+
+export function applyProgressToLocal(data) {
+  if (!data || typeof data !== 'object') return
+  suppressPatch = true
+  try {
+    for (const [key, value] of Object.entries(data)) {
+      if (!SYNC_KEY_SET.has(key)) continue
+      try {
+        localStorage.setItem(key, JSON.stringify(value))
+      } catch {
+        /* ignore quota errors */
+      }
+    }
+  } finally {
+    suppressPatch = false
+  }
+  window.dispatchEvent(new CustomEvent('sayit:synced'))
+}
+
+export async function pushProgress(userId) {
+  if (!isSupabaseConfigured || !supabase || !userId) return { ok: false }
+  const payload = collectLocalProgress()
+  const { error } = await supabase.from('user_progress').upsert(
+    {
+      user_id: userId,
+      data: payload,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: 'user_id' }
+  )
+  if (error) return { ok: false, error }
+  return { ok: true, at: new Date().toISOString() }
+}
+
+export async function pullAndMergeProgress(userId) {
+  if (!isSupabaseConfigured || !supabase || !userId) return { ok: false }
+  const { data: row, error } = await supabase
+    .from('user_progress')
+    .select('data, updated_at')
+    .eq('user_id', userId)
+    .maybeSingle()
+
+  if (error) return { ok: false, error }
+
+  const local = collectLocalProgress()
+  const cloud = row?.data || {}
+  const merged = mergeProgress(local, cloud)
+  applyProgressToLocal(merged)
+
+  const pushRes = await pushProgress(userId)
+  return { ok: pushRes.ok, error: pushRes.error, at: pushRes.at || row?.updated_at }
+}
+
+// One-time localStorage.setItem hook so all pages auto-sync without extra boilerplate
+let activeSyncUserId = null
+let debounceTimer = null
+let onStatusCallback = null
+let storagePatched = false
+
+function schedulePush() {
+  if (!activeSyncUserId) return
+  if (onStatusCallback) onStatusCallback('syncing')
+  clearTimeout(debounceTimer)
+  debounceTimer = setTimeout(async () => {
+    const uid = activeSyncUserId
+    if (!uid) return
+    const res = await pushProgress(uid)
+    if (onStatusCallback) {
+      onStatusCallback(res.ok ? 'synced' : 'error', res.at)
+    }
+  }, 600)
+}
+
+function ensureStorageHook() {
+  if (storagePatched || typeof window === 'undefined') return
+  storagePatched = true
+  const origSetItem = Storage.prototype.setItem
+  Storage.prototype.setItem = function patchedSetItem(key, value) {
+    origSetItem.call(this, key, value)
+    if (this === window.localStorage && !suppressPatch && SYNC_KEY_SET.has(key)) {
+      schedulePush()
+    }
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden' && activeSyncUserId) {
+      pushProgress(activeSyncUserId)
+    }
+  })
+}
+
+export function setAutoSyncUser(userId, onStatus) {
+  ensureStorageHook()
+  activeSyncUserId = userId || null
+  onStatusCallback = onStatus || null
+  if (!userId && debounceTimer) {
+    clearTimeout(debounceTimer)
+    debounceTimer = null
+  }
+}
+
+export function exportProgressJSON() {
+  const data = {
+    app: 'sayit',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    progress: collectLocalProgress(),
+  }
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+  const url = URL.createObjectURL(blob)
+  const a = document.createElement('a')
+  a.href = url
+  a.download = `sayit-backup-${new Date().toISOString().slice(0, 10)}.json`
+  document.body.appendChild(a)
+  a.click()
+  a.remove()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
+
+export function importProgressJSON(text) {
+  const parsed = JSON.parse(text)
+  const incoming = parsed?.progress && typeof parsed.progress === 'object' ? parsed.progress : parsed
+  if (!incoming || typeof incoming !== 'object') {
+    throw new Error('Invalid backup file')
+  }
+  const merged = mergeProgress(collectLocalProgress(), incoming)
+  applyProgressToLocal(merged)
+  return Object.keys(merged).length
+}

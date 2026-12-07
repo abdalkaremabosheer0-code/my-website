@@ -1,0 +1,289 @@
+/* Home page enhancements — strictly prefixed with hm- so global index.css & other pages stay untouched */
+
+.hm-hero-sub {
+  max-width: 580px;
+  margin: 18px auto 0;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-size: 1.05rem;
+  color: #c8c8d4;
+  line-height: 1.7;
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------- 5 Pillars Grid inside Paper Section ---------- */
+.hm-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 44px 30px;
+}
+.hm-pillar-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.hm-card {
+  display: flex;
+  flex-direction: column;
+}
+.hm-card.accent-pink { border-color: var(--pink); }
+.hm-card.accent-pink::before { background: rgba(240, 24, 95, .85); }
+.hm-card.accent-green { border-color: #41c46c; }
+.hm-card.accent-green::before { background: rgba(65, 196, 108, .85); }
+
+.hm-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.hm-card-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: .64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--yellow);
+  background: rgba(242, 208, 36, .12);
+  border: 1px solid rgba(242, 208, 36, .35);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+.hm-card.accent-pink .hm-card-tag {
+  color: #FF5C93;
+  background: rgba(240, 24, 95, .14);
+  border-color: rgba(240, 24, 95, .4);
+}
+.hm-card.accent-green .hm-card-tag {
+  color: #9be58b;
+  background: rgba(65, 196, 108, .14);
+  border-color: rgba(65, 196, 108, .4);
+}
+.hm-card-go {
+  margin-top: auto;
+  padding-top: 16px;
+  font-family: 'Space Mono', monospace;
+  font-size: .76rem;
+  font-weight: 700;
+  color: var(--yellow);
+  transition: transform .18s;
+}
+.hm-pillar-link:hover .hm-card-go { transform: translateX(4px); }
+
+/* ---------- Live Stats Strip ---------- */
+.hm-playground-sec { padding-top: 120px; }
+.hm-stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 72px;
+}
+.hm-stat-pill {
+  background: linear-gradient(145deg, #17171d 0%, #111115 100%);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 20px;
+  padding: 18px 14px;
+  text-align: center;
+  transition: border-color .2s, transform .2s;
+}
+.hm-stat-pill:hover { border-color: var(--yellow); transform: translateY(-3px); }
+.hm-stat-pill b {
+  display: block;
+  font-family: 'Permanent Marker', cursive;
+  font-weight: 400;
+  font-size: 2.2rem;
+  line-height: 1.05;
+  color: var(--yellow);
+}
+.hm-stat-pill:nth-child(even) b { color: var(--pink); }
+.hm-stat-pill span {
+  display: block;
+  margin-top: 6px;
+  font-family: 'Space Mono', monospace;
+  font-size: .72rem;
+  color: var(--muted);
+}
+
+/* ---------- Interactive 5-Second Playground ---------- */
+.hm-try-title { margin-bottom: 12px !important; }
+.hm-try-sub {
+  text-align: center;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  color: var(--muted);
+  font-size: 1rem;
+  margin-bottom: 34px;
+}
+
+.hm-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 96px;
+}
+.hm-demo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: radial-gradient(circle at 12% 0%, rgba(242, 208, 36, .12), transparent 50%),
+              #131318;
+  border: 1.5px solid rgba(242, 208, 36, .4);
+  border-radius: 24px;
+  padding: 22px;
+  box-shadow: 6px 6px 0 var(--pink);
+}
+.hm-demo-card.pink {
+  background: radial-gradient(circle at 90% 0%, rgba(240, 24, 95, .16), transparent 52%),
+              #151119;
+  border-color: rgba(240, 24, 95, .48);
+  box-shadow: 6px 6px 0 var(--yellow);
+}
+.hm-demo-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.hm-demo-head small { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: .8rem; color: var(--muted); }
+.hm-demo-badge {
+  font-family: 'Space Mono', monospace;
+  font-size: .68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 3px 11px;
+}
+.hm-demo-badge.yellow { background: var(--yellow); color: #111; }
+.hm-demo-badge.pink { background: var(--pink); color: #fff; }
+
+.hm-demo-sentence {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.65;
+  color: #fff;
+  background: #0c0c10;
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: 16px;
+  padding: 16px 18px;
+  text-align: center;
+}
+.hm-hl {
+  font: inherit;
+  font-weight: 800;
+  background: transparent;
+  border: 0;
+  padding: 0 3px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background .15s, transform .15s;
+}
+.hm-hl.word { color: var(--yellow); border-bottom: 3px solid var(--yellow); }
+.hm-hl.slang { color: #FF5C93; border-bottom: 3px solid #FF5C93; }
+.hm-hl.on { background: rgba(255, 255, 255, .14); }
+
+.hm-demo-pop {
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 16px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 5px;
+}
+.hm-demo-pop-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.hm-demo-pop-top b { font-size: 1.1rem; }
+.hm-demo-pop-top b.yellow { color: var(--yellow); }
+.hm-demo-pop-top b.pink { color: #FF5C93; }
+.hm-demo-pop-ar { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: 1.1rem; font-weight: 700; color: #fff; }
+.hm-demo-pop small { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: .82rem; color: var(--muted); }
+
+.hm-mini-hear, .hm-mini-next {
+  font-family: 'Space Mono', monospace;
+  font-size: .72rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 999px;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: background .16s, color .16s, border-color .16s;
+}
+.hm-mini-hear:hover, .hm-mini-next:hover { background: var(--yellow); color: #111; border-color: var(--yellow); }
+
+/* Idiom Flip Box */
+.hm-flip-box {
+  flex: 1;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  cursor: pointer;
+  background: #0c0c10;
+  border: 1.5px dashed rgba(240, 24, 95, .45);
+  border-radius: 18px;
+  padding: 18px;
+  transition: border-color .2s, background .2s;
+}
+.hm-flip-box.flipped {
+  border-style: solid;
+  border-color: var(--yellow);
+  background: rgba(242, 208, 36, .06);
+}
+.hm-flip-en {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 1.55rem;
+  color: #fff;
+  line-height: 1.2;
+}
+.hm-flip-front, .hm-flip-back { display: grid; gap: 5px; }
+.hm-lit-tag { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: .92rem; color: #FF5C93; font-weight: 600; }
+.hm-flip-front small { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: .8rem; color: var(--muted); }
+.hm-real-tag { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: .74rem; color: var(--yellow); font-weight: 700; }
+.hm-flip-back b { font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: 1.22rem; color: #fff; }
+
+.hm-demo-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.hm-demo-more {
+  font-family: 'Space Mono', monospace;
+  font-size: .76rem;
+  font-weight: 700;
+  color: var(--yellow);
+  text-decoration: none;
+}
+.hm-demo-more:hover { text-decoration: underline; }
+
+.hm-steps-wrap { padding-top: 20px; }
+
+.hm-cta-links { margin-top: 10px; }
+.hm-quick-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+  font-family: 'Space Mono', monospace;
+  font-size: .82rem;
+}
+.hm-quick-nav a { color: var(--muted); text-decoration: none; transition: color .18s; }
+.hm-quick-nav a:hover { color: var(--yellow); }
+.hm-quick-nav span { color: rgba(255, 255, 255, .22); }
+
+@media (max-width: 820px) {
+  .hm-stats-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hm-demo-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .hm-playground-sec { padding-top: 84px; }
+  .hm-demo-card { padding: 16px; box-shadow: 4px 4px 0 var(--pink); }
+  .hm-demo-card.pink { box-shadow: 4px 4px 0 var(--yellow); }
+  .hm-demo-sentence { font-size: 1.05rem; padding: 14px; }
+}
