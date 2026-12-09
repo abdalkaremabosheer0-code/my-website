@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useAuth } from '../context/AuthContext.jsx'
-import { speakWord } from '../data/vocabulary.js'
+import { speakWord } from '../lib/speech.js'
 import { clearBlobs } from '../lib/recordings.js'
 import { SYNC_KEYS, dispatchSyncedEvent } from '../lib/sync.js'
 import './AccountModal.css'

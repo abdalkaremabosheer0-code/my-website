@@ -595,18 +595,20 @@ export default function Series() {
           {current && (
             <div className="sr-main">
               {/* الحافة اليسرى: التشغيل والترجمة */}
-              <aside className="sr-rail sr-rail-left" aria-label="Playback and subtitle controls">
-                <button className={`sr-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
-                  <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
+              <aside className="sr-rail sr-rail-left" aria-label="Transcript and saved words">
+                <button className={`sr-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full transcript">
+                  <Icon name="list" /><span>Script</span>
                 </button>
-                <button className={`sr-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
-                  <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
+                <button className={`sr-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
+                  <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
                 </button>
-                <button className="sr-tool on" onClick={cycleSpeed} title="Speed">
-                  <b>{speed}x</b><span>Speed</span>
+                <button className="sr-tool" onClick={shareCurrent} title="Share link">
+                  <Icon name="share" /><span>Share</span>
                 </button>
-                <button className={`sr-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
-                  <Icon name="loop" /><span>Loop</span>
+                <button className="sr-tool words" onClick={() => setDrawer(true)} title="My words">
+                  <img src="/images/prop-notebook.png" alt="" />
+                  <span>Words</span>
+                  {myWords.length > 0 && <i>{myWords.length}</i>}
                 </button>
               </aside>
 
@@ -766,20 +768,18 @@ export default function Series() {
               </div>
 
               {/* الحافة اليمنى: التفاعل والمحتوى */}
-              <aside className="sr-rail sr-rail-right" aria-label="Transcript and saved words">
-                <button className={`sr-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full transcript">
-                  <Icon name="list" /><span>Script</span>
+              <aside className="sr-rail sr-rail-right" aria-label="Playback and subtitle controls">
+                <button className={`sr-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
+                  <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
                 </button>
-                <button className={`sr-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
-                  <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
+                <button className={`sr-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
+                  <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
                 </button>
-                <button className="sr-tool" onClick={shareCurrent} title="Share link">
-                  <Icon name="share" /><span>Share</span>
+                <button className="sr-tool on" onClick={cycleSpeed} title="Speed">
+                  <b>{speed}x</b><span>Speed</span>
                 </button>
-                <button className="sr-tool words" onClick={() => setDrawer(true)} title="My words">
-                  <img src="/images/prop-notebook.png" alt="" />
-                  <span>Words</span>
-                  {myWords.length > 0 && <i>{myWords.length}</i>}
+                <button className={`sr-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
+                  <Icon name="loop" /><span>Loop</span>
                 </button>
               </aside>
             </div>

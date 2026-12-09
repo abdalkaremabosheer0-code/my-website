@@ -206,6 +206,7 @@ export default function VideoShadowing() {
   const readyRef = useRef(false)
   const liveRef = useRef({})
   const segRef = useRef(null)
+  const seekLockRef = useRef(null)
   const activeRef = useRef(-1)
   const cursorRef = useRef(-1)
   const activeVidRef = useRef(current ? current.id : '')
@@ -316,7 +317,7 @@ export default function VideoShadowing() {
         height: '100%',
         playerVars: {
           playsinline: 1, rel: 0, modestbranding: 1, cc_load_policy: 0, iv_load_policy: 3,
-          enablejsapi: 1, origin: window.location.origin,
+          disablekb: 1, enablejsapi: 1, origin: window.location.origin,
         },
         events: {
           onReady: (e) => {
@@ -325,6 +326,12 @@ export default function VideoShadowing() {
             const want = liveRef.current.ytId
             if (want && want !== ytId) e.target.cueVideoById(want)
             e.target.setPlaybackRate(liveRef.current.speed || 1)
+          },
+          onStateChange: () => {
+            if (document.activeElement && document.activeElement.tagName === 'IFRAME') {
+              document.activeElement.blur()
+              window.focus()
+            }
           },
           onError: (e) => {
             const c = e.data
@@ -409,11 +416,28 @@ export default function VideoShadowing() {
       const playingNow = state === 1
       if (playingNow || t > 0.05) setStarted(true)
 
+      const lock = seekLockRef.current
+      if (lock) {
+        if (Math.abs(t - lock.target) <= 0.65 || Date.now() > lock.until) {
+          seekLockRef.current = null
+        } else {
+          return
+        }
+      }
+
       let idx = -1
       for (let i = 0; i < L.lines.length; i++) {
-        if (t >= L.lines[i].start - LEAD && t <= L.lines[i].end + TAIL) {
+        if (t >= L.lines[i].start && t <= L.lines[i].end) {
           idx = i
           break
+        }
+      }
+      if (idx === -1) {
+        for (let i = 0; i < L.lines.length; i++) {
+          if (t >= L.lines[i].start - LEAD && t <= L.lines[i].end + TAIL) {
+            idx = i
+            break
+          }
         }
       }
 
@@ -468,20 +492,39 @@ export default function VideoShadowing() {
         if (isInteractive(e)) return
         e.preventDefault()
         A.togglePlay()
-      } else if (e.key === 'ArrowRight') A.next()
-      else if (e.key === 'ArrowLeft') A.prev()
-      else if (e.key === 'r' || e.key === 'R') A.replay()
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault()
+        A.next()
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault()
+        A.prev()
+      } else if (e.key === 'r' || e.key === 'R') A.replay()
       else if (e.key === 'l' || e.key === 'L') A.loop()
       else if (e.key === 'Escape') A.close()
     }
     const up = (e) => {
       if (!skip(e) && !isInteractive(e) && e.code === 'Space') e.preventDefault()
     }
+    // إعادة التركيز للصفحة فور النقر داخل مشغّل يوتيوب حتى تبقى الأسهم تتنقل بين الجمل لا 10 ثوانٍ
+    let blurTimer = null
+    const onBlur = () => {
+      clearTimeout(blurTimer)
+      blurTimer = setTimeout(() => {
+        const ae = document.activeElement
+        if (ae && ae.tagName === 'IFRAME' && wrapRef.current && wrapRef.current.contains(ae)) {
+          ae.blur()
+          window.focus()
+        }
+      }, 60)
+    }
     window.addEventListener('keydown', down)
     window.addEventListener('keyup', up)
+    window.addEventListener('blur', onBlur)
     return () => {
+      clearTimeout(blurTimer)
       window.removeEventListener('keydown', down)
       window.removeEventListener('keyup', up)
+      window.removeEventListener('blur', onBlur)
     }
   }, [])
 
@@ -502,19 +545,28 @@ export default function VideoShadowing() {
   }, [])
 
   // ---------- التحكم ----------
+  const lineStartTarget = (list, i) => {
+    const ln = list[i]
+    const prevEnd = i > 0 ? list[i - 1].end : 0
+    return Math.max(0, Math.max(prevEnd + 0.02, ln.start - 0.05))
+  }
+
   const playLine = (i) => {
     const p = playerRef.current
-    const ln = liveRef.current.lines[i]
+    const list = liveRef.current.lines
+    const ln = list[i]
     if (!p || !readyRef.current || !ln) return
+    const target = lineStartTarget(list, i)
     setPop(null)
     segRef.current = { idx: i, end: ln.end }
+    seekLockRef.current = { idx: i, target, until: Date.now() + 900 }
     activeRef.current = i
     cursorRef.current = i
     activeVidRef.current = liveRef.current.videoId
     setActive(i)
     setCursor(i)
     setStarted(true)
-    p.seekTo(Math.max(0, ln.start - LEAD), true)
+    p.seekTo(target, true)
     p.playVideo()
   }
 
@@ -523,7 +575,9 @@ export default function VideoShadowing() {
     if (i < 0 || i >= L.length) return
     const p = playerRef.current
     if (!p || !readyRef.current) return
+    const target = lineStartTarget(L, i)
     segRef.current = null
+    seekLockRef.current = { idx: i, target, until: Date.now() + 900 }
     setPop(null)
     activeRef.current = i
     cursorRef.current = i
@@ -531,7 +585,7 @@ export default function VideoShadowing() {
     setActive(i)
     setCursor(i)
     setStarted(true)
-    p.seekTo(Math.max(0, L[i].start - LEAD), true)
+    p.seekTo(target, true)
     p.playVideo()
   }
 
@@ -651,6 +705,8 @@ export default function VideoShadowing() {
   }
 
   const selectVideo = (id, scrollTop = false) => {
+    seekLockRef.current = null
+    segRef.current = null
     activeRef.current = -1
     cursorRef.current = -1
     setActive(-1)
@@ -729,18 +785,20 @@ export default function VideoShadowing() {
       {current && (
         <div className="vs-main">
           {/* الحافة اليسرى: التشغيل والترجمة */}
-          <aside className="vs-rail vs-rail-left" aria-label="Playback and subtitle controls">
-            <button className={`vs-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
-              <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
+          <aside className="vs-rail vs-rail-left" aria-label="Content and saved words">
+            <button className={`vs-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full transcript">
+              <Icon name="list" /><span>Script</span>
             </button>
-            <button className={`vs-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
-              <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
+            <button className={`vs-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
+              <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
             </button>
-            <button className="vs-tool on" onClick={cycleSpeed} title="Speed">
-              <b>{speed}x</b><span>Speed</span>
+            <button className="vs-tool" onClick={shareCurrent} title="Share link">
+              <Icon name="share" /><span>Share</span>
             </button>
-            <button className={`vs-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
-              <Icon name="loop" /><span>Loop</span>
+            <button className="vs-tool words" onClick={() => setDrawer(true)} title="My words">
+              <img src="/images/prop-notebook.png" alt="" />
+              <span>Words</span>
+              {myWords.length > 0 && <i>{myWords.length}</i>}
             </button>
           </aside>
 
@@ -854,20 +912,18 @@ export default function VideoShadowing() {
           </div>
 
           {/* الحافة اليمنى: التفاعل والمحتوى */}
-          <aside className="vs-rail vs-rail-right" aria-label="Content and saved words">
-            <button className={`vs-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full transcript">
-              <Icon name="list" /><span>Script</span>
+          <aside className="vs-rail vs-rail-right" aria-label="Playback and subtitle controls">
+            <button className={`vs-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English subtitles">
+              <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
             </button>
-            <button className={`vs-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
-              <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
+            <button className={`vs-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic subtitles">
+              <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
             </button>
-            <button className="vs-tool" onClick={shareCurrent} title="Share link">
-              <Icon name="share" /><span>Share</span>
+            <button className="vs-tool on" onClick={cycleSpeed} title="Speed">
+              <b>{speed}x</b><span>Speed</span>
             </button>
-            <button className="vs-tool words" onClick={() => setDrawer(true)} title="My words">
-              <img src="/images/prop-notebook.png" alt="" />
-              <span>Words</span>
-              {myWords.length > 0 && <i>{myWords.length}</i>}
+            <button className={`vs-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this sentence (L)">
+              <Icon name="loop" /><span>Loop</span>
             </button>
           </aside>
         </div>

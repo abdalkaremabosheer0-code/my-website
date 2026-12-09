@@ -520,8 +520,11 @@ export default function MyWords() {
                                 <img src="/images/prop-play.png" alt="" /> Play the moment
                               </button>
                             ) : src === 'reading' ? (
-                              <Link className="mw-pill ghost" to="/reading">
-                                Reading Room →
+                              <Link
+                                className="mw-pill ghost"
+                                to={w.storyId ? `/reading?id=${encodeURIComponent(w.storyId)}` : '/reading'}
+                              >
+                                {w.storyId ? 'Open Story →' : 'Reading Room →'}
                               </Link>
                             ) : null}
 

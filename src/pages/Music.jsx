@@ -754,18 +754,20 @@ export default function Music() {
           {current && (
             <div className="mu-main">
               {/* الحافة اليسرى: التشغيل والترجمة */}
-              <aside className="mu-rail mu-rail-left" aria-label="Playback and lyrics controls">
-                <button className={`mu-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English lyrics">
-                  <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
+              <aside className="mu-rail mu-rail-left" aria-label="Lyrics and saved words">
+                <button className={`mu-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full lyrics">
+                  <Icon name="list" /><span>Lyrics</span>
                 </button>
-                <button className={`mu-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic translation">
-                  <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
+                <button className={`mu-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
+                  <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
                 </button>
-                <button className="mu-tool on" onClick={cycleSpeed} title="Speed">
-                  <b>{speed}x</b><span>Speed</span>
+                <button className="mu-tool" onClick={shareCurrent} title="Share link">
+                  <Icon name="share" /><span>Share</span>
                 </button>
-                <button className={`mu-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this line (L)">
-                  <Icon name="loop" /><span>Loop</span>
+                <button className="mu-tool words" onClick={() => setDrawer(true)} title="My words">
+                  <img src="/images/prop-notebook.png" alt="" />
+                  <span>Words</span>
+                  {myWords.length > 0 && <i>{myWords.length}</i>}
                 </button>
               </aside>
 
@@ -922,20 +924,18 @@ export default function Music() {
               </div>
 
               {/* الحافة اليمنى: التفاعل والمحتوى */}
-              <aside className="mu-rail mu-rail-right" aria-label="Lyrics and saved words">
-                <button className={`mu-tool ${linesDrawer ? 'on' : ''}`} onClick={() => setLinesDrawer((v) => !v)} title="Full lyrics">
-                  <Icon name="list" /><span>Lyrics</span>
+              <aside className="mu-rail mu-rail-right" aria-label="Playback and lyrics controls">
+                <button className={`mu-tool ${showEn ? 'on' : ''}`} onClick={() => setShowEn((v) => !v)} title="English lyrics">
+                  <Icon name={showEn ? 'eye' : 'eye-off'} /><span>EN</span>
                 </button>
-                <button className={`mu-tool fav ${current && favs.has(current.id) ? 'on' : ''}`} onClick={() => current && toggleFav(current.id)} title="Favorite">
-                  <Icon name={current && favs.has(current.id) ? 'heart-fill' : 'heart'} /><span>Fav</span>
+                <button className={`mu-tool ${showAr ? 'on' : ''}`} onClick={() => setShowAr((v) => !v)} title="Arabic translation">
+                  <Icon name={showAr ? 'eye' : 'eye-off'} /><span>AR</span>
                 </button>
-                <button className="mu-tool" onClick={shareCurrent} title="Share link">
-                  <Icon name="share" /><span>Share</span>
+                <button className="mu-tool on" onClick={cycleSpeed} title="Speed">
+                  <b>{speed}x</b><span>Speed</span>
                 </button>
-                <button className="mu-tool words" onClick={() => setDrawer(true)} title="My words">
-                  <img src="/images/prop-notebook.png" alt="" />
-                  <span>Words</span>
-                  {myWords.length > 0 && <i>{myWords.length}</i>}
+                <button className={`mu-tool ${loopIdx != null ? 'on' : ''}`} onClick={toggleLoop} disabled={navBase < 0 && loopIdx == null} title="Loop this line (L)">
+                  <Icon name="loop" /><span>Loop</span>
                 </button>
               </aside>
             </div>

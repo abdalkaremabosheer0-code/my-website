@@ -1,0 +1,8 @@
+# Static directories return a real 404 when a file is missing instead of HTML
+/assets/*        /index.html   404
+/audio/*         /index.html   404
+/images/*        /index.html   404
+/local-videos/*  /index.html   404
+
+# SPA client-side routing fallback
+/*               /index.html   200

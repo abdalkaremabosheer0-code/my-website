@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import {
   READINGS,
   READING_LEVELS,
@@ -87,7 +88,10 @@ function speakReadingWord(text, lang = 'en-US', customRate = null) {
 }
 
 function cleanWord(token) {
-  return token.replace(/^[^a-zA-Zé']+|[^a-zA-Zé']+$/g, '').toLowerCase()
+  return String(token || '')
+    .replace(/[\u2018\u2019\u02BC]/g, "'")
+    .replace(/^[^a-zA-Z\u00C0-\u017F]+|[^a-zA-Z\u00C0-\u017F]+$/g, '')
+    .toLowerCase()
 }
 
 function formatClock(sec) {
@@ -137,6 +141,7 @@ function buildTimedParagraphs(story, accentKey = null) {
           start: wStart,
           end: wEnd,
           sentStart: start,
+          sentEn: sent.en,
         })
       })
     })
@@ -159,7 +164,31 @@ function buildTimedParagraphs(story, accentKey = null) {
   })
 }
 
+function mergeBookMeta(chapters) {
+  const merged = {}
+  for (const ch of chapters) {
+    if (!ch?.book) continue
+    for (const [k, v] of Object.entries(ch.book)) {
+      if (v !== undefined && v !== null && v !== '' && !merged[k]) {
+        merged[k] = v
+      }
+    }
+  }
+  if (!merged.cover && chapters[0]?.cover) merged.cover = chapters[0].cover
+  return merged
+}
+
+function sortBookChapters(list) {
+  return [...list].sort((a, b) => {
+    const ma = parseChapterMeta(a, 0)
+    const mb = parseChapterMeta(b, 0)
+    if (ma.storyNum !== mb.storyNum) return ma.storyNum - mb.storyNum
+    return (a.chapterNumber || 0) - (b.chapterNumber || 0)
+  })
+}
+
 export default function Reading() {
+  const [searchParams, setSearchParams] = useSearchParams()
   const [type, setType] = useState('all')
   const [level, setLevel] = useState('All')
   const [query, setQuery] = useState('')
@@ -167,28 +196,34 @@ export default function Reading() {
   const [favs, setFavs] = useState(() => loadList(FAVS_KEY))
   const [doneIds, setDoneIds] = useState(() => loadList(DONE_KEY))
   const [myWords, setMyWords] = useState(() => loadList(MY_WORDS_KEY))
-  const [activeId, setActiveId] = useState(null)
-  const [activeBookId, setActiveBookId] = useState(null)
+
+  const activeId = searchParams.get('id') || null
+  const activeBookId = searchParams.get('book') || null
+  const activeStoryKey = searchParams.get('story') || null
+  const urlBookFilter = searchParams.get('filter') || null
 
   const activeStory = useMemo(
-    () => READINGS.find((r) => r.id === activeId) || null,
+    () => (activeId ? READINGS.find((r) => r.id === activeId) || null : null),
     [activeId]
   )
 
   const activeBookGroup = useMemo(() => {
     if (!activeBookId) return null
-    const chapters = READINGS
-      .filter((r) => r.book?.id === activeBookId)
-      .sort((a, b) => (a.chapterNumber || 0) - (b.chapterNumber || 0))
+    const chapters = sortBookChapters(
+      READINGS.filter((r) => r.book?.id === activeBookId)
+    )
     if (!chapters.length) return null
-    return { book: chapters[0].book, chapters }
+    return { book: mergeBookMeta(chapters), chapters }
   }, [activeBookId])
 
   const storyBookChapters = useMemo(() => {
     if (!activeStory?.book?.id) return []
-    return READINGS
-      .filter((r) => r.book?.id === activeStory.book.id)
-      .sort((a, b) => (a.chapterNumber || 0) - (b.chapterNumber || 0))
+    const allInBook = sortBookChapters(
+      READINGS.filter((r) => r.book?.id === activeStory.book.id)
+    )
+    const activeMeta = parseChapterMeta(activeStory, 0)
+    const sameStory = allInBook.filter((c, i) => parseChapterMeta(c, i).storyKey === activeMeta.storyKey)
+    return sameStory.length ? sameStory : allInBook
   }, [activeStory])
 
   useEffect(() => {
@@ -198,7 +233,11 @@ export default function Reading() {
       setMyWords(loadList(MY_WORDS_KEY))
     }
     window.addEventListener('sayit:synced', refresh)
-    return () => window.removeEventListener('sayit:synced', refresh)
+    window.addEventListener('sayit:words', refresh)
+    return () => {
+      window.removeEventListener('sayit:synced', refresh)
+      window.removeEventListener('sayit:words', refresh)
+    }
   }, [])
 
   const toggleFav = (id) => {
@@ -217,7 +256,7 @@ export default function Reading() {
     })
   }
 
-  const saveWordToBank = (word, ar = '') => {
+  const saveWordToBank = (word, ar = '', extra = {}) => {
     const clean = String(word || '').trim()
     if (!clean) return
     setMyWords((prev) => {
@@ -225,8 +264,19 @@ export default function Reading() {
         return prev
       }
       const id = `reading:${clean.toLowerCase()}`
-      const next = [{ id, en: clean, ar: ar || '', source: 'reading', at: Date.now() }, ...prev]
+      const entry = {
+        id,
+        en: clean,
+        ar: ar || '',
+        source: 'reading',
+        ...(extra.sentence ? { sentence: extra.sentence } : {}),
+        ...(extra.storyTitle ? { videoTitle: extra.storyTitle } : {}),
+        ...(extra.storyId ? { storyId: extra.storyId } : {}),
+        at: Date.now(),
+      }
+      const next = [entry, ...prev]
       saveList(MY_WORDS_KEY, next)
+      window.dispatchEvent(new Event('sayit:words'))
       return next
     })
   }
@@ -254,7 +304,15 @@ export default function Reading() {
     filtered.forEach((r) => {
       if (r.book?.id) {
         if (!bookMap.has(r.book.id)) {
-          const group = { kind: 'book', book: r.book, chapters: [] }
+          const allChapters = sortBookChapters(
+            READINGS.filter((x) => x.book?.id === r.book.id)
+          )
+          const group = {
+            kind: 'book',
+            book: mergeBookMeta(allChapters),
+            chapters: [],
+            allChapters,
+          }
           bookMap.set(r.book.id, group)
           items.push(group)
         }
@@ -265,7 +323,7 @@ export default function Reading() {
     })
     items.forEach((item) => {
       if (item.kind === 'book') {
-        item.chapters.sort((a, b) => (a.chapterNumber || 0) - (b.chapterNumber || 0))
+        item.chapters = sortBookChapters(item.chapters)
       }
     })
     return items
@@ -275,25 +333,32 @@ export default function Reading() {
     const chIdx = storyBookChapters.findIndex((c) => c.id === activeStory.id)
     const prevChapter = chIdx > 0 ? storyBookChapters[chIdx - 1] : null
     const nextChapter = chIdx >= 0 && chIdx < storyBookChapters.length - 1 ? storyBookChapters[chIdx + 1] : null
+    const storyMeta = parseChapterMeta(activeStory, 0)
+    const partNumber = chIdx >= 0 ? chIdx + 1 : (activeStory.chapterNumber || 1)
     return (
       <StoryReader
         key={activeStory.id}
         story={activeStory}
+        partNumber={partNumber}
         isFav={favs.includes(activeStory.id)}
         isDone={doneIds.includes(activeStory.id)}
         myWords={myWords}
         onToggleFav={() => toggleFav(activeStory.id)}
         onToggleDone={() => toggleDone(activeStory.id)}
         onSaveWord={saveWordToBank}
-        backLabel={activeStory.book?.title ? `← ${activeStory.book.title}` : '← Reading Room'}
+        backLabel={activeStory.book?.id ? `← ${storyMeta.storyTitle}` : '← Reading Room'}
         onBack={() => {
-          if (activeStory.book?.id) setActiveBookId(activeStory.book.id)
-          setActiveId(null)
+          if (activeStory.book?.id) {
+            setSearchParams({ book: activeStory.book.id, story: storyMeta.storyKey })
+          } else {
+            setSearchParams({})
+          }
+          window.scrollTo({ top: 0, behavior: 'smooth' })
         }}
         prevChapter={prevChapter}
         nextChapter={nextChapter}
         onSelectChapter={(id) => {
-          setActiveId(id)
+          setSearchParams({ id })
           window.scrollTo({ top: 0, behavior: 'smooth' })
         }}
       />
@@ -303,16 +368,33 @@ export default function Reading() {
   if (activeBookGroup) {
     return (
       <BookView
+        key={`${activeBookGroup.book.id}:${activeStoryKey || 'overview'}:${urlBookFilter || 'all'}`}
         book={activeBookGroup.book}
         chapters={activeBookGroup.chapters}
+        activeStoryKey={activeStoryKey}
+        initialFilter={urlBookFilter === 'favs' ? 'favs' : 'all'}
+        onSelectStoryKey={(key, nextFilter = null) => {
+          if (key) {
+            const params = { book: activeBookGroup.book.id, story: key }
+            const f = nextFilter ?? urlBookFilter
+            if (f === 'favs') params.filter = 'favs'
+            setSearchParams(params)
+          } else {
+            setSearchParams({ book: activeBookGroup.book.id })
+          }
+          window.scrollTo({ top: 0, behavior: 'smooth' })
+        }}
         favs={favs}
         doneIds={doneIds}
         onToggleFav={toggleFav}
         onSelectChapter={(id) => {
-          setActiveId(id)
+          setSearchParams({ id })
           window.scrollTo({ top: 0, behavior: 'smooth' })
         }}
-        onBack={() => setActiveBookId(null)}
+        onBack={() => {
+          setSearchParams({})
+          window.scrollTo({ top: 0, behavior: 'smooth' })
+        }}
       />
     )
   }
@@ -384,16 +466,28 @@ export default function Reading() {
         ) : (
           libraryItems.map((item) => {
             if (item.kind === 'book') {
-              const { book, chapters } = item
-              const doneCount = chapters.filter((c) => doneIds.includes(c.id)).length
-              const totalDur = chapters.reduce((acc, c) => acc + (c.duration || 0), 0)
-              const hasDualAccent = chapters.some((c) => c.accents && Object.keys(c.accents).length > 1)
+              const { book, chapters, allChapters } = item
+              const fullChapters = allChapters?.length ? allChapters : chapters
+              const doneCount = fullChapters.filter((c) => doneIds.includes(c.id)).length
+              const totalDur = fullChapters.reduce((acc, c) => acc + (c.duration || 0), 0)
+              const hasDualAccent = fullChapters.some((c) => c.accents && Object.keys(c.accents).length > 1)
+              const storyKeySet = new Set(fullChapters.map((c, i) => parseChapterMeta(c, i).storyKey))
+              const storyCount = storyKeySet.size
               return (
                 <article
                   key={`book-${book.id}`}
-                  className={`rd-card rd-book-card rd-accent-pink ${doneCount === chapters.length && chapters.length > 0 ? 'rd-done' : ''}`}
+                  className={`rd-card rd-book-card rd-accent-pink ${doneCount === fullChapters.length && fullChapters.length > 0 ? 'rd-done' : ''}`}
                   onClick={() => {
-                    setActiveBookId(book.id)
+                    if (onlyFavs && chapters.length > 0) {
+                      const favStories = Array.from(new Set(chapters.map((c, i) => parseChapterMeta(c, i).storyKey)))
+                      if (favStories.length === 1) {
+                        setSearchParams({ book: book.id, story: favStories[0], filter: 'favs' })
+                      } else {
+                        setSearchParams({ book: book.id, filter: 'favs' })
+                      }
+                    } else {
+                      setSearchParams({ book: book.id })
+                    }
                     window.scrollTo({ top: 0, behavior: 'smooth' })
                   }}
                 >
@@ -402,7 +496,11 @@ export default function Reading() {
                       <img className="rd-cover-img" src={book.cover} alt={book.title} loading="lazy" />
                       <div className="rd-cover-overlay" />
                       <span className="rd-book-pill">
-                        📚 {chapters.length} {chapters.length === 1 ? 'Part' : 'Parts'}
+                        {onlyFavs
+                          ? `♥ ${chapters.length} Saved · 📚 ${fullChapters.length} Parts`
+                          : storyCount > 1
+                            ? `📚 ${storyCount} Stories · ${fullChapters.length} Parts`
+                            : `📚 ${fullChapters.length} ${fullChapters.length === 1 ? 'Part' : 'Parts'}`}
                       </span>
                       <div className="rd-cover-badges">
                         <span className="rd-badge-type">{readingTypeLabel(book.type || 'novel')}</span>
@@ -420,9 +518,11 @@ export default function Reading() {
 
                     <div className="rd-card-foot">
                       <span className="rd-card-meta">
-                        📖 {doneCount}/{chapters.length} read · 🎧 {formatClock(totalDur)}
+                        📖 {doneCount}/{fullChapters.length} read · 🎧 {formatClock(totalDur)}
                       </span>
-                      <span className="rd-card-go">Open Book →</span>
+                      <span className="rd-card-go">
+                        {onlyFavs ? 'Open Saved →' : 'Open Book →'}
+                      </span>
                     </div>
                   </div>
                 </article>
@@ -437,7 +537,10 @@ export default function Reading() {
               <article
                 key={r.id}
                 className={`rd-card rd-accent-${r.accent || 'yellow'} ${isDone ? 'rd-done' : ''}`}
-                onClick={() => setActiveId(r.id)}
+                onClick={() => {
+                  setSearchParams({ id: r.id })
+                  window.scrollTo({ top: 0, behavior: 'smooth' })
+                }}
               >
                 {r.cover && (
                   <div className="rd-cover-wrap">
@@ -483,6 +586,7 @@ export default function Reading() {
 
 function StoryReader({
   story,
+  partNumber = 1,
   isFav,
   isDone,
   myWords,
@@ -533,12 +637,33 @@ function StoryReader({
   const [lightboxPlate, setLightboxPlate] = useState(null)
   const [hlState, setHlState] = useState(() => loadStoryHighlights(story.id))
   const [quizOpen, setQuizOpen] = useState(false)
+  const [audioError, setAudioError] = useState(false)
 
   useEffect(() => {
     const refresh = () => setHlState(loadStoryHighlights(story.id))
     window.addEventListener('sayit:synced', refresh)
     return () => window.removeEventListener('sayit:synced', refresh)
   }, [story.id])
+
+  useEffect(() => {
+    return () => {
+      try {
+        window.speechSynthesis?.cancel()
+      } catch { /* ignore */ }
+    }
+  }, [])
+
+  useEffect(() => {
+    if (quizOpen || (!lightboxPlate && !selectedWord)) return
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        if (lightboxPlate) setLightboxPlate(null)
+        else if (selectedWord) setSelectedWord(null)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [quizOpen, lightboxPlate, selectedWord])
 
   const activeGlossary = useMemo(() => {
     const base = story.glossary || {}
@@ -684,6 +809,7 @@ function StoryReader({
 
   const handleLoadedMetadata = (e) => {
     const el = e.currentTarget
+    setAudioError(false)
     const realDur = el.duration || activeAccent?.duration || story.duration || 0
     setDuration(realDur)
     el.playbackRate = speed
@@ -707,15 +833,27 @@ function StoryReader({
       setPlaying(false)
     } else {
       setSelectedWord(null)
+      setAudioError(false)
       el.playbackRate = speed
-      el.play().then(() => setPlaying(true)).catch(() => {})
+      el.play()
+        .then(() => setPlaying(true))
+        .catch(() => {
+          if (el.error) setAudioError(true)
+        })
     }
   }
 
   const seekTo = (t) => {
     const el = audioRef.current
     if (!el) return
-    const clamped = Math.max(0, Math.min(duration || 999, t))
+    const maxDur = duration || activeAccent?.duration || story.duration || 999
+    const clamped = Math.max(0, Math.min(maxDur, t))
+    if (el.readyState < 1) {
+      pendingSeekRef.current = { targetTime: clamped, resume: playing }
+      setCurrentTime(clamped)
+      el.load()
+      return
+    }
     el.currentTime = clamped
     setCurrentTime(clamped)
   }
@@ -724,6 +862,7 @@ function StoryReader({
     const el = audioRef.current
     if (!el) return
     const target = Math.max(0, t)
+    setAudioError(false)
     if (el.readyState < 1) {
       pendingSeekRef.current = { targetTime: target, resume: true }
       setCurrentTime(target)
@@ -734,7 +873,24 @@ function StoryReader({
     el.currentTime = target
     setCurrentTime(target)
     el.playbackRate = speed
-    el.play().then(() => setPlaying(true)).catch(() => {})
+    el.play()
+      .then(() => setPlaying(true))
+      .catch(() => {
+        if (el.error) setAudioError(true)
+      })
+  }
+
+  const findSentenceForWord = (targetWord) => {
+    const target = cleanWord(targetWord)
+    if (!target) return ''
+    for (const para of timedParagraphs) {
+      for (const w of para.words) {
+        if (w.clean === target || w.clean.replace(/'s$/, '') === target) {
+          return w.sentEn || ''
+        }
+      }
+    }
+    return ''
   }
 
   const lookupWord = (wObj) => {
@@ -747,18 +903,41 @@ function StoryReader({
     }
     speakReadingWord(clean, accentLang)
 
-    const gloss = story.glossary?.[clean]
+    const curly = clean.replace(/'/g, '\u2019')
+    const base = clean.replace(/'s$/, '')
+    const gloss =
+      activeGlossary[clean] ||
+      activeGlossary[curly] ||
+      story.glossary?.[clean] ||
+      story.glossary?.[curly] ||
+      (base !== clean ? (activeGlossary[base] || story.glossary?.[base]) : null)
     const vocabMatch = VOCAB_WORDS.find(
-      (v) => v.word.toLowerCase() === clean || v.slug === clean
+      (v) =>
+        v.word.toLowerCase() === clean ||
+        v.slug === clean ||
+        (base !== clean && (v.word.toLowerCase() === base || v.slug === base))
     )
-    const dictAr = story.wordDict?.[clean] || READING_WORD_DICT[clean] || ''
+    const dictAr =
+      story.wordDict?.[clean] ||
+      story.wordDict?.[curly] ||
+      READING_WORD_DICT[clean] ||
+      (base !== clean ? (story.wordDict?.[base] || READING_WORD_DICT[base]) : '') ||
+      ''
 
     setSelectedWord({
       id: wObj.id,
+      wordId: wObj.wordId || wObj.id,
       word: clean,
       ar: gloss?.ar || dictAr || vocabMatch?.ar || '',
-      note: gloss?.note || story.wordNotes?.[clean] || vocabMatch?.definition || '',
+      note:
+        gloss?.note ||
+        story.wordNotes?.[clean] ||
+        story.wordNotes?.[curly] ||
+        (base !== clean ? story.wordNotes?.[base] : '') ||
+        vocabMatch?.definition ||
+        '',
       start: wObj.start,
+      sentence: wObj.sentEn || '',
     })
   }
 
@@ -776,8 +955,12 @@ function StoryReader({
         <audio
           ref={audioRef}
           src={audioSrc}
-          preload="auto"
+          preload="metadata"
           onLoadedMetadata={handleLoadedMetadata}
+          onError={() => {
+            setPlaying(false)
+            setAudioError(true)
+          }}
           onEnded={() => {
             setPlaying(false)
             setCurrentTime(0)
@@ -919,9 +1102,58 @@ function StoryReader({
               >
                 <p className="rd-para-en">
                   {para.words.map((w, wIdx) => {
-                    const isHard = Boolean(activeGlossary[w.clean])
                     const isSpoken = playing && currentTime >= w.start && currentTime <= w.end + 0.08
-                    const isPicked = selectedWord?.word === w.clean
+                    const rawSegments = w.raw.includes('—') ? w.raw.split('—') : null
+                    const hasMultiWords =
+                      rawSegments && rawSegments.filter((seg) => cleanWord(seg)).length > 1
+
+                    if (hasMultiWords) {
+                      return (
+                        <span key={w.id}>
+                          {rawSegments.map((seg, segIdx) => {
+                            const segClean = cleanWord(seg)
+                            const segBase = segClean.replace(/'s$/, '')
+                            const segId = `${w.id}-${segIdx}`
+                            const segHard = Boolean(
+                              activeGlossary[segClean] ||
+                                (segBase !== segClean && activeGlossary[segBase])
+                            )
+                            const segPicked = selectedWord?.id === segId
+                            const segDropCap = para.pIdx === 0 && wIdx === 0 && segIdx === 0
+                            const segObj = { ...w, id: segId, wordId: w.id, raw: seg, clean: segClean }
+                            return (
+                              <span key={segId}>
+                                {segIdx > 0 && '—'}
+                                {segClean ? (
+                                  <span
+                                    role="button"
+                                    tabIndex={0}
+                                    className={`rd-w ${segHard ? 'hard' : ''} ${isSpoken ? 'spoken' : ''} ${segPicked ? 'picked' : ''} ${segDropCap ? 'dropcap' : ''}`}
+                                    onClick={() => lookupWord(segObj)}
+                                    onKeyDown={(e) => {
+                                      if (e.key === 'Enter' || e.key === ' ') {
+                                        e.preventDefault()
+                                        lookupWord(segObj)
+                                      }
+                                    }}
+                                  >
+                                    {seg}
+                                  </span>
+                                ) : (
+                                  seg
+                                )}
+                              </span>
+                            )
+                          })}{' '}
+                        </span>
+                      )
+                    }
+
+                    const wBase = w.clean.replace(/'s$/, '')
+                    const isHard = Boolean(
+                      activeGlossary[w.clean] || (wBase !== w.clean && activeGlossary[wBase])
+                    )
+                    const isPicked = selectedWord?.id === w.id
                     const isDropCap = para.pIdx === 0 && wIdx === 0
                     return (
                       <span key={w.id}>
@@ -973,7 +1205,7 @@ function StoryReader({
 
         <footer className="rd-sheet-end" aria-hidden="true">
           <span>✦</span>
-          <span>FINIS PART {story.chapterNumber || 1}</span>
+          <span>FINIS{story.book?.id ? ` · PART ${partNumber}` : ''}</span>
           <span>✦</span>
         </footer>
       </article>
@@ -1032,7 +1264,13 @@ function StoryReader({
                       <button
                         type="button"
                         className={`rd-gloss-save ${saved ? 'saved' : ''}`}
-                        onClick={() => onSaveWord(word, info.ar)}
+                        onClick={() =>
+                          onSaveWord(word, info.ar, {
+                            sentence: findSentenceForWord(word),
+                            storyTitle: story.title,
+                            storyId: story.id,
+                          })
+                        }
                       >
                         {saved ? '✓ Saved' : '+ Save'}
                       </button>
@@ -1096,9 +1334,10 @@ function StoryReader({
               className="rd-insp-btn"
               onClick={() => {
                 let targetStart = selectedWord.start
-                if (selectedWord.id) {
+                const refId = selectedWord.wordId || selectedWord.id
+                if (refId) {
                   for (const para of timedParagraphs) {
-                    const hit = para.words.find((w) => w.id === selectedWord.id)
+                    const hit = para.words.find((w) => w.id === refId)
                     if (hit) {
                       targetStart = hit.start
                       break
@@ -1121,12 +1360,33 @@ function StoryReader({
             <button
               type="button"
               className={`rd-insp-btn save ${isSavedWord(selectedWord.word) ? 'saved' : ''}`}
-              onClick={() => onSaveWord(selectedWord.word, selectedWord.ar)}
+              onClick={() =>
+                onSaveWord(selectedWord.word, selectedWord.ar, {
+                  sentence: selectedWord.sentence || findSentenceForWord(selectedWord.word),
+                  storyTitle: story.title,
+                  storyId: story.id,
+                })
+              }
             >
               {isSavedWord(selectedWord.word) ? '✓ Saved' : '+ Save Word'}
             </button>
           </div>
         </aside>
+      )}
+
+      {audioError && (
+        <div className="rd-audio-err" role="status" dir="rtl">
+          <span>تعذّر تحميل الملف الصوتي — تحقّق من الاتصال بالإنترنت</span>
+          <button
+            type="button"
+            onClick={() => {
+              setAudioError(false)
+              audioRef.current?.load()
+            }}
+          >
+            ↻ إعادة المحاولة
+          </button>
+        </div>
       )}
 
       {/* Floating Bottom Cinema Audio Dock */}
@@ -1294,6 +1554,9 @@ function VocabQuizModal({ entries, accentLang, onClose }) {
     return () => {
       window.removeEventListener('keydown', onKey)
       document.body.style.overflow = prevOverflow
+      try {
+        window.speechSynthesis?.cancel()
+      } catch { /* ignore */ }
     }
   }, [])
 
@@ -1474,10 +1737,20 @@ function parseChapterMeta(ch, idx) {
   }
 }
 
-function BookView({ book, chapters, favs, doneIds, onToggleFav, onSelectChapter, onBack }) {
+function BookView({
+  book,
+  chapters,
+  activeStoryKey,
+  initialFilter = 'all',
+  onSelectStoryKey,
+  favs,
+  doneIds,
+  onToggleFav,
+  onSelectChapter,
+  onBack,
+}) {
   const [viewMode, setViewMode] = useState('grid') // 'grid' | 'list'
-  const [filterMode, setFilterMode] = useState('all') // 'all' | 'unread' | 'done' | 'favs'
-  const [collapsedStories, setCollapsedStories] = useState({})
+  const [filterMode, setFilterMode] = useState(initialFilter) // 'all' | 'unread' | 'done' | 'favs'
 
   const doneCount = chapters.filter((c) => doneIds.includes(c.id)).length
   const totalDur = chapters.reduce((acc, c) => acc + (c.duration || 0), 0)
@@ -1499,34 +1772,279 @@ function BookView({ book, chapters, favs, doneIds, onToggleFav, onSelectChapter,
           storyNum: meta.storyNum,
           title: meta.storyTitle,
           arTitle: meta.storyArTitle,
+          cover: meta.thumb || book.cover || '',
+          summaryAr: ch.summaryAr || '',
           allChapters: [],
-          visibleChapters: [],
         }
         byKey.set(meta.storyKey, g)
         groups.push(g)
       }
       const g = byKey.get(meta.storyKey)
-      const enriched = { ...ch, _meta: meta, _order: idx + 1 }
+      const storyPartNum = g.allChapters.length + 1
+      const enriched = { ...ch, _meta: meta, _order: idx + 1, _storyPartNum: storyPartNum }
       g.allChapters.push(enriched)
+    })
+    return groups
+  }, [chapters, book.cover])
 
+  const nextUnreadInfo = (() => {
+    if (!nextUnread) return null
+    for (const g of storyGroups) {
+      const hit = g.allChapters.find((c) => c.id === nextUnread.id)
+      if (hit) {
+        return { title: g.title, storyNum: g.storyNum, partNum: hit._storyPartNum }
+      }
+    }
+    const meta = parseChapterMeta(nextUnread, 0)
+    return { title: meta.storyTitle, storyNum: meta.storyNum, partNum: 1 }
+  })()
+
+  const selectedStory = useMemo(
+    () => (activeStoryKey ? storyGroups.find((g) => g.key === activeStoryKey) || null : null),
+    [activeStoryKey, storyGroups]
+  )
+
+  // LEVEL 3: Inside a specific Story -> show its Parts / Chapters (numbered PART 01..N per story)
+  if (selectedStory) {
+    const storyChapters = selectedStory.allChapters
+    const storyDone = storyChapters.filter((c) => doneIds.includes(c.id)).length
+    const storyDur = storyChapters.reduce((acc, c) => acc + (c.duration || 0), 0)
+    const storyPct = storyChapters.length ? Math.round((storyDone / storyChapters.length) * 100) : 0
+    const storyNextUnread = storyChapters.find((c) => !doneIds.includes(c.id)) || storyChapters[0] || null
+    const partWord = storyChapters.length === 1 ? 'Part' : 'Parts'
+
+    const visibleChapters = storyChapters.filter((ch) => {
       const isDone = doneIds.includes(ch.id)
       const isFav = favs.includes(ch.id)
-      const keep =
+      return (
         filterMode === 'all' ||
         (filterMode === 'unread' && !isDone) ||
         (filterMode === 'done' && isDone) ||
         (filterMode === 'favs' && isFav)
-      if (keep) g.visibleChapters.push(enriched)
+      )
     })
-    return groups
-  }, [chapters, doneIds, favs, filterMode])
 
-  const totalVisible = storyGroups.reduce((acc, g) => acc + g.visibleChapters.length, 0)
+    return (
+      <main className="page grid-bg rd-reader-page rd-book-page">
+        <div className="rd-reader-top rd-book-top">
+          <button
+            type="button"
+            className="rd-back-btn"
+            onClick={() => {
+              setFilterMode('all')
+              onSelectStoryKey(null)
+            }}
+          >
+            ← All Stories · {book.title}
+          </button>
+          <div className="rd-book-progress-pill">
+            ✓ {storyDone} / {storyChapters.length} {partWord} Read ({storyPct}%)
+          </div>
+        </div>
 
-  const toggleStory = (key) => {
-    setCollapsedStories((prev) => ({ ...prev, [key]: !prev[key] }))
+        <header className="rd-hero-banner rd-book-hero">
+          {(selectedStory.cover || book.cover) && (
+            <>
+              <img className="rd-hero-bg" src={selectedStory.cover || book.cover} alt="" aria-hidden="true" />
+              <div className="rd-hero-scrim" />
+            </>
+          )}
+          <div className="rd-hero-content">
+            <div className="rd-hero-badges">
+              <span className="rd-badge-type">STORY {toRoman(selectedStory.storyNum)}</span>
+              <span className="rd-badge-lvl">{book.level || 'C1'}</span>
+              {book.author && <span className="rd-badge-voice">✍️ {book.author}</span>}
+              <span className="rd-badge-voice">📖 {storyChapters.length} {partWord}</span>
+              <span className="rd-badge-voice">🎧 {formatClock(storyDur)}</span>
+            </div>
+            <h1 className="rd-reader-title">{selectedStory.title}</h1>
+            {selectedStory.arTitle && <p className="rd-reader-ar-title" dir="rtl">{selectedStory.arTitle}</p>}
+            {selectedStory.summaryAr && <p className="rd-book-hero-desc" dir="rtl">{selectedStory.summaryAr}</p>}
+
+            <div className="rd-book-hero-footer">
+              <div className="rd-book-bar-wrap">
+                <div className="rd-book-bar-meta">
+                  <span>Story Progress</span>
+                  <strong>{storyDone} of {storyChapters.length} completed · {storyPct}%</strong>
+                </div>
+                <div className="rd-book-bar-track">
+                  <div className="rd-book-bar-fill" style={{ width: `${storyPct}%` }} />
+                </div>
+              </div>
+              {storyNextUnread && (
+                <button
+                  type="button"
+                  className="rd-book-resume-btn"
+                  onClick={() => onSelectChapter(storyNextUnread.id)}
+                >
+                  ▶ {storyDone > 0 && storyDone < storyChapters.length
+                    ? `Continue · Part ${storyNextUnread._storyPartNum}`
+                    : 'Start Reading · Part 1'}
+                </button>
+              )}
+            </div>
+          </div>
+        </header>
+
+        <section className="rd-chapters-wrap">
+          <div className="rd-chapters-toolbar">
+            <div className="rd-chapters-filters" role="tablist" aria-label="Filter parts">
+              {[
+                { id: 'all', label: `All (${storyChapters.length})` },
+                { id: 'unread', label: `Unread (${storyChapters.length - storyDone})` },
+                { id: 'done', label: `Completed (${storyDone})` },
+                { id: 'favs', label: `♥ Saved (${storyChapters.filter((c) => favs.includes(c.id)).length})` },
+              ].map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  className={`rd-ch-filter ${filterMode === tab.id ? 'active' : ''}`}
+                  onClick={() => setFilterMode(tab.id)}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="rd-view-switch" aria-label="Layout view">
+              <button
+                type="button"
+                className={`rd-view-btn ${viewMode === 'grid' ? 'active' : ''}`}
+                onClick={() => setViewMode('grid')}
+                title="Grid View"
+              >
+                ▦ Grid
+              </button>
+              <button
+                type="button"
+                className={`rd-view-btn ${viewMode === 'list' ? 'active' : ''}`}
+                onClick={() => setViewMode('list')}
+                title="Compact List View"
+              >
+                ☰ List
+              </button>
+            </div>
+          </div>
+
+          {visibleChapters.length === 0 ? (
+            <div className="rd-empty" dir="rtl">
+              لا توجد أجزاء مطابقة لهذا الفلتر حالياً.
+            </div>
+          ) : (
+            <div className={viewMode === 'grid' ? 'rd-parts-grid rd-parts-grid-flat' : 'rd-parts-list rd-parts-list-flat'}>
+              {visibleChapters.map((ch) => {
+                const isDone = doneIds.includes(ch.id)
+                const isFav = favs.includes(ch.id)
+                const isNext = storyNextUnread && storyNextUnread.id === ch.id && !isDone
+                const keyWordsCount = Object.keys(ch.glossary || {}).length
+                const hasDual = ch.accents && Object.keys(ch.accents).length > 1
+                const partNumStr = String(ch._storyPartNum).padStart(2, '0')
+                const { partLabelEn, partLabelAr, isFinale, thumb } = ch._meta
+
+                if (viewMode === 'list') {
+                  return (
+                    <article
+                      key={ch.id}
+                      className={`rd-part-row ${isDone ? 'done' : ''} ${isNext ? 'is-next' : ''}`}
+                      onClick={() => onSelectChapter(ch.id)}
+                    >
+                      <div className="rd-part-row-num">
+                        {isDone ? '✓' : partNumStr}
+                      </div>
+                      {thumb && (
+                        <img className="rd-part-row-thumb" src={thumb} alt="" loading="lazy" />
+                      )}
+                      <div className="rd-part-row-body">
+                        <div className="rd-part-row-top">
+                          <h3 className="rd-part-row-title">{partLabelEn}</h3>
+                          {partLabelAr && <span className="rd-part-row-ar" dir="rtl">{partLabelAr}</span>}
+                          {isNext && <span className="rd-pill-next">Up Next</span>}
+                          {isFinale && <span className="rd-pill-finale">Finale</span>}
+                        </div>
+                        {ch.summaryAr && <p className="rd-part-row-desc" dir="rtl">{ch.summaryAr}</p>}
+                        <div className="rd-part-meta-strip">
+                          <span>🎧 {formatClock(ch.duration)}</span>
+                          {hasDual && <span>UK · US</span>}
+                          <span>{keyWordsCount} key words</span>
+                        </div>
+                      </div>
+                      <div className="rd-part-row-actions">
+                        <button
+                          type="button"
+                          className={`rd-heart ${isFav ? 'on' : ''}`}
+                          onClick={(e) => { e.stopPropagation(); onToggleFav(ch.id) }}
+                          aria-label="Favorite chapter"
+                        >
+                          {isFav ? '♥' : '♡'}
+                        </button>
+                        <span className="rd-chapter-cta">
+                          {isDone ? 'Again →' : 'Read →'}
+                        </span>
+                      </div>
+                    </article>
+                  )
+                }
+
+                return (
+                  <article
+                    key={ch.id}
+                    className={`rd-part-card ${isDone ? 'done' : ''} ${isNext ? 'is-next' : ''}`}
+                    onClick={() => onSelectChapter(ch.id)}
+                  >
+                    <div className="rd-part-thumb-wrap">
+                      {thumb && (
+                        <img className="rd-part-thumb" src={thumb} alt={partLabelEn} loading="lazy" />
+                      )}
+                      <div className="rd-part-thumb-scrim" />
+                      <div className="rd-part-thumb-top">
+                        <span className={`rd-part-num-badge ${isDone ? 'done' : ''}`}>
+                          {isDone ? '✓ Done' : `PART ${partNumStr}`}
+                        </span>
+                        <div className="rd-part-top-right">
+                          {isNext && <span className="rd-pill-next">Up Next</span>}
+                          {isFinale && <span className="rd-pill-finale">Finale</span>}
+                          <button
+                            type="button"
+                            className={`rd-heart rd-part-heart ${isFav ? 'on' : ''}`}
+                            onClick={(e) => { e.stopPropagation(); onToggleFav(ch.id) }}
+                            aria-label="Favorite chapter"
+                          >
+                            {isFav ? '♥' : '♡'}
+                          </button>
+                        </div>
+                      </div>
+                      <div className="rd-part-thumb-bottom">
+                        <span className="rd-part-dur">🎧 {formatClock(ch.duration)}</span>
+                        {hasDual && <span className="rd-part-dual">UK · US</span>}
+                      </div>
+                    </div>
+
+                    <div className="rd-part-card-body">
+                      <div className="rd-part-titles-row">
+                        <h3 className="rd-part-card-title">{partLabelEn}</h3>
+                        {partLabelAr && <span className="rd-part-card-ar" dir="rtl">{partLabelAr}</span>}
+                      </div>
+                      {ch.summaryAr && (
+                        <p className="rd-part-card-desc" dir="rtl">{ch.summaryAr}</p>
+                      )}
+                      <div className="rd-part-card-foot">
+                        <span className="rd-part-words">{keyWordsCount} key words</span>
+                        <span className="rd-part-go">
+                          {isDone ? 'Read again →' : 'Read & Listen →'}
+                        </span>
+                      </div>
+                    </div>
+                  </article>
+                )
+              })}
+            </div>
+          )}
+        </section>
+      </main>
+    )
   }
 
+  // LEVEL 2: Book Overview -> Visual Story Cards Grid (each story with its own cover image)
   return (
     <main className="page grid-bg rd-reader-page rd-book-page">
       <div className="rd-reader-top rd-book-top">
@@ -1560,7 +2078,7 @@ function BookView({ book, chapters, favs, doneIds, onToggleFav, onSelectChapter,
           <div className="rd-book-hero-footer">
             <div className="rd-book-bar-wrap">
               <div className="rd-book-bar-meta">
-                <span>Reading Progress</span>
+                <span>Book Progress</span>
                 <strong>{doneCount} of {chapters.length} completed · {pct}%</strong>
               </div>
               <div className="rd-book-bar-track">
@@ -1573,7 +2091,9 @@ function BookView({ book, chapters, favs, doneIds, onToggleFav, onSelectChapter,
                 className="rd-book-resume-btn"
                 onClick={() => onSelectChapter(nextUnread.id)}
               >
-                ▶ {doneCount > 0 && doneCount < chapters.length ? `Continue · ${parseChapterMeta(nextUnread, 0).partLabelEn}` : 'Start Reading · Part 1'}
+                ▶ {doneCount > 0 && doneCount < chapters.length
+                  ? `Continue · ${nextUnreadInfo?.title || ''} (Part ${nextUnreadInfo?.partNum || 1})`
+                  : `Start Reading · ${storyGroups[0]?.title || 'Story I'}`}
               </button>
             )}
           </div>
@@ -1581,202 +2101,91 @@ function BookView({ book, chapters, favs, doneIds, onToggleFav, onSelectChapter,
       </header>
 
       <section className="rd-chapters-wrap">
-        <div className="rd-chapters-toolbar">
-          <div className="rd-chapters-filters" role="tablist" aria-label="Filter chapters">
-            {[
-              { id: 'all', label: `All (${chapters.length})` },
-              { id: 'unread', label: `Unread (${chapters.length - doneCount})` },
-              { id: 'done', label: `Completed (${doneCount})` },
-              { id: 'favs', label: `♥ Saved (${chapters.filter((c) => favs.includes(c.id)).length})` },
-            ].map((tab) => (
-              <button
-                key={tab.id}
-                type="button"
-                className={`rd-ch-filter ${filterMode === tab.id ? 'active' : ''}`}
-                onClick={() => setFilterMode(tab.id)}
-              >
-                {tab.label}
-              </button>
-            ))}
+        <div className="rd-stories-heading">
+          <div>
+            <h2 className="rd-stories-h2">Stories in this Book</h2>
+            <p className="rd-stories-sub" dir="rtl">اختر القصة للدخول إلى أجزائها الصوتية المتزامنة</p>
           </div>
-
-          <div className="rd-view-switch" aria-label="Layout view">
-            <button
-              type="button"
-              className={`rd-view-btn ${viewMode === 'grid' ? 'active' : ''}`}
-              onClick={() => setViewMode('grid')}
-              title="Grid View"
-            >
-              ▦ Grid
-            </button>
-            <button
-              type="button"
-              className={`rd-view-btn ${viewMode === 'list' ? 'active' : ''}`}
-              onClick={() => setViewMode('list')}
-              title="Compact List View"
-            >
-              ☰ List
-            </button>
-          </div>
+          <span className="rd-stories-total">{storyGroups.length} {storyGroups.length === 1 ? 'Story' : 'Stories'}</span>
         </div>
 
-        {totalVisible === 0 ? (
-          <div className="rd-empty" dir="rtl">
-            لا توجد أجزاء مطابقة لهذا الفلتر حالياً.
-          </div>
-        ) : (
-          <div className="rd-story-groups">
-            {storyGroups.map((group) => {
-              if (group.visibleChapters.length === 0) return null
-              const groupDone = group.allChapters.filter((c) => doneIds.includes(c.id)).length
-              const groupDur = group.allChapters.reduce((acc, c) => acc + (c.duration || 0), 0)
-              const isCollapsed = Boolean(collapsedStories[group.key])
-              const groupComplete = groupDone === group.allChapters.length && group.allChapters.length > 0
+        <div className="rd-stories-grid">
+          {storyGroups.map((group) => {
+            const groupDone = group.allChapters.filter((c) => doneIds.includes(c.id)).length
+            const groupFavs = group.allChapters.filter((c) => favs.includes(c.id)).length
+            const groupTotal = group.allChapters.length
+            const groupPct = groupTotal ? Math.round((groupDone / groupTotal) * 100) : 0
+            const groupDur = group.allChapters.reduce((acc, c) => acc + (c.duration || 0), 0)
+            const groupComplete = groupDone === groupTotal && groupTotal > 0
+            const partWord = groupTotal === 1 ? 'Part' : 'Parts'
+            const hasDual = group.allChapters.some((c) => c.accents && Object.keys(c.accents).length > 1)
 
-              return (
-                <div key={group.key} className={`rd-story-section ${groupComplete ? 'is-complete' : ''}`}>
-                  <button
-                    type="button"
-                    className="rd-story-header"
-                    onClick={() => toggleStory(group.key)}
-                    aria-expanded={!isCollapsed}
-                  >
-                    <div className="rd-story-head-left">
-                      <span className="rd-story-roman">{toRoman(group.storyNum)}</span>
-                      <div className="rd-story-titles">
-                        <div className="rd-story-kicker">
-                          <span>STORY {group.storyNum}</span>
-                          <span>·</span>
-                          <span>{group.allChapters.length} Parts</span>
-                          <span>·</span>
-                          <span>🎧 {formatClock(groupDur)}</span>
-                        </div>
-                        <h2 className="rd-story-title">{group.title}</h2>
-                        {group.arTitle && <p className="rd-story-ar" dir="rtl">{group.arTitle}</p>}
-                      </div>
-                    </div>
-                    <div className="rd-story-head-right">
-                      <span className={`rd-story-count ${groupComplete ? 'done' : ''}`}>
-                        {groupComplete ? '✓ Completed' : `${groupDone} / ${group.allChapters.length}`}
-                      </span>
-                      <span className={`rd-story-chevron ${isCollapsed ? 'collapsed' : ''}`}>▾</span>
-                    </div>
-                  </button>
-
-                  {!isCollapsed && (
-                    <div className={viewMode === 'grid' ? 'rd-parts-grid' : 'rd-parts-list'}>
-                      {group.visibleChapters.map((ch) => {
-                        const isDone = doneIds.includes(ch.id)
-                        const isFav = favs.includes(ch.id)
-                        const isNext = nextUnread && nextUnread.id === ch.id && !isDone
-                        const keyWordsCount = Object.keys(ch.glossary || {}).length
-                        const hasDual = ch.accents && Object.keys(ch.accents).length > 1
-                        const partNumStr = String(ch.chapterNumber || ch._order).padStart(2, '0')
-                        const { partLabelEn, partLabelAr, isFinale, thumb } = ch._meta
-
-                        if (viewMode === 'list') {
-                          return (
-                            <article
-                              key={ch.id}
-                              className={`rd-part-row ${isDone ? 'done' : ''} ${isNext ? 'is-next' : ''}`}
-                              onClick={() => onSelectChapter(ch.id)}
-                            >
-                              <div className="rd-part-row-num">
-                                {isDone ? '✓' : partNumStr}
-                              </div>
-                              {thumb && (
-                                <img className="rd-part-row-thumb" src={thumb} alt="" loading="lazy" />
-                              )}
-                              <div className="rd-part-row-body">
-                                <div className="rd-part-row-top">
-                                  <h3 className="rd-part-row-title">{partLabelEn}</h3>
-                                  {partLabelAr && <span className="rd-part-row-ar" dir="rtl">{partLabelAr}</span>}
-                                  {isNext && <span className="rd-pill-next">Up Next</span>}
-                                  {isFinale && <span className="rd-pill-finale">Finale</span>}
-                                </div>
-                                {ch.summaryAr && <p className="rd-part-row-desc" dir="rtl">{ch.summaryAr}</p>}
-                                <div className="rd-part-meta-strip">
-                                  <span>🎧 {formatClock(ch.duration)}</span>
-                                  {hasDual && <span>UK · US</span>}
-                                  <span>{keyWordsCount} key words</span>
-                                </div>
-                              </div>
-                              <div className="rd-part-row-actions">
-                                <button
-                                  type="button"
-                                  className={`rd-heart ${isFav ? 'on' : ''}`}
-                                  onClick={(e) => { e.stopPropagation(); onToggleFav(ch.id) }}
-                                  aria-label="Favorite chapter"
-                                >
-                                  {isFav ? '♥' : '♡'}
-                                </button>
-                                <span className="rd-chapter-cta">
-                                  {isDone ? 'Again →' : 'Read →'}
-                                </span>
-                              </div>
-                            </article>
-                          )
-                        }
-
-                        return (
-                          <article
-                            key={ch.id}
-                            className={`rd-part-card ${isDone ? 'done' : ''} ${isNext ? 'is-next' : ''}`}
-                            onClick={() => onSelectChapter(ch.id)}
-                          >
-                            <div className="rd-part-thumb-wrap">
-                              {thumb && (
-                                <img className="rd-part-thumb" src={thumb} alt={partLabelEn} loading="lazy" />
-                              )}
-                              <div className="rd-part-thumb-scrim" />
-                              <div className="rd-part-thumb-top">
-                                <span className={`rd-part-num-badge ${isDone ? 'done' : ''}`}>
-                                  {isDone ? '✓ Done' : `PART ${partNumStr}`}
-                                </span>
-                                <div className="rd-part-top-right">
-                                  {isNext && <span className="rd-pill-next">Up Next</span>}
-                                  {isFinale && <span className="rd-pill-finale">Finale</span>}
-                                  <button
-                                    type="button"
-                                    className={`rd-heart rd-part-heart ${isFav ? 'on' : ''}`}
-                                    onClick={(e) => { e.stopPropagation(); onToggleFav(ch.id) }}
-                                    aria-label="Favorite chapter"
-                                  >
-                                    {isFav ? '♥' : '♡'}
-                                  </button>
-                                </div>
-                              </div>
-                              <div className="rd-part-thumb-bottom">
-                                <span className="rd-part-dur">🎧 {formatClock(ch.duration)}</span>
-                                {hasDual && <span className="rd-part-dual">UK · US</span>}
-                              </div>
-                            </div>
-
-                            <div className="rd-part-card-body">
-                              <div className="rd-part-titles-row">
-                                <h3 className="rd-part-card-title">{partLabelEn}</h3>
-                                {partLabelAr && <span className="rd-part-card-ar" dir="rtl">{partLabelAr}</span>}
-                              </div>
-                              {ch.summaryAr && (
-                                <p className="rd-part-card-desc" dir="rtl">{ch.summaryAr}</p>
-                              )}
-                              <div className="rd-part-card-foot">
-                                <span className="rd-part-words">{keyWordsCount} key words</span>
-                                <span className="rd-part-go">
-                                  {isDone ? 'Read again →' : 'Read & Listen →'}
-                                </span>
-                              </div>
-                            </div>
-                          </article>
-                        )
-                      })}
-                    </div>
+            return (
+              <article
+                key={group.key}
+                className={`rd-story-card ${groupComplete ? 'is-complete' : ''}`}
+                onClick={() => {
+                  const targetFilter = initialFilter === 'favs' && groupFavs > 0 ? 'favs' : 'all'
+                  setFilterMode(targetFilter)
+                  onSelectStoryKey(group.key, targetFilter)
+                }}
+              >
+                <div className="rd-story-card-cover-wrap">
+                  {group.cover && (
+                    <img
+                      className="rd-story-card-cover"
+                      src={group.cover}
+                      alt={group.title}
+                      loading="lazy"
+                    />
                   )}
+                  <div className="rd-story-card-scrim" />
+                  <div className="rd-story-card-top">
+                    <span className="rd-story-card-badge">STORY {toRoman(group.storyNum)}</span>
+                    <span className={`rd-story-card-status ${groupComplete ? 'done' : ''}`}>
+                      {groupComplete ? '✓ Completed' : `${groupDone} / ${groupTotal}`}
+                    </span>
+                  </div>
+                  <div className="rd-story-card-bottom">
+                    <span className="rd-part-dur">🎧 {formatClock(groupDur)}</span>
+                    <div className="rd-story-card-pills">
+                      {groupFavs > 0 && (
+                        <span className="rd-story-card-favs">♥ {groupFavs}</span>
+                      )}
+                      <span className="rd-story-card-parts">{groupTotal} {partWord}</span>
+                      {hasDual && <span className="rd-part-dual">UK · US</span>}
+                    </div>
+                  </div>
                 </div>
-              )
-            })}
-          </div>
-        )}
+
+                <div className="rd-story-card-body">
+                  <h3 className="rd-story-card-title">{group.title}</h3>
+                  {group.arTitle && (
+                    <p className="rd-story-card-ar" dir="rtl">{group.arTitle}</p>
+                  )}
+                  {group.summaryAr && (
+                    <p className="rd-story-card-desc" dir="rtl">{group.summaryAr}</p>
+                  )}
+
+                  <div className="rd-story-card-progress">
+                    <div className="rd-story-card-bar">
+                      <div className="rd-story-card-fill" style={{ width: `${groupPct}%` }} />
+                    </div>
+                  </div>
+
+                  <div className="rd-story-card-foot">
+                    <span className="rd-story-card-meta">
+                      {groupDone > 0 ? `${groupPct}% read` : 'Ready to read'}
+                    </span>
+                    <span className="rd-story-card-cta">
+                      Open Chapters →
+                    </span>
+                  </div>
+                </div>
+              </article>
+            )
+          })}
+        </div>
       </section>
     </main>
   )
