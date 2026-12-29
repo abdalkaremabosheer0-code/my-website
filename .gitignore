@@ -17,8 +17,9 @@ dist-ssr
 .env.*
 !.env.example
 
-# Local episode videos (never push large/copyrighted videos to GitHub)
+# Local episode videos & reading audio (never push large media to GitHub)
 public/local-videos/
+public/audio/reading/
 
 # Local snapshots & scratch files
 project.zip
