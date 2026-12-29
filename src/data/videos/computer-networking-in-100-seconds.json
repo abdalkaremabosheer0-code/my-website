@@ -1,0 +1,3593 @@
+{
+  "id": "computer-networking-in-100-seconds",
+  "order": 403,
+  "ytId": "keeqnciDVOo",
+  "title": "Computer Networking in 100 Seconds",
+  "titleAr": "شبكات الحاسوب في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:05",
+  "durationSec": 125,
+  "description": "يشرح هذا الدرس السريع من قناة «Fireship» كيفية عمل شبكات الحاسوب عبر نموذج «Open Systems Interconnection» المكوّن من سبع طبقات، بدءاً من كابلات الألياف الضوئية وصولاً إلى بروتوكولات «HTTP» و«TCP» و«IP».",
+  "summaryAr": "يقدّم الدرس جولة سريعة وواضحة داخل طبقات الشبكة السبع في نموذج «OSI»، موضّحاً دور كل طبقة من التطبيقات والعرض والجلسة حتى النقل والشبكة وربط البيانات والعتاد المادّي.",
+  "thumbnail": "https://i.ytimg.com/vi/keeqnciDVOo/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات شبكات الحاسوب الأساسية مثل «presentation layer» و«transport layer» و«IP packet»",
+    "التمييز الدقيق بين «user authentication» و«authorization» في طبقة الجلسة",
+    "فهم عبارات الربط والشرح التقني الشائعة مثل «based on» و«in the form of» و«work our way backwards»",
+    "استخدام التعابير المحكيّة الطبيعية مثل «pretty much» و«all the way» و«every single day»",
+    "متابعة الشرح التقني السريع باللغة الإنجليزية مع نطق واضح للبروتوكولات والاختصارات"
+  ],
+  "keyPhrases": [
+    {
+      "en": "Open Systems Interconnection",
+      "ar": "ربط الأنظمة المفتوحة",
+      "note": "النموذج المرجعي العالمي «OSI» الذي يقسّم بنية الشبكات إلى سبع طبقات."
+    },
+    {
+      "en": "fiber optic cables",
+      "ar": "كابلات الألياف الضوئية",
+      "note": "أسلاك زجاجية دقيقة تنقل البيانات عبر نبضات ضوئية بسرعات عالية."
+    },
+    {
+      "en": "end user",
+      "ar": "مستخدم نهائي",
+      "note": "الشخص الذي يستخدم التطبيق أو الموقع في صورته النهائية."
+    },
+    {
+      "en": "presentation layer",
+      "ar": "طبقة العرض",
+      "note": "الطبقة السادسة التي تترجم البيانات وتُرمّزها إلى صيغة قياسية."
+    },
+    {
+      "en": "user authentication",
+      "ar": "مصادقة المستخدم",
+      "note": "التحقّق من هوية المستخدم قبل منحه إمكانية الدخول إلى الخادم."
+    },
+    {
+      "en": "transport layer",
+      "ar": "طبقة النقل",
+      "note": "الطبقة المسؤولة عن تقسيم البيانات وإرسالها بالترتيب الصحيح عبر «TCP»."
+    },
+    {
+      "en": "IP address",
+      "ar": "عنوان «IP»",
+      "note": "معرّف رقمي فريد يُخصَّص لكل حاسوب متّصل بالشبكة."
+    },
+    {
+      "en": "data link",
+      "ar": "طبقة ربط البيانات",
+      "note": "الطبقة الثانية التي تربط العقد المادّية عبر «Ethernet» أو «Wi-Fi»."
+    }
+  ],
+  "connected": [
+    {
+      "written": "all the way",
+      "spoken": "awl thə way",
+      "ar": "تخفيف «the» ووصل الكلمات الثلاث بانسيابية في النطق السريع.",
+      "phonetic": "أول ذَ وَي"
+    },
+    {
+      "written": "in the form of",
+      "spoken": "in thə for-məv",
+      "ar": "ربط نهاية «form» مع «of» المخفّفة لتُنطق كمقطع واحد متصل.",
+      "phonetic": "إِن ذَ فورمَڤ"
+    },
+    {
+      "written": "pretty much",
+      "spoken": "pri-dee much",
+      "ar": "تليين صوت «tt» في «pretty» إلى نبرة خفيفة سريعة في الإنجليزية الأمريكية.",
+      "phonetic": "برِدي مَتش"
+    },
+    {
+      "written": "work our way",
+      "spoken": "wur-kour way",
+      "ar": "وصل صوت «k» في نهاية «work» ببداية «our» دون توقّف.",
+      "phonetic": "وَركاوَر وَي"
+    },
+    {
+      "written": "whether or not",
+      "spoken": "we-thə-rər not",
+      "ar": "تخفيف «or» ودمجها بسلاسة بين «whether» و«not».",
+      "phonetic": "وِذَرَر نوت"
+    }
+  ],
+  "tags": [
+    "computer-networking",
+    "osi-model",
+    "tcp-ip",
+    "http",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Networking, it's the way computers exchange information around the world.",
+      "ar": "الشبكات، هي الطريقة التي تتبادل بها الحواسيب المعلومات حول العالم.",
+      "note": "",
+      "start": 0.24,
+      "end": 3.76,
+      "words": [
+        {
+          "en": "Networking",
+          "ar": "الشبكات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نِتوَركِنگ",
+          "note": "مصطلح تقني يشير إلى ربط الحواسيب لتبادل البيانات والموارد.",
+          "arMatch": "الشبكات"
+        },
+        {
+          "en": "it's",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "الطريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَي",
+          "note": ""
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        },
+        {
+          "en": "exchange",
+          "ar": "تتبادل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكستشَينج",
+          "note": "فعل رسمي وتقني يعني تبادل المعلومات أو البيانات بين طرفين.",
+          "arMatch": "تتبادل"
+        },
+        {
+          "en": "information",
+          "ar": "المعلومات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرمَيشِن",
+          "note": ""
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَراوند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "world",
+          "ar": "العالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَورلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And just like the burrito, its architecture is abstracted into seven layers,",
+      "ar": "وتماماً مثل البوريتو، تُجرَّد بنيتها إلى سبع طبقات،",
+      "note": "«abstracted into» تعني تقسيم النظام المعقّد إلى طبقات مبسّطة.",
+      "start": 3.76,
+      "end": 7.52,
+      "words": [
+        {
+          "en": "And",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "just like",
+          "ar": "تماماً مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جَست لايك",
+          "note": "عبارة تُستخدم للتشبيه المباشر بين شيئين لتبسيط الفكرة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "burrito",
+          "ar": "البوريتو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَريتو",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "architecture",
+          "ar": "بنيتها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آركِتِكتشَر",
+          "note": "مصطلح هندسي يصف التصميم الهيكلي العام لنظام أو شبكة.",
+          "arMatch": "بنيتها"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "abstracted",
+          "ar": "تُجرَّد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبستراكتِد",
+          "note": "في علوم الحاسوب تعني إخفاء التفاصيل المعقّدة ضمن طبقات واضحة.",
+          "arMatch": "تُجرَّد"
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "seven",
+          "ar": "سبع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِڤِن",
+          "note": ""
+        },
+        {
+          "en": "layers",
+          "ar": "طبقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَيَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "based on the Open Systems Interconnection model.",
+      "ar": "استناداً إلى نموذج ربط الأنظمة المفتوحة.",
+      "note": "نموذج «OSI» المرجعي المكوّن من 7 طبقات لتوحيد الشبكات.",
+      "start": 7.52,
+      "end": 9.92,
+      "words": [
+        {
+          "en": "based on",
+          "ar": "استناداً إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَيست أون",
+          "note": "عبارة شائعة تعني الاعتماد على أساس أو نموذج معيّن."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Open Systems Interconnection",
+          "ar": "ربط الأنظمة المفتوحة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبِن سِستِمز إِنتَركَنِكشِن",
+          "note": "النموذج المرجعي العالمي «OSI» الذي يقسّم اتصالات الشبكة إلى سبع طبقات.",
+          "arMatch": "ربط الأنظمة المفتوحة"
+        },
+        {
+          "en": "model",
+          "ar": "نموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "At the bottom, we have physical hardware like fiber optic cables,",
+      "ar": "في الأسفل، لدينا العتاد المادّي مثل كابلات الألياف الضوئية،",
+      "note": "",
+      "start": 9.92,
+      "end": 12.8,
+      "words": [
+        {
+          "en": "At",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "bottom",
+          "ar": "الأسفل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوتَم",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "physical",
+          "ar": "المادّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكَل",
+          "note": ""
+        },
+        {
+          "en": "hardware",
+          "ar": "العتاد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاردوِير",
+          "note": "المكوّنات المادّية الملموسة في الحاسوب والشبكة كالكابلات والأجهزة.",
+          "arMatch": "العتاد"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "fiber optic cables",
+          "ar": "كابلات الألياف الضوئية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فايبَر أوبتِك كَيبِلز",
+          "note": "أسلاك زجاجية دقيقة تنقل البيانات عبر نبضات ضوئية بسرعة فائقة.",
+          "arMatch": "كابلات الألياف الضوئية"
+        }
+      ]
+    },
+    {
+      "en": "that literally carry light from point A to point B.",
+      "ar": "التي تحمل الضوء حرفياً من النقطة «A» إلى النقطة «B».",
+      "note": "",
+      "start": 12.8,
+      "end": 15.44,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "literally",
+          "ar": "حرفياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتَرَلي",
+          "note": ""
+        },
+        {
+          "en": "carry",
+          "ar": "تحمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاري",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "point A",
+          "ar": "النقطة «A»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بوينت أَي",
+          "note": "تعبير مجازي يشير إلى نقطة البداية أو المصدر."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "point B",
+          "ar": "النقطة «B»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بوينت بي",
+          "note": "تعبير مجازي يشير إلى الوجهة أو نقطة النهاية."
+        }
+      ]
+    },
+    {
+      "en": "Somehow, this light travels all the way to layer seven,",
+      "ar": "وبطريقة ما، ينتقل هذا الضوء طوال الطريق إلى الطبقة السابعة،",
+      "note": "«all the way» عبارة شائعة تعني وصولاً بالكامل حتى النهاية.",
+      "start": 15.44,
+      "end": 17.76,
+      "words": [
+        {
+          "en": "Somehow",
+          "ar": "بطريقة ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمهاو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "travels",
+          "ar": "ينتقل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراڤِلز",
+          "note": ""
+        },
+        {
+          "en": "all the way",
+          "ar": "طوال الطريق",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أول ذَ وَي",
+          "note": "تعبير يومي يعني الاستمرار بالكامل حتى الوصول إلى النقطة الأخيرة.",
+          "arMatch": "طوال الطريق"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "layer seven",
+          "ar": "الطبقة السابعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَيَر سِڤِن",
+          "note": "أعلى طبقة في نموذج «OSI» وتُعرف بطبقة التطبيقات."
+        }
+      ]
+    },
+    {
+      "en": "where it can be transmitted directly into your consciousness,",
+      "ar": "حيث يمكن نقله مباشرةً إلى وعيك،",
+      "note": "",
+      "start": 17.76,
+      "end": 20.08,
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِير",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "transmitted",
+          "ar": "نقله",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترانزمِتِد",
+          "note": "فعل تقني يعني إرسال الإشارات أو البيانات عبر وسيط اتصال.",
+          "arMatch": "نقله"
+        },
+        {
+          "en": "directly",
+          "ar": "مباشرةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيرِكتلي",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "consciousness",
+          "ar": "وعيك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونشَسنِس",
+          "note": "يعني الإدراك والوعي، واستُخدم هنا بأسلوب طريف لوصف فهمك للمحتوى.",
+          "arMatch": "وعيك"
+        }
+      ]
+    },
+    {
+      "en": "in the form of pixels on a screen or vibrations from a speaker.",
+      "ar": "على هيئة بكسلات على شاشة أو اهتزازات من مكبّر صوت.",
+      "note": "",
+      "start": 20.08,
+      "end": 22.96,
+      "words": [
+        {
+          "en": "in the form of",
+          "ar": "على هيئة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذَ فورم أَڤ",
+          "note": "عبارة وصفية شائعة لتوضيح الشكل الذي يظهر به الشيء."
+        },
+        {
+          "en": "pixels",
+          "ar": "بكسلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكسِلز",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "screen",
+          "ar": "شاشة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكرين",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "vibrations",
+          "ar": "اهتزازات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايبرايشِنز",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "speaker",
+          "ar": "مكبّر صوت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيكَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "That's exactly what you're doing right now as an end user,",
+      "ar": "هذا بالضبط ما تفعله الآن بصفتك مستخدماً نهائياً،",
+      "note": "«end user» هو الشخص الذي يستخدم التطبيق أو الموقع فعلياً.",
+      "start": 22.96,
+      "end": 25.44,
+      "words": [
+        {
+          "en": "That's",
+          "ar": "هذا هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "exactly",
+          "ar": "بالضبط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزاكتلي",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "doing",
+          "ar": "تفعله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دوِنگ",
+          "note": ""
+        },
+        {
+          "en": "right now",
+          "ar": "الآن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رايت ناو",
+          "note": "عبارة ظرفية شائعة تعني في هذه اللحظة تحديداً."
+        },
+        {
+          "en": "as",
+          "ar": "بصفتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "end user",
+          "ar": "مستخدماً نهائياً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِند يوزَر",
+          "note": "مصطلح تقني يصف الشخص الذي يستخدم البرنامج أو الخدمة في صورتها النهائية.",
+          "arMatch": "مستخدماً نهائياً"
+        }
+      ]
+    },
+    {
+      "en": "accessing this video over the Hypertext Transfer Protocol.",
+      "ar": "تصل إلى هذا الفيديو عبر بروتوكول «Hypertext Transfer Protocol».",
+      "note": "«Hypertext Transfer Protocol» هو الاسم الكامل لبروتوكول «HTTP».",
+      "start": 25.44,
+      "end": 28.48,
+      "words": [
+        {
+          "en": "accessing",
+          "ar": "تصل إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكسِسِنگ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيديو",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Hypertext Transfer Protocol",
+          "ar": "بروتوكول «Hypertext Transfer Protocol»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هايبَرتِكست ترانسفَر بروتَكول",
+          "note": "البروتوكول الأساسي «HTTP» الذي ينقل صفحات الويب والوسائط عبر الإنترنت.",
+          "arMatch": "بروتوكول «Hypertext Transfer Protocol»"
+        }
+      ]
+    },
+    {
+      "en": "In addition to HTTP, there are many other protocols at layer 7,",
+      "ar": "وبالإضافة إلى «HTTP»، هناك العديد من البروتوكولات الأخرى في الطبقة 7،",
+      "note": "",
+      "start": 28.48,
+      "end": 31.76,
+      "words": [
+        {
+          "en": "In addition to",
+          "ar": "بالإضافة إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن أَدِشِن تو",
+          "note": "عبارة ربط رسمية لإضافة معلومة أو مثال جديد."
+        },
+        {
+          "en": "HTTP",
+          "ar": "إتش تي تي بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَيتش تي تي بي",
+          "note": "بروتوكول نقل النص الفائق الأساسي لتبادل صفحات الويب بين المتصفح والخادم."
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "العديد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "protocols",
+          "ar": "البروتوكولات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بروتَكولز",
+          "note": "قواعد ومعايير تقنية تنظّم طريقة تواصل الأجهزة وتبادل البيانات.",
+          "arMatch": "البروتوكولات"
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَت",
+          "note": ""
+        },
+        {
+          "en": "layer 7",
+          "ar": "الطبقة 7",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَيَر سِڤِن",
+          "note": "طبقة التطبيقات التي تعمل فيها بروتوكولات الويب والبريد والملفات."
+        }
+      ]
+    },
+    {
+      "en": "like SMTP for email or FTP for file transfers.",
+      "ar": "مثل «SMTP» للبريد الإلكتروني أو «FTP» لنقل الملفات.",
+      "note": "",
+      "start": 31.76,
+      "end": 35.44,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "SMTP",
+          "ar": "إس إم تي بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِس إِم تي بي",
+          "note": "بروتوكول نقل البريد البسيط المستخدم لإرسال رسائل البريد الإلكتروني."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "email",
+          "ar": "البريد الإلكتروني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيمَيل",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "FTP",
+          "ar": "إف تي بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف تي بي",
+          "note": "بروتوكول نقل الملفات بين الحواسيب عبر الشبكة."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "file transfers",
+          "ar": "نقل الملفات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فايل ترانسفَرز",
+          "note": "مصطلح تقني يعني إرسال الملفات واستقبالها بين حاسوبين عبر الشبكة."
+        }
+      ]
+    },
+    {
+      "en": "Now let's work our way backwards to understand how we got here.",
+      "ar": "الآن لنتدرّج رجوعاً لنفهم كيف وصلنا إلى هنا.",
+      "note": "«work our way backwards» تعني التتبّع من الأعلى إلى الأسفل.",
+      "start": 35.44,
+      "end": 38.16,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "work our way backwards",
+          "ar": "نتدرّج رجوعاً",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "وَرك آوَر وَي باكوَردز",
+          "note": "تعبير مجازي يعني البدء من النتيجة ثم التراجع خطوة بخطوة لفهم الأصل.",
+          "arMatch": "نتدرّج رجوعاً"
+        },
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "understand",
+          "ar": "نفهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاند",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "got",
+          "ar": "وصلنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گوت",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Layer 6 is the presentation layer, and essentially it works as a translator",
+      "ar": "الطبقة 6 هي طبقة العرض، وهي تعمل أساساً كمترجم",
+      "note": "",
+      "start": 38.16,
+      "end": 42.08,
+      "words": [
+        {
+          "en": "Layer 6",
+          "ar": "الطبقة 6",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَيَر سِكس",
+          "note": "الطبقة السادسة في نموذج «OSI» المختصّة بتنسيق البيانات وتشفيرها."
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "presentation layer",
+          "ar": "طبقة العرض",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "برِزِنتَيشِن لَيَر",
+          "note": "الطبقة التي تحوّل البيانات الخام إلى صيغة مفهومة لتطبيقات المستخدم.",
+          "arMatch": "طبقة العرض"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "essentially",
+          "ar": "أساساً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِسِنشَلي",
+          "note": "ظرف شائع يُستخدم لتلخيص الفكرة الجوهرية بشكل مبسّط.",
+          "arMatch": "أساساً"
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "works",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَركس",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بصفتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "translator",
+          "ar": "مترجم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترانزلَيتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to ensure that a stream of bits from a computer,",
+      "ar": "لضمان أن تدفّقاً من البتّات القادمة من حاسوب،",
+      "note": "",
+      "start": 42.08,
+      "end": 44.24,
+      "words": [
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "ensure",
+          "ar": "ضمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنشور",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "stream of bits",
+          "ar": "تدفّقاً من البتّات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستريم أَڤ بِتس",
+          "note": "سلسلة متواصلة من الأصفار والآحاد تمثّل البيانات الرقمية.",
+          "arMatch": "تدفّقاً من البتّات"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "حاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "like a JPEG image, is encoded to a standard format",
+      "ar": "مثل صورة «JPEG»، يُرمَّز إلى صيغة قياسية",
+      "note": "«encoded» تعني تحويل البيانات إلى صيغة رقمية قياسية.",
+      "start": 44.24,
+      "end": 47.04,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "JPEG image",
+          "ar": "صورة «JPEG»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جَيبِگ إِمِج",
+          "note": "ملف صورة مضغوط وفق معيار «JPEG» الشائع على الويب."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "encoded",
+          "ar": "يُرمَّز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكودِد",
+          "note": "فعل تقني يعني تحويل البيانات إلى تنسيق أو ترميز معيّن ليسهل نقلها أو قراءتها.",
+          "arMatch": "يُرمَّز"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "standard format",
+          "ar": "صيغة قياسية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ستاندَرد فورمات",
+          "note": "تنسيق متّفق عليه عالمياً تتعرف عليه مختلف البرامج والأجهزة."
+        }
+      ]
+    },
+    {
+      "en": "that can be used at the application layer.",
+      "ar": "يمكن استخدامها في طبقة التطبيقات.",
+      "note": "",
+      "start": 47.04,
+      "end": 49.04,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "استخدامها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "application layer",
+          "ar": "طبقة التطبيقات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَبلِكَيشِن لَيَر",
+          "note": "الطبقة السابعة التي تتعامل مباشرةً مع برامج المستخدم كالمتصفّح والبريد.",
+          "arMatch": "طبقة التطبيقات"
+        }
+      ]
+    },
+    {
+      "en": "Below that, we have the session layer,",
+      "ar": "أسفل ذلك، لدينا طبقة الجلسة،",
+      "note": "",
+      "start": 49.04,
+      "end": 50.64,
+      "words": [
+        {
+          "en": "Below",
+          "ar": "أسفل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلو",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "session layer",
+          "ar": "طبقة الجلسة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِشِن لَيَر",
+          "note": "الطبقة الخامسة المسؤولة عن فتح جلسات الاتصال وإدارتها وإنهائها.",
+          "arMatch": "طبقة الجلسة"
+        }
+      ]
+    },
+    {
+      "en": "which is responsible for managing the connection between two computers.",
+      "ar": "المسؤولة عن إدارة الاتصال بين حاسوبين.",
+      "note": "",
+      "start": 50.64,
+      "end": 54,
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "responsible",
+          "ar": "المسؤولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبونسِبِل",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "managing",
+          "ar": "إدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِجِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "connection",
+          "ar": "الاتصال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكشِن",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "computers",
+          "ar": "حاسوبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It's here we have things like user authentication and authorization",
+      "ar": "وهنا نجد أموراً مثل مصادقة المستخدم والتخويل",
+      "note": "«authentication» للتحقّق من الهوية و«authorization» للصلاحيات.",
+      "start": 54,
+      "end": 57.28,
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "نجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "أموراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "user authentication",
+          "ar": "مصادقة المستخدم",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "يوزَر أوثِنتِكَيشِن",
+          "note": "التحقّق من هوية المستخدم عبر كلمة مرور أو رمز دخول.",
+          "arMatch": "مصادقة المستخدم"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "authorization",
+          "ar": "التخويل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوثَرايزَيشِن",
+          "note": "تحديد الصلاحيات والموارد التي يُسمح للمستخدم بالوصول إليها.",
+          "arMatch": "التخويل"
+        }
+      ]
+    },
+    {
+      "en": "to control whether or not a user",
+      "ar": "للتحكّم فيما إذا كان للمستخدم",
+      "note": "",
+      "start": 57.28,
+      "end": 58.64,
+      "words": [
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "control",
+          "ar": "التحكّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتروول",
+          "note": ""
+        },
+        {
+          "en": "whether or not",
+          "ar": "فيما إذا كان",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِذَر أور نوت",
+          "note": "عبارة شرطية شائعة تعني سواء حدث الأمر أم لا."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "user",
+          "ar": "المستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "has access to data on a server.",
+      "ar": "صلاحية الوصول إلى البيانات على خادم أم لا.",
+      "note": "",
+      "start": 58.64,
+      "end": 60.64,
+      "words": [
+        {
+          "en": "has",
+          "ar": "يملك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "access",
+          "ar": "صلاحية الوصول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكسِس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "server",
+          "ar": "خادم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَيرڤَر",
+          "note": "حاسوب مخصّص لتخزين البيانات وتقديم الخدمات للأجهزة الأخرى عبر الشبكة.",
+          "arMatch": "خادم"
+        }
+      ]
+    },
+    {
+      "en": "We've all been on a Zoom call where some random person joins",
+      "ar": "مررنا جميعاً بمكالمة «Zoom» ينضمّ فيها شخص عشوائي",
+      "note": "",
+      "start": 60.64,
+      "end": 63.2,
+      "words": [
+        {
+          "en": "We've",
+          "ar": "لقد مررنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "جميعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "كنّا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "Zoom call",
+          "ar": "مكالمة «Zoom»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "زوم كول",
+          "note": "اجتماع مرئي عبر تطبيق «Zoom» الشهير."
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِير",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "random",
+          "ar": "عشوائي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "راندَم",
+          "note": ""
+        },
+        {
+          "en": "person",
+          "ar": "شخص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيرسِن",
+          "note": ""
+        },
+        {
+          "en": "joins",
+          "ar": "ينضمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوينز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and shares their unsolicited artwork.",
+      "ar": "ويشارك رسوماته غير المرغوب فيها.",
+      "note": "«unsolicited» صفة رسمية تعني غير مطلوب، وتُستخدم هنا بسخرية.",
+      "start": 63.2,
+      "end": 64.96,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "shares",
+          "ar": "يشارك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شِيرز",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِير",
+          "note": ""
+        },
+        {
+          "en": "unsolicited",
+          "ar": "غير المرغوب فيها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَنسَلِسِتِد",
+          "note": "صفة تعني غير مطلوب أو مفروض دون إذن، وتُستخدم هنا بأسلوب ساخر.",
+          "arMatch": "غير المرغوب فيها"
+        },
+        {
+          "en": "artwork",
+          "ar": "رسوماته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرتوَرك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "They manage to authenticate on Zoom servers by exploiting layer 5.",
+      "ar": "ينجحون في المصادقة على خوادم «Zoom» عبر استغلال الطبقة 5.",
+      "note": "",
+      "start": 64.96,
+      "end": 68.56,
+      "words": [
+        {
+          "en": "They",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "manage",
+          "ar": "ينجحون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِج",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "authenticate",
+          "ar": "المصادقة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوثِنتِكَيت",
+          "note": "فعل تقني يعني إثبات الهوية للدخول إلى نظام أو خادم.",
+          "arMatch": "المصادقة"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "Zoom servers",
+          "ar": "خوادم «Zoom»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "زوم سَيرڤَرز",
+          "note": "الخوادم التي تستضيف وتدير مكالمات منصّة «Zoom»."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "exploiting",
+          "ar": "استغلال",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبلويتِنگ",
+          "note": "في الأمن السيبراني تعني استغلال ثغرة تقنية لتحقيق وصول غير مصرّح به.",
+          "arMatch": "استغلال"
+        },
+        {
+          "en": "layer 5",
+          "ar": "الطبقة 5",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَيَر فايڤ",
+          "note": "طبقة الجلسة المسؤولة عن إدارة الاتصال والمصادقة."
+        }
+      ]
+    },
+    {
+      "en": "And that brings us to the middle of the stack, the transport layer.",
+      "ar": "وهذا يقودنا إلى منتصف المكدّس، أي طبقة النقل.",
+      "note": "«stack» في الشبكات تشير إلى مكدّس الطبقات المتراكبة.",
+      "start": 68.56,
+      "end": 71.68,
+      "words": [
+        {
+          "en": "And",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "brings",
+          "ar": "يقودنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِنگز",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إلينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "middle",
+          "ar": "منتصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِدِل",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "stack",
+          "ar": "المكدّس",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستاك",
+          "note": "مصطلح تقني يصف مجموعة طبقات البروتوكولات المتراكبة فوق بعضها.",
+          "arMatch": "المكدّس"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "transport layer",
+          "ar": "طبقة النقل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ترانسبورت لَيَر",
+          "note": "الطبقة المسؤولة عن تقسيم البيانات وضمان وصولها سليمة ومرتّبة.",
+          "arMatch": "طبقة النقل"
+        }
+      ]
+    },
+    {
+      "en": "The Transmission Control Protocol, or TCP, is the foundation",
+      "ar": "بروتوكول «Transmission Control Protocol»، أو «TCP»، هو الأساس",
+      "note": "«TCP» هو العمود الفقري لنقل البيانات الموثوق عبر الإنترنت.",
+      "start": 71.68,
+      "end": 75.2,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Transmission Control Protocol",
+          "ar": "بروتوكول «Transmission Control Protocol»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ترانزمِشِن كَنتروول بروتَكول",
+          "note": "بروتوكول التحكّم في النقل «TCP» الذي يضمن وصول الحزم كاملة وبترتيبها الصحيح.",
+          "arMatch": "بروتوكول «Transmission Control Protocol»"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "TCP",
+          "ar": "تي سي بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تي سي بي",
+          "note": "بروتوكول التحكم في الإرسال الذي يضمن وصول البيانات بدقة وبترتيبها الصحيح عبر الإنترنت."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "foundation",
+          "ar": "الأساس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاوندَيشِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "for pretty much everything we've looked at so far.",
+      "ar": "لكل شيء تقريباً نظرنا إليه حتى الآن.",
+      "note": "«pretty much» و«so far» عبارتان محكيّتان شائعتان جداً.",
+      "start": 75.2,
+      "end": 77.44,
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "pretty much",
+          "ar": "تقريباً",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "برِتي مَتش",
+          "note": "تعبير محكي شائع جداً يعني إلى حدٍّ كبير أو تقريباً.",
+          "arMatch": "تقريباً"
+        },
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤريثِنگ",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "looked at",
+          "ar": "نظرنا إليه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوكت أَت",
+          "note": "فعل مركّب يعني فحص أو استعراض موضوع معيّن."
+        },
+        {
+          "en": "so far",
+          "ar": "حتى الآن",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "سو فار",
+          "note": "تعبير زمني شائع يعني من البداية وحتى اللحظة الراهنة."
+        }
+      ]
+    },
+    {
+      "en": "Its job is to take a stream of data from one computer",
+      "ar": "مهمّته هي أخذ تدفّق من البيانات من حاسوب واحد",
+      "note": "",
+      "start": 77.44,
+      "end": 80,
+      "words": [
+        {
+          "en": "Its",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "job",
+          "ar": "مهمّته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوب",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "take",
+          "ar": "أخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "stream of data",
+          "ar": "تدفّق من البيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ستريم أَڤ دَيتا",
+          "note": "سلسلة مستمرة من البيانات المرسلة عبر الشبكة."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "حاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and transfer it to another.",
+      "ar": "ونقله إلى حاسوب آخر.",
+      "note": "",
+      "start": 80,
+      "end": 81.36,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "transfer",
+          "ar": "نقل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترانسفَر",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "another",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنَذَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It determines how to segment the data into smaller pieces",
+      "ar": "وهو يحدّد كيفية تجزئة البيانات إلى أجزاء أصغر",
+      "note": "«segment» هنا فعل تقني يعني تقسيم البيانات إلى مقاطع.",
+      "start": 81.36,
+      "end": 84.24,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "determines",
+          "ar": "يحدّد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِتَيرمِنز",
+          "note": "فعل رسمي يعني تحديد أو تقرير الكيفية التي يجري بها أمر ما.",
+          "arMatch": "يحدّد"
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "segment",
+          "ar": "تجزئة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِگمِنت",
+          "note": "فعل تقني يعني تقسيم البيانات الكبيرة إلى مقاطع صغيرة قابلة للإرسال.",
+          "arMatch": "تجزئة"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولَر",
+          "note": ""
+        },
+        {
+          "en": "pieces",
+          "ar": "أجزاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that can be sent over the network in the correct order.",
+      "ar": "يمكن إرسالها عبر الشبكة بالترتيب الصحيح.",
+      "note": "",
+      "start": 84.24,
+      "end": 86.8,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "sent",
+          "ar": "إرسالها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنت",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "network",
+          "ar": "الشبكة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِتوَرك",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "correct",
+          "ar": "الصحيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَرِكت",
+          "note": ""
+        },
+        {
+          "en": "order",
+          "ar": "الترتيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوردَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It receives the data from layer 4, the network layer,",
+      "ar": "يتلقّى البيانات من الطبقة 4، أي طبقة الشبكة،",
+      "note": "",
+      "start": 86.8,
+      "end": 89.6,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "receives",
+          "ar": "يتلقّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسيڤز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "layer 4",
+          "ar": "الطبقة 4",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَيَر فور",
+          "note": "إشارة المتحدّث هنا إلى الطبقة المجاورة المسؤولة عن التوجيه الشبكي."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "network layer",
+          "ar": "طبقة الشبكة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نِتوَرك لَيَر",
+          "note": "الطبقة المسؤولة عن العنونة وتوجيه الحزم بين الشبكات المختلفة.",
+          "arMatch": "طبقة الشبكة"
+        }
+      ]
+    },
+    {
+      "en": "in the form of packets. It's here we find the Internet Protocol.",
+      "ar": "على هيئة حزم. وهنا نجد بروتوكول «Internet Protocol».",
+      "note": "«Internet Protocol» هو الاسم الكامل لبروتوكول «IP».",
+      "start": 89.6,
+      "end": 92.96,
+      "words": [
+        {
+          "en": "in the form of",
+          "ar": "على هيئة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذَ فورم أَڤ",
+          "note": "عبارة وصفية تعني في صورة أو شكل معيّن."
+        },
+        {
+          "en": "packets",
+          "ar": "حزم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "باكِتس",
+          "note": "وحدات صغيرة من البيانات تُرسَل وتُوجَّه عبر الشبكة.",
+          "arMatch": "حزم"
+        },
+        {
+          "en": "It's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "find",
+          "ar": "نجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Internet Protocol",
+          "ar": "بروتوكول «Internet Protocol»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنتَرنِت بروتَكول",
+          "note": "بروتوكول الإنترنت «IP» المسؤول عن عنونة الأجهزة وتوجيه الحزم عبر الشبكات.",
+          "arMatch": "بروتوكول «Internet Protocol»"
+        }
+      ]
+    },
+    {
+      "en": "Every computer connected to the network",
+      "ar": "كل حاسوب متّصل بالشبكة",
+      "note": "",
+      "start": 92.96,
+      "end": 94.64,
+      "words": [
+        {
+          "en": "Every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "حاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        },
+        {
+          "en": "connected",
+          "ar": "متّصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكتِد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "network",
+          "ar": "الشبكة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِتوَرك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "has its own unique IP address, which identifies that computer.",
+      "ar": "يمتلك عنوان «IP» فريداً خاصاً به، وهو ما يُعرّف ذلك الحاسوب.",
+      "note": "",
+      "start": 94.64,
+      "end": 97.92,
+      "words": [
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "خاصاً به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "unique",
+          "ar": "فريداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يونيك",
+          "note": ""
+        },
+        {
+          "en": "IP address",
+          "ar": "عنوان «IP»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "آي بي أَدرِس",
+          "note": "معرّف رقمي فريد يُمنح لكل جهاز متّصل بالشبكة لتحديد موقعه.",
+          "arMatch": "عنوان «IP»"
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "identifies",
+          "ar": "يُعرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيدِنتِفايز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And whenever it sends information over the network,",
+      "ar": "وكلّما أرسل معلومات عبر الشبكة،",
+      "note": "",
+      "start": 97.92,
+      "end": 100.24,
+      "words": [
+        {
+          "en": "And",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "whenever",
+          "ar": "كلّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِنِڤَر",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "sends",
+          "ar": "أرسل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِندز",
+          "note": ""
+        },
+        {
+          "en": "information",
+          "ar": "معلومات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرمَيشِن",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "network",
+          "ar": "الشبكة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِتوَرك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "it does so in the form of an IP packet",
+      "ar": "فإنّه يفعل ذلك على هيئة حزمة «IP»",
+      "note": "",
+      "start": 100.24,
+      "end": 102.4,
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "does",
+          "ar": "يفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "in the form of",
+          "ar": "على هيئة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذَ فورم أَڤ",
+          "note": "عبارة وصفية توضّح الشكل الذي تنتقل به البيانات."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "IP packet",
+          "ar": "حزمة «IP»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "آي بي باكِت",
+          "note": "حزمة بيانات منظّمة وفق بروتوكول الإنترنت تحمل العنوان والمحتوى معاً.",
+          "arMatch": "حزمة «IP»"
+        }
+      ]
+    },
+    {
+      "en": "that contains that address in the header.",
+      "ar": "تحتوي على ذلك العنوان في الترويسة.",
+      "note": "«header» هو الجزء الابتدائي من الحزمة الذي يحمل بيانات العنوان.",
+      "start": 102.4,
+      "end": 104.48,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "contains",
+          "ar": "تحتوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَينز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "address",
+          "ar": "العنوان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَدرِس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "header",
+          "ar": "الترويسة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هِدَر",
+          "note": "الجزء الأوّل من حزمة البيانات ويحمل معلومات التوجيه مثل المرسِل والمستقبِل.",
+          "arMatch": "الترويسة"
+        }
+      ]
+    },
+    {
+      "en": "A packet is just a unit of data,",
+      "ar": "الحزمة هي مجرّد وحدة من البيانات،",
+      "note": "",
+      "start": 104.48,
+      "end": 106.4,
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "packet",
+          "ar": "الحزمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكِت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "unit of data",
+          "ar": "وحدة من البيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "يونِت أَڤ دَيتا",
+          "note": "كمية محدّدة ومنظّمة من البيانات تُنقل ككتلة واحدة."
+        }
+      ]
+    },
+    {
+      "en": "along with some information about who sent it.",
+      "ar": "إلى جانب بعض المعلومات حول من أرسلها.",
+      "note": "",
+      "start": 106.4,
+      "end": 108.48,
+      "words": [
+        {
+          "en": "along with",
+          "ar": "إلى جانب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَلونگ وِذ",
+          "note": "عبارة ربط تعني مع أو إلى جانب شيء آخر."
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "information",
+          "ar": "المعلومات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرمَيشِن",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "who",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هو",
+          "note": ""
+        },
+        {
+          "en": "sent",
+          "ar": "أرسل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "This happens from a router or gateway,",
+      "ar": "ويحدث هذا من خلال موجّه أو بوّابة شبكة،",
+      "note": "«router» يوجّه الحزم، و«gateway» يربط بين شبكتين مختلفتين.",
+      "start": 108.48,
+      "end": 110.08,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابِنز",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "router",
+          "ar": "موجّه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "راوتَر",
+          "note": "جهاز شبكي يوجّه حزم البيانات بين الشبكات المختلفة عبر أفضل مسار.",
+          "arMatch": "موجّه"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "gateway",
+          "ar": "بوّابة شبكة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گَيتوَي",
+          "note": "نقطة عبور تربط بين شبكتين وتعمل كمدخل ومخرج للبيانات.",
+          "arMatch": "بوّابة شبكة"
+        }
+      ]
+    },
+    {
+      "en": "which connects to layer two, the data link.",
+      "ar": "الذي يتّصل بالطبقة الثانية، أي طبقة ربط البيانات.",
+      "note": "",
+      "start": 110.08,
+      "end": 112.4,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "connects",
+          "ar": "يتّصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكتس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "layer two",
+          "ar": "الطبقة الثانية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَيَر تو",
+          "note": "الطبقة الثانية في نموذج «OSI» المختصّة بالاتصال المباشر بين العقد."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data link",
+          "ar": "طبقة ربط البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَيتا لِنك",
+          "note": "الطبقة التي تنقل البيانات بين عقدتين متصلتين مادياً على الشبكة المحلية.",
+          "arMatch": "طبقة ربط البيانات"
+        }
+      ]
+    },
+    {
+      "en": "And its role is to connect one physical node",
+      "ar": "ودورها هو ربط عقدة مادّية واحدة",
+      "note": "«physical node» تعني أي جهاز فعلي متّصل بالشبكة.",
+      "start": 112.4,
+      "end": 114.64,
+      "words": [
+        {
+          "en": "And",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "role",
+          "ar": "دورها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رول",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "ربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "physical node",
+          "ar": "عقدة مادّية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فِزِكَل نود",
+          "note": "أي جهاز فعلي متّصل بالشبكة مثل حاسوب أو موجّه قادر على إرسال واستقبال البيانات.",
+          "arMatch": "عقدة مادّية"
+        }
+      ]
+    },
+    {
+      "en": "in the network to another via protocols like Ethernet or Wi-Fi.",
+      "ar": "في الشبكة بعقدة أخرى عبر بروتوكولات مثل «Ethernet» أو «Wi-Fi».",
+      "note": "",
+      "start": 114.64,
+      "end": 118.24,
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "network",
+          "ar": "الشبكة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِتوَرك",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "another",
+          "ar": "أخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنَذَر",
+          "note": ""
+        },
+        {
+          "en": "via",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايا",
+          "note": ""
+        },
+        {
+          "en": "protocols",
+          "ar": "بروتوكولات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروتَكولز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Ethernet",
+          "ar": "«Ethernet»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيثَرنِت",
+          "note": "تقنية شبكية سلكية قياسية لربط الأجهزة داخل الشبكات المحلية.",
+          "arMatch": "«Ethernet»"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "Wi-Fi",
+          "ar": "واي فاي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي فاي",
+          "note": "تقنية اتصال لاسلكية تربط الأجهزة بشبكة محلية أو بالإنترنت."
+        }
+      ]
+    },
+    {
+      "en": "And that is how over 2.5 quintillion bytes of data",
+      "ar": "وهكذا يتمّ تبادل أكثر من 2.5 كوينتيليون بايت من البيانات",
+      "note": "«quintillion» يساوي 10 مرفوعة للقوّة 18 في النظام الأمريكي.",
+      "start": 118.24,
+      "end": 121.28,
+      "words": [
+        {
+          "en": "And",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "أكثر من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "2.5 quintillion bytes",
+          "ar": "2.5 كوينتيليون بايت",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تو بوينت فايڤ كوِنتِليَن بايتس",
+          "note": "كمية هائلة جداً من البيانات تعادل مليون تريليون بايت لكل كوينتيليون.",
+          "arMatch": "2.5 كوينتيليون بايت"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "are shared around the world every single day.",
+      "ar": "حول العالم كلّ يوم دون استثناء.",
+      "note": "",
+      "start": 121.28,
+      "end": 123.36,
+      "words": [
+        {
+          "en": "are",
+          "ar": "تُشارك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "shared",
+          "ar": "مشاركة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شِيرد",
+          "note": ""
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَراوند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "world",
+          "ar": "العالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَورلد",
+          "note": ""
+        },
+        {
+          "en": "every single day",
+          "ar": "كلّ يوم دون استثناء",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِڤري سِنگِل دَي",
+          "note": "تعبير للتأكيد يعني يومياً من دون استثناء.",
+          "arMatch": "كلّ يوم دون استثناء"
+        }
+      ]
+    }
+  ]
+}

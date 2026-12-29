@@ -21,6 +21,7 @@ export const CATEGORIES = {
   opinions: { label: 'Opinions', icon: 'topic-opinions.webp' },
   'social-life': { label: 'Social life', icon: 'topic-social-life.webp' },
   storytelling: { label: 'Storytelling', icon: 'topic-storytelling.webp' },
+  documentary: { label: 'Documentary', icon: 'prop-filmstrip.png' },
 }
 
 export function categoryOf(id) {

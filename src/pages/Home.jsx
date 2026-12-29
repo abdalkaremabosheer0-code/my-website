@@ -95,12 +95,12 @@ function Letters({ text }) {
   ))
 }
 
-function Piece({ n, l, t, w, r = '0deg', fx = '0', fy = '0', d = 0, depth = 0, z = 4, spin }) {
+function Piece({ n, l, t, w, r = '0deg', fx = '0', fy = '0', d = 0, depth = 0, z = 4, spin, lazy = false }) {
   const style = { '--r': r, '--fx': fx, '--fy': fy, '--delay': `${d}s` }
   if (spin) style['--spin'] = spin
   return (
     <div className="px" style={{ left: l, top: t, width: w, '--d': depth, zIndex: z }}>
-      <img className="fly" src={`/images/${n}.png`} alt="" draggable="false" style={style} />
+      <img className="fly" src={`/images/${n}.png`} alt="" draggable="false" decoding="async" loading={lazy ? 'lazy' : undefined} style={style} />
     </div>
   )
 }
@@ -266,6 +266,8 @@ export default function Home() {
                       src={`/images/${c.pose}.png`}
                       alt=""
                       draggable="false"
+                      loading="lazy"
+                      decoding="async"
                       style={{ '--r': '5deg', '--fx': '30px', '--fy': '-40px', '--spin': '0deg', '--delay': `${0.2 + i * 0.12}s` }}
                     />
                     <div className="num">{c.num}</div>
@@ -292,6 +294,8 @@ export default function Home() {
                   src={`/images/${s.art}.png`}
                   alt=""
                   draggable="false"
+                  loading="lazy"
+                  decoding="async"
                   style={{ '--r': s.r, '--fx': '0', '--fy': '40px', '--spin': '0deg', '--delay': `${0.15 + i * 0.15}s` }}
                 />
               </div>
@@ -313,8 +317,8 @@ export default function Home() {
         </div>
 
         <div className="cta-block reveal">
-          <Piece n="pose-wave" l="3%" t="10%" w="19%" r="-4deg" fx="-60vw" fy="10vh" d={0.1} spin="0deg" />
-          <Piece n="pose-thumbs" l="78%" t="8%" w="19%" r="4deg" fx="60vw" fy="10vh" d={0.25} spin="0deg" />
+          <Piece n="pose-wave" l="3%" t="10%" w="19%" r="-4deg" fx="-60vw" fy="10vh" d={0.1} spin="0deg" lazy />
+          <Piece n="pose-thumbs" l="78%" t="8%" w="19%" r="4deg" fx="60vw" fy="10vh" d={0.25} spin="0deg" lazy />
           <h2 className="brush" aria-label="Ready?">
             <Letters text="READY?" />
           </h2>

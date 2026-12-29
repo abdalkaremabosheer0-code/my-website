@@ -1,0 +1,4109 @@
+{
+  "id": "vite-in-100-seconds",
+  "order": 425,
+  "ytId": "KCrXgy8qtjM",
+  "title": "Vite in 100 Seconds",
+  "titleAr": "شرح «Vite» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:19",
+  "durationSec": 139,
+  "description": "يشرح هذا الدرس السريع من قناة «Fireship» أداة البناء «Vite» وكيف تسرّع تطوير تطبيقات الويب الأمامية باستخدام وحدات «ES modules» الأصلية، والاستبدال الساخن للوحدات، و«Rollup» للإنتاج.",
+  "summaryAr": "يستعرض الفيديو الفرق بين أدوات الحزم التقليدية مثل «Webpack» وطريقة عمل «Vite» التي أنشأها «Evan You»، بدءاً من التطوير المحلي الفوري عبر «npm run dev» وحتى بناء الإنتاج المحسّن بأمر «npm build» وتقسيم الشيفرة التلقائي.",
+  "thumbnail": "https://i.ytimg.com/vi/KCrXgy8qtjM/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم دوري «Vite» الأساسيين في التطوير المحلي وحزم الملفات للإنتاج",
+    "التعرّف على سبب بطء أدوات الحزم التقليدية مقارنة بوحدات «ES modules» الأصلية",
+    "استيعاب ميزة الاستبدال الساخن للوحدات «hot module replacement» دون فقدان حالة التطبيق",
+    "تشغيل الأوامر الأساسية مثل «npm init vite» و«npm run dev» و«npm build»",
+    "معرفة دور «Rollup» و«esbuild» والإضافات مثل «vite-plugin-ssr» وتقسيم الشيفرة التلقائي"
+  ],
+  "keyPhrases": [
+    {
+      "en": "build tool",
+      "ar": "أداة بناء",
+      "note": "أداة تجهّز ملفات المشروع وتجمعها لتسريع التطوير والنشر."
+    },
+    {
+      "en": "at its core",
+      "ar": "في جوهرها",
+      "note": "عبارة شائعة تُستخدم لتلخيص الوظيفة الأساسية لفكرة أو أداة."
+    },
+    {
+      "en": "ES modules",
+      "ar": "وحدات «ES»",
+      "note": "نظام الوحدات القياسي في «JavaScript» لاستيراد الشيفرة وتصديرها مباشرة في المتصفّح."
+    },
+    {
+      "en": "hot module replacement",
+      "ar": "الاستبدال الساخن للوحدات",
+      "note": "آلية تعكس تعديلات الشيفرة فوراً في المتصفّح دون فقدان حالة التطبيق."
+    },
+    {
+      "en": "feedback loop",
+      "ar": "حلقة تغذية راجعة",
+      "note": "المدة الزمنية بين تعديل الشيفرة ورؤية أثره أثناء التطوير."
+    },
+    {
+      "en": "under the hood",
+      "ar": "في الخلفية",
+      "note": "تعبير مجازي يصف الآلية الداخلية التي تعمل خلف الواجهة الظاهرة."
+    },
+    {
+      "en": "out of the box",
+      "ar": "جاهزة مباشرة",
+      "note": "تعبير شائع يعني أن الأداة تعمل فوراً دون إعداد إضافي معقّد."
+    },
+    {
+      "en": "code splitting",
+      "ar": "تقسيم الشيفرة",
+      "note": "تحسين يقسّم حزمة الإنتاج إلى أجزاء أصغر تُحمّل عند الطلب فقط."
+    }
+  ],
+  "connected": [
+    {
+      "written": "at its core",
+      "spoken": "ə-tits KOR",
+      "ar": "وصل «at» مع «its» وتخفيفهما معاً قبل التشديد على كلمة «core».",
+      "phonetic": "أَتِتس كور"
+    },
+    {
+      "written": "no matter how",
+      "spoken": "noh MA-dər how",
+      "ar": "تليين صوت «t» في «matter» ووصل الكلمات الثلاث بانسيابية سريعة.",
+      "phonetic": "نو مادَر هاو"
+    },
+    {
+      "written": "under the hood",
+      "spoken": "ƏN-dər thə hʊd",
+      "ar": "تخفيف «the» وسط العبارة مع نبر خفيف على «under» و«hood».",
+      "phonetic": "أَندَر ذَ هُود"
+    },
+    {
+      "written": "out of the box",
+      "spoken": "OW-dəv thə boks",
+      "ar": "دمج «out» و«of» وتخفيف «the» في دفعة نطقية يومية متصلة.",
+      "phonetic": "آودَڤ ذَ بوكس"
+    },
+    {
+      "written": "instead of",
+      "spoken": "in-STE-dəv",
+      "ar": "وصل «instead» و«of» وتخفيف حرف الجر ليكون مقطعاً سريعاً.",
+      "phonetic": "إِنستَدَڤ"
+    }
+  ],
+  "tags": [
+    "vite",
+    "javascript",
+    "frontend",
+    "web-development",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Vite, a JavaScript build tool",
+      "ar": "«Vite»، أداة بناء لتطبيقات «JavaScript»",
+      "note": "«build tool» أداة تجهّز الشيفرة البرمجية للتشغيل والنشر.",
+      "start": 0.44,
+      "end": 2.16,
+      "words": [
+        {
+          "en": "Vite",
+          "ar": "فايت (Vite)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيت",
+          "note": "أداة بناء وتطوير حديثة وسريعة للغاية لمشاريع الويب بلغة جافاسكربت."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤاسكرِبت",
+          "note": "لغة البرمجة الأساسية لإضافة التفاعل إلى صفحات الويب والتطبيقات الحديثة."
+        },
+        {
+          "en": "build tool",
+          "ar": "أداة بناء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بِلد تُول",
+          "note": "أداة تساعد على تجهيز ملفات المشروع وتجميعها للتطوير والنشر.",
+          "arMatch": "أداة بناء"
+        }
+      ]
+    },
+    {
+      "en": "that simplifies the way we build and develop front-end web applications.",
+      "ar": "تبسّط طريقة بناء تطبيقات الويب الأمامية وتطويرها.",
+      "note": "",
+      "start": 2.16,
+      "end": 5.92,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "simplifies",
+          "ar": "تبسّط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِمبلِفايز",
+          "note": "تجعل العملية أسهل وأقل تعقيداً للمطوّر.",
+          "arMatch": "تبسّط"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَاي",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "develop",
+          "ar": "تطوير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤَلَب",
+          "note": ""
+        },
+        {
+          "en": "front-end",
+          "ar": "الأمامية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فرَنت إِند",
+          "note": "الجزء المرئي من تطبيق الويب الذي يتفاعل معه المستخدم في المتصفّح.",
+          "arMatch": "الأمامية"
+        },
+        {
+          "en": "web applications",
+          "ar": "تطبيقات الويب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وَب أَبلِكَايشَنز",
+          "note": "برامج تعمل مباشرة داخل متصفّح الإنترنت دون تثبيت محلي."
+        }
+      ]
+    },
+    {
+      "en": "At its core, it does two things:",
+      "ar": "في جوهرها، تؤدّي مهمتين:",
+      "note": "«At its core» عبارة تعني «في جوهر الأمر» أو «أساساً».",
+      "start": 5.92,
+      "end": 7.76,
+      "words": [
+        {
+          "en": "At its core",
+          "ar": "في جوهرها",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَت إِتس كور",
+          "note": "تعبير شائع يُستخدم لتلخيص الوظيفة الأساسية لفكرة أو أداة.",
+          "arMatch": "في جوهرها"
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "does",
+          "ar": "تؤدّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "مهمتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "one, serve your code locally during development,",
+      "ar": "أولاً، تقديم شيفرتك محلياً أثناء التطوير،",
+      "note": "",
+      "start": 7.76,
+      "end": 10,
+      "words": [
+        {
+          "en": "one",
+          "ar": "أولاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "serve",
+          "ar": "تقديم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِيرڤ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "locally",
+          "ar": "محلياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "لوكلي",
+          "note": "تشغيل التطبيق على جهازك الشخصي قبل رفعه على الإنترنت.",
+          "arMatch": "محلياً"
+        },
+        {
+          "en": "during",
+          "ar": "أثناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديورِنگ",
+          "note": ""
+        },
+        {
+          "en": "development",
+          "ar": "التطوير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤَلَبمَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and two, bundle your JavaScript, CSS, and other assets together for production.",
+      "ar": "وثانياً، حزم «JavaScript» و«CSS» والأصول الأخرى معاً للإنتاج.",
+      "note": "«bundle» تعني دمج عدّة ملفات في حزمة واحدة جاهزة للإنتاج.",
+      "start": 10,
+      "end": 14.64,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "ثانياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "bundle",
+          "ar": "حزم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَندَل",
+          "note": "تجميع ملفات الشيفرة والأصول معاً في ملف واحد أو ملفات محسّنة.",
+          "arMatch": "حزم"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤاسكرِبت",
+          "note": "لغة البرمجة الأساسية لإضافة التفاعل إلى صفحات الويب والتطبيقات الحديثة."
+        },
+        {
+          "en": "CSS",
+          "ar": "سي إس إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس",
+          "note": "لغة صفحات الأنماط المتتالية المستخدمة في تنسيق وتصميم مظهر صفحات الويب."
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "assets",
+          "ar": "الأصول",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَسِتس",
+          "note": "الملفات الثابتة مثل الصور والخطوط وملفات التنسيق في المشروع.",
+          "arMatch": "الأصول"
+        },
+        {
+          "en": "together",
+          "ar": "معاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُگَذَر",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "production",
+          "ar": "الإنتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَدَكشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "There are many other tools out there",
+      "ar": "توجد أدوات كثيرة أخرى متاحة",
+      "note": "",
+      "start": 14.64,
+      "end": 15.92,
+      "words": [
+        {
+          "en": "There are",
+          "ar": "توجد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ذَير آر",
+          "note": "تركيب شائع للإخبار عن وجود أشياء أو خيارات متعددة."
+        },
+        {
+          "en": "many",
+          "ar": "كثيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَني",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "tools",
+          "ar": "أدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُولز",
+          "note": ""
+        },
+        {
+          "en": "out there",
+          "ar": "متاحة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آوت ذَير",
+          "note": "تعبير غير رسمي يعني المتوفّرة في السوق أو المجال التقني."
+        }
+      ]
+    },
+    {
+      "en": "that do the same thing, like Webpack,",
+      "ar": "تفعل الشيء نفسه، مثل «Webpack»،",
+      "note": "",
+      "start": 15.92,
+      "end": 17.68,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "تفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دُو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "الشيء نفسه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيم",
+          "note": ""
+        },
+        {
+          "en": "thing",
+          "ar": "الشيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Webpack",
+          "ar": "ويب باك (Webpack)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِباك",
+          "note": "أداة شهيرة لحزم وتجميع ملفات جافاسكربت والأصول الأخرى في تطبيقات الويب الحديثة."
+        }
+      ]
+    },
+    {
+      "en": "so what makes Vite different?",
+      "ar": "إذن ما الذي يجعل «Vite» مختلفة؟",
+      "note": "",
+      "start": 17.68,
+      "end": 18.96,
+      "words": [
+        {
+          "en": "so",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكس",
+          "note": ""
+        },
+        {
+          "en": "Vite",
+          "ar": "فايت (Vite)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيت",
+          "note": "أداة بناء وتطوير حديثة وسريعة للغاية لمشاريع الويب بلغة جافاسكربت."
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Well, it was created by Evan You, who also created Vue.js,",
+      "ar": "حسناً، أنشأها «Evan You»، الذي أنشأ أيضاً «Vue.js»،",
+      "note": "",
+      "start": 18.96,
+      "end": 22.08,
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَل",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "created",
+          "ar": "أنشأها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "Evan You",
+          "ar": "«Evan You»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِڤَن يُو",
+          "note": "المطوّر البرمجي الذي ابتكر إطار «Vue.js» وأداة البناء «Vite»."
+        },
+        {
+          "en": "who",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هُو",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "created",
+          "ar": "أنشأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِد",
+          "note": ""
+        },
+        {
+          "en": "Vue",
+          "ar": "فيو (Vue)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيو",
+          "note": "إطار عمل جافاسكربت شائع ومفتوح المصدر لبناء واجهات المستخدم التفاعلية."
+        },
+        {
+          "en": "js",
+          "ar": "جافاسكربت (js)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَيس",
+          "note": "اختصار وامتداد ملفات لغة البرمجة جافاسكربت (JavaScript) المستخدمة على نطاق واسع في تطوير الويب."
+        }
+      ]
+    },
+    {
+      "en": "as a way to both simplify and speed up the build process.",
+      "ar": "كطريقة لتبسيط عملية البناء وتسريعها معاً.",
+      "note": "",
+      "start": 22.08,
+      "end": 25.28,
+      "words": [
+        {
+          "en": "as",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَاي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "both",
+          "ar": "كليهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوث",
+          "note": ""
+        },
+        {
+          "en": "simplify",
+          "ar": "تبسيط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبلِفاي",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "speed up",
+          "ar": "تسريع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبيد أَب",
+          "note": "فعل مركّب يعني زيادة سرعة عملية أو تنفيذ خطوة معيّنة.",
+          "arMatch": "تسريع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "البناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسَس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Not long ago, web developers had no native way",
+      "ar": "قبل وقت غير بعيد، لم تكن لدى مطوّري الويب طريقة أصلية",
+      "note": "",
+      "start": 25.28,
+      "end": 27.92,
+      "words": [
+        {
+          "en": "Not long ago",
+          "ar": "قبل وقت غير بعيد",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "نوت لونگ أَگو",
+          "note": "عبارة زمنية تشير إلى فترة قريبة في الماضي التقني."
+        },
+        {
+          "en": "web developers",
+          "ar": "مطوّري الويب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وَب دِڤَلَبَرز",
+          "note": "المبرمجون المختصّون ببناء المواقع وتطبيقات الإنترنت."
+        },
+        {
+          "en": "had",
+          "ar": "تكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاد",
+          "note": ""
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "native",
+          "ar": "أصلية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نَيتِڤ",
+          "note": "ميزة مدعومة مباشرة من المتصفّح أو اللغة دون أدوات إضافية.",
+          "arMatch": "أصلية"
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَاي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to combine JavaScript files together in a modular way.",
+      "ar": "لدمج ملفات «JavaScript» معاً بطريقة معيارية.",
+      "note": "«modular» تقسم الشيفرة إلى وحدات مستقلة يسهل استخدامها.",
+      "start": 27.92,
+      "end": 30.88,
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "combine",
+          "ar": "دمج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمباين",
+          "note": "جمع عدّة ملفات برمجية معاً في بنية واحدة.",
+          "arMatch": "دمج"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤاسكرِبت",
+          "note": "لغة البرمجة الأساسية لإضافة التفاعل إلى صفحات الويب والتطبيقات الحديثة."
+        },
+        {
+          "en": "files",
+          "ar": "ملفات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايلز",
+          "note": ""
+        },
+        {
+          "en": "together",
+          "ar": "معاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُگَذَر",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "modular",
+          "ar": "معيارية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "موديولَر",
+          "note": "أسلوب يقسّم المشروع إلى وحدات صغيرة مستقلة يسهل صيانتها.",
+          "arMatch": "معيارية"
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَاي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "This led to tools like Webpack and Rollup",
+      "ar": "أدّى هذا إلى ظهور أدوات مثل «Webpack» و«Rollup»",
+      "note": "",
+      "start": 30.88,
+      "end": 33.04,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "led to",
+          "ar": "أدّى إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَد تُو",
+          "note": "عبارة سببية تربط بين مشكلة سابقة والحل الذي نشأ بعدها."
+        },
+        {
+          "en": "tools",
+          "ar": "أدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُولز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Webpack",
+          "ar": "ويب باك (Webpack)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِباك",
+          "note": "أداة شهيرة لحزم وتجميع ملفات جافاسكربت والأصول الأخرى في تطبيقات الويب الحديثة."
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "Rollup",
+          "ar": "رول أب (Rollup)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رول أَب",
+          "note": "أداة لحزم وحدات جافاسكربت تُستخدم لتجميع الشيفرة البرمجية في ملفات محسنة للإنتاج."
+        }
+      ]
+    },
+    {
+      "en": "that concatenate multiple files together into a single bundle for the browser.",
+      "ar": "تضمّ عدّة ملفات معاً في حزمة واحدة للمتصفّح.",
+      "note": "«concatenate» مصطلح تقني يعني دمج ملفات أو نصوص بالتتابع.",
+      "start": 33.04,
+      "end": 37.04,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "concatenate",
+          "ar": "تضمّ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنكاتَنَيت",
+          "note": "دمج عدّة ملفات أو نصوص متتابعة في ملف أو نص واحد.",
+          "arMatch": "تضمّ"
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبَل",
+          "note": ""
+        },
+        {
+          "en": "files",
+          "ar": "ملفات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايلز",
+          "note": ""
+        },
+        {
+          "en": "together",
+          "ar": "معاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُگَذَر",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتُو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "bundle",
+          "ar": "حزمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَندَل",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفّح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براوزَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The problem is that this process becomes increasingly slow",
+      "ar": "المشكلة هي أن هذه العملية تصبح بطيئة بشكل متزايد",
+      "note": "",
+      "start": 37.04,
+      "end": 39.92,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "problem",
+          "ar": "المشكلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلَم",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسَس",
+          "note": ""
+        },
+        {
+          "en": "becomes",
+          "ar": "تصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكَمز",
+          "note": ""
+        },
+        {
+          "en": "increasingly",
+          "ar": "بشكل متزايد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكريسِنگلي",
+          "note": "ظرف يعني أن صفة ما تشتد أو تكبر مع مرور الوقت.",
+          "arMatch": "بشكل متزايد"
+        },
+        {
+          "en": "slow",
+          "ar": "بطيئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سلو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "as the app adds more code and dependencies.",
+      "ar": "مع إضافة التطبيق مزيداً من الشيفرة والاعتماديات.",
+      "note": "",
+      "start": 39.92,
+      "end": 42,
+      "words": [
+        {
+          "en": "as",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "app",
+          "ar": "التطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَب",
+          "note": ""
+        },
+        {
+          "en": "adds",
+          "ar": "يضيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَدز",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "مزيداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "dependencies",
+          "ar": "الاعتماديات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِبَندَنسيز",
+          "note": "الحزم والمكتبات الخارجية التي يحتاج إليها المشروع ليعمل.",
+          "arMatch": "الاعتماديات"
+        }
+      ]
+    },
+    {
+      "en": "In 2015, ECMAScript modules were introduced,",
+      "ar": "في عام 2015، طُرحت وحدات «ECMAScript»،",
+      "note": "",
+      "start": 42,
+      "end": 44.56,
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "2015",
+          "ar": "2015",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو ثاوزَند آند فِفتين",
+          "note": ""
+        },
+        {
+          "en": "ECMAScript",
+          "ar": "إكما سكربت (ECMAScript)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكمَسكرِبت",
+          "note": "المعيار الرسمي الذي تُبنى عليه لغة البرمجة جافاسكربت، وقد أضاف نظام الوحدات البرمجية في إصدار عام 2015."
+        },
+        {
+          "en": "modules",
+          "ar": "وحدات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موديولز",
+          "note": ""
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِير",
+          "note": ""
+        },
+        {
+          "en": "introduced",
+          "ar": "طُرحت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنترديوست",
+          "note": "قُدّمت رسمياً ضمن معيار أو إصدار جديد للغة.",
+          "arMatch": "طُرحت"
+        }
+      ]
+    },
+    {
+      "en": "and by 2020 had wide browser support,",
+      "ar": "وبحلول عام 2020 حصلت على دعم واسع في المتصفّحات،",
+      "note": "",
+      "start": 44.56,
+      "end": 46.96,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بحلول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "2020",
+          "ar": "2020",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو ثاوزَند آند توَنتي",
+          "note": ""
+        },
+        {
+          "en": "had",
+          "ar": "حصلت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاد",
+          "note": ""
+        },
+        {
+          "en": "wide",
+          "ar": "واسعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايد",
+          "note": ""
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفّحات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براوزَر",
+          "note": ""
+        },
+        {
+          "en": "support",
+          "ar": "دعماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "allowing developers to import and export code from different files in the browser.",
+      "ar": "ما يتيح للمطوّرين استيراد الشيفرة وتصديرها بين ملفات مختلفة في المتصفّح.",
+      "note": "",
+      "start": 46.96,
+      "end": 51.28,
+      "words": [
+        {
+          "en": "allowing",
+          "ar": "ما يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوِنگ",
+          "note": ""
+        },
+        {
+          "en": "developers",
+          "ar": "للمطوّرين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤَلَبَرز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "import",
+          "ar": "استيراد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمبورت",
+          "note": "جلب دالة أو مكوّن من ملف برمجي آخر لاستخدامه.",
+          "arMatch": "استيراد"
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "export",
+          "ar": "تصدير",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبورت",
+          "note": "إتاحة دالة أو متغيّر من ملف برمجي لتستخدمه ملفات أخرى.",
+          "arMatch": "تصدير"
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "files",
+          "ar": "ملفات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايلز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفّح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براوزَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Vite leverages native ES modules in the browser",
+      "ar": "تستفيد «Vite» من وحدات «ES modules» الأصلية في المتصفّح",
+      "note": "«leverages» تعني توظيف ميزة قائمة لتحقيق فائدة كبيرة.",
+      "start": 51.28,
+      "end": 53.84,
+      "words": [
+        {
+          "en": "Vite",
+          "ar": "فايت (Vite)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيت",
+          "note": "أداة بناء وتطوير حديثة وسريعة للغاية لمشاريع الويب بلغة جافاسكربت."
+        },
+        {
+          "en": "leverages",
+          "ar": "تستفيد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "لَڤَرِجِز",
+          "note": "تستثمر ميزة أو أداة متوفّرة بأفضل طريقة لتحقيق نتيجة أسرع.",
+          "arMatch": "تستفيد"
+        },
+        {
+          "en": "native",
+          "ar": "أصلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَيتِڤ",
+          "note": ""
+        },
+        {
+          "en": "ES modules",
+          "ar": "«ES modules»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِي إِس موديولز",
+          "note": "نظام الوحدات المعياري الأصلي في «JavaScript» لاستيراد الشيفرة وتصديرها.",
+          "arMatch": "«ES modules»"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفّح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براوزَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to load your code instantly, no matter how large the app is.",
+      "ar": "لتحميل شيفرتك فوراً، مهما كان التطبيق كبيراً.",
+      "note": "«no matter how» تعبير يعني «مهما كان» أو «بغض النظر عن».",
+      "start": 53.84,
+      "end": 56.96,
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "load",
+          "ar": "تحميل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لود",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "instantly",
+          "ar": "فوراً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنستَنتلي",
+          "note": "بسرعة كبيرة ودون أي تأخير ملحوظ.",
+          "arMatch": "فوراً"
+        },
+        {
+          "en": "no matter how",
+          "ar": "مهما كان",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "نو ماتَر هاو",
+          "note": "تعبير يبيّن أن النتيجة تبقى ثابتة دون تأثّر بدرجة الصفة التالية.",
+          "arMatch": "مهما كان"
+        },
+        {
+          "en": "large",
+          "ar": "كبيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "app",
+          "ar": "التطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَب",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It also supports hot module replacement",
+      "ar": "كما تدعم الاستبدال الساخن للوحدات",
+      "note": "«hot module replacement» يحدّث الشيفرة فوراً دون إعادة تحميل.",
+      "start": 56.96,
+      "end": 58.96,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "supports",
+          "ar": "تدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورتس",
+          "note": ""
+        },
+        {
+          "en": "hot module replacement",
+          "ar": "الاستبدال الساخن للوحدات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هوت موديول رِبلَيسمنت",
+          "note": "ميزة تتيح تطبيق التعديلات فوراً في المتصفّح دون فقدان حالة التطبيق.",
+          "arMatch": "الاستبدال الساخن للوحدات"
+        }
+      ]
+    },
+    {
+      "en": "for an extremely fast feedback loop during development.",
+      "ar": "من أجل حلقة تغذية راجعة سريعة للغاية أثناء التطوير.",
+      "note": "«feedback loop» سرعة رؤية أثر التعديل البرمجي بعد حفظه.",
+      "start": 58.96,
+      "end": 61.36,
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "extremely",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكستريملي",
+          "note": "ظرف يشدّد على درجة عالية جداً من السرعة أو الأهمية.",
+          "arMatch": "للغاية"
+        },
+        {
+          "en": "fast",
+          "ar": "سريعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاست",
+          "note": ""
+        },
+        {
+          "en": "feedback loop",
+          "ar": "حلقة تغذية راجعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فيدباك لُوب",
+          "note": "الدورة الزمنية بين إجراء تعديل في الشيفرة ومشاهدة نتيجته في التطبيق.",
+          "arMatch": "حلقة تغذية راجعة"
+        },
+        {
+          "en": "during",
+          "ar": "أثناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديورِنگ",
+          "note": ""
+        },
+        {
+          "en": "development",
+          "ar": "التطوير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤَلَبمَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "When building for production, it uses Rollup under the hood",
+      "ar": "وعند البناء للإنتاج، تستخدم «Rollup» في الخلفية",
+      "note": "«under the hood» تعبير مجازي يعني «داخلياً» أو «في الخلفية».",
+      "start": 61.36,
+      "end": 64.08,
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "production",
+          "ar": "الإنتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَدَكشَن",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "uses",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُوزِز",
+          "note": ""
+        },
+        {
+          "en": "Rollup",
+          "ar": "رول أب (Rollup)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رول أَب",
+          "note": "أداة لحزم وحدات جافاسكربت تُستخدم لتجميع الشيفرة البرمجية في ملفات محسنة للإنتاج."
+        },
+        {
+          "en": "under the hood",
+          "ar": "في الخلفية",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَندَر ذَ هُود",
+          "note": "تعبير مجازي مأخوذ من ميكانيكا السيارات يعني ما يحدث داخلياً دون ظهوره.",
+          "arMatch": "في الخلفية"
+        }
+      ]
+    },
+    {
+      "en": "so you don't have to worry about configuring it.",
+      "ar": "حتى لا تضطر إلى القلق بشأن تهيئتها.",
+      "note": "",
+      "start": 64.08,
+      "end": 65.92,
+      "words": [
+        {
+          "en": "so",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دونت",
+          "note": ""
+        },
+        {
+          "en": "have to",
+          "ar": "تضطر إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاڤ تُو",
+          "note": "تركيب شائع يعبّر عن وجود التزام أو ضرورة."
+        },
+        {
+          "en": "worry about",
+          "ar": "القلق بشأن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وُوري أَباوت",
+          "note": "عبارة شائعة تعني الانشغال بمشكلة أو إعداد محتمل."
+        },
+        {
+          "en": "configuring",
+          "ar": "تهيئتها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنفِگيَرِنگ",
+          "note": "ضبط إعدادات الأداة أو المشروع ليعمل بالطريقة المطلوبة.",
+          "arMatch": "تهيئتها"
+        },
+        {
+          "en": "it",
+          "ar": "تهيئتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It's an opinionated tool that provides conventions",
+      "ar": "إنها أداة ذات توجّه محدد توفّر أعرافاً برمجية",
+      "note": "«opinionated» تضع إعدادات افتراضية جاهزة لتسريع عملك.",
+      "start": 65.92,
+      "end": 68.08,
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "opinionated",
+          "ar": "ذات توجّه محدد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبِنيَنَيتِد",
+          "note": "تصف أداة تفرض بنية وإعدادات افتراضية واضحة لتسريع العمل.",
+          "arMatch": "ذات توجّه محدد"
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُول",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "provides",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤايدز",
+          "note": ""
+        },
+        {
+          "en": "conventions",
+          "ar": "أعرافاً برمجية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنڤَنشَنز",
+          "note": "قواعد واتفاقات قياسية متفق عليها تسهّل تنظيم المشاريع.",
+          "arMatch": "أعرافاً برمجية"
+        }
+      ]
+    },
+    {
+      "en": "that work out of the box for the majority of developers.",
+      "ar": "تعمل جاهزة مباشرة لغالبية المطوّرين.",
+      "note": "«out of the box» تعبير يعني «جاهز للعمل فوراً دون إعداد إضافي».",
+      "start": 68.08,
+      "end": 70.4,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "work",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُورك",
+          "note": ""
+        },
+        {
+          "en": "out of the box",
+          "ar": "جاهزة مباشرة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "آوت أَڤ ذَ بوكس",
+          "note": "تعبير شائع يعني أن الميزة تعمل فوراً من دون ضبط معقّد.",
+          "arMatch": "جاهزة مباشرة"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "majority",
+          "ar": "غالبية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَجورَتي",
+          "note": "معظم الأفراد أو المستخدمين في مجموعة معيّنة.",
+          "arMatch": "غالبية"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "developers",
+          "ar": "للمطوّرين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤَلَبَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "To get started, run npm init vite from the command line",
+      "ar": "للبدء، نفّذ الأمر «npm init vite» من سطر الأوامر",
+      "note": "",
+      "start": 70.4,
+      "end": 73.44,
+      "words": [
+        {
+          "en": "To",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "get started",
+          "ar": "للبدء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گِت ستارتِد",
+          "note": "عبارة شائعة تعني الشروع في مشروع أو أداة جديدة."
+        },
+        {
+          "en": "run",
+          "ar": "نفّذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "npm init vite",
+          "ar": "«npm init vite»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن بي إِم إِنِت ڤيت",
+          "note": "أمر يطلق معالج إنشاء مشروع جديد يعمل بأداة «Vite».",
+          "arMatch": "«npm init vite»"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "command line",
+          "ar": "سطر الأوامر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَماند لاين",
+          "note": "واجهة نصية تُكتب فيها الأوامر لتنفيذها مباشرة على النظام.",
+          "arMatch": "سطر الأوامر"
+        }
+      ]
+    },
+    {
+      "en": "and choose a starter project with your favorite front-end framework.",
+      "ar": "واختر مشروعاً ابتدائياً مع إطار الواجهة الأمامية المفضّل لديك.",
+      "note": "",
+      "start": 73.44,
+      "end": 76.16,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "choose",
+          "ar": "اختر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشُوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "starter project",
+          "ar": "مشروعاً ابتدائياً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستارتَر بروجَكت",
+          "note": "قالب مشروع جاهز يوفّر الهيكل الأساسي للانطلاق السريع.",
+          "arMatch": "مشروعاً ابتدائياً"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "favorite",
+          "ar": "المفضّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيڤَرِت",
+          "note": ""
+        },
+        {
+          "en": "front-end",
+          "ar": "الواجهة الأمامية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فرَنت إِند",
+          "note": "الجزء المسؤول عن واجهة المستخدم والتفاعل داخل المتصفّح."
+        },
+        {
+          "en": "framework",
+          "ar": "إطار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فرَيموُورك",
+          "note": "هيكل برمجي جاهز ينظّم بناء التطبيقات ويسرّع تطويرها.",
+          "arMatch": "إطار"
+        }
+      ]
+    },
+    {
+      "en": "You'll notice the project comes with a vite.config file.",
+      "ar": "ستلاحظ أن المشروع يأتي بملف «vite.config».",
+      "note": "",
+      "start": 76.16,
+      "end": 78.72,
+      "words": [
+        {
+          "en": "You'll",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُول",
+          "note": ""
+        },
+        {
+          "en": "notice",
+          "ar": "تلاحظ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوتِس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "project",
+          "ar": "المشروع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروجَكت",
+          "note": ""
+        },
+        {
+          "en": "comes",
+          "ar": "يأتي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "بملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "vite",
+          "ar": "فايت (vite)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيت",
+          "note": "اسم أداة البناء فايت بحروف صغيرة كما يظهر في اسم ملف الإعدادات (vite.config)."
+        },
+        {
+          "en": "config",
+          "ar": "إعدادات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنفِگ",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It has a plugin ecosystem that can extend it with additional features,",
+      "ar": "وتمتلك منظومة إضافات يمكنها توسيعها بميزات إضافية،",
+      "note": "«plugin ecosystem» إضافات يطوّرها المجتمع لتوسيع الأداة.",
+      "start": 78.72,
+      "end": 82.32,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "plugin ecosystem",
+          "ar": "منظومة إضافات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بلَگِن إيكوسِستَم",
+          "note": "شبكة الإضافات الجاهزة التي توسّع قدرات الأداة دون كتابة كل شيء من الصفر.",
+          "arMatch": "منظومة إضافات"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "extend",
+          "ar": "توسيعها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكستَند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "توسيعها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "additional",
+          "ar": "إضافية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "features",
+          "ar": "بميزات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيتشرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and you can also manually override the Rollup defaults when necessary.",
+      "ar": "ويمكنك أيضاً تجاوز إعدادات «Rollup» الافتراضية يدوياً عند الضرورة.",
+      "note": "«override» تعني استبدال الإعداد الافتراضي بإعداد خاص بك.",
+      "start": 82.32,
+      "end": 85.68,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "manually",
+          "ar": "يدوياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مانيولي",
+          "note": "تنفيذ الإعداد أو التعديل بنفسك بدلاً من الاعتماد على التلقائية.",
+          "arMatch": "يدوياً"
+        },
+        {
+          "en": "override",
+          "ar": "تجاوز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوڤَررايد",
+          "note": "استبدال سلوك أو إعداد افتراضي بقيمة مخصّصة يحدّدها المطوّر.",
+          "arMatch": "تجاوز"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Rollup",
+          "ar": "رول أب (Rollup)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رول أَب",
+          "note": "أداة لحزم وحدات جافاسكربت تُستخدم لتجميع الشيفرة البرمجية في ملفات محسنة للإنتاج."
+        },
+        {
+          "en": "defaults",
+          "ar": "الإعدادات الافتراضية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفولتس",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "necessary",
+          "ar": "الضرورة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نَسَسَري",
+          "note": "الحالة التي يصبح فيها إجراء معيّن مطلوباً لا بد منه.",
+          "arMatch": "الضرورة"
+        }
+      ]
+    },
+    {
+      "en": "And there are some really cool plugins out there like vite-plugin-ssr",
+      "ar": "وتوجد بعض الإضافات الرائعة حقاً مثل «vite-plugin-ssr»",
+      "note": "",
+      "start": 85.68,
+      "end": 88.72,
+      "words": [
+        {
+          "en": "And",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "there are",
+          "ar": "توجد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ذَير آر",
+          "note": "تركيب شائع للإشارة إلى وجود خيارات أو أمثلة متعددة."
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "cool",
+          "ar": "رائعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُول",
+          "note": ""
+        },
+        {
+          "en": "plugins",
+          "ar": "إضافات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَگِنز",
+          "note": ""
+        },
+        {
+          "en": "out there",
+          "ar": "المتاحة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آوت ذَير",
+          "note": "تعبير غير رسمي يقصد به المتوفّر للاستخدام في النظام البيئي للأداة."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "vite-plugin-ssr",
+          "ar": "إضافة vite-plugin-ssr",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيت بلَگِن إِس إِس آر",
+          "note": "إضافة برمجية لأداة فايت تُستخدم لتفعيل التصيير من جهة الخادم (Server-Side Rendering) في تطبيقات الويب."
+        }
+      ]
+    },
+    {
+      "en": "that can do server-side rendering like Next.js.",
+      "ar": "يمكنها تنفيذ التصيير من جهة الخادم مثل «Next.js».",
+      "note": "«server-side rendering» يبني الصفحة على الخادم قبل إرسالها.",
+      "start": 88.72,
+      "end": 91.04,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دُو",
+          "note": ""
+        },
+        {
+          "en": "server-side rendering",
+          "ar": "التصيير من جهة الخادم",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِيرڤَر سايد رَندَرِنگ",
+          "note": "تقنية تبني الصفحة على الخادم وترسلها جاهزة إلى المتصفّح.",
+          "arMatch": "التصيير من جهة الخادم"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Next",
+          "ar": "نكست (Next)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَكست",
+          "note": "إشارة إلى إطار العمل Next.js المبني على مكتبة رياكت والذي يدعم التصيير من جهة الخادم."
+        },
+        {
+          "en": "js",
+          "ar": "جافاسكربت (js)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَيس",
+          "note": "اختصار وامتداد ملفات لغة البرمجة جافاسكربت (JavaScript) المستخدمة على نطاق واسع في تطوير الويب."
+        }
+      ]
+    },
+    {
+      "en": "Now to serve the application locally, run npm run dev.",
+      "ar": "الآن لتقديم التطبيق محلياً، نفّذ الأمر «npm run dev».",
+      "note": "",
+      "start": 91.04,
+      "end": 94.16,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "serve",
+          "ar": "تقديم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِيرڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "application",
+          "ar": "التطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكَايشَن",
+          "note": ""
+        },
+        {
+          "en": "locally",
+          "ar": "محلياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوكلي",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "نفّذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "npm run dev",
+          "ar": "«npm run dev»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن بي إِم رَن دَڤ",
+          "note": "أمر يشغّل خادم التطوير المحلي لتجربة التطبيق أثناء كتابة الشيفرة.",
+          "arMatch": "«npm run dev»"
+        }
+      ]
+    },
+    {
+      "en": "Even if I install a bunch of big dependencies like Lodash and Moment,",
+      "ar": "حتى لو ثبّتُ مجموعة من الاعتماديات الكبيرة مثل «Lodash» و«Moment»،",
+      "note": "",
+      "start": 94.16,
+      "end": 97.44,
+      "words": [
+        {
+          "en": "Even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "لو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "install",
+          "ar": "تثبيت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستول",
+          "note": ""
+        },
+        {
+          "en": "a bunch of",
+          "ar": "مجموعة من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ بَنتش أَڤ",
+          "note": "تعبير شائع معناه عدد كبير من العناصر أو المكتبات."
+        },
+        {
+          "en": "big",
+          "ar": "كبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگ",
+          "note": ""
+        },
+        {
+          "en": "dependencies",
+          "ar": "الاعتماديات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِبَندَنسيز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Lodash",
+          "ar": "لوداش (Lodash)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوداش",
+          "note": "مكتبة جافاسكربت شهيرة توفر دوال مساعدة جاهزة للتعامل مع المصفوفات والكائنات والنصوص."
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "Moment",
+          "ar": "مومنت (Moment)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومَنت",
+          "note": "مكتبة جافاسكربت تقليدية كانت شائعة لتنسيق وتحليل والتعامل مع التواريخ والأوقات."
+        }
+      ]
+    },
+    {
+      "en": "the time to run the dev server does not change.",
+      "ar": "فإن وقت تشغيل خادم التطوير لا يتغيّر.",
+      "note": "",
+      "start": 97.44,
+      "end": 99.44,
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "dev server",
+          "ar": "خادم التطوير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَڤ سِيرڤَر",
+          "note": "خادم محلي يشغّل التطبيق مؤقتاً على جهازك أثناء البرمجة.",
+          "arMatch": "خادم التطوير"
+        },
+        {
+          "en": "does",
+          "ar": "تفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "يتغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now if you open the network tab in the browser dev tools,",
+      "ar": "الآن إذا فتحت تبويب الشبكة في أدوات مطوّري المتصفّح،",
+      "note": "",
+      "start": 99.44,
+      "end": 101.84,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "open",
+          "ar": "افتح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبَن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "network tab",
+          "ar": "تبويب الشبكة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نَتوُورك تاب",
+          "note": "قسم في أدوات المطوّر يعرض الملفات والطلبات المحمّلة عبر الشبكة.",
+          "arMatch": "تبويب الشبكة"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفّح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براوزَر",
+          "note": ""
+        },
+        {
+          "en": "dev tools",
+          "ar": "أدوات مطوّري المتصفّح",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دَڤ تُولز",
+          "note": "مجموعة أدوات مدمجة في المتصفّح لفحص الصفحات وتصحيح الأخطاء."
+        }
+      ]
+    },
+    {
+      "en": "you'll notice that instead of importing a single JavaScript bundle file,",
+      "ar": "ستلاحظ أنه بدلاً من استيراد ملف حزمة «JavaScript» واحد،",
+      "note": "",
+      "start": 101.84,
+      "end": 105.2,
+      "words": [
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُول",
+          "note": ""
+        },
+        {
+          "en": "notice",
+          "ar": "تلاحظ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوتِس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِنستَد أَڤ",
+          "note": "عبارة مقارنة توضّح اختيار مسار مقابل مسار تقليدي آخر."
+        },
+        {
+          "en": "importing",
+          "ar": "استيراد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبورتِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤاسكرِبت",
+          "note": "لغة البرمجة الأساسية لإضافة التفاعل إلى صفحات الويب والتطبيقات الحديثة."
+        },
+        {
+          "en": "bundle",
+          "ar": "حزمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَندَل",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "it's importing our actual source code,",
+      "ar": "يستورد شيفرتنا المصدرية الفعلية،",
+      "note": "",
+      "start": 105.2,
+      "end": 107.2,
+      "words": [
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "importing",
+          "ar": "استيراد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبورتِنگ",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "actual",
+          "ar": "المصدري الفعلي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكتشوَل",
+          "note": ""
+        },
+        {
+          "en": "source code",
+          "ar": "شيفرتنا المصدرية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سورس كود",
+          "note": "النص البرمجي الأصلي الذي يكتبه المطوّر قبل تحويله أو حزمه.",
+          "arMatch": "شيفرتنا المصدرية"
+        }
+      ]
+    },
+    {
+      "en": "like a raw TSX file in this case.",
+      "ar": "مثل ملف «TSX» خام في هذه الحالة.",
+      "note": "",
+      "start": 107.2,
+      "end": 109.36,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "raw",
+          "ar": "خام",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رو",
+          "note": "ملف أو بيانات بصورتها الأصلية قبل معالجتها أو تحويلها.",
+          "arMatch": "خام"
+        },
+        {
+          "en": "TSX",
+          "ar": "ملف TSX",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تي إِس إِكس",
+          "note": "صيغة ملفات تجمع بين لغة تايب سكربت (TypeScript) وصيغة JSX المستخدمة في بناء واجهات رياكت."
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        },
+        {
+          "en": "in this case",
+          "ar": "في هذه الحالة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذِس كَيس",
+          "note": "عبارة تحدّد الموقف أو المثال الذي ينطبق عليه الكلام."
+        }
+      ]
+    },
+    {
+      "en": "It also makes TypeScript about 20 to 30 times faster",
+      "ar": "كما يجعل «TypeScript» أسرع بنحو 20 إلى 30 مرة",
+      "note": "",
+      "start": 109.36,
+      "end": 112,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكس",
+          "note": ""
+        },
+        {
+          "en": "TypeScript",
+          "ar": "تايب سكربت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايبسكرِبت",
+          "note": "لغة برمجة طورتها مايكروسوفت تبني فوق جافاسكربت بإضافة نظام للتحقق من أنواع البيانات."
+        },
+        {
+          "en": "about",
+          "ar": "حوالي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "20",
+          "ar": "20",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توَنتي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "30",
+          "ar": "30",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِيرتي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "because it skips type checking and uses esbuild to transpile your code.",
+      "ar": "لأنه يتخطّى فحص الأنواع ويستخدم «esbuild» لتحويل شيفرتك.",
+      "note": "«transpile» يحوّل الشيفرة إلى صيغة يفهمها المتصفّح.",
+      "start": 112,
+      "end": 115.6,
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "skips",
+          "ar": "تتخطّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكِبس",
+          "note": ""
+        },
+        {
+          "en": "type checking",
+          "ar": "فحص الأنواع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تايب تشَكِنگ",
+          "note": "التحقق من تطابق أنواع البيانات أثناء التطوير لمنع الأخطاء المبكرة.",
+          "arMatch": "فحص الأنواع"
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "uses",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُوزِز",
+          "note": ""
+        },
+        {
+          "en": "esbuild",
+          "ar": "إي إس بيلد (esbuild)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِس بِلد",
+          "note": "أداة ترجمة وحزم فائقة السرعة لشيفرات جافاسكربت وتايب سكربت مكتوبة بلغة Go."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "transpile",
+          "ar": "تحويل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترانسبايل",
+          "note": "تحويل الشيفرة من لغة أو إصدار حديث إلى شيفرة «JavaScript» متوافقة.",
+          "arMatch": "تحويل"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now as you're developing your app,",
+      "ar": "الآن أثناء تطوير تطبيقك،",
+      "note": "",
+      "start": 115.6,
+      "end": 116.96,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "أثناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "developing",
+          "ar": "تطوير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤَلَبِنگ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "app",
+          "ar": "تطبيقك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "you might change the state of it in the UI,",
+      "ar": "قد تغيّر حالته في واجهة المستخدم،",
+      "note": "",
+      "start": 116.96,
+      "end": 118.8,
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "state",
+          "ar": "حالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستَيت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "حالته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "UI",
+          "ar": "واجهة المستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو آي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "then realize that some of the code needs to change.",
+      "ar": "ثم تدرك أن بعض الشيفرة يحتاج إلى تغيير.",
+      "note": "",
+      "start": 118.8,
+      "end": 120.8,
+      "words": [
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "realize",
+          "ar": "تدرك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريَلايز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "needs",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تغيير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "When you modify the source code, the changes will be reflected instantly",
+      "ar": "وعند تعديل الشيفرة المصدرية، تنعكس التغييرات فوراً",
+      "note": "",
+      "start": 120.8,
+      "end": 124,
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "modify",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مودَفاي",
+          "note": "تغيير محتوى الشيفرة أو الإعدادات عند الحاجة.",
+          "arMatch": "تعديل"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "source code",
+          "ar": "الشيفرة المصدرية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سورس كود",
+          "note": "الملفات البرمجية الأصلية التي يحرّرها المطوّر."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "changes",
+          "ar": "التغييرات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينجِز",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "reflected",
+          "ar": "تنعكس",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِفلَكتِد",
+          "note": "تظهر نتائج التغيير مباشرة في واجهة التطبيق.",
+          "arMatch": "تنعكس"
+        },
+        {
+          "en": "instantly",
+          "ar": "فوراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستَنتلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "without losing the state of the application.",
+      "ar": "دون فقدان حالة التطبيق.",
+      "note": "",
+      "start": 124,
+      "end": 126,
+      "words": [
+        {
+          "en": "without",
+          "ar": "دون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذاوت",
+          "note": ""
+        },
+        {
+          "en": "losing",
+          "ar": "فقدان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لُوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "state",
+          "ar": "حالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستَيت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "application",
+          "ar": "التطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكَايشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "That's what we call hot module replacement.",
+      "ar": "هذا ما نسميه الاستبدال الساخن للوحدات.",
+      "note": "",
+      "start": 126,
+      "end": 128.24,
+      "words": [
+        {
+          "en": "That's",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "call",
+          "ar": "نسميه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كول",
+          "note": ""
+        },
+        {
+          "en": "hot module replacement",
+          "ar": "الاستبدال الساخن للوحدات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هوت موديول رِبلَيسمنت",
+          "note": "آلية تحديث الوحدات مباشرة دون إعادة تحميل الصفحة كاملة."
+        }
+      ]
+    },
+    {
+      "en": "Now run npm build to build the app for production.",
+      "ar": "الآن نفّذ «npm build» لبناء التطبيق للإنتاج.",
+      "note": "",
+      "start": 128.24,
+      "end": 131.2,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "نفّذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "npm build",
+          "ar": "«npm build»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن بي إِم بِلد",
+          "note": "أمر ينشئ النسخة النهائية المحسّنة من التطبيق الجاهزة للنشر.",
+          "arMatch": "«npm build»"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "app",
+          "ar": "التطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَب",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "production",
+          "ar": "الإنتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَدَكشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "This will generate a JavaScript bundle with Rollup",
+      "ar": "سيولّد هذا حزمة «JavaScript» عبر «Rollup»",
+      "note": "",
+      "start": 131.2,
+      "end": 133.52,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "generate",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَنَرَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤاسكرِبت",
+          "note": "لغة البرمجة الأساسية لإضافة التفاعل إلى صفحات الويب والتطبيقات الحديثة."
+        },
+        {
+          "en": "bundle",
+          "ar": "حزمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَندَل",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "Rollup",
+          "ar": "رول أب (Rollup)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رول أَب",
+          "note": "أداة لحزم وحدات جافاسكربت تُستخدم لتجميع الشيفرة البرمجية في ملفات محسنة للإنتاج."
+        }
+      ]
+    },
+    {
+      "en": "with a bunch of automatic optimizations",
+      "ar": "مع مجموعة من التحسينات التلقائية",
+      "note": "",
+      "start": 133.52,
+      "end": 135.68,
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a bunch of",
+          "ar": "مجموعة من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ بَنتش أَڤ",
+          "note": "تعبير غير رسمي يعني عدداً كبيراً من التحسينات أو العناصر."
+        },
+        {
+          "en": "automatic",
+          "ar": "تلقائية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوتَماتِك",
+          "note": ""
+        },
+        {
+          "en": "optimizations",
+          "ar": "تحسينات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبتِمَزَيشَنز",
+          "note": "تعديلات تلقائية تجعل حجم الحزمة أصغر وأداءها أسرع.",
+          "arMatch": "التحسينات"
+        }
+      ]
+    },
+    {
+      "en": "like automatic code splitting for any dynamic imports and CSS.",
+      "ar": "مثل تقسيم الشيفرة التلقائي لأي استيرادات ديناميكية و«CSS».",
+      "note": "«code splitting» يقسّم الحزمة لأجزاء تُحمّل عند الحاجة.",
+      "start": 135.68,
+      "end": 139,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "automatic",
+          "ar": "تلقائية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوتَماتِك",
+          "note": ""
+        },
+        {
+          "en": "code splitting",
+          "ar": "تقسيم الشيفرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كود سبلِتِنگ",
+          "note": "تقنية تقسّم الشيفرة إلى أجزاء أصغر تُحمّل عند الطلب لتسريع التطبيق.",
+          "arMatch": "تقسيم الشيفرة"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَني",
+          "note": ""
+        },
+        {
+          "en": "dynamic imports",
+          "ar": "استيرادات ديناميكية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "داينامِك إِمبورتس",
+          "note": "آلية لاستيراد الوحدات البرمجية عند الحاجة فقط لتقليل حجم التحميل الأولي."
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "CSS",
+          "ar": "سي إس إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس",
+          "note": "لغة صفحات الأنماط المتتالية المستخدمة في تنسيق وتصميم مظهر صفحات الويب."
+        }
+      ]
+    }
+  ]
+}

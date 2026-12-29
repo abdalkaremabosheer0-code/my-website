@@ -21,13 +21,11 @@
 
 ---
 
-## Status (updated 2026-11-30)
+## Status (updated 2026-12-28)
 
-- **Working:** Home page (hero, marquees, torn-paper sections, tilt cards, step illustrations, CTA), Vocabulary page (filters, search, known tracker, audio), Speaking Studio (`/speaking`, temporary `/app`), Video Shadowing (`/shadowing`) with 2 curated lessons (`killing-the-commander.json`, `the-most-gullible-prison-guard-ever.json`), Drills (`/drills`), Studio (`/studio`), 82 images in `public/images/`.
-- **Verified by the user:** Home hero, Video Shadowing v2.1 layout, and Studio v1 workflow (successfully added the 2nd video lesson).
-- **New (2026-11-30), ready to test:** Studio v2 (one-click Gemini prompt copy bar with auto-attached SRT/JSON, inline YouTube embed test, live inline editor for lines/words/`arMatch`, edit existing videos from database overview) + Library v2 in Video Shadowing (per-video progress tracking & thumbnail progress bars, status badges, Status filter, Sort selector, Surprise me button, Reset filters, and unified `sayit-days` logging).
-- **Unwired draft:** `Dashboard.jsx` / `Dashboard.css` exist in `src/pages/` but are outdated and not routed in `App.jsx` yet; root `images/` folder (65 `.webp` files) sits outside `public/images/`.
-- **Temporary:** `/app` shows Speaking Studio until the updated Dashboard is wired.
+- **Working:** Full `sayit.` app (Dashboard, Speaking, Video Shadowing with **592** verified videos, Music, Reading, Expressions, Vocabulary, My Words). `npm run build` verified passing (`45.73s`, 0 errors).
+- **Latest (2026-12-28):** Added & brought Video Shadowing `#592` (`src/data/videos/the-taiwan-war-explained-before-it-happens.json`, 631 lines, 4,809 words) to 100% gold-standard parity (`4,809/4,809` Arabic `phonetic`, `241` concise Arabic `line.note` entries, 0 errors), and completed a full 592-video quality audit & cleanup (0 tatweel, 0 CEFR, 0 raw `ipa`, 0 `hard > 4`, 0 `badArMatch`, 0 untranslated no-note terms).
+- **Pending (intentional):** `audit_full_sync.py --all` remains paused awaiting Claude's review.
 - **Repo:** GitHub, branch `main`. Latest pushed commit: run `git log -1`.
 
 ## Open items
@@ -92,6 +90,10 @@ Priority order. Mark `[x]` when done and leave the line in place; add a matching
 ---
 
 ## Log (newest first)
+
+### 2026-12-28 (Video Shadowing #592 & full 592-video quality audit)
+- **User:** asked to add and audit Video Shadowing `#592` (`the-taiwan-war-explained-before-it-happens.json`), save strict no-blind-glossary rules, run a full quality scan/fix across all 592 videos, and verify `npm run build`.
+- **Assistant:** audited and cleaned all 592 Video Shadowing JSON files (`47,713` lines, `366,506` words) across Phase 1 (166 files), Phase 2 (86 files / 572 entries across 268 untranslated no-note terms), 15 em-dash fixes in `how-to-make-smart-decisions-more-easily.json`, and tanween/defective-noun polishes — achieving `0` errors across all schema and Arabic quality checks. Brought `#592` (`631` lines, `4,809` words) to 100% gold-standard parity with `4,809/4,809` Arabic `phonetic` entries and `241` Arabic `line.note` entries (`38.2%`), removed temporary staging scripts from `srt_outputs/`, and confirmed `npm run build` passes cleanly (`45.73s`). Suggested commit: `shadowing: add #592 taiwan war and full 592-video quality cleanup`.
 
 ### 2026-11-30 (Studio v2 and Library v2)
 - **User:** uploaded the project snapshot, confirmed Video Shadowing and Studio work well, and asked to upgrade Studio and the Library first.

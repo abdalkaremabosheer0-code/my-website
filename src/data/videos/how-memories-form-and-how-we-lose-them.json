@@ -57,50 +57,52 @@
     "memory",
     "brain",
     "TED-Ed",
-    "science",
-    "B2"
+    "science"
   ],
   "lines": [
     {
-      "start": 6.0,
-      "end": 9.91,
+      "start": 6.76,
+      "end": 10.62,
       "en": "Think back to a really vivid memory. Got it?",
-      "ar": "استرجع في ذهنك ذكرى حيّة وواضحة جداً. هل حضرتك؟",
+      "ar": "استرجع في ذهنك ذكرى حيّة وواضحة جداً. هل استحضرتها؟",
       "words": [
         {
           "en": "vivid",
           "ar": "حيّة وواضحة",
           "kind": "word",
           "hard": true,
-          "arMatch": "حيّة وواضحة"
+          "arMatch": "حيّة وواضحة",
+          "note": "تصف ذكرى أو صورة ذهنية شديدة الوضوح والتفاصيل كأنها حاضرة أمامك الآن."
         },
         {
-          "en": "Think",
-          "ar": "يفكّر",
+          "en": "Think back to",
+          "ar": "استرجع في ذهنك",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "فعل مركّب شائع يعني العودة بالذاكرة إلى حدث أو لحظة من الماضي."
         },
         {
-          "en": "back",
-          "ar": "للخلف / مجدداً",
+          "en": "Got it",
+          "ar": "هل استحضرتها؟",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير أمريكي يومي قصير يُستخدم هنا للتأكد من أنك استحضرت الذكرى في ذهنك."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "really",
-          "ar": "فعلًا",
+          "ar": "جداً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memory",
-          "ar": "ذاكرة / ذكرى",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "Got",
-          "ar": "حصل على / فهم",
+          "ar": "ذكرى",
           "kind": "word",
           "hard": false
         }
@@ -108,11 +110,44 @@
       "note": "Got it? تُنطق بالأمريكية god-it بتخفيف حرف t."
     },
     {
-      "start": 10.0,
-      "end": 14.84,
+      "start": 10.62,
+      "end": 14.96,
       "en": "Okay, now try to remember what you had for lunch three weeks ago.",
       "ar": "حسناً، حاول الآن أن تتذكر ماذا تناولت على الغداء قبل ثلاثة أسابيع.",
       "words": [
+        {
+          "en": "try to",
+          "ar": "حاول أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يسبق الفعل للدلالة على بذل المحاولة للقيام بشيء ما."
+        },
+        {
+          "en": "had for lunch",
+          "ar": "تناولت على الغداء",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة يومية طبيعية تعني تناول وجبة الغداء، حيث يأتي الفعل have هنا بمعنى يتناول طعاماً."
+        },
+        {
+          "en": "three weeks ago",
+          "ar": "قبل ثلاثة أسابيع",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني شائع لتحديد مدة مضت قبل الوقت الحاضر."
+        },
+        {
+          "en": "Okay",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "remember",
           "ar": "تتذكر",
@@ -120,32 +155,14 @@
           "hard": false
         },
         {
-          "en": "try",
-          "ar": "يحاول / يجرّب",
+          "en": "what",
+          "ar": "ماذا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "lunch",
-          "ar": "غداء",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "three",
-          "ar": "ثلاثة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "weeks",
-          "ar": "أسابيع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "ago",
-          "ar": "مضت / قبل",
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         }
@@ -153,11 +170,43 @@
       "note": ""
     },
     {
-      "start": 14.92,
-      "end": 19.34,
+      "start": 14.96,
+      "end": 19.93,
       "en": "That second memory probably isn't as strong. But why not?",
       "ar": "تلك الذكرى الثانية ليست بقوة الأولى على الأرجح. لكن لماذا؟",
       "words": [
+        {
+          "en": "as strong",
+          "ar": "بنفس القوة",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم as قبل الصفة للمقارنة بمعنى «بنفس درجة القوة»."
+        },
+        {
+          "en": "why not",
+          "ar": "لماذا لا؟",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير استفهامي مختصر يُستخدم هنا للتساؤل عن سبب عدم حدوث الأمر."
+        },
+        {
+          "en": "That",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "second",
+          "ar": "الثانية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "الذكرى",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "probably",
           "ar": "على الأرجح",
@@ -165,20 +214,14 @@
           "hard": false
         },
         {
-          "en": "second",
-          "ar": "ثانٍ / ثانية",
+          "en": "isn't",
+          "ar": "ليست",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "memory",
-          "ar": "ذاكرة / ذكرى",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "strong",
-          "ar": "قوي",
+          "en": "But",
+          "ar": "لكن",
           "kind": "word",
           "hard": false
         }
@@ -186,8 +229,8 @@
       "note": ""
     },
     {
-      "start": 19.43,
-      "end": 25.52,
+      "start": 19.93,
+      "end": 26.55,
       "en": "Why do we remember some things and not others, and why do memories eventually fade?",
       "ar": "لماذا نتذكر بعض الأشياء دون غيرها، ولماذا تتلاشى الذكريات في النهاية؟",
       "words": [
@@ -196,18 +239,45 @@
           "ar": "في النهاية",
           "kind": "word",
           "hard": true,
-          "arMatch": "في النهاية"
+          "arMatch": "في النهاية",
+          "note": "ظرف يعني «في نهاية المطاف» بعد مرور فترة من الزمن."
         },
         {
           "en": "fade",
-          "ar": "تتلاشى / تخفت",
+          "ar": "تتلاشى",
           "kind": "word",
           "hard": true,
-          "arMatch": "تتلاشى"
+          "arMatch": "تتلاشى",
+          "note": "فعل يعني يضعف ويتلاشى تدريجياً حتى يكاد يختفي."
+        },
+        {
+          "en": "not others",
+          "ar": "دون غيرها",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة مقابلة تعني استثناء بقية الأشياء وعدم شمولها."
+        },
+        {
+          "en": "Why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد للسؤال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "remember",
-          "ar": "يتذكّر",
+          "ar": "نتذكر",
           "kind": "word",
           "hard": false
         },
@@ -219,19 +289,19 @@
         },
         {
           "en": "things",
-          "ar": "أشياء",
+          "ar": "الأشياء",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "others",
-          "ar": "الآخرون",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memories",
-          "ar": "ذكريات",
+          "ar": "الذكريات",
           "kind": "word",
           "hard": false
         }
@@ -239,8 +309,8 @@
       "note": ""
     },
     {
-      "start": 25.6,
-      "end": 29.25,
+      "start": 26.55,
+      "end": 29.66,
       "en": "Let's look at how memories form in the first place.",
       "ar": "لننظر في كيفية تكوّن الذكريات في المقام الأول.",
       "words": [
@@ -249,23 +319,37 @@
           "ar": "في المقام الأول",
           "kind": "word",
           "hard": true,
-          "arMatch": "في المقام الأول"
+          "arMatch": "في المقام الأول",
+          "note": "تعبير ثابت يعني «أصلاً» أو «من البداية» عند البحث في أصل الشيء."
         },
         {
-          "en": "look",
-          "ar": "ينظر / يبدو",
+          "en": "look at",
+          "ar": "ننظر في",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني هنا استعراض أمر ما أو بحثه لفهمه."
+        },
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memories",
-          "ar": "ذكريات",
+          "ar": "الذكريات",
           "kind": "word",
           "hard": false
         },
         {
           "en": "form",
-          "ar": "يكوّن / يتشكّل / شكل",
+          "ar": "تتكوّن",
           "kind": "word",
           "hard": false
         }
@@ -273,8 +357,8 @@
       "note": ""
     },
     {
-      "start": 29.33,
-      "end": 33.0,
+      "start": 29.66,
+      "end": 32.75,
       "en": "When you experience something like dialing a phone number,",
       "ar": "عندما تمرّ بتجربة ما مثل طلب رقم هاتف،",
       "words": [
@@ -283,11 +367,31 @@
           "ar": "طلب رقم",
           "kind": "word",
           "hard": true,
-          "arMatch": "طلب رقم"
+          "arMatch": "طلب رقم",
+          "note": "إدخال أرقام هاتف للاتصال، وتُستخدم مع أرقام الهواتف في الإنجليزية."
+        },
+        {
+          "en": "phone number",
+          "ar": "رقم هاتف",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب اسمي شائع يعني رقم الهاتف."
+        },
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "experience",
-          "ar": "تجربة / يمرّ بتجربة",
+          "ar": "تمرّ بتجربة",
           "kind": "word",
           "hard": false
         },
@@ -299,19 +403,13 @@
         },
         {
           "en": "like",
-          "ar": "مثل / يحب",
+          "ar": "مثل",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "phone",
-          "ar": "هاتف",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "number",
-          "ar": "رقم / عدد",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -319,8 +417,8 @@
       "note": ""
     },
     {
-      "start": 33.06,
-      "end": 39.19,
+      "start": 32.75,
+      "end": 40.03,
       "en": "the experience is converted into a pulse of electrical energy that zips along a network of neurons.",
       "ar": "تتحوّل التجربة إلى نبضة من الطاقة الكهربائية تنطلق بسرعة عبر شبكة من الخلايا العصبية.",
       "words": [
@@ -329,18 +427,45 @@
           "ar": "تتحوّل إلى",
           "kind": "word",
           "hard": true,
-          "arMatch": "تتحوّل"
+          "arMatch": "تتحوّل",
+          "note": "فعل مقترن بحرف جر يعني التحوّل من شكل أو صورة إلى أخرى."
         },
         {
           "en": "zips along",
           "ar": "تنطلق بسرعة عبر",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تنطلق بسرعة عبر"
+          "arMatch": "تنطلق بسرعة عبر",
+          "note": "فعل مركّب حيوي يصف الحركة السريعة والخاطفة على امتداد مسار."
+        },
+        {
+          "en": "electrical energy",
+          "ar": "طاقة كهربائية",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح علمي يشير إلى الإشارات الكهربائية التي تنقل المعلومات في الدماغ."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "experience",
-          "ar": "تجربة / يمرّ بتجربة",
+          "ar": "التجربة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون (للمبني للمجهول)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -351,14 +476,14 @@
           "hard": false
         },
         {
-          "en": "electrical",
-          "ar": "كهربائي",
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "energy",
-          "ar": "طاقة",
+          "en": "that",
+          "ar": "التي",
           "kind": "word",
           "hard": false
         },
@@ -378,8 +503,8 @@
       "note": ""
     },
     {
-      "start": 39.25,
-      "end": 46.59,
+      "start": 40.03,
+      "end": 47.37,
       "en": "Information first lands in short-term memory, where it's available from anywhere from a few seconds to a couple of minutes.",
       "ar": "تستقر المعلومات أولاً في الذاكرة قصيرة المدى، حيث تبقى متاحة من بضع ثوانٍ إلى دقيقتين.",
       "words": [
@@ -388,53 +513,82 @@
           "ar": "الذاكرة قصيرة المدى",
           "kind": "word",
           "hard": true,
-          "arMatch": "الذاكرة قصيرة المدى"
+          "arMatch": "الذاكرة قصيرة المدى",
+          "note": "الذاكرة المؤقتة التي تحتفظ بالمعلومات لفترة وجيزة جداً قبل تخزينها أو نسيانها."
+        },
+        {
+          "en": "lands in",
+          "ar": "تستقر في",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير مجازي يعني الوصول إلى مكان ما والاستقرار فيه أولاً."
+        },
+        {
+          "en": "anywhere from",
+          "ar": "بدءاً من (يتراوح من)",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يُستخدم لتحديد بداية نطاق تقريبي من الوقت أو الكمية."
+        },
+        {
+          "en": "a few",
+          "ar": "بضع",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير كمّي يعني عدداً قليلاً يُستخدم مع الأسماء المعدودة."
+        },
+        {
+          "en": "a couple of",
+          "ar": "اثنتين / بضع",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير أمريكي شائع جداً يعني اثنين أو قرابة اثنين."
         },
         {
           "en": "Information",
-          "ar": "معلومات",
+          "ar": "المعلومات",
           "kind": "word",
           "hard": false
         },
         {
           "en": "first",
-          "ar": "الأول",
+          "ar": "أولاً",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "lands",
-          "ar": "يستقر / يهبط",
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنها تكون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "available",
-          "ar": "متاح / متوفر",
+          "ar": "متاحة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "anywhere",
-          "ar": "في أي مكان / يتراوح",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "few",
-          "ar": "قليل / بضع",
+          "en": "from",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
         {
           "en": "seconds",
-          "ar": "ثوانٍ",
+          "ar": "ثوان",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "couple",
-          "ar": "اثنان / بضع",
+          "en": "to",
+          "ar": "إلى",
           "kind": "word",
           "hard": false
         },
@@ -448,8 +602,8 @@
       "note": ""
     },
     {
-      "start": 46.65,
-      "end": 51.47,
+      "start": 47.37,
+      "end": 51.8,
       "en": "It's then transferred to long-term memory through areas such as the hippocampus,",
       "ar": "ثم تُنقل إلى الذاكرة طويلة المدى عبر مناطق مثل الحُصين،",
       "words": [
@@ -458,30 +612,52 @@
           "ar": "تُنقل",
           "kind": "word",
           "hard": true,
-          "arMatch": "تُنقل"
+          "arMatch": "تُنقل",
+          "note": "تُشير هنا إلى نقل المعلومات من مرحلة تخزين إلى أخرى داخل الدماغ."
         },
         {
           "en": "hippocampus",
           "ar": "الحُصين",
           "kind": "word",
           "hard": true,
-          "arMatch": "الحُصين"
+          "arMatch": "الحُصين",
+          "note": "جزء أساسي في الدماغ يلعب دوراً محورياً في تكوين الذكريات طويلة المدى."
         },
         {
-          "en": "long-term",
-          "ar": "على المدى الطويل",
+          "en": "long-term memory",
+          "ar": "الذاكرة طويلة المدى",
+          "kind": "word",
+          "hard": false,
+          "note": "النظام الدماغي الذي يخزّن الذكريات والمعلومات لفترات طويلة قد تمتد لسنوات."
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير ربط رسمي يُستخدم لتقديم مثال أو أكثر."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها تكون",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "memory",
-          "ar": "ذاكرة / ذكرى",
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
           "kind": "word",
           "hard": false
         },
         {
           "en": "through",
-          "ar": "عبر / من خلال",
+          "ar": "عبر",
           "kind": "word",
           "hard": false
         },
@@ -492,8 +668,8 @@
           "hard": false
         },
         {
-          "en": "such",
-          "ar": "مثل",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         }
@@ -501,8 +677,8 @@
       "note": ""
     },
     {
-      "start": 51.54,
-      "end": 55.06,
+      "start": 51.8,
+      "end": 55.39,
       "en": "and finally to several storage regions across the brain.",
       "ar": "وأخيراً إلى عدة مناطق تخزين في أنحاء الدماغ.",
       "words": [
@@ -511,7 +687,14 @@
           "ar": "مناطق تخزين",
           "kind": "word",
           "hard": true,
-          "arMatch": "مناطق تخزين"
+          "arMatch": "مناطق تخزين",
+          "note": "مناطق في الدماغ تُحفظ فيها الذكريات طويلة المدى بشكل دائم."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "finally",
@@ -520,14 +703,26 @@
           "hard": false
         },
         {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "several",
-          "ar": "عدة / عديد",
+          "ar": "عدة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "across",
-          "ar": "عبر / في أنحاء",
+          "ar": "في أنحاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
@@ -541,8 +736,8 @@
       "note": ""
     },
     {
-      "start": 55.13,
-      "end": 62.47,
+      "start": 55.39,
+      "end": 62.52,
       "en": "Neurons throughout the brain communicate at dedicated sites called synapses using specialized neurotransmitters.",
       "ar": "تتواصل الخلايا العصبية في الدماغ عند نقاط مخصّصة تُسمى المشابك باستخدام نواقل عصبية متخصصة.",
       "words": [
@@ -551,14 +746,23 @@
           "ar": "المشابك العصبية",
           "kind": "word",
           "hard": true,
-          "arMatch": "المشابك"
+          "arMatch": "المشابك",
+          "note": "نقاط الاتصال المجهرية التي تمرّ عبرها الإشارات بين خلية عصبية وأخرى."
         },
         {
           "en": "neurotransmitters",
           "ar": "نواقل عصبية",
           "kind": "word",
           "hard": true,
-          "arMatch": "نواقل عصبية"
+          "arMatch": "نواقل عصبية",
+          "note": "مواد كيميائية تنقل الرسائل العصبية عبر المشابك بين الخلايا العصبية."
+        },
+        {
+          "en": "dedicated sites",
+          "ar": "نقاط مخصّصة",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يعني مواضع محددة ومُعدّة خصيصاً لوظيفة معينة."
         },
         {
           "en": "Neurons",
@@ -568,7 +772,13 @@
         },
         {
           "en": "throughout",
-          "ar": "طوال / في أنحاء",
+          "ar": "في أنحاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
@@ -580,37 +790,31 @@
         },
         {
           "en": "communicate",
-          "ar": "يتواصل",
+          "ar": "تتواصل",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "dedicated",
-          "ar": "مخصّص / متفانٍ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sites",
-          "ar": "مواقع / نقاط",
+          "en": "at",
+          "ar": "عند",
           "kind": "word",
           "hard": false
         },
         {
           "en": "called",
-          "ar": "يُسمى / يُدعى",
+          "ar": "تُسمى",
           "kind": "word",
           "hard": false
         },
         {
           "en": "using",
-          "ar": "تستخدمها",
+          "ar": "باستخدام",
           "kind": "word",
           "hard": false
         },
         {
           "en": "specialized",
-          "ar": "متخصص",
+          "ar": "متخصصة",
           "kind": "word",
           "hard": false
         }
@@ -618,8 +822,8 @@
       "note": ""
     },
     {
-      "start": 62.54,
-      "end": 67.05,
+      "start": 62.52,
+      "end": 67.28,
       "en": "If two neurons communicate repeatedly, a remarkable thing happens:",
       "ar": "وإذا تواصلت خليتان عصبيتان بشكل متكرر، يحدث أمر مذهل:",
       "words": [
@@ -628,35 +832,48 @@
           "ar": "بشكل متكرر",
           "kind": "word",
           "hard": true,
-          "arMatch": "بشكل متكرر"
+          "arMatch": "بشكل متكرر",
+          "note": "ظرف يعني مراراً وتكراراً على نحو متواصل."
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "two",
-          "ar": "اثنان",
+          "ar": "اثنتان",
           "kind": "word",
           "hard": false
         },
         {
           "en": "neurons",
-          "ar": "الخلايا العصبية",
+          "ar": "خليتان عصبيتان",
           "kind": "word",
           "hard": false
         },
         {
           "en": "communicate",
-          "ar": "يتواصل",
+          "ar": "تواصلت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "remarkable",
-          "ar": "مذهل / لافت",
+          "ar": "مذهل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "thing",
-          "ar": "شيء",
+          "ar": "أمر",
           "kind": "word",
           "hard": false
         },
@@ -670,8 +887,8 @@
       "note": ""
     },
     {
-      "start": 67.12,
-      "end": 70.93,
+      "start": 67.28,
+      "end": 71.48,
       "en": "the efficiency of communication between them increases.",
       "ar": "تزداد كفاءة التواصل بينهما.",
       "words": [
@@ -680,11 +897,24 @@
           "ar": "كفاءة",
           "kind": "word",
           "hard": true,
-          "arMatch": "كفاءة"
+          "arMatch": "كفاءة",
+          "note": "القدرة على أداء الوظيفة بأعلى جودة وسرعة وأقل جهد."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "communication",
-          "ar": "تواصل",
+          "ar": "التواصل",
           "kind": "word",
           "hard": false
         },
@@ -695,8 +925,14 @@
           "hard": false
         },
         {
+          "en": "them",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "increases",
-          "ar": "يزداد",
+          "ar": "تزداد",
           "kind": "word",
           "hard": false
         }
@@ -704,8 +940,8 @@
       "note": ""
     },
     {
-      "start": 71.0,
-      "end": 79.14,
+      "start": 71.48,
+      "end": 79.54,
       "en": "This process, called long-term potentiation, is considered to be a mechanism by which memories are stored long term.",
       "ar": "وتُعدّ هذه العملية، المسماة بالتقوية طويلة المدى، آليةً تُخزَّن بها الذكريات على المدى الطويل.",
       "words": [
@@ -714,59 +950,82 @@
           "ar": "آلية",
           "kind": "word",
           "hard": true,
-          "arMatch": "آليةً"
+          "arMatch": "آليةً",
+          "note": "الطريقة أو النظام الدقيق الذي تعمل به عملية حيوية أو علمية."
+        },
+        {
+          "en": "long-term potentiation",
+          "ar": "التقوية طويلة المدى",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح في علم الأعصاب يصف تقوية الروابط بين الخلايا العصبية نتيجة تكرار التواصل بينها."
+        },
+        {
+          "en": "considered to be",
+          "ar": "تُعدّ / تُعتبر",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير علمي شائع يعني أنها تُصنّف أو يُنظر إليها بوصفها كذا."
+        },
+        {
+          "en": "by which",
+          "ar": "التي بها",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير وصل رسمي يبيّن الوسيلة أو الطريقة التي يتم بها الفعل."
+        },
+        {
+          "en": "long term",
+          "ar": "على المدى الطويل",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير ظرفي يعني لفترة زمنية ممتدة."
+        },
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "process",
-          "ar": "عملية",
+          "ar": "العملية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "called",
-          "ar": "يُسمى / يُدعى",
+          "ar": "المسماة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "long-term",
-          "ar": "على المدى الطويل",
+          "en": "is",
+          "ar": "تكون (للمبني للمجهول)",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "potentiation",
-          "ar": "تقوية (عصبية)",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "considered",
-          "ar": "تُعتبر",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memories",
-          "ar": "ذكريات",
+          "ar": "الذكريات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون (للجمع المبني للمجهول)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "stored",
-          "ar": "مخزّنة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "long",
-          "ar": "طويل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "term",
-          "ar": "مدى / مصطلح",
+          "ar": "تُخزَّن",
           "kind": "word",
           "hard": false
         }
@@ -774,8 +1033,8 @@
       "note": ""
     },
     {
-      "start": 79.21,
-      "end": 82.92,
+      "start": 79.54,
+      "end": 84.14,
       "en": "But how do some memories get lost? Age is one factor.",
       "ar": "لكن كيف تُفقد بعض الذكريات؟ التقدّم في العمر أحد العوامل.",
       "words": [
@@ -784,7 +1043,33 @@
           "ar": "عامل",
           "kind": "word",
           "hard": true,
-          "arMatch": "العوامل"
+          "arMatch": "العوامل",
+          "note": "أحد الأسباب أو العناصر التي تسهم في حدوث نتيجة معينة."
+        },
+        {
+          "en": "get lost",
+          "ar": "تُفقد / تضيع",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي شائع يعني الضياع أو الفقدان، ويشيع استخدامه في الكلام اليومي."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد للسؤال",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "some",
@@ -794,31 +1079,25 @@
         },
         {
           "en": "memories",
-          "ar": "ذكريات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "get",
-          "ar": "يحصل على / يصبح",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "lost",
-          "ar": "مفقود / ضائع",
+          "ar": "الذكريات",
           "kind": "word",
           "hard": false
         },
         {
           "en": "Age",
-          "ar": "عمر / يتقدّم في السن",
+          "ar": "التقدّم في العمر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "one",
-          "ar": "واحد",
+          "ar": "أحد",
           "kind": "word",
           "hard": false
         }
@@ -826,70 +1105,98 @@
       "note": ""
     },
     {
-      "start": 82.99,
-      "end": 89.93,
+      "start": 84.14,
+      "end": 90.82,
       "en": "As we get older, synapses begin to falter and weaken, affecting how easily we can retrieve memories.",
       "ar": "مع تقدّمنا في السن، تبدأ المشابك بالتعثّر والضعف، مما يؤثر على سهولة استرجاعنا للذكريات.",
       "words": [
         {
           "en": "falter",
-          "ar": "يتعثّر / يضعف",
+          "ar": "يتعثّر",
           "kind": "word",
           "hard": true,
-          "arMatch": "بالتعثّر"
+          "arMatch": "بالتعثّر",
+          "note": "فعل يعني يفقد ثباته وقوته ويبدأ بالاضطراب والتراجع."
         },
         {
           "en": "retrieve",
           "ar": "يسترجع",
           "kind": "word",
           "hard": true,
-          "arMatch": "استرجاعنا"
+          "arMatch": "استرجاعنا",
+          "note": "فعل يعني استعادة معلومة أو ذكرى مخزّنة من الذاكرة."
         },
         {
-          "en": "get",
-          "ar": "يحصل على / يصبح",
+          "en": "get older",
+          "ar": "نتقدّم في السن",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يومي طبيعي يعني التقدّم في العمر."
+        },
+        {
+          "en": "begin to",
+          "ar": "تبدأ في",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي يدل على الشروع في حدوث أمر ما."
+        },
+        {
+          "en": "As",
+          "ar": "مع / بينما",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "older",
-          "ar": "أكبر سناً",
+          "en": "we",
+          "ar": "نحن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "synapses",
-          "ar": "مشابك عصبية",
+          "ar": "المشابك العصبية",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "begin",
-          "ar": "يبدأ",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "weaken",
-          "ar": "يضعف",
+          "ar": "تضعف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "affecting",
-          "ar": "يؤثّر على",
+          "ar": "مما يؤثر على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "مدى",
           "kind": "word",
           "hard": false
         },
         {
           "en": "easily",
-          "ar": "بسهولة",
+          "ar": "سهولة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memories",
-          "ar": "ذكريات",
+          "ar": "الذكريات",
           "kind": "word",
           "hard": false
         }
@@ -897,27 +1204,41 @@
       "note": ""
     },
     {
-      "start": 90.0,
-      "end": 94.64,
+      "start": 90.82,
+      "end": 94.83,
       "en": "Scientists have several theories about what's behind this deterioration.",
       "ar": "ولدى العلماء عدة نظريات حول ما يقف وراء هذا التدهور.",
       "words": [
         {
           "en": "deterioration",
-          "ar": "التدهور / التراجع",
+          "ar": "التدهور",
           "kind": "word",
           "hard": true,
-          "arMatch": "التدهور"
+          "arMatch": "التدهور",
+          "note": "اسم يعني التراجع التدريجي في الحالة أو الكفاءة نحو الأسوأ."
+        },
+        {
+          "en": "what's behind",
+          "ar": "ما يقف وراء",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير مجازي شائع يُستخدم للسؤال عن السبب الحقيقي وراء ظاهرة ما."
         },
         {
           "en": "Scientists",
-          "ar": "علماء",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لديهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "several",
-          "ar": "عدة / عديد",
+          "ar": "عدة",
           "kind": "word",
           "hard": false
         },
@@ -929,13 +1250,13 @@
         },
         {
           "en": "about",
-          "ar": "حول / عن",
+          "ar": "حول",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "behind",
-          "ar": "خلف / وراء",
+          "en": "this",
+          "ar": "هذا",
           "kind": "word",
           "hard": false
         }
@@ -943,8 +1264,8 @@
       "note": ""
     },
     {
-      "start": 94.7,
-      "end": 99.93,
+      "start": 94.83,
+      "end": 100.62,
       "en": "From actual brain shrinkage — the hippocampus loses 5% of its neurons every decade,",
       "ar": "بدءاً من انكماش الدماغ الفعلي — إذ يفقد الحُصين 5% من خلاياه العصبية كل عقد،",
       "words": [
@@ -953,24 +1274,38 @@
           "ar": "انكماش",
           "kind": "word",
           "hard": true,
-          "arMatch": "انكماش"
+          "arMatch": "انكماش",
+          "note": "تقلّص الحجم أو النقصان التدريجي في الكتلة."
         },
         {
           "en": "decade",
           "ar": "عقد (10 سنوات)",
           "kind": "word",
           "hard": true,
-          "arMatch": "عقد"
+          "arMatch": "عقد",
+          "note": "فترة زمنية مدتها عشر سنوات."
+        },
+        {
+          "en": "From",
+          "ar": "بدءاً من",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "actual",
-          "ar": "فعلي / حقيقي",
+          "ar": "الفعلي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain",
           "ar": "الدماغ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
@@ -987,8 +1322,26 @@
           "hard": false
         },
         {
+          "en": "5",
+          "ar": "خمسة (5%)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "خاصته (ملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "neurons",
-          "ar": "الخلايا العصبية",
+          "ar": "خلاياه العصبية",
           "kind": "word",
           "hard": false
         },
@@ -1002,44 +1355,65 @@
       "note": ""
     },
     {
-      "start": 100.0,
-      "end": 103.62,
+      "start": 100.62,
+      "end": 104.2,
       "en": "for a total loss of 20% by the time you're 80 years old —",
       "ar": "بإجمالي خسارة 20% عند بلوغك الثمانين من العمر —",
       "words": [
         {
           "en": "total loss",
-          "ar": "إجمالي خسارة",
+          "ar": "خسارة إجمالية",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يعني مجموع الفقدان الكلّي المتراكم."
+        },
+        {
+          "en": "by the time",
+          "ar": "عند بلوغ / بحلول وقت",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني شائع يشير إلى اكتمال حدث ما قبل الوصول إلى لحظة معينة."
+        },
+        {
+          "en": "years old",
+          "ar": "عاماً من العمر",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير ثابت يأتي بعد الرقم للدلالة على عمر الشخص."
+        },
+        {
+          "en": "for",
+          "ar": "بإجمالي",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "total",
-          "ar": "إجمالي / كلي",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "loss",
-          "ar": "فقدان / خسارة",
+          "en": "of",
+          "ar": "قدره",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "time",
-          "ar": "وقت",
+          "en": "20",
+          "ar": "عشرون (20%)",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "years",
-          "ar": "سنوات",
+          "en": "you're",
+          "ar": "تكون / تبلغ",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "old",
-          "ar": "كبير في السن / قديم",
+          "en": "80",
+          "ar": "الثمانين",
           "kind": "word",
           "hard": false
         }
@@ -1047,27 +1421,47 @@
       "note": ""
     },
     {
-      "start": 103.69,
-      "end": 110.93,
+      "start": 104.2,
+      "end": 111.48,
       "en": "to the drop in the production of neurotransmitters like acetylcholine, which is vital to learning and memory.",
       "ar": "وصولاً إلى تراجع إنتاج نواقل عصبية مثل الأسيتيل كولين، الضروري جداً للتعلّم والذاكرة.",
       "words": [
         {
           "en": "vital",
-          "ar": "ضروري جداً / حيوي",
+          "ar": "ضروري جداً",
           "kind": "word",
           "hard": true,
-          "arMatch": "الضروري جداً"
+          "arMatch": "الضروري جداً",
+          "note": "صفة قوية تعني حيوي وأساسي لا غنى عنه."
         },
         {
-          "en": "drop",
-          "ar": "انخفاض / تراجع",
+          "en": "drop in",
+          "ar": "تراجع في",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يصف انخفاض مستوى أو معدل شيء ما."
+        },
+        {
+          "en": "to",
+          "ar": "وصولاً إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "production",
           "ar": "إنتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
@@ -1079,13 +1473,25 @@
         },
         {
           "en": "like",
-          "ar": "مثل / يحب",
+          "ar": "مثل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "acetylcholine",
-          "ar": "الأسيتيل كولين (ناقل عصبي)",
+          "ar": "الأسيتيل كولين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
           "kind": "word",
           "hard": false
         },
@@ -1096,8 +1502,14 @@
           "hard": false
         },
         {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "memory",
-          "ar": "ذاكرة / ذكرى",
+          "ar": "الذاكرة",
           "kind": "word",
           "hard": false
         }
@@ -1105,8 +1517,8 @@
       "note": ""
     },
     {
-      "start": 111.0,
-      "end": 115.16,
+      "start": 111.48,
+      "end": 115.56,
       "en": "These changes seem to affect how people retrieve stored information.",
       "ar": "ويبدو أن هذه التغيّرات تؤثر على كيفية استرجاع الناس للمعلومات المخزّنة.",
       "words": [
@@ -1115,41 +1527,55 @@
           "ar": "مخزّنة",
           "kind": "word",
           "hard": true,
-          "arMatch": "المخزّنة"
+          "arMatch": "المخزّنة",
+          "note": "صفة تعني محفوظة ومُودَعة في الذاكرة لاسترجاعها لاحقاً."
         },
         {
-          "en": "changes",
-          "ar": "تغيّرات / تغييرات",
+          "en": "seem to",
+          "ar": "يبدو أنها",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يُستخدم في السياق العلمي لبيان ما يظهر من الأدلة دون جزم مطلق."
+        },
+        {
+          "en": "These",
+          "ar": "هذه",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "seem",
-          "ar": "يبدو",
+          "en": "changes",
+          "ar": "التغيّرات",
           "kind": "word",
           "hard": false
         },
         {
           "en": "affect",
-          "ar": "يؤثّر على",
+          "ar": "تؤثر على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "people",
-          "ar": "ناس / أشخاص",
+          "ar": "الناس",
           "kind": "word",
           "hard": false
         },
         {
           "en": "retrieve",
-          "ar": "يسترجع",
+          "ar": "استرجاع",
           "kind": "word",
           "hard": false
         },
         {
           "en": "information",
-          "ar": "معلومات",
+          "ar": "المعلومات",
           "kind": "word",
           "hard": false
         }
@@ -1157,26 +1583,32 @@
       "note": ""
     },
     {
-      "start": 115.22,
-      "end": 117.77,
+      "start": 115.56,
+      "end": 118.42,
       "en": "Age also affects our memory-making abilities.",
       "ar": "كما يؤثر العمر أيضاً على قدراتنا في تكوين الذكريات.",
       "words": [
         {
-          "en": "abilities",
-          "ar": "قدرات",
+          "en": "Age",
+          "ar": "العمر",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "Age",
-          "ar": "عمر / يتقدّم في السن",
+          "en": "also",
+          "ar": "أيضاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "affects",
-          "ar": "يؤثّر على",
+          "ar": "يؤثر على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "لنا (ملكية)",
           "kind": "word",
           "hard": false
         },
@@ -1184,40 +1616,69 @@
           "en": "memory-making",
           "ar": "تكوين الذكريات",
           "kind": "word",
+          "hard": false,
+          "note": "صفة مركّبة تصف القدرة على بناء الذكريات وتشكيلها."
+        },
+        {
+          "en": "abilities",
+          "ar": "قدرات",
+          "kind": "word",
           "hard": false
         }
       ],
       "note": ""
     },
     {
-      "start": 117.83,
-      "end": 125.68,
+      "start": 118.42,
+      "end": 126.19,
       "en": "Memories are encoded most strongly when we're paying attention, when we're deeply engaged, and when information is meaningful to us.",
       "ar": "تُرمَّز الذكريات بأقوى صورة عندما ننتبه، وننخرط بعمق، وتكون المعلومات ذات معنى لنا.",
       "words": [
         {
           "en": "encoded",
-          "ar": "تُرمَّز / تُشفَّر",
+          "ar": "تُرمَّز",
           "kind": "word",
           "hard": true,
-          "arMatch": "تُرمَّز"
+          "arMatch": "تُرمَّز",
+          "note": "في علم الأعصاب تعني تحويل التجربة إلى شفرة عصبية قابلة للتخزين في الدماغ."
         },
         {
           "en": "meaningful",
           "ar": "ذات معنى",
           "kind": "word",
           "hard": true,
-          "arMatch": "ذات معنى"
+          "arMatch": "ذات معنى",
+          "note": "صفة تعني مهمّة ولها قيمة ودلالة شخصية لدى الإنسان."
+        },
+        {
+          "en": "paying attention",
+          "ar": "ننتبه / نركّز",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي ثابت يعني توجيه الانتباه والتركيز الكامل لشيء ما."
+        },
+        {
+          "en": "deeply engaged",
+          "ar": "منخرطين بعمق",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يصف الاندماج الذهني والعاطفي الكامل في تجربة أو نشاط."
         },
         {
           "en": "Memories",
-          "ar": "ذكريات",
+          "ar": "الذكريات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون (للمبني للمجهول)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "most",
-          "ar": "معظم / الأكثر",
+          "ar": "بأقصى",
           "kind": "word",
           "hard": false
         },
@@ -1228,32 +1689,44 @@
           "hard": false
         },
         {
-          "en": "paying",
-          "ar": "يولي (انتباهاً) / يدفع",
+          "en": "when",
+          "ar": "عندما",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "attention",
-          "ar": "انتباه / تركيز",
+          "en": "we're",
+          "ar": "نكون",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "deeply",
-          "ar": "بعمق",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "engaged",
-          "ar": "منخرط / متفاعل",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "information",
-          "ar": "معلومات",
+          "ar": "المعلومات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
           "kind": "word",
           "hard": false
         }
@@ -1261,8 +1734,8 @@
       "note": ""
     },
     {
-      "start": 125.74,
-      "end": 129.94,
+      "start": 126.19,
+      "end": 129.96,
       "en": "Mental and physical health problems, which tend to increase as we age,",
       "ar": "ومشكلات الصحة النفسية والجسدية، التي تميل للزيادة مع تقدّم العمر،",
       "words": [
@@ -1271,41 +1744,50 @@
           "ar": "تميل إلى",
           "kind": "word",
           "hard": true,
-          "arMatch": "تميل"
+          "arMatch": "تميل",
+          "note": "تعبير فعلي شائع يدل على وجود نزعة أو احتمال غالب لحدوث أمر ما."
+        },
+        {
+          "en": "health problems",
+          "ar": "مشكلات صحية",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شائع يشير إلى الاضطرابات أو المتاعب الصحية."
+        },
+        {
+          "en": "as we age",
+          "ar": "مع تقدّمنا في العمر",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية شائعة تعني كلما تقدّم الإنسان في السن."
         },
         {
           "en": "Mental",
-          "ar": "ذهني / نفسي",
+          "ar": "النفسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "physical",
-          "ar": "جسدي / بدني",
+          "ar": "الجسدية",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "health",
-          "ar": "صحة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "problems",
-          "ar": "مشكلات",
+          "en": "which",
+          "ar": "التي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "increase",
-          "ar": "يزداد / زيادة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "age",
-          "ar": "عمر / يتقدّم في السن",
+          "ar": "تزداد",
           "kind": "word",
           "hard": false
         }
@@ -1313,24 +1795,46 @@
       "note": ""
     },
     {
-      "start": 130.0,
-      "end": 134.77,
+      "start": 129.96,
+      "end": 135.74,
       "en": "interfere with our ability to pay attention, and thus act as memory thieves.",
       "ar": "تتداخل مع قدرتنا على الانتباه، فتعمل بذلك كلصوص للذاكرة.",
       "words": [
         {
           "en": "interfere with",
-          "ar": "تتداخل مع / تعيق",
+          "ar": "تتداخل مع",
           "kind": "word",
           "hard": true,
-          "arMatch": "تتداخل مع"
+          "arMatch": "تتداخل مع",
+          "note": "فعل مقترن بحرف جر يعني يعيق أو يعطّل سير عملية معينة."
         },
         {
           "en": "memory thieves",
           "ar": "لصوص الذاكرة",
           "kind": "slang",
           "hard": true,
-          "arMatch": "كلصوص للذاكرة"
+          "arMatch": "كلصوص للذاكرة",
+          "note": "تعبير مجازي حيّ يشبّه العوامل المُضعفة للتركيز باللصوص الذين يسرقون الذكريات."
+        },
+        {
+          "en": "pay attention",
+          "ar": "الانتباه / التركيز",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي ثابت يعني توجيه الانتباه والتركيز."
+        },
+        {
+          "en": "act as",
+          "ar": "تعمل بوصفها",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني أداء دور شيء ما أو القيام مقامه."
+        },
+        {
+          "en": "our",
+          "ar": "لنا (ملكية)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "ability",
@@ -1339,26 +1843,20 @@
           "hard": false
         },
         {
-          "en": "pay",
-          "ar": "يدفع",
+          "en": "to",
+          "ar": "على",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "attention",
-          "ar": "انتباه / تركيز",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "thus",
-          "ar": "وبالتالي / وهكذا",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "act",
-          "ar": "يتصرّف / يعمل كـ",
+          "ar": "بذلك",
           "kind": "word",
           "hard": false
         }
@@ -1366,8 +1864,8 @@
       "note": ""
     },
     {
-      "start": 134.84,
-      "end": 138.58,
+      "start": 135.74,
+      "end": 139.17,
       "en": "Another leading cause of memory problems is chronic stress.",
       "ar": "وسبب رئيسي آخر لمشكلات الذاكرة هو التوتر المزمن.",
       "words": [
@@ -1376,29 +1874,31 @@
           "ar": "التوتر المزمن",
           "kind": "word",
           "hard": true,
-          "arMatch": "التوتر المزمن"
+          "arMatch": "التوتر المزمن",
+          "note": "ضغط نفسي مستمر لفترات طويلة يُنهك الجسم والدماغ."
+        },
+        {
+          "en": "leading cause",
+          "ar": "سبب رئيسي",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شائع في التقارير العلمية والطبية يعني السبب الأبرز أو الأول."
         },
         {
           "en": "Another",
-          "ar": "آخر / أخرى",
+          "ar": "آخر",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "leading",
-          "ar": "رئيسي / بارز",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "cause",
-          "ar": "سبب / يُسبب",
+          "en": "of",
+          "ar": "من / لسبب",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memory",
-          "ar": "ذاكرة / ذكرى",
+          "ar": "الذاكرة",
           "kind": "word",
           "hard": false
         },
@@ -1407,29 +1907,49 @@
           "ar": "مشكلات",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
         }
       ],
       "note": ""
     },
     {
-      "start": 138.65,
-      "end": 144.42,
+      "start": 139.17,
+      "end": 145.3,
       "en": "When we're constantly overloaded with work and personal responsibilities, our bodies are on hyperalert.",
       "ar": "عندما نكون مثقلين باستمرار بالعمل والمسؤوليات الشخصية، تبقى أجسامنا في حالة تأهّب قصوى.",
       "words": [
         {
           "en": "overloaded",
-          "ar": "مثقل / محمّل فوق طاقته",
+          "ar": "مثقل",
           "kind": "word",
           "hard": true,
-          "arMatch": "مثقلين"
+          "arMatch": "مثقلين",
+          "note": "مُحمّل بأعباء ومهام تفوق الطاقة الطبيعية للتحمّل."
         },
         {
           "en": "hyperalert",
           "ar": "تأهّب قصوى",
           "kind": "word",
           "hard": true,
-          "arMatch": "تأهّب قصوى"
+          "arMatch": "تأهّب قصوى",
+          "note": "حالة استنفار ويقظة مفرطة تضع الجهاز العصبي تحت ضغط مستمر."
+        },
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we're",
+          "ar": "نكون",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "constantly",
@@ -1438,26 +1958,56 @@
           "hard": false
         },
         {
+          "en": "with",
+          "ar": "بسبب / مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "work",
-          "ar": "ينجح",
+          "ar": "العمل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "personal",
-          "ar": "شخصي",
+          "ar": "الشخصية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "responsibilities",
-          "ar": "مسؤوليات",
+          "ar": "المسؤوليات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "لنا (ملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "bodies",
-          "ar": "أجسام",
+          "ar": "أجسامنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "في حالة",
           "kind": "word",
           "hard": false
         }
@@ -1465,8 +2015,8 @@
       "note": ""
     },
     {
-      "start": 144.48,
-      "end": 150.68,
+      "start": 145.3,
+      "end": 151.35,
       "en": "This response has evolved from the physiological mechanism designed to make sure we can survive any crisis.",
       "ar": "تطوّرت هذه الاستجابة من الآلية الفسيولوجية المصممة لضمان نجاتنا من أي أزمة.",
       "words": [
@@ -1475,48 +2025,82 @@
           "ar": "تطوّرت",
           "kind": "word",
           "hard": true,
-          "arMatch": "تطوّرت"
+          "arMatch": "تطوّرت",
+          "note": "فعل يعني نشأت وتطوّرت تدريجياً عبر الزمن للتكيّف مع البيئة."
         },
         {
           "en": "survive",
           "ar": "ينجو",
           "kind": "word",
           "hard": true,
-          "arMatch": "نجاتنا"
+          "arMatch": "نجاتنا",
+          "note": "فعل يعني البقاء على قيد الحياة وتجاوز الخطر."
+        },
+        {
+          "en": "designed to",
+          "ar": "مصمّمة لضمان",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم لبيان الغرض أو الوظيفة التي أُعدّ لها شيء ما."
+        },
+        {
+          "en": "make sure",
+          "ar": "تضمن / تتأكد من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي شائع جداً يعني التأكد وضمان تحقق النتيجة."
+        },
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "response",
-          "ar": "استجابة / رد فعل",
+          "ar": "الاستجابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "قد (فعل مساعد)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "physiological",
-          "ar": "فسيولوجي / وظيفي",
+          "ar": "الفسيولوجية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "mechanism",
-          "ar": "آلية",
+          "ar": "الآلية",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "designed",
-          "ar": "صُمّمت",
+          "en": "we",
+          "ar": "نحن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "make",
-          "ar": "يجعل / يصنع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sure",
-          "ar": "متأكد",
+          "en": "can",
+          "ar": "نستطيع",
           "kind": "word",
           "hard": false
         },
@@ -1536,52 +2120,55 @@
       "note": ""
     },
     {
-      "start": 150.75,
-      "end": 154.83,
+      "start": 151.35,
+      "end": 156.03,
       "en": "Stress chemicals help mobilize energy and increase alertness.",
       "ar": "تساعد كيميائيات التوتر على تعبئة الطاقة وزيادة اليقظة.",
       "words": [
         {
           "en": "mobilize",
-          "ar": "تعبئة / حشد",
+          "ar": "تعبئة",
           "kind": "word",
           "hard": true,
-          "arMatch": "تعبئة"
+          "arMatch": "تعبئة",
+          "note": "فعل يعني استنفار الموارد أو الطاقة وتجهيزها للاستخدام الفوري."
         },
         {
           "en": "alertness",
           "ar": "اليقظة",
           "kind": "word",
           "hard": true,
-          "arMatch": "اليقظة"
+          "arMatch": "اليقظة",
+          "note": "حالة الانتباه الشديد والجاهزية الذهنية للاستجابة."
         },
         {
-          "en": "Stress",
-          "ar": "توتر / ضغط نفسي",
+          "en": "Stress chemicals",
+          "ar": "كيميائيات التوتر",
           "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "chemicals",
-          "ar": "مواد كيميائية",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "المواد والهرمونات التي يفرزها الجسم عند التعرّض للضغط النفسي مثل الأدرينالين والكورتيزول."
         },
         {
           "en": "help",
-          "ar": "يساعد",
+          "ar": "تساعد على",
           "kind": "word",
           "hard": false
         },
         {
           "en": "energy",
-          "ar": "طاقة",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "increase",
-          "ar": "يزداد / زيادة",
+          "ar": "زيادة",
           "kind": "word",
           "hard": false
         }
@@ -1589,51 +2176,65 @@
       "note": ""
     },
     {
-      "start": 154.9,
-      "end": 159.93,
+      "start": 156.03,
+      "end": 160.56,
       "en": "However, with chronic stress, our bodies become flooded with these chemicals,",
       "ar": "غير أنه مع التوتر المزمن، تغمر هذه المواد الكيميائية أجسامنا،",
       "words": [
         {
           "en": "flooded",
-          "ar": "تغمر / تفيض",
+          "ar": "تغمر",
           "kind": "word",
           "hard": true,
-          "arMatch": "تغمر"
+          "arMatch": "تغمر",
+          "note": "تعبير مجازي يعني الامتلاء المفرط بكمية كبيرة تفوق الحد الطبيعي."
+        },
+        {
+          "en": "chronic stress",
+          "ar": "التوتر المزمن",
+          "kind": "word",
+          "hard": false,
+          "note": "الضغط النفسي المستمر لفترات طويلة."
         },
         {
           "en": "However",
-          "ar": "مع ذلك",
+          "ar": "غير أنه",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "chronic",
-          "ar": "مزمن",
+          "en": "with",
+          "ar": "مع",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "stress",
-          "ar": "توتر / ضغط نفسي",
+          "en": "our",
+          "ar": "لنا (ملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "bodies",
-          "ar": "أجسام",
+          "ar": "أجسامنا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "become",
-          "ar": "يصبح",
+          "ar": "تصبح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
           "kind": "word",
           "hard": false
         },
         {
           "en": "chemicals",
-          "ar": "مواد كيميائية",
+          "ar": "المواد الكيميائية",
           "kind": "word",
           "hard": false
         }
@@ -1641,69 +2242,103 @@
       "note": ""
     },
     {
-      "start": 160.0,
-      "end": 167.95,
+      "start": 160.56,
+      "end": 168.14,
       "en": "resulting in a loss of brain cells and an inability to form new ones, which affects our ability to retain new information.",
       "ar": "مما يؤدي إلى فقدان خلايا دماغية وعجز عن تكوين خلايا جديدة، فيُضعف قدرتنا على الاحتفاظ بالمعلومات الجديدة.",
       "words": [
         {
           "en": "retain",
-          "ar": "يحتفظ بـ",
+          "ar": "الاحتفاظ",
           "kind": "word",
           "hard": true,
-          "arMatch": "الاحتفاظ"
+          "arMatch": "الاحتفاظ",
+          "note": "فعل يعني حفظ المعلومات في الذاكرة وعدم فقدانها."
         },
         {
-          "en": "resulting",
-          "ar": "ينتج عنه",
+          "en": "resulting in",
+          "ar": "مما يؤدي إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير سببي شائع يربط السبب بالنتيجة المباشرة المترتبة عليه."
+        },
+        {
+          "en": "brain cells",
+          "ar": "خلايا دماغية",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يعني الخلايا العصبية المكوّنة للدماغ."
+        },
+        {
+          "en": "new ones",
+          "ar": "خلايا جديدة",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم ones هنا لتفادي تكرار كلمة cells بمعنى «خلايا جديدة»."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "loss",
-          "ar": "فقدان / خسارة",
+          "ar": "فقدان",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "brain",
-          "ar": "الدماغ",
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "cells",
-          "ar": "خلايا",
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "inability",
-          "ar": "عجز / عدم قدرة",
+          "ar": "عجز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "على / عن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "form",
-          "ar": "يكوّن / يتشكّل / شكل",
+          "ar": "تكوين",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "new",
-          "ar": "جديد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "ones",
-          "ar": "تلك / آخرون",
+          "en": "which",
+          "ar": "الأمر الذي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "affects",
-          "ar": "يؤثّر على",
+          "ar": "يؤثر على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "لنا (ملكية)",
           "kind": "word",
           "hard": false
         },
@@ -1714,8 +2349,14 @@
           "hard": false
         },
         {
+          "en": "new",
+          "ar": "الجديدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "information",
-          "ar": "معلومات",
+          "ar": "المعلومات",
           "kind": "word",
           "hard": false
         }
@@ -1723,24 +2364,33 @@
       "note": ""
     },
     {
-      "start": 168.01,
-      "end": 174.7,
+      "start": 168.14,
+      "end": 174.73,
       "en": "Depression is another culprit. People who are depressed are 40% more likely to develop memory problems.",
       "ar": "الاكتئاب متّهم آخر؛ فالمصابون بالاكتئاب أكثر عرضة بنسبة 40% لتطوير مشكلات في الذاكرة.",
       "words": [
         {
           "en": "culprit",
-          "ar": "متّهم / سبب رئيسي",
+          "ar": "متّهم",
           "kind": "word",
           "hard": true,
-          "arMatch": "متّهم"
+          "arMatch": "متّهم",
+          "note": "تُستخدم مجازياً للإشارة إلى السبب المسؤول عن مشكلة أو ضرر ما."
         },
         {
           "en": "depressed",
           "ar": "مصاب بالاكتئاب",
           "kind": "word",
           "hard": true,
-          "arMatch": "فالمصابون بالاكتئاب"
+          "arMatch": "المصابون بالاكتئاب",
+          "note": "صفة تصف الشخص الذي يعاني من حالة الاكتئاب."
+        },
+        {
+          "en": "more likely to",
+          "ar": "أكثر عرضة لأن",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير إحصائي شائع يبيّن ارتفاع احتمال حدوث أمر معين مقارنة بغيره."
         },
         {
           "en": "Depression",
@@ -1749,38 +2399,50 @@
           "hard": false
         },
         {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "another",
-          "ar": "آخر / أخرى",
+          "ar": "آخر",
           "kind": "word",
           "hard": false
         },
         {
           "en": "People",
-          "ar": "ناس / أشخاص",
+          "ar": "الأشخاص",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "more",
-          "ar": "أكثر",
+          "en": "who",
+          "ar": "الذين",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "likely",
-          "ar": "محتمل / مُرجّح",
+          "en": "are",
+          "ar": "يكونون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "40",
+          "ar": "أربعون (40%)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "develop",
-          "ar": "يطوّر / ينمّي",
+          "ar": "يُصابوا بظهور / تطوير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memory",
-          "ar": "ذاكرة / ذكرى",
+          "ar": "الذاكرة",
           "kind": "word",
           "hard": false
         },
@@ -1794,21 +2456,29 @@
       "note": ""
     },
     {
-      "start": 174.77,
-      "end": 183.2,
+      "start": 174.73,
+      "end": 183.09,
       "en": "Low levels of serotonin, a neurotransmitter connected to arousal, may make depressed individuals less attentive to new information.",
       "ar": "فانخفاض مستويات السيروتونين، وهو ناقل عصبي مرتبط باليقظة، قد يجعل المكتئبين أقل انتباهاً للمعلومات الجديدة.",
       "words": [
         {
           "en": "attentive",
-          "ar": "منتبه / يقظ",
+          "ar": "منتبه",
           "kind": "word",
           "hard": true,
-          "arMatch": "انتباهاً"
+          "arMatch": "انتباهاً",
+          "note": "صفة تعني شديد الانتباه والتركيز لما يدور حوله."
+        },
+        {
+          "en": "connected to",
+          "ar": "مرتبط بمجال / مرتبط مع",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يعني له صلة أو علاقة مباشرة بشيء آخر."
         },
         {
           "en": "Low",
-          "ar": "منخفض",
+          "ar": "منخفضة",
           "kind": "word",
           "hard": false
         },
@@ -1819,8 +2489,20 @@
           "hard": false
         },
         {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "serotonin",
-          "ar": "السيروتونين (هرمون السعادة)",
+          "ar": "السيروتونين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -1831,32 +2513,32 @@
           "hard": false
         },
         {
-          "en": "connected",
-          "ar": "مرتبط / متصل",
+          "en": "arousal",
+          "ar": "اليقظة والاستثارة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "arousal",
-          "ar": "اليقظة / الاستثارة العصبية",
+          "en": "may",
+          "ar": "قد",
           "kind": "word",
           "hard": false
         },
         {
           "en": "make",
-          "ar": "يجعل / يصنع",
+          "ar": "تجعل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "depressed",
-          "ar": "مصاب بالاكتئاب",
+          "ar": "المكتئبين",
           "kind": "word",
           "hard": false
         },
         {
           "en": "individuals",
-          "ar": "أفراد",
+          "ar": "الأفراد",
           "kind": "word",
           "hard": false
         },
@@ -1867,14 +2549,20 @@
           "hard": false
         },
         {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "new",
-          "ar": "جديد",
+          "ar": "الجديدة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "information",
-          "ar": "معلومات",
+          "ar": "المعلومات",
           "kind": "word",
           "hard": false
         }
@@ -1882,46 +2570,62 @@
       "note": ""
     },
     {
-      "start": 183.26,
-      "end": 189.94,
+      "start": 183.09,
+      "end": 190.5,
       "en": "Dwelling on sad events in the past, another symptom of depression, makes it difficult to pay attention to the present,",
       "ar": "كما أن الاستغراق في أحداث الماضي الحزينة، وهو عَرَض آخر للاكتئاب، يصعّب الانتباه للحاضر،",
       "words": [
         {
           "en": "Dwelling on",
-          "ar": "الاستغراق في التفكير بـ",
+          "ar": "الاستغراق في التفكير",
           "kind": "word",
           "hard": true,
-          "arMatch": "الاستغراق في"
+          "arMatch": "الاستغراق في",
+          "note": "فعل مركّب يعني التفكير المطوّل والمتكرر في أمر محزن أو مزعج دون تجاوزه."
         },
         {
           "en": "symptom",
           "ar": "عَرَض",
           "kind": "word",
           "hard": true,
-          "arMatch": "عَرَض"
+          "arMatch": "عَرَض",
+          "note": "علامة جسدية أو نفسية تدل على وجود حالة مرضية."
+        },
+        {
+          "en": "in the past",
+          "ar": "في الماضي",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني ثابت يشير إلى الأحداث التي وقعت سابقاً."
+        },
+        {
+          "en": "pay attention to",
+          "ar": "الانتباه إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي شائع يعني توجيه التركيز والانتباه نحو شيء محدد."
         },
         {
           "en": "sad",
-          "ar": "حزين",
+          "ar": "الحزينة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "events",
-          "ar": "أحداث",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "past",
-          "ar": "الماضي",
+          "ar": "الأحداث",
           "kind": "word",
           "hard": false
         },
         {
           "en": "another",
-          "ar": "آخر / أخرى",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
@@ -1938,20 +2642,26 @@
           "hard": false
         },
         {
+          "en": "it",
+          "ar": "الأمر (ضمير تمهيدي)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "difficult",
-          "ar": "صعب",
+          "ar": "صعباً",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "pay",
-          "ar": "يدفع",
+          "en": "to",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "attention",
-          "ar": "انتباه / تركيز",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
@@ -1965,38 +2675,45 @@
       "note": ""
     },
     {
-      "start": 190.0,
-      "end": 193.12,
+      "start": 190.5,
+      "end": 193.53,
       "en": "affecting the ability to store short-term memories.",
       "ar": "مما يؤثر على القدرة على تخزين الذكريات قصيرة المدى.",
       "words": [
         {
-          "en": "store",
-          "ar": "تخزين",
+          "en": "short-term memories",
+          "ar": "الذكريات قصيرة المدى",
+          "kind": "word",
+          "hard": false,
+          "note": "الذكريات الحديثة التي تُحفظ مؤقتاً قبل انتقالها للتخزين طويل المدى."
+        },
+        {
+          "en": "affecting",
+          "ar": "مما يؤثر على",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "affecting",
-          "ar": "يؤثّر على",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "ability",
-          "ar": "قدرة",
+          "ar": "القدرة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "short-term",
-          "ar": "قصير المدى",
+          "en": "to",
+          "ar": "على",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "memories",
-          "ar": "ذكريات",
+          "en": "store",
+          "ar": "تخزين",
           "kind": "word",
           "hard": false
         }
@@ -2004,8 +2721,8 @@
       "note": ""
     },
     {
-      "start": 193.19,
-      "end": 197.0,
+      "start": 193.53,
+      "end": 198.05,
       "en": "Isolation, which is tied to depression, is another memory thief.",
       "ar": "والعزلة المرتبطة بالاكتئاب لصٌّ آخر من لصوص الذاكرة.",
       "words": [
@@ -2014,11 +2731,32 @@
           "ar": "العزلة",
           "kind": "word",
           "hard": true,
-          "arMatch": "والعزلة"
+          "arMatch": "العزلة",
+          "note": "الابتعاد والانفصال عن التواصل الاجتماعي مع الآخرين."
         },
         {
-          "en": "tied",
-          "ar": "مرتبط بـ",
+          "en": "tied to",
+          "ar": "مرتبطة مع",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي مجازي يعني وجود علاقة وثيقة بين أمرين."
+        },
+        {
+          "en": "memory thief",
+          "ar": "لصٌّ للذاكرة",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير مجازي يصف عاملاً يضعف الذاكرة ويحرم الدماغ من حفظ الذكريات."
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
           "kind": "word",
           "hard": false
         },
@@ -2030,19 +2768,7 @@
         },
         {
           "en": "another",
-          "ar": "آخر / أخرى",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "memory",
-          "ar": "ذاكرة / ذكرى",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "thief",
-          "ar": "لصّ",
+          "ar": "آخر",
           "kind": "word",
           "hard": false
         }
@@ -2050,8 +2776,8 @@
       "note": ""
     },
     {
-      "start": 197.06,
-      "end": 203.76,
+      "start": 198.05,
+      "end": 203.16,
       "en": "A study by the Harvard School of Public Health found that older people with high levels of social integration",
       "ar": "وجدت دراسة لكلية هارفارد للصحة العامة أن كبار السن ذوي الاندماج الاجتماعي العالي",
       "words": [
@@ -2060,59 +2786,81 @@
           "ar": "الاندماج الاجتماعي",
           "kind": "word",
           "hard": true,
-          "arMatch": "الاندماج الاجتماعي"
+          "arMatch": "الاندماج الاجتماعي",
+          "note": "المشاركة الفاعلة في العلاقات والأنشطة الاجتماعية داخل المجتمع."
+        },
+        {
+          "en": "Public Health",
+          "ar": "الصحة العامة",
+          "kind": "word",
+          "hard": false,
+          "note": "مجال علمي وطبي يُعنى بحماية صحة المجتمعات والوقاية من الأمراض."
+        },
+        {
+          "en": "older people",
+          "ar": "كبار السن",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير مهذّب وشائع للإشارة إلى المتقدّمين في العمر."
+        },
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "study",
-          "ar": "يدرس / دراسة",
+          "ar": "دراسة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "Harvard",
-          "ar": "جامعة هارفارد",
+          "en": "by",
+          "ar": "أجرتها",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "School",
-          "ar": "مدرسة / كلية",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "Public",
-          "ar": "عام",
+          "en": "Harvard School",
+          "ar": "كلية هارفارد",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "إحدى كليات جامعة هارفارد الأمريكية العريقة."
         },
         {
-          "en": "Health",
-          "ar": "صحة",
+          "en": "of",
+          "ar": "في / من",
           "kind": "word",
           "hard": false
         },
         {
           "en": "found",
-          "ar": "وجد",
+          "ar": "وجدت",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "older",
-          "ar": "أكبر سناً",
+          "en": "that",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "people",
-          "ar": "ناس / أشخاص",
+          "en": "with",
+          "ar": "ذوي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "high",
-          "ar": "عالٍ / مرتفع",
+          "ar": "عالية",
           "kind": "word",
           "hard": false
         },
@@ -2126,17 +2874,44 @@
       "note": ""
     },
     {
-      "start": 203.82,
-      "end": 207.21,
+      "start": 203.16,
+      "end": 207.4,
       "en": "had a slower rate of memory decline over a six-year period.",
       "ar": "شهدوا تراجعاً أبطأ في الذاكرة على مدى ست سنوات.",
       "words": [
         {
           "en": "decline",
-          "ar": "تراجع / انحدار",
+          "ar": "تراجع",
           "kind": "word",
           "hard": true,
-          "arMatch": "تراجعاً"
+          "arMatch": "تراجعاً",
+          "note": "انخفاض تدريجي في القدرة أو الأداء بمرور الوقت."
+        },
+        {
+          "en": "rate of",
+          "ar": "معدّل",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم لقياس سرعة حدوث تغيّر ما خلال فترة زمنية."
+        },
+        {
+          "en": "six-year period",
+          "ar": "فترة ست سنوات",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يحدد مدة الدراسة بست سنوات متواصلة."
+        },
+        {
+          "en": "had",
+          "ar": "شهدوا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "slower",
@@ -2145,26 +2920,14 @@
           "hard": false
         },
         {
-          "en": "rate",
-          "ar": "معدّل",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "memory",
-          "ar": "ذاكرة / ذكرى",
+          "ar": "الذاكرة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "six-year",
-          "ar": "لمدة ست سنوات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "period",
-          "ar": "فترة / مدة",
+          "en": "over",
+          "ar": "على مدى",
           "kind": "word",
           "hard": false
         }
@@ -2172,40 +2935,55 @@
       "note": ""
     },
     {
-      "start": 207.27,
-      "end": 213.98,
+      "start": 207.4,
+      "end": 214.12,
       "en": "The exact reason remains unclear, but experts suspect that social interaction gives our brain a mental workout.",
       "ar": "لا يزال السبب الدقيق غير واضح، لكن الخبراء يرجّحون أن التفاعل الاجتماعي يمنح الدماغ تمريناً ذهنياً.",
       "words": [
         {
           "en": "suspect",
-          "ar": "يرجّحون / يشتبهون",
+          "ar": "يرجّحون",
           "kind": "word",
           "hard": true,
-          "arMatch": "يرجّحون"
+          "arMatch": "يرجّحون",
+          "note": "في السياق العلمي تعني يظنون أو يرجّحون وجود تفسير معين بانتظار دليل قاطع."
         },
         {
           "en": "mental workout",
           "ar": "تمرين ذهني",
           "kind": "word",
           "hard": true,
-          "arMatch": "تمريناً ذهنياً"
+          "arMatch": "تمريناً ذهنياً",
+          "note": "تشبيه لطيف يصف النشاط الذي يُنشّط الدماغ كما يُنشّط التمرين الرياضي العضلات."
+        },
+        {
+          "en": "social interaction",
+          "ar": "التفاعل الاجتماعي",
+          "kind": "word",
+          "hard": false,
+          "note": "التواصل وتبادل الحديث والأنشطة مع الآخرين."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "exact",
-          "ar": "دقيق / مضبوط",
+          "ar": "الدقيق",
           "kind": "word",
           "hard": false
         },
         {
           "en": "reason",
-          "ar": "سبب",
+          "ar": "السبب",
           "kind": "word",
           "hard": false
         },
         {
           "en": "remains",
-          "ar": "يبقى / يظل",
+          "ar": "لا يزال",
           "kind": "word",
           "hard": false
         },
@@ -2216,26 +2994,32 @@
           "hard": false
         },
         {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "experts",
-          "ar": "خبراء",
+          "ar": "الخبراء",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "social",
-          "ar": "اجتماعي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "interaction",
-          "ar": "تفاعل",
+          "en": "that",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "gives",
-          "ar": "يعطي / يمنح",
+          "ar": "يمنح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "لنا (ملكية)",
           "kind": "word",
           "hard": false
         },
@@ -2244,13 +3028,19 @@
           "ar": "الدماغ",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
         }
       ],
       "note": ""
     },
     {
-      "start": 214.04,
-      "end": 218.26,
+      "start": 214.12,
+      "end": 218.58,
       "en": "Just like muscle strength, we have to use our brain or risk losing it.",
       "ar": "تماماً مثل قوة العضلات، علينا استخدام دماغنا وإلا خاطرنا بفقدانه.",
       "words": [
@@ -2259,35 +3049,63 @@
           "ar": "نخاطر بفقدان",
           "kind": "word",
           "hard": true,
-          "arMatch": "خاطرنا بفقدانه"
+          "arMatch": "خاطرنا بفقدانه",
+          "note": "تعبير يعني تعريض شيء ثمين لخطر الضياع أو التراجع."
         },
         {
-          "en": "like",
-          "ar": "مثل / يحب",
+          "en": "Just like",
+          "ar": "تماماً مثل",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير تشبيهي شائع يُستخدم للمقارنة المباشرة بين شيئين."
         },
         {
-          "en": "muscle",
-          "ar": "عضلة",
+          "en": "muscle strength",
+          "ar": "قوة العضلات",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "القدرة البدنية للعضلات التي تحافظ عليها الممارسة والتمرين."
         },
         {
-          "en": "strength",
-          "ar": "قوة",
+          "en": "have to",
+          "ar": "علينا أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير إلزامي شائع في الإنجليزية اليومية بمعنى يجب."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "use",
-          "ar": "يستخدم",
+          "ar": "نستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "لنا (ملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "وإلا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "إياه (الدماغ)",
           "kind": "word",
           "hard": false
         }
@@ -2295,8 +3113,8 @@
       "note": "إشارة للتعبير الإنجليزي الشهير Use it or lose it."
     },
     {
-      "start": 218.32,
-      "end": 224.29,
+      "start": 218.58,
+      "end": 224.14,
       "en": "But don't despair — there are several steps you can take to aid your brain in preserving your memories.",
       "ar": "لكن لا تيأس — فهناك عدة خطوات يمكنك اتخاذها لمساعدة دماغك في حفظ ذكرياتك.",
       "words": [
@@ -2305,18 +3123,39 @@
           "ar": "تيأس",
           "kind": "word",
           "hard": true,
-          "arMatch": "تيأس"
+          "arMatch": "تيأس",
+          "note": "فعل يعني فقدان الأمل والاستسلام للشعور بالعجز."
         },
         {
           "en": "preserving",
-          "ar": "حفظ / صون",
+          "ar": "حفظ",
           "kind": "word",
           "hard": true,
-          "arMatch": "حفظ"
+          "arMatch": "حفظ",
+          "note": "الحفاظ على الشيء سليماً وحمايته من التلف أو الضياع."
+        },
+        {
+          "en": "there are",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير وجودي شائع يُستخدم لتقديم أشياء أو خيارات متعددة."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لا (للنهي)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "several",
-          "ar": "عدة / عديد",
+          "ar": "عدة",
           "kind": "word",
           "hard": false
         },
@@ -2327,26 +3166,56 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "take",
-          "ar": "يأخذ / يتخذ",
+          "ar": "تتخذها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "aid",
-          "ar": "يساعد / يعين",
+          "ar": "مساعدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "لك (ملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memories",
-          "ar": "ذكريات",
+          "ar": "ذكرياتك",
           "kind": "word",
           "hard": false
         }
@@ -2354,8 +3223,8 @@
       "note": ""
     },
     {
-      "start": 224.35,
-      "end": 229.94,
+      "start": 224.14,
+      "end": 230.79,
       "en": "Make sure you keep physically active — increased blood flow to the brain is helpful — and eat well.",
       "ar": "احرص على البقاء نشيطاً بدنياً — فزيادة تدفّق الدم للدماغ مفيدة — وتناول طعاماً صحياً.",
       "words": [
@@ -2364,41 +3233,57 @@
           "ar": "تدفّق الدم",
           "kind": "word",
           "hard": true,
-          "arMatch": "تدفّق الدم"
+          "arMatch": "تدفّق الدم",
+          "note": "حركة الدم في الأوعية الدموية لتغذية الدماغ بالأكسجين."
         },
         {
-          "en": "Make",
-          "ar": "يجعل / يصنع",
+          "en": "Make sure",
+          "ar": "احرص على",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير أمري ودود وشائع يعني الحرص والتأكد من فعل شيء مهم."
         },
         {
-          "en": "sure",
-          "ar": "متأكد",
+          "en": "physically active",
+          "ar": "نشيطاً بدنياً",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يصف ممارسة الحركة والنشاط البدني بانتظام."
+        },
+        {
+          "en": "eat well",
+          "ar": "تناول طعاماً صحياً",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شائعة تعني الالتزام بتغذية جيدة ومتوازنة."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
         {
           "en": "keep",
-          "ar": "يحافظ على / يواصل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "physically",
-          "ar": "جسديًا",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "active",
-          "ar": "نشط",
+          "ar": "تبقى",
           "kind": "word",
           "hard": false
         },
         {
           "en": "increased",
-          "ar": "متزايد / زاد",
+          "ar": "زيادة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
@@ -2409,14 +3294,20 @@
           "hard": false
         },
         {
-          "en": "helpful",
-          "ar": "مفيد",
+          "en": "is",
+          "ar": "تكون",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "eat",
-          "ar": "يأكل",
+          "en": "helpful",
+          "ar": "مفيدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         }
@@ -2424,8 +3315,8 @@
       "note": ""
     },
     {
-      "start": 230.0,
-      "end": 234.07,
+      "start": 230.79,
+      "end": 234.63,
       "en": "Your brain needs all the right nutrients to keep functioning correctly.",
       "ar": "فدماغك يحتاج إلى كل العناصر الغذائية الصحيحة ليواصل عمله بكفاءة.",
       "words": [
@@ -2434,47 +3325,61 @@
           "ar": "العناصر الغذائية",
           "kind": "word",
           "hard": true,
-          "arMatch": "العناصر الغذائية"
+          "arMatch": "العناصر الغذائية",
+          "note": "المواد الأساسية في الطعام التي يحتاجها الجسم والدماغ للنمو والعمل السليم."
+        },
+        {
+          "en": "keep functioning",
+          "ar": "يواصل عمله",
+          "kind": "word",
+          "hard": false,
+          "note": "استخدام keep قبل الفعل المنتهي بلاحقة ing يدل على الاستمرار في الأداء دون توقف."
+        },
+        {
+          "en": "Your",
+          "ar": "لك (ملكية)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "needs",
-          "ar": "يحتاج",
+          "ar": "يحتاج إلى",
           "kind": "word",
           "hard": false
         },
         {
           "en": "all",
-          "ar": "كل / جميع",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "right",
-          "ar": "أيمن / صحيح",
+          "ar": "الصحيحة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "keep",
-          "ar": "يحافظ على / يواصل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "functioning",
-          "ar": "يعمل / يؤدي وظيفته",
+          "en": "to",
+          "ar": "لكي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "correctly",
-          "ar": "بشكل صحيح",
+          "ar": "بكفاءة وبشكل صحيح",
           "kind": "word",
           "hard": false
         }
@@ -2482,8 +3387,8 @@
       "note": ""
     },
     {
-      "start": 234.13,
-      "end": 239.94,
+      "start": 234.63,
+      "end": 240.06,
       "en": "And finally, give your brain a workout. Exposing your brain to challenges like learning a new language",
       "ar": "وأخيراً، مرّن دماغك؛ فتعريض دماغك لتحديات مثل تعلّم لغة جديدة",
       "words": [
@@ -2492,7 +3397,21 @@
           "ar": "تعريض",
           "kind": "word",
           "hard": true,
-          "arMatch": "فتعريض"
+          "arMatch": "تعريض",
+          "note": "جعل الشيء يواجه تجربة أو تحدياً جديداً لاكتساب فائدة أو خبرة."
+        },
+        {
+          "en": "a workout",
+          "ar": "تمريناً",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم هنا مجازياً بمعنى تدريب الدماغ وتنشيطه بتحديات ذهنية."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "finally",
@@ -2502,19 +3421,25 @@
         },
         {
           "en": "give",
-          "ar": "يعطي / يمنح",
+          "ar": "امنح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "لك (ملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغك",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "workout",
-          "ar": "تمرين",
+          "en": "to",
+          "ar": "إلى",
           "kind": "word",
           "hard": false
         },
@@ -2526,19 +3451,25 @@
         },
         {
           "en": "like",
-          "ar": "مثل / يحب",
+          "ar": "مثل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "learning",
-          "ar": "التعلّم",
+          "ar": "تعلّم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "new",
-          "ar": "جديد",
+          "ar": "جديدة",
           "kind": "word",
           "hard": false
         },
@@ -2552,8 +3483,8 @@
       "note": ""
     },
     {
-      "start": 240.0,
-      "end": 246.0,
+      "start": 240.06,
+      "end": 243.94,
       "en": "is one of the best defenses for keeping your memories intact.",
       "ar": "يُعدّ أحد أفضل خطوط الدفاع لإبقاء ذكرياتك سليمة.",
       "words": [
@@ -2562,36 +3493,51 @@
           "ar": "خطوط الدفاع",
           "kind": "word",
           "hard": true,
-          "arMatch": "خطوط الدفاع"
+          "arMatch": "خطوط الدفاع",
+          "note": "وسائل الحماية التي تقف في وجه التراجع أو الضرر."
         },
         {
           "en": "intact",
-          "ar": "سليمة / مصونة",
+          "ar": "سليمة",
           "kind": "word",
           "hard": true,
-          "arMatch": "سليمة"
+          "arMatch": "سليمة",
+          "note": "صفة تعني كاملة وسليمة لم يلحق بها تلف أو نقصان."
         },
         {
-          "en": "one",
-          "ar": "واحد",
+          "en": "one of the best",
+          "ar": "أحد أفضل",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير تفضيل شائع يُستخدم للإشارة إلى خيار من بين الأفضل على الإطلاق."
+        },
+        {
+          "en": "is",
+          "ar": "يُعدّ",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "best",
-          "ar": "الأفضل",
+          "en": "for",
+          "ar": "من أجل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "keeping",
-          "ar": "إبقاء / الحفاظ على",
+          "ar": "إبقاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "لك (ملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "memories",
-          "ar": "ذكريات",
+          "ar": "ذكرياتك",
           "kind": "word",
           "hard": false
         }

@@ -1,0 +1,3183 @@
+{
+  "id": "devops-cicd-in-100-seconds",
+  "order": 412,
+  "ytId": "scEDHsr3APg",
+  "title": "DevOps CI/CD Explained in 100 Seconds",
+  "titleAr": "شرح «DevOps» و«CI/CD» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "1:42",
+  "durationSec": 102,
+  "description": "يشرح هذا الدرس السريع من قناة «Fireship» مبادئ «DevOps» والتكامل والتسليم المستمر «CI/CD»، بدءاً من تجنّب تعارضات الدمج بين المطوّرين، وصولاً إلى أتمتة الاختبار والبناء والنشر عبر «GitHub Actions» وحاويات «Linux» السحابية.",
+  "summaryAr": "يستعرض الدرس في أقل من دقيقتين كيف تمنع ممارسات «DevOps» و«CI/CD» فوضى دمج الشيفرات البرمجية، مع مثال عملي لبناء مسار عمل آلي لتطبيق «Node.js» على «GitHub» يرفع سرعة التطوير وجودة البرمجيات.",
+  "thumbnail": "https://i.ytimg.com/vi/scEDHsr3APg/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات «DevOps» الأساسية مثل «continuous integration» و«shared repository» و«automated workflow»",
+    "فهم مشكلة «merge hell» وكيفية تجنّب التعارضات بين «back-end developer» و«front-end developer»",
+    "التعرّف على خطوات أتمتة النشر عبر «GitHub Actions» و«master branch» وحاويات «Linux»",
+    "استخدام الأفعال والتعابير العملية الشائعة مثل «go ahead» و«checks out» و«sets up» و«at the end of the day»",
+    "متابعة الشرح التقني المتسارع وفهم الربط الصوتي في العبارات البرمجية اليومية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "continuous integration",
+      "ar": "التكامل المستمر",
+      "note": "ممارسة دمج تعديلات المطوّرين في مستودع مشترك باستمرار مع اختبارها آلياً."
+    },
+    {
+      "en": "shared repository",
+      "ar": "مستودع مشترك",
+      "note": "مساحة مركزية يحفظ فيها جميع أعضاء الفريق شيفرات المشروع وتحديثاته."
+    },
+    {
+      "en": "automated workflow",
+      "ar": "سير عمل آلي",
+      "note": "سلسلة خطوات تُنفَّذ تلقائياً دون تدخّل بشري عند حدوث تعديل برمجي."
+    },
+    {
+      "en": "merge hell",
+      "ar": "جحيم الدمج",
+      "note": "تعبير برمجي يصف الفوضى والتعارضات المعقّدة عند دمج تغييرات متأخرة."
+    },
+    {
+      "en": "continuous integration pipeline",
+      "ar": "مسار التكامل المستمر",
+      "note": "خطوات متسلسلة تفحص الشيفرة وتبنيها وتنشرها تلقائياً عند كل تحديث."
+    },
+    {
+      "en": "master branch",
+      "ar": "الفرع الرئيسي",
+      "note": "المسار الأساسي للشيفرة المستقرة الجاهزة للنشر في مستودع «Git»."
+    },
+    {
+      "en": "Linux container",
+      "ar": "حاوية «Linux»",
+      "note": "بيئة تشغيل خفيفة ومعزولة لتنفيذ خطوات البناء والاختبار على السحابة."
+    },
+    {
+      "en": "code quality",
+      "ar": "جودة الشيفرة",
+      "note": "مدى نظافة الشيفرة البرمجية وخلوّها من الأخطاء وقابليتها للصيانة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "a set of practices",
+      "spoken": "ə se-təv prak-ti-siz",
+      "ar": "وصل نهاية «set» مع «of» المخفّفة بسلاسة في النطق السريع.",
+      "phonetic": "أَ سِتَڤ براكتِسِز"
+    },
+    {
+      "written": "on a daily basis",
+      "spoken": "o-nə day-lee bay-sis",
+      "ar": "دمج «on» مع «a» المخفّفة في مقطع سريع متصل.",
+      "phonetic": "أونَ دَيلي بَيسِس"
+    },
+    {
+      "written": "a bunch of time",
+      "spoken": "ə bun-chəv tym",
+      "ar": "تخفيف «of» وربطها مباشرةً بنهاية كلمة «bunch».",
+      "phonetic": "أَ بَنتشَڤ تايم"
+    },
+    {
+      "written": "checks out the code",
+      "spoken": "chek-sowt thə kohd",
+      "ar": "وصل صوت «s» في «checks» مباشرةً ببداية «out».",
+      "phonetic": "تشِكسَوت ذَ كود"
+    },
+    {
+      "written": "at the end of the day",
+      "spoken": "at thee en-dəv thə day",
+      "ar": "تخفيف «of» ووصلها بنهاية «end» في عبارة ختامية سريعة.",
+      "phonetic": "أَت ذي إِندَڤ ذَ دَي"
+    }
+  ],
+  "tags": [
+    "devops",
+    "ci-cd",
+    "github-actions",
+    "software-engineering",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "DevOps: a set of practices to build, test, and release",
+      "ar": "«DevOps»: مجموعة من الممارسات لبناء شيفرتك البرمجية واختبارها وإصدارها",
+      "note": "«DevOps» اختصار يجمع التطوير والعمليات لأتمتة إطلاق البرمجيات.",
+      "start": 0,
+      "end": 3.36,
+      "words": [
+        {
+          "en": "DevOps",
+          "ar": "«DevOps»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِڤ أوبس",
+          "note": "منهجية هندسية تجمع تطوير البرمجيات وتشغيلها لتسريع الإطلاق بجودة عالية.",
+          "arMatch": "«DevOps»"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "set",
+          "ar": "مجموعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "practices",
+          "ar": "الممارسات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براكتِسِز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "test",
+          "ar": "اختبار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِست",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "release",
+          "ar": "إصدار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِليس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "your code in small, frequent steps.",
+      "ar": "على خطوات صغيرة ومتكرّرة.",
+      "note": "",
+      "start": 3.36,
+      "end": 5.04,
+      "words": [
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك البرمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "small",
+          "ar": "صغيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمول",
+          "note": ""
+        },
+        {
+          "en": "frequent",
+          "ar": "متكرّرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فريكوِنت",
+          "note": ""
+        },
+        {
+          "en": "steps",
+          "ar": "خطوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِبس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "One of the core practices of DevOps is continuous integration,",
+      "ar": "إحدى الممارسات الجوهرية في «DevOps» هي التكامل المستمر،",
+      "note": "«continuous integration» تُختصر عادةً إلى «CI».",
+      "start": 5.04,
+      "end": 8.22,
+      "words": [
+        {
+          "en": "One",
+          "ar": "إحدى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "core",
+          "ar": "الجوهرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كور",
+          "note": ""
+        },
+        {
+          "en": "practices",
+          "ar": "الممارسات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براكتِسِز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "DevOps",
+          "ar": "ديف أوبس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤ أوبس",
+          "note": "منهجية تجمع بين تطوير البرمجيات وتشغيلها لتسريع إصدار التحديثات وتحسين الجودة."
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "continuous integration",
+          "ar": "التكامل المستمر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَنتِنيوَس إِنتِگرَيشِن",
+          "note": "دمج تعديلات المطوّرين باستمرار في مستودع مشترك مع التحقّق منها آلياً.",
+          "arMatch": "التكامل المستمر"
+        }
+      ]
+    },
+    {
+      "en": "which has developers commit their code to a shared repository,",
+      "ar": "والذي يدفع المطوّرين إلى إيداع شيفراتهم في مستودع مشترك،",
+      "note": "الفعل «commit» في «Git» يعني حفظ التعديلات وإيداعها في المستودع.",
+      "start": 8.22,
+      "end": 11.28,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يدفع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "developers",
+          "ar": "المطوّرين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤيلوبَرز",
+          "note": ""
+        },
+        {
+          "en": "commit",
+          "ar": "إيداع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمِت",
+          "note": "مصطلح برمجي يعني تسجيل التعديلات وحفظها رسمياً في مستودع الشيفرة.",
+          "arMatch": "إيداع"
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفراتهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "shared repository",
+          "ar": "مستودع مشترك",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "شَيرد رِبوزِتوري",
+          "note": "مخزن مركزي يجمع شيفرات المشروع ويتشارك فيه جميع المطوّرين.",
+          "arMatch": "مستودع مشترك"
+        }
+      ]
+    },
+    {
+      "en": "often on a daily basis.",
+      "ar": "وغالباً ما يتم ذلك بشكل يومي.",
+      "note": "",
+      "start": 11.28,
+      "end": 13.05,
+      "words": [
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفِن",
+          "note": ""
+        },
+        {
+          "en": "on a daily basis",
+          "ar": "بشكل يومي",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أون أَ دَيلي بَيسِس",
+          "note": "تعبير شائع يعني بصورة يومية ومنتظمة.",
+          "arMatch": "بشكل يومي"
+        }
+      ]
+    },
+    {
+      "en": "Each commit triggers an automated workflow on a CI server",
+      "ar": "كل عملية إيداع تُطلق سير عمل آلياً على خادم «CI»",
+      "note": "",
+      "start": 13.05,
+      "end": 16.05,
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "commit",
+          "ar": "عملية إيداع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمِت",
+          "note": ""
+        },
+        {
+          "en": "triggers",
+          "ar": "تُطلق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترِگَرز",
+          "note": "فعل يعني يُشغّل أو يُحفّز حدثاً تلقائياً فور وقوع إجراء معيّن.",
+          "arMatch": "تُطلق"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "automated workflow",
+          "ar": "سير عمل آلياً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوتومَيتِد وِركفلو",
+          "note": "سلسلة مهام برمجية تعمل تلقائياً للتحقّق من الشيفرة وبنائها.",
+          "arMatch": "سير عمل آلياً"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "CI server",
+          "ar": "خادم «CI»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سي آي سيرڤَر",
+          "note": "خادم مخصّص لتنفيذ اختبارات التكامل المستمر وبناء المشروع تلقائياً.",
+          "arMatch": "خادم «CI»"
+        }
+      ]
+    },
+    {
+      "en": "that can notify developers of any issues integrating their changes.",
+      "ar": "يستطيع إخطار المطوّرين بأي مشكلات أثناء دمج تغييراتهم.",
+      "note": "",
+      "start": 16.05,
+      "end": 19.14,
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "notify",
+          "ar": "إخطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوتِفاي",
+          "note": ""
+        },
+        {
+          "en": "developers",
+          "ar": "المطوّرين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤيلوبَرز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "بشأن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "issues",
+          "ar": "مشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشوز",
+          "note": ""
+        },
+        {
+          "en": "integrating",
+          "ar": "دمج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتِگرَيتِنگ",
+          "note": "عملية دمج التعديلات الجديدة مع بقية أجزاء المشروع البرمجي.",
+          "arMatch": "دمج"
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "changes",
+          "ar": "تغييراتهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "When a repo evolves in small steps like this,",
+      "ar": "عندما يتطوّر المستودع على خطوات صغيرة كهذه،",
+      "note": "كلمة «repo» اختصار شائع جداً لكلمة «repository».",
+      "start": 19.14,
+      "end": 21.36,
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "repo",
+          "ar": "المستودع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريبو",
+          "note": "اختصار شائع في البرمجة لكلمة «repository» أي مستودع الشيفرة.",
+          "arMatch": "المستودع"
+        },
+        {
+          "en": "evolves",
+          "ar": "يتطوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤولڤز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "small",
+          "ar": "صغيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمول",
+          "note": ""
+        },
+        {
+          "en": "steps",
+          "ar": "خطوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِبس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "it prevents what's known as merge hell.",
+      "ar": "فإنه يمنع ما يُعرف باسم جحيم الدمج.",
+      "note": "«merge hell» تعبير ساخر يصف تعارض الشيفرات المتراكمة.",
+      "start": 21.36,
+      "end": 23.16,
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "prevents",
+          "ar": "يمنع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِڤَنتس",
+          "note": ""
+        },
+        {
+          "en": "what's",
+          "ar": "ما هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَتس",
+          "note": ""
+        },
+        {
+          "en": "known",
+          "ar": "معروف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نون",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "باسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "merge hell",
+          "ar": "جحيم الدمج",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "ميرج هِل",
+          "note": "مصطلح دارج يصف صعوبة دمج فروع برمجية متباعدة مليئة بالتعارضات.",
+          "arMatch": "جحيم الدمج"
+        }
+      ]
+    },
+    {
+      "en": "Imagine Mary, your back-end developer, builds a new API for your product.",
+      "ar": "تخيّل أن ماري، مطوّرة الواجهة الخلفية لديك، تبني «API» جديدة لمنتجك.",
+      "note": "«API» تعني واجهة برمجة التطبيقات التي تتواصل عبرها الأنظمة.",
+      "start": 23.16,
+      "end": 27.21,
+      "words": [
+        {
+          "en": "Imagine",
+          "ar": "تخيّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِماجِن",
+          "note": ""
+        },
+        {
+          "en": "Mary",
+          "ar": "ماري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيري",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "back-end developer",
+          "ar": "مطوّرة الواجهة الخلفية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "باك إِند دِڤيلوبَر",
+          "note": "المطوّر المسؤول عن الخوادم وقواعد البيانات ومنطق التطبيق الداخلي.",
+          "arMatch": "مطوّرة الواجهة الخلفية"
+        },
+        {
+          "en": "builds",
+          "ar": "تبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلدز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "«API»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَي بي آي",
+          "note": "اختصار لواجهة برمجة التطبيقات التي تسمح بتبادل البيانات بين البرمجيات.",
+          "arMatch": "«API»"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "product",
+          "ar": "منتجك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برودَكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Shortly after, Jane, your front-end developer, starts work on a new UI.",
+      "ar": "وبعد ذلك بقليل، تبدأ جين، مطوّرة الواجهة الأمامية لديك، العمل على «UI» جديدة.",
+      "note": "",
+      "start": 27.21,
+      "end": 30.93,
+      "words": [
+        {
+          "en": "Shortly after",
+          "ar": "بعد ذلك بقليل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "شورتلي أفتَر",
+          "note": "عبارة زمنية تعني بعد وقت قصير من الحدث السابق."
+        },
+        {
+          "en": "Jane",
+          "ar": "جين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَين",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "front-end developer",
+          "ar": "مطوّرة الواجهة الأمامية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فرَنت إِند دِڤيلوبَر",
+          "note": "المطوّر المسؤول عن تصميم وبرمجة الواجهة التي يتفاعل معها المستخدم.",
+          "arMatch": "مطوّرة الواجهة الأمامية"
+        },
+        {
+          "en": "starts",
+          "ar": "تبدأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارتس",
+          "note": ""
+        },
+        {
+          "en": "work",
+          "ar": "العمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرك",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "UI",
+          "ar": "«UI»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "يو آي",
+          "note": "اختصار لواجهة المستخدم المرئية التي تظهر في التطبيق أو الموقع.",
+          "arMatch": "«UI»"
+        }
+      ]
+    },
+    {
+      "en": "A few months later, when it comes time to merge their features,",
+      "ar": "وبعد بضعة أشهر، عندما يحين وقت دمج ميزاتهما معاً،",
+      "note": "عبارة «when it comes time to» تعني عندما يحين الوقت لعمل شيء.",
+      "start": 30.93,
+      "end": 33.99,
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "few",
+          "ar": "بضعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيو",
+          "note": ""
+        },
+        {
+          "en": "months",
+          "ar": "أشهر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَنثس",
+          "note": ""
+        },
+        {
+          "en": "later",
+          "ar": "لاحقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَيتَر",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير فاعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "comes",
+          "ar": "يحين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمز",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "وقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "merge",
+          "ar": "دمج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميرج",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "features",
+          "ar": "ميزاتهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيتشَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "we find that they're completely incompatible.",
+      "ar": "نكتشف أنها غير متوافقة تماماً.",
+      "note": "",
+      "start": 33.99,
+      "end": 35.7,
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "find",
+          "ar": "نكتشف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "they're",
+          "ar": "هي تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "completely",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبليتلي",
+          "note": ""
+        },
+        {
+          "en": "incompatible",
+          "ar": "غير متوافقة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكَمباتِبِل",
+          "note": "صفة تعني أن الجزأين لا يستطيعان العمل معاً بسبب تعارض بنيوي.",
+          "arMatch": "غير متوافقة"
+        }
+      ]
+    },
+    {
+      "en": "The build fails, and we now have to spend",
+      "ar": "يفشل البناء، ونضطر الآن إلى إنفاق",
+      "note": "",
+      "start": 35.7,
+      "end": 37.95,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "البناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "fails",
+          "ar": "يفشل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيلز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "have to",
+          "ar": "نضطر إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاڤ تو",
+          "note": "تعبير يفيد الإلزام أو الضرورة للقيام بفعل معيّن."
+        },
+        {
+          "en": "spend",
+          "ar": "إنفاق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "a bunch of time and money resolving these conflicts.",
+      "ar": "الكثير من الوقت والمال في حل هذه التعارضات.",
+      "note": "",
+      "start": 37.95,
+      "end": 40.05,
+      "words": [
+        {
+          "en": "a bunch of",
+          "ar": "الكثير من",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَ بَنتش أَڤ",
+          "note": "تعبير محكي شائع يعني قدراً كبيراً من شيء ما.",
+          "arMatch": "الكثير من"
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "money",
+          "ar": "المال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَني",
+          "note": ""
+        },
+        {
+          "en": "resolving",
+          "ar": "حل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِزولڤِنگ",
+          "note": "معالجة المشكلات أو التعارضات البرمجية وإنهاؤها بنجاح.",
+          "arMatch": "حل"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "conflicts",
+          "ar": "التعارضات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونفلِكتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Let's go ahead and build a continuous integration pipeline now",
+      "ar": "هيا نمضِ قدماً ونبنِ مسار تكامل مستمرّ الآن",
+      "note": "«go ahead and» صيغة تشجيعية شائعة للبدء فوراً في التنفيذ.",
+      "start": 40.05,
+      "end": 42.93,
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "هيا بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "go ahead",
+          "ar": "نمضِ قدماً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گو أَهيد",
+          "note": "فعل مركّب شائع يُستخدم للمبادرة والبدء مباشرةً في خطوة عملية.",
+          "arMatch": "نمضِ قدماً"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "نبنِ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "continuous integration pipeline",
+          "ar": "مسار تكامل مستمراً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَنتِنيوَس إِنتِگرَيشِن بايبلاين",
+          "note": "سلسلة آلية متتابعة لاختبار الشيفرة وبنائها وتجهيزها للنشر.",
+          "arMatch": "مسار تكامل مستمرّ"
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to see how it prevents issues like this.",
+      "ar": "لنرى كيف يمنع مشكلات كهذه.",
+      "note": "",
+      "start": 42.93,
+      "end": 44.82,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "prevents",
+          "ar": "يمنع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِڤَنتس",
+          "note": ""
+        },
+        {
+          "en": "issues",
+          "ar": "مشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشوز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Here on GitHub, I have a Node.js web app.",
+      "ar": "هنا على «GitHub»، لديّ تطبيق ويب مبني ببيئة «Node.js».",
+      "note": "",
+      "start": 44.82,
+      "end": 46.98,
+      "words": [
+        {
+          "en": "Here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "GitHub",
+          "ar": "غيت هاب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت هَب",
+          "note": "منصة سحابية لاستضافة مشاريع البرمجة والتعاون عليها باستخدام نظام غيت."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لديّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "Node.js",
+          "ar": "«Node.js»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نود جَي إِس",
+          "note": "بيئة تشغيل مفتوحة المصدر لتنفيذ شيفرات «JavaScript» على الخادم.",
+          "arMatch": "«Node.js»"
+        },
+        {
+          "en": "web app",
+          "ar": "تطبيق ويب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِب أَب",
+          "note": "تطبيق برمجي يعمل مباشرةً داخل متصفّح الإنترنت."
+        }
+      ]
+    },
+    {
+      "en": "In order to deliver this out to my customers,",
+      "ar": "لكي أُسلّم هذا التطبيق إلى عملائي،",
+      "note": "",
+      "start": 46.98,
+      "end": 49.17,
+      "words": [
+        {
+          "en": "In order to",
+          "ar": "لكي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن أوردَر تو",
+          "note": "عبارة ربط رسمية توضّح الغاية أو الهدف من الفعل."
+        },
+        {
+          "en": "deliver",
+          "ar": "أُسلّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِلِڤَر",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا التطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "out",
+          "ar": "للخارج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "my",
+          "ar": "الخاصين بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماي",
+          "note": ""
+        },
+        {
+          "en": "customers",
+          "ar": "عملائي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَستَمَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "I need to run three commands: test, build, and deploy.",
+      "ar": "أحتاج إلى تشغيل ثلاثة أوامر: الاختبار، والبناء، والنشر.",
+      "note": "الأوامر الثلاثة تمثّل المراحل الأساسية في أي مسار «CI/CD».",
+      "start": 49.17,
+      "end": 52.14,
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "أحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "commands",
+          "ar": "أوامر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَماندز",
+          "note": ""
+        },
+        {
+          "en": "test",
+          "ar": "الاختبار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِست",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "البناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "deploy",
+          "ar": "النشر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِبلوي",
+          "note": "نشر النسخة الجاهزة من التطبيق على الخوادم لتصبح متاحة للمستخدمين.",
+          "arMatch": "النشر"
+        }
+      ]
+    },
+    {
+      "en": "I can automate this entire process in the cloud",
+      "ar": "أستطيع أتمتة هذه العملية بالكامل في السحابة",
+      "note": "",
+      "start": 52.14,
+      "end": 54.81,
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "أستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "automate",
+          "ar": "أتمتة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوتومَيت",
+          "note": "تحويل الخطوات المتكرّرة إلى مهام تعمل تلقائياً دون تدخّل يدوي.",
+          "arMatch": "أتمتة"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "entire",
+          "ar": "بالكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتايَر",
+          "note": ""
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسِس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cloud",
+          "ar": "السحابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "by using a CI service like GitHub Actions.",
+      "ar": "باستخدام خدمة تكامل مستمر مثل «GitHub Actions».",
+      "note": "",
+      "start": 54.81,
+      "end": 57.27,
+      "words": [
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "using",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "CI",
+          "ar": "تكامل مستمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي آي",
+          "note": ""
+        },
+        {
+          "en": "service",
+          "ar": "خدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيرڤِس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "GitHub Actions",
+          "ar": "«GitHub Actions»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گِت هَب أَكشِنز",
+          "note": "أداة مدمجة في «GitHub» لأتمتة اختبارات المشروع ونشره تلقائياً.",
+          "arMatch": "«GitHub Actions»"
+        }
+      ]
+    },
+    {
+      "en": "First, I create a workflow, and then I tell it to run",
+      "ar": "أولاً، أُنشئ سير عمل، ثم أوجّهه ليعمل",
+      "note": "",
+      "start": 57.27,
+      "end": 59.82,
+      "words": [
+        {
+          "en": "First",
+          "ar": "أولاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيرست",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "أُنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "workflow",
+          "ar": "سير عمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِركفلو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "tell",
+          "ar": "أوجّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِل",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "on every push to the master branch.",
+      "ar": "عند كل عملية دفع إلى الفرع الرئيسي.",
+      "note": "«push» في «Git» تعني رفع التعديلات المحلية إلى المستودع البعيد.",
+      "start": 59.82,
+      "end": 61.77,
+      "words": [
+        {
+          "en": "on",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "push",
+          "ar": "عملية دفع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بُش",
+          "note": "أمر في «Git» لرفع التعديلات المحفوظة محلياً إلى المستودع المشترك.",
+          "arMatch": "عملية دفع"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "master branch",
+          "ar": "الفرع الرئيسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ماستَر برانتش",
+          "note": "الفرع الأساسي للشيفرة المستقرة في مستودع المشروع.",
+          "arMatch": "الفرع الرئيسي"
+        }
+      ]
+    },
+    {
+      "en": "The event triggers a job that runs on a Linux container",
+      "ar": "يُطلق هذا الحدث مهمةً تعمل على حاوية «Linux»",
+      "note": "",
+      "start": 61.77,
+      "end": 64.8,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "event",
+          "ar": "الحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤَنت",
+          "note": ""
+        },
+        {
+          "en": "triggers",
+          "ar": "يُطلق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترِگَرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "job",
+          "ar": "مهمةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوب",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "runs",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَنز",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "Linux container",
+          "ar": "حاوية «Linux»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لِنِكس كَنتَينَر",
+          "note": "بيئة افتراضية خفيفة ومعزولة لتشغيل الأوامر البرمجية في السحابة.",
+          "arMatch": "حاوية «Linux»"
+        }
+      ]
+    },
+    {
+      "en": "in the cloud, and we tell the container",
+      "ar": "في السحابة، ونُخبر الحاوية",
+      "note": "",
+      "start": 64.8,
+      "end": 66.54,
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cloud",
+          "ar": "السحابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاود",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "tell",
+          "ar": "نُخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "container",
+          "ar": "الحاوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَينَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "what to do as a series of steps.",
+      "ar": "بما يجب فعله بوصفها سلسلةً من الخطوات.",
+      "note": "",
+      "start": 66.54,
+      "end": 68.19,
+      "words": [
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "تفعله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "series",
+          "ar": "سلسلةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيريز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "steps",
+          "ar": "الخطوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِبس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "First, it checks out the code in this GitHub repo,",
+      "ar": "أولاً، تسحب الشيفرة من مستودع «GitHub» هذا،",
+      "note": "الفعل المركّب «check out» في «Git» يعني جلب نسخة الشيفرة للعمل.",
+      "start": 68.19,
+      "end": 70.83,
+      "words": [
+        {
+          "en": "First",
+          "ar": "أولاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيرست",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "checks out",
+          "ar": "تسحب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تشِكس أوت",
+          "note": "فعل مركّب في «Git» يعني جلب نسخة من الشيفرة إلى بيئة التشغيل.",
+          "arMatch": "تسحب"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "GitHub",
+          "ar": "غيت هاب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت هَب",
+          "note": "منصة سحابية لاستضافة مشاريع البرمجة والتعاون عليها باستخدام نظام غيت."
+        },
+        {
+          "en": "repo",
+          "ar": "مستودع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريبو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "then sets up Node.js, installs my dependencies,",
+      "ar": "ثم تُهيّئ «Node.js»، وتُثبّت الاعتماديات البرمجية،",
+      "note": "«dependencies» هي المكتبات الخارجية التي يعتمد عليها المشروع.",
+      "start": 70.83,
+      "end": 73.41,
+      "words": [
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "sets up",
+          "ar": "تُهيّئ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِتس أَب",
+          "note": "فعل مركّب يعني إعداد وتجهيز بيئة التشغيل قبل بدء العمل.",
+          "arMatch": "تُهيّئ"
+        },
+        {
+          "en": "Node.js",
+          "ar": "«Node.js»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نود جَي إِس",
+          "note": "بيئة التشغيل المسؤولة عن تشغيل شيفرات المشروع وأوامره.",
+          "arMatch": "«Node.js»"
+        },
+        {
+          "en": "installs",
+          "ar": "تُثبّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستولز",
+          "note": ""
+        },
+        {
+          "en": "my",
+          "ar": "الخاصة بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماي",
+          "note": ""
+        },
+        {
+          "en": "dependencies",
+          "ar": "الاعتماديات البرمجية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِبِندَنسِز",
+          "note": "الحزم والمكتبات الخارجية التي يحتاجها التطبيق ليعمل بشكل صحيح.",
+          "arMatch": "الاعتماديات البرمجية"
+        }
+      ]
+    },
+    {
+      "en": "and runs my tests, build, and deploy commands.",
+      "ar": "وتُشغّل أوامر الاختبار والبناء والنشر الخاصة بي.",
+      "note": "",
+      "start": 73.41,
+      "end": 75.93,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "runs",
+          "ar": "تُشغّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَنز",
+          "note": ""
+        },
+        {
+          "en": "my",
+          "ar": "الخاصة بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماي",
+          "note": ""
+        },
+        {
+          "en": "tests",
+          "ar": "الاختبار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِستس",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "البناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "deploy",
+          "ar": "النشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِبلوي",
+          "note": ""
+        },
+        {
+          "en": "commands",
+          "ar": "أوامر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَماندز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now, anytime we commit code to the master branch in this repo,",
+      "ar": "والآن، في أي وقت نُودع فيه شيفرةً في الفرع الرئيسي بهذا المستودع،",
+      "note": "",
+      "start": 75.93,
+      "end": 78.96,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "anytime",
+          "ar": "في أي وقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنيتايم",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "commit",
+          "ar": "نُودع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمِت",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "master branch",
+          "ar": "الفرع الرئيسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ماستَر برانتش",
+          "note": "الفرع الأساسي للشيفرة المستقرة في مستودع المشروع."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "repo",
+          "ar": "المستودع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريبو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "it will run this workflow.",
+      "ar": "فإنه سيُشغّل سير العمل هذا.",
+      "note": "",
+      "start": 78.96,
+      "end": 80.07,
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "يُشغّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "workflow",
+          "ar": "سير العمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِركفلو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "If any of the steps fail, the bad software won't be delivered",
+      "ar": "وإذا فشلت أي خطوة من الخطوات، فلن يُسلَّم البرنامج المعطوب",
+      "note": "",
+      "start": 80.07,
+      "end": 83.16,
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "steps",
+          "ar": "الخطوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِبس",
+          "note": ""
+        },
+        {
+          "en": "fail",
+          "ar": "فشلت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "bad",
+          "ar": "المعطوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باد",
+          "note": ""
+        },
+        {
+          "en": "software",
+          "ar": "البرنامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوفتوير",
+          "note": ""
+        },
+        {
+          "en": "won't",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "delivered",
+          "ar": "يُسلَّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِلِڤَرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to our customers, and we'll automatically know",
+      "ar": "إلى عملائنا، وسنعرف تلقائياً",
+      "note": "",
+      "start": 83.16,
+      "end": 84.81,
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصين بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوَر",
+          "note": ""
+        },
+        {
+          "en": "customers",
+          "ar": "عملائنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَستَمَرز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "we'll",
+          "ar": "سوف نعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويل",
+          "note": ""
+        },
+        {
+          "en": "automatically",
+          "ar": "تلقائياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوتوماتِكلي",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "نعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "there's an issue that needs to be addressed.",
+      "ar": "أن هناك مشكلةً تحتاج إلى معالجة.",
+      "note": "الفعل «address» في سياق المشكلات يعني معالجتها والتعامل معها.",
+      "start": 84.81,
+      "end": 86.25,
+      "words": [
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَيرز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "issue",
+          "ar": "مشكلةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشو",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "needs",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "addressed",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَدرِست",
+          "note": "فعل رسمي يعني معالجة مشكلة أو التعامل معها لحلّها.",
+          "arMatch": "معالجة"
+        }
+      ]
+    },
+    {
+      "en": "At the end of the day, CI/CD offers two main benefits.",
+      "ar": "في نهاية المطاف، يوفّر «CI/CD» فائدتين رئيسيتين.",
+      "note": "تعبير «at the end of the day» يُستخدم لتلخيص الخلاصة.",
+      "start": 86.25,
+      "end": 89.34,
+      "words": [
+        {
+          "en": "At the end of the day",
+          "ar": "في نهاية المطاف",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَت ذي إِند أَڤ ذَ دَي",
+          "note": "تعبير شائع يُستخدم لتقديم الخلاصة أو النتيجة الأهم.",
+          "arMatch": "في نهاية المطاف"
+        },
+        {
+          "en": "CI/CD",
+          "ar": "التكامل والتسليم المستمر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سي آي سي دي",
+          "note": "اختصار يجمع التكامل المستمر والتسليم أو النشر المستمر للبرمجيات.",
+          "arMatch": "«CI/CD»"
+        },
+        {
+          "en": "offers",
+          "ar": "يوفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفَرز",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "main",
+          "ar": "رئيسيتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَين",
+          "note": ""
+        },
+        {
+          "en": "benefits",
+          "ar": "فائدتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِنِفِتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It helps you automate things that would otherwise",
+      "ar": "فهو يساعدك على أتمتة أمور كان سيتعيّن لولا ذلك",
+      "note": "",
+      "start": 89.34,
+      "end": 91.2,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "helps",
+          "ar": "يساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلبس",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "automate",
+          "ar": "أتمتة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوتومَيت",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "أمور",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "كان سيتعيّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُد",
+          "note": ""
+        },
+        {
+          "en": "otherwise",
+          "ar": "لولا ذلك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَذَروايز",
+          "note": "ظرف يعني وإلا أو في غياب هذه الأتمتة.",
+          "arMatch": "لولا ذلك"
+        }
+      ]
+    },
+    {
+      "en": "have to be done manually by developers.",
+      "ar": "يدوياً على يد المطوّرين.",
+      "note": "",
+      "start": 91.2,
+      "end": 93,
+      "words": [
+        {
+          "en": "have to",
+          "ar": "يجب أن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاڤ تو",
+          "note": "تعبير يفيد الضرورة أو الإلزام."
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "done",
+          "ar": "تنفيذها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَن",
+          "note": ""
+        },
+        {
+          "en": "manually",
+          "ar": "يدوياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مانيوالي",
+          "note": "بطريقة يدوية يباشرها الإنسان خطوة بخطوة دون أتمتة.",
+          "arMatch": "يدوياً"
+        },
+        {
+          "en": "by",
+          "ar": "من قِبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "developers",
+          "ar": "المطوّرين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤيلوبَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "That will increase your velocity, but it also detects small problems early",
+      "ar": "وهذا سيرفع سرعة إنجازك، كما أنه يكتشف المشكلات الصغيرة مبكراً",
+      "note": "«velocity» في هندسة البرمجيات تعني وتيرة وسرعة تسليم الميزات.",
+      "start": 93,
+      "end": 96.63,
+      "words": [
+        {
+          "en": "That",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "increase",
+          "ar": "يرفع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكريس",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "سرعة إنجازك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤِلوسِتي",
+          "note": "مصطلح شائع في فرق التطوير يقيس وتيرة إنجاز الميزات وإطلاقها.",
+          "arMatch": "سرعة إنجازك"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "detects",
+          "ar": "يكتشف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِتِكتس",
+          "note": "فعل يعني يرصد أو يكتشف خطأً أو مشكلةً قبل تفاقمها.",
+          "arMatch": "يكتشف"
+        },
+        {
+          "en": "small",
+          "ar": "الصغيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمول",
+          "note": ""
+        },
+        {
+          "en": "problems",
+          "ar": "المشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلِمز",
+          "note": ""
+        },
+        {
+          "en": "early",
+          "ar": "مبكراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيرلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "before they can grow into major disasters,",
+      "ar": "قبل أن تكبر وتتحوّل إلى كوارث جسيمة،",
+      "note": "",
+      "start": 96.63,
+      "end": 98.73,
+      "words": [
+        {
+          "en": "before",
+          "ar": "قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِفور",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "grow",
+          "ar": "تكبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرو",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "major",
+          "ar": "جسيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيجَر",
+          "note": ""
+        },
+        {
+          "en": "disasters",
+          "ar": "كوارث",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِزاستَرز",
+          "note": "أعطال أو إخفاقات ضخمة يصعب إصلاحها بعد الإطلاق.",
+          "arMatch": "كوارث"
+        }
+      ]
+    },
+    {
+      "en": "and that results in higher code quality.",
+      "ar": "وهذا يؤدّي إلى جودة شيفرة أعلى.",
+      "note": "«results in» فعل مركّب يعني يُفضي إلى نتيجة معيّنة.",
+      "start": 98.73,
+      "end": 100.94,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "results in",
+          "ar": "يؤدّي إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِزَلتس إِن",
+          "note": "فعل مركّب رسمي يعني يُنتج عنه أو يُفضي إلى أثر معيّن.",
+          "arMatch": "يؤدّي إلى"
+        },
+        {
+          "en": "higher",
+          "ar": "أعلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايَر",
+          "note": ""
+        },
+        {
+          "en": "code quality",
+          "ar": "جودة شيفرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كود كوالِتي",
+          "note": "مقياس لكفاءة الشيفرة البرمجية وموثوقيتها وسهولة صيانتها.",
+          "arMatch": "جودة شيفرة"
+        }
+      ]
+    }
+  ]
+}

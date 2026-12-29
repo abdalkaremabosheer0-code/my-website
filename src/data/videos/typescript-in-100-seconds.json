@@ -1,0 +1,3394 @@
+{
+  "id": "typescript-in-100-seconds",
+  "order": 58,
+  "title": "TypeScript in 100 Seconds — Fireship",
+  "category": "technology",
+  "ytId": "zQnBQ4tB3ZA",
+  "durationSec": 134,
+  "summaryAr": "مقدمة سريعة ومكثّفة من قناة Fireship تشرح لغة TypeScript بوصفها امتداداً صارماً للغة JavaScript يضيف التحقق الثابت من الأنواع قبل التشغيل، وتستعرض آلية التحويل عبر أمر tsc وملف tsconfig، والأنواع الصريحة والضمنية والواجهات المخصصة، وكيف يمنحك ذلك إكمالاً تلقائياً فورياً داخل محرر الأكواد.",
+  "lines": [
+    {
+      "start": 0.32,
+      "end": 4.32,
+      "en": "TypeScript: validate your JavaScript ahead of time with static type checking.",
+      "ar": "TypeScript: تحقّق من شيفرة JavaScript مسبقاً عبر فحص الأنواع الثابت.",
+      "note": "في النطق الأمريكي ahead of تندمج سريعاً إلى uh-hed-uv.",
+      "words": [
+        {
+          "en": "validate",
+          "ar": "تحقّق من",
+          "arMatch": "تحقّق من",
+          "phonetic": "va-luh-dayt",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل يعني التحقق من صحة البيانات أو الشيفرة قبل التنفيذ."
+        },
+        {
+          "en": "static",
+          "ar": "الثابت",
+          "arMatch": "الثابت",
+          "phonetic": "sta-dik",
+          "kind": "word",
+          "hard": true,
+          "note": "حرف t الثاني يُنطق دالاً خفيفة (Flap T) في الأمريكية."
+        },
+        {
+          "en": "ahead of time",
+          "ar": "مسبقاً",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة تعني مسبقاً أو قبل حدوث الشيء، وهنا قبل تشغيل الكود."
+        },
+        {
+          "en": "type checking",
+          "ar": "فحص الأنواع",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح برمجي يعني التحقق من تطابق أنواع البيانات قبل التشغيل."
+        },
+        {
+          "en": "TypeScript",
+          "ar": "لغة تايب سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 4.32,
+      "end": 6.56,
+      "en": "JavaScript is a dynamic language where we can",
+      "ar": "لغة JavaScript ديناميكية حيث يمكننا",
+      "note": "",
+      "words": [
+        {
+          "en": "dynamic",
+          "ar": "ديناميكية",
+          "arMatch": "ديناميكية",
+          "phonetic": "dy-na-mik",
+          "kind": "word",
+          "hard": true,
+          "note": "لغة تحدّد أنواع المتغيرات أثناء التشغيل لا قبله."
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "lang-gwij"
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 6.56,
+      "end": 9.2,
+      "en": "do all kinds of crazy things, like reference variables",
+      "ar": "فعل شتى الأمور الجنونية، مثل الإشارة إلى متغيرات",
+      "note": "kinds of تُختصر في الكلام الأمريكي السريع إلى kyn-zuh.",
+      "words": [
+        {
+          "en": "reference",
+          "ar": "الإشارة إلى",
+          "arMatch": "الإشارة إلى",
+          "phonetic": "ref-runs",
+          "kind": "word",
+          "hard": true,
+          "note": "تُستخدم هنا كفعل بمعنى استدعاء متغير أو الإشارة إليه."
+        },
+        {
+          "en": "variables",
+          "ar": "متغيرات",
+          "arMatch": "متغيرات",
+          "phonetic": "vehr-ee-uh-bulz",
+          "kind": "word",
+          "hard": true,
+          "note": "تبدأ بصوت ڤ واضح مع تشديد المقطع الأول vehr."
+        },
+        {
+          "en": "all kinds of",
+          "ar": "شتى أنواع",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني مختلف الأنواع أو الكثير من الأشياء المتنوعة."
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "crazy",
+          "ar": "الجنونية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kray-zee",
+          "note": "تُستخدم مجازياً للتعبير عن سلوك غير متوقع أو متساهل."
+        },
+        {
+          "en": "things",
+          "ar": "الأمور",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 9.2,
+      "end": 12,
+      "en": "that don't exist or work with objects of an unknown shape.",
+      "ar": "غير موجودة أصلاً، أو التعامل مع كائنات ذات بنية مجهولة.",
+      "note": "",
+      "words": [
+        {
+          "en": "objects",
+          "ar": "كائنات",
+          "arMatch": "كائنات",
+          "phonetic": "ahb-jekts",
+          "kind": "word",
+          "hard": true,
+          "note": "تبدأ بصوت o أمريكي مفتوح (ah) لأنها اسم بمعنى كائنات."
+        },
+        {
+          "en": "unknown",
+          "ar": "مجهولة",
+          "arMatch": "مجهولة",
+          "phonetic": "un-nohn",
+          "kind": "word",
+          "hard": true,
+          "note": "حرف k صامت تماماً والمقطع الثاني هو المشدّد."
+        },
+        {
+          "en": "work with",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني العمل على شيء أو التعامل معه برمجياً."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exist",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ig-zist"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "ذات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "shape",
+          "ar": "بنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "shayp",
+          "note": "في TypeScript تعني هيكل الكائن وخصائصه."
+        }
+      ]
+    },
+    {
+      "start": 12,
+      "end": 13.84,
+      "en": "The code is interpreted by a browser,",
+      "ar": "يُفسَّر الكود مباشرة عبر المتصفح،",
+      "note": "",
+      "words": [
+        {
+          "en": "interpreted",
+          "ar": "يُفسَّر",
+          "arMatch": "يُفسَّر",
+          "phonetic": "in-ter-pruh-did",
+          "kind": "word",
+          "hard": true,
+          "note": "يُنفَّذ سطراً بسطر دون ترجمة مسبقة؛ لاحظ صوت Flap T."
+        },
+        {
+          "en": "The",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "code",
+          "ar": "الكود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kohd"
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد للمبني للمجهول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "brow-zer"
+        }
+      ]
+    },
+    {
+      "start": 13.84,
+      "end": 15.76,
+      "en": "but if your code is broken, you won't catch it",
+      "ar": "لكن إذا كان كودك معطوباً، فلن تكتشف ذلك",
+      "note": "catch it تُربط صوتياً في الأمريكية إلى ka-chit.",
+      "words": [
+        {
+          "en": "broken",
+          "ar": "معطوباً",
+          "arMatch": "معطوباً",
+          "phonetic": "broh-kun",
+          "kind": "word",
+          "hard": true,
+          "note": "في البرمجة تعني كوداً به خلل يمنعه من العمل السليم."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "code",
+          "ar": "كودك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "won't",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "catch",
+          "ar": "تكتشف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kach",
+          "note": "تُستخدم مع الأخطاء بمعنى رصد الخطأ أو التقاطه."
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 15.76,
+      "end": 18,
+      "en": "until runtime when the browser throws an error.",
+      "ar": "حتى وقت التشغيل حين يطلق المتصفح رسالة خطأ.",
+      "note": "",
+      "words": [
+        {
+          "en": "runtime",
+          "ar": "وقت التشغيل",
+          "arMatch": "وقت التشغيل",
+          "phonetic": "run-tym",
+          "kind": "word",
+          "hard": true,
+          "note": "اللحظة التي يعمل فيها البرنامج فعلياً لدى المستخدم."
+        },
+        {
+          "en": "throws",
+          "ar": "يطلق",
+          "arMatch": "يطلق",
+          "phonetic": "throhz",
+          "kind": "word",
+          "hard": true,
+          "note": "throw an error تعبير برمجي يعني إطلاق استثناء أو خطأ."
+        },
+        {
+          "en": "until",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "حين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "error",
+          "ar": "خطأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ehr-er"
+        }
+      ]
+    },
+    {
+      "start": 18,
+      "end": 20,
+      "en": "TypeScript prevents errors like this from ever",
+      "ar": "تمنع TypeScript أخطاءً كهذه من",
+      "note": "",
+      "words": [
+        {
+          "en": "prevents",
+          "ar": "تمنع",
+          "arMatch": "تمنع",
+          "phonetic": "pri-vents",
+          "kind": "word",
+          "hard": true,
+          "note": "تبدأ بصوت ڤ واضح في المقطع المشدّد vents."
+        },
+        {
+          "en": "TypeScript",
+          "ar": "لغة تايب سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "errors",
+          "ar": "أخطاءً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ehr-erz"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ever",
+          "ar": "إطلاقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "eh-ver",
+          "note": "تُضاف قبل الفعل لتأكيد منع حدوثه مطلقاً."
+        }
+      ]
+    },
+    {
+      "start": 20,
+      "end": 22.4,
+      "en": "happening by extending JavaScript with types.",
+      "ar": "الحدوث عبر توسيع JavaScript بإضافة الأنواع.",
+      "note": "",
+      "words": [
+        {
+          "en": "extending",
+          "ar": "توسيع",
+          "arMatch": "توسيع",
+          "phonetic": "ik-sten-ding",
+          "kind": "word",
+          "hard": true,
+          "note": "تعني البناء على لغة قائمة بإضافة قدرات جديدة لها."
+        },
+        {
+          "en": "happening",
+          "ar": "الحدوث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ha-puh-ning"
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "بإضافة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "types",
+          "ar": "الأنواع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "typs"
+        }
+      ]
+    },
+    {
+      "start": 22.4,
+      "end": 25.04,
+      "en": "The language is a strict superset of JavaScript,",
+      "ar": "اللغة هي امتداد شامل وصارم للغة JavaScript،",
+      "note": "",
+      "words": [
+        {
+          "en": "superset",
+          "ar": "امتداد شامل",
+          "arMatch": "امتداد شامل",
+          "phonetic": "soo-per-set",
+          "kind": "word",
+          "hard": true,
+          "note": "مصطلح يعني أن كل كود JavaScript صالح تلقائياً فيها."
+        },
+        {
+          "en": "The",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "language",
+          "ar": "اللغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "strict",
+          "ar": "صارم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "strikt"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 25.04,
+      "end": 27.04,
+      "en": "which means when you open up a TS file,",
+      "ar": "ما يعني أنه عند فتح ملف TS،",
+      "note": "open up تُربط إلى oh-puh-nup بحركة سلسة.",
+      "words": [
+        {
+          "en": "which means",
+          "ar": "ما يعني",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ربط شائعة تُستخدم لتوضيح النتيجة المباشرة لما سبق."
+        },
+        {
+          "en": "open up",
+          "ar": "فتح",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني فتح ملف أو نافذة للبدء بالعمل عليها."
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "TS",
+          "ar": "تايب سكريبت (اختصار)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fyl"
+        }
+      ]
+    },
+    {
+      "start": 27.04,
+      "end": 28.88,
+      "en": "you can write plain JavaScript with all",
+      "ar": "يمكنك كتابة JavaScript عادية مع بقاء كل",
+      "note": "",
+      "words": [
+        {
+          "en": "plain",
+          "ar": "عادية",
+          "arMatch": "عادية",
+          "phonetic": "playn",
+          "kind": "word",
+          "hard": true,
+          "note": "تعني شيفرة بسيطة دون إضافات أو ميزات متقدمة."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "write",
+          "ar": "كتابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ryt"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 28.88,
+      "end": 31.2,
+      "en": "of its extra features being completely optional.",
+      "ar": "ميزاتها الإضافية اختيارية بالكامل.",
+      "note": "",
+      "words": [
+        {
+          "en": "optional",
+          "ar": "اختيارية",
+          "arMatch": "اختيارية",
+          "phonetic": "ahp-shuh-nul",
+          "kind": "word",
+          "hard": true,
+          "note": "تبدأ بصوت o أمريكي مفتوح (ah) والمقطع tion يُنطق شُن."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "extra",
+          "ar": "الإضافية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "features",
+          "ar": "ميزاتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fee-cherz"
+        },
+        {
+          "en": "being",
+          "ar": "كونها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "completely",
+          "ar": "بالكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kum-pleet-lee"
+        }
+      ]
+    },
+    {
+      "start": 31.2,
+      "end": 33.36,
+      "en": "But notice in the code here how the IDE",
+      "ar": "لكن لاحظ في الكود هنا كيف يقوم محرر الأكواد IDE",
+      "note": "notice يُنطق فيها حرف t دالاً خفيفة: noh-dis.",
+      "words": [
+        {
+          "en": "notice",
+          "ar": "لاحظ",
+          "arMatch": "لاحظ",
+          "phonetic": "noh-dis",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل للفت الانتباه؛ لاحظ صوت Flap T في الأمريكية."
+        },
+        {
+          "en": "IDE",
+          "ar": "محرر الأكواد IDE",
+          "arMatch": "محرر الأكواد IDE",
+          "phonetic": "ay-dee-ee",
+          "kind": "word",
+          "hard": true,
+          "note": "اختصار بيئة التطوير المتكاملة وتُنطق حروفها منفصلة."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "code",
+          "ar": "الكود",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "heer"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 33.36,
+      "end": 36.72,
+      "en": "is providing feedback about using a variable that doesn't exist.",
+      "ar": "بتقديم تنبيه فوري حول استخدام متغير غير موجود.",
+      "note": "",
+      "words": [
+        {
+          "en": "providing",
+          "ar": "بتقديم",
+          "arMatch": "بتقديم",
+          "phonetic": "pruh-vy-ding",
+          "kind": "word",
+          "hard": true,
+          "note": "تحتوي على صوت ڤ واضح وتشديد على المقطع الثاني vy."
+        },
+        {
+          "en": "feedback",
+          "ar": "تنبيه فوري",
+          "arMatch": "تنبيه فوري",
+          "phonetic": "feed-bak",
+          "kind": "word",
+          "hard": true,
+          "note": "في أدوات البرمجة تعني رسائل التحذير والملاحظات الفورية."
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد للاستمرارية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "about",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "variable",
+          "ar": "متغير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "vehr-ee-uh-bul"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exist",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 36.72,
+      "end": 39.28,
+      "en": "Instead of fixing this issue weeks later in a stack trace",
+      "ar": "وبدلاً من إصلاح هذه المشكلة بعد أسابيع في سجل التتبع",
+      "note": "later تُنطق بصوت Flap T أمريكية واضحة: lay-der.",
+      "words": [
+        {
+          "en": "stack trace",
+          "ar": "سجل التتبع",
+          "arMatch": "سجل التتبع",
+          "phonetic": "stak trays",
+          "kind": "word",
+          "hard": true,
+          "note": "تقرير يعرض سلسلة الدوال التي أدت لحدوث خطأ وقت التشغيل."
+        },
+        {
+          "en": "Instead of",
+          "ar": "بدلاً من",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ربط تُستخدم لتقديم بديل أفضل عن خيار آخر."
+        },
+        {
+          "en": "fixing",
+          "ar": "إصلاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fik-sing"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "issue",
+          "ar": "المشكلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ih-shoo",
+          "note": "تُستخدم بكثرة في البرمجة لوصف عطل أو خلل تقني."
+        },
+        {
+          "en": "weeks",
+          "ar": "أسابيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "later",
+          "ar": "لاحقاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 39.28,
+      "end": 41.12,
+      "en": "after the company has lost millions of dollars,",
+      "ar": "بعد أن تكون الشركة قد خسرت ملايين الدولارات،",
+      "note": "",
+      "words": [
+        {
+          "en": "after",
+          "ar": "بعد أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "company",
+          "ar": "الشركة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "قد (فعل مساعد)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "lost",
+          "ar": "خسرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "lawst"
+        },
+        {
+          "en": "millions",
+          "ar": "ملايين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "mil-yunz"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dollars",
+          "ar": "الدولارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "dah-lerz"
+        }
+      ]
+    },
+    {
+      "start": 41.12,
+      "end": 43.2,
+      "en": "we can fix it right here, right now.",
+      "ar": "يمكننا إصلاحها هنا وفي هذه اللحظة بالذات.",
+      "note": "right here, right now تكرار إيقاعي للتأكيد على الفورية.",
+      "words": [
+        {
+          "en": "right here",
+          "ar": "هنا بالذات",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة للتأكيد على المكان المباشر والحالي."
+        },
+        {
+          "en": "right now",
+          "ar": "في هذه اللحظة",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة للتأكيد على الفورية دون أي تأخير."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fix",
+          "ar": "إصلاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fiks"
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 43.2,
+      "end": 46.4,
+      "en": "The reason we get this instant feedback is because TypeScript behaves",
+      "ar": "السبب في حصولنا على هذه الاستجابة الفورية هو أن TypeScript تتصرف",
+      "note": "",
+      "words": [
+        {
+          "en": "instant",
+          "ar": "الفورية",
+          "arMatch": "الفورية",
+          "phonetic": "in-stunt",
+          "kind": "word",
+          "hard": true,
+          "note": "صفة تعني فوريّاً دون أي تأخير."
+        },
+        {
+          "en": "behaves",
+          "ar": "تتصرف",
+          "arMatch": "تتصرف",
+          "phonetic": "bi-hayvz",
+          "kind": "word",
+          "hard": true,
+          "note": "تنتهي بصوت ڤ ثم زاي (vz) عند الإسناد للمفرد."
+        },
+        {
+          "en": "The",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reason",
+          "ar": "السبب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ree-zun"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "نحصل على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "feedback",
+          "ar": "الاستجابة",
+          "kind": "word",
+          "hard": false,
+          "note": "في أدوات البرمجة تعني رسائل التحذير والملاحظات الفورية."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "TypeScript",
+          "ar": "لغة تايب سكريبت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 46.4,
+      "end": 50.24,
+      "en": "like a compiled language where JavaScript is the compilation target.",
+      "ar": "كلغة مُصرَّفة تكون فيها JavaScript هي هدف التصريف.",
+      "note": "",
+      "words": [
+        {
+          "en": "compiled",
+          "ar": "مُصرَّفة",
+          "arMatch": "مُصرَّفة",
+          "phonetic": "kum-pyld",
+          "kind": "word",
+          "hard": true,
+          "note": "لغة يُترجم كودها مسبقاً إلى صيغة أخرى قبل التشغيل."
+        },
+        {
+          "en": "compilation target",
+          "ar": "هدف التصريف",
+          "arMatch": "هدف التصريف",
+          "phonetic": "kahm-puh-lay-shun tar-git",
+          "kind": "word",
+          "hard": true,
+          "note": "الصيغة النهائية التي يُحوَّل إليها الكود؛ لاحظ گ في target."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "lyk"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 50.24,
+      "end": 53.44,
+      "en": "You can run the TypeScript compiler using the tsc command.",
+      "ar": "يمكنك تشغيل مصرّف TypeScript باستخدام الأمر tsc.",
+      "note": "tsc تُنطق حروفاً منفصلة: tee-es-see.",
+      "words": [
+        {
+          "en": "compiler",
+          "ar": "مصرّف",
+          "arMatch": "مصرّف",
+          "phonetic": "kum-py-ler",
+          "kind": "word",
+          "hard": true,
+          "note": "الأداة التي تحول كود TypeScript إلى JavaScript."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "run",
+          "note": "في البرمجة تعني تنفيذ برنامج أو أمر."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "TypeScript",
+          "ar": "تايب سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tsc",
+          "ar": "أمر مصرّف تايب سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "command",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kuh-mand"
+        }
+      ]
+    },
+    {
+      "start": 53.44,
+      "end": 57.12,
+      "en": "It will take the TS file and transpile it into vanilla JavaScript,",
+      "ar": "سيأخذ ملف TS ويحوّله إلى JavaScript نقية،",
+      "note": "",
+      "words": [
+        {
+          "en": "transpile",
+          "ar": "ويحوّله",
+          "arMatch": "ويحوّله",
+          "phonetic": "tranz-pyl",
+          "kind": "word",
+          "hard": true,
+          "note": "تحويل شيفرة من لغة عالية المستوى إلى لغة أخرى مماثلة."
+        },
+        {
+          "en": "vanilla",
+          "ar": "نقية",
+          "arMatch": "نقية",
+          "phonetic": "vuh-ni-luh",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير تقني شائع يعني النسخة الأساسية دون مكتبات؛ تبدأ بصوت ڤ."
+        },
+        {
+          "en": "it",
+          "ar": "هو (ضمير لغير العاقل)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "take",
+          "ar": "يأخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "tayk",
+          "note": "تُستخدم هنا بمعنى يستقبل الملف كمدخل للمعالجة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "TS",
+          "ar": "تايب سكريبت (اختصار)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 57.12,
+      "end": 59.28,
+      "en": "and you can choose any flavor of JavaScript you want",
+      "ar": "ويمكنك اختيار أي إصدار من JavaScript تريده",
+      "note": "flavor تُستخدم مجازاً في التقنية بمعنى إصدار أو صيغة.",
+      "words": [
+        {
+          "en": "flavor",
+          "ar": "إصدار",
+          "arMatch": "إصدار",
+          "phonetic": "flay-ver",
+          "kind": "word",
+          "hard": true,
+          "note": "تعني حرفياً نكهة، وفي البرمجة تشير إلى نسخة أو إصدار معين."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "choose",
+          "ar": "اختيار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "chooz"
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "تريده",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "wahnt"
+        }
+      ]
+    },
+    {
+      "start": 59.28,
+      "end": 61.28,
+      "en": "if you need to target ancient browsers.",
+      "ar": "إذا احتجت إلى استهداف متصفحات قديمة جداً.",
+      "note": "",
+      "words": [
+        {
+          "en": "target",
+          "ar": "استهداف",
+          "arMatch": "استهداف",
+          "phonetic": "tar-git",
+          "kind": "word",
+          "hard": true,
+          "note": "تُستخدم هنا كفعل بصوت گ صلبة بمعنى دعم بيئة محددة."
+        },
+        {
+          "en": "ancient",
+          "ar": "قديمة جداً",
+          "arMatch": "قديمة جداً",
+          "phonetic": "ayn-shunt",
+          "kind": "word",
+          "hard": true,
+          "note": "مبالغة طريفة لوصف المتصفحات القديمة المهجورة."
+        },
+        {
+          "en": "need to",
+          "ar": "تحتاج إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني وجود حاجة أو ضرورة للقيام بفعل معين."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "browsers",
+          "ar": "متصفحات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "brow-zerz"
+        }
+      ]
+    },
+    {
+      "start": 61.28,
+      "end": 63.2,
+      "en": "And that means you can use the latest and greatest",
+      "ar": "وهذا يعني أنك تستطيع استخدام أحدث وأروع",
+      "note": "latest and greatest عبارة أمريكية مسجوعة بمعنى الأحدث والأفضل.",
+      "words": [
+        {
+          "en": "latest",
+          "ar": "أحدث",
+          "arMatch": "أحدث",
+          "phonetic": "lay-dist",
+          "kind": "word",
+          "hard": true,
+          "note": "حرف t الأول يُنطق Flap T في النطق الأمريكي."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yooz"
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "greatest",
+          "ar": "أروع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "gray-dist"
+        }
+      ]
+    },
+    {
+      "start": 63.2,
+      "end": 65.92,
+      "en": "syntax features of JavaScript without having to worry",
+      "ar": "ميزات الصياغة في JavaScript دون الحاجة للقلق",
+      "note": "",
+      "words": [
+        {
+          "en": "syntax",
+          "ar": "الصياغة",
+          "arMatch": "الصياغة",
+          "phonetic": "sin-taks",
+          "kind": "word",
+          "hard": true,
+          "note": "القواعد النحوية لكتابة الشيفرة البرمجية في أي لغة."
+        },
+        {
+          "en": "having to",
+          "ar": "الحاجة إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يعني الاضطرار أو الحاجة للقيام بشيء ما."
+        },
+        {
+          "en": "features",
+          "ar": "ميزات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "لغة جافا سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "without",
+          "ar": "دون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "with-owt"
+        },
+        {
+          "en": "worry",
+          "ar": "القلق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "wur-ee"
+        }
+      ]
+    },
+    {
+      "start": 65.92,
+      "end": 68,
+      "en": "if they'll be supported in an older environment.",
+      "ar": "بشأن دعمها في بيئة تشغيل أقدم.",
+      "note": "supported تُنطق بصوت Flap T قبل المقطع الأخير: suh-por-did.",
+      "words": [
+        {
+          "en": "supported",
+          "ar": "دعمها",
+          "arMatch": "دعمها",
+          "phonetic": "suh-por-did",
+          "kind": "word",
+          "hard": true,
+          "note": "تعني أن الميزة تعمل بشكل رسمي داخل هذه البيئة."
+        },
+        {
+          "en": "environment",
+          "ar": "بيئة تشغيل",
+          "arMatch": "بيئة تشغيل",
+          "phonetic": "in-vy-run-munt",
+          "kind": "word",
+          "hard": true,
+          "note": "حرف n الأول غالباً يختفي في النطق الأمريكي السريع."
+        },
+        {
+          "en": "if",
+          "ar": "إن كانت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they'll",
+          "ar": "سوف (اختصار they will)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "older",
+          "ar": "أقدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ohl-der"
+        }
+      ]
+    },
+    {
+      "start": 68,
+      "end": 71.12,
+      "en": "Your TypeScript project will likely have a tsconfig file,",
+      "ar": "سيحتوي مشروع TypeScript لديك غالباً على ملف tsconfig،",
+      "note": "",
+      "words": [
+        {
+          "en": "tsconfig",
+          "ar": "ملف إعدادات tsconfig",
+          "arMatch": "tsconfig",
+          "phonetic": "tee-es-kun-fig",
+          "kind": "word",
+          "hard": true,
+          "note": "ملف إعدادات TypeScript؛ لاحظ نطق گ الصلبة في النهاية."
+        },
+        {
+          "en": "Your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "TypeScript",
+          "ar": "تايب سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "project",
+          "ar": "مشروع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "prah-jekt"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "likely",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "lyk-lee"
+        },
+        {
+          "en": "have",
+          "ar": "يحتوي على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 71.12,
+      "end": 72.8,
+      "en": "which provides an infinite number of ways",
+      "ar": "والذي يوفّر عدداً لا متناهياً من الطرق",
+      "note": "",
+      "words": [
+        {
+          "en": "infinite",
+          "ar": "لا متناهياً",
+          "arMatch": "لا متناهياً",
+          "phonetic": "in-fuh-nit",
+          "kind": "word",
+          "hard": true,
+          "note": "التشديد على المقطع الأول in بخلاف كلمة finite."
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "provides",
+          "ar": "يوفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "pruh-vydz"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "عدداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ways",
+          "ar": "الطرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "wayz"
+        }
+      ]
+    },
+    {
+      "start": 72.8,
+      "end": 75.2,
+      "en": "to customize the behavior of the compiler.",
+      "ar": "لتخصيص سلوك المصرّف.",
+      "note": "",
+      "words": [
+        {
+          "en": "customize",
+          "ar": "لتخصيص",
+          "arMatch": "لتخصيص",
+          "phonetic": "kus-tuh-myz",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل يعني تعديل الإعدادات لتناسب احتياجات مشروعك."
+        },
+        {
+          "en": "behavior",
+          "ar": "سلوك",
+          "arMatch": "سلوك",
+          "phonetic": "bi-hay-vyer",
+          "kind": "word",
+          "hard": true,
+          "note": "طريقة عمل الأداة أو البرنامج؛ لاحظ صوت ڤ في الوسط."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "التابع إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "compiler",
+          "ar": "المصرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kum-py-ler"
+        }
+      ]
+    },
+    {
+      "start": 75.2,
+      "end": 78.48,
+      "en": "But the primary goal of TypeScript is to enable static typing.",
+      "ar": "لكن الهدف الأساسي من TypeScript هو تفعيل التحديد الثابت للأنواع.",
+      "note": "",
+      "words": [
+        {
+          "en": "primary",
+          "ar": "الأساسي",
+          "arMatch": "الأساسي",
+          "phonetic": "pry-mehr-ee",
+          "kind": "word",
+          "hard": true,
+          "note": "في الأمريكية تُنطق بثلاثة مقاطع واضحة pry-mehr-ee."
+        },
+        {
+          "en": "enable",
+          "ar": "تفعيل",
+          "arMatch": "تفعيل",
+          "phonetic": "i-nay-bul",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل تقني شائع يعني تفعيل ميزة أو إتاحة إمكانية."
+        },
+        {
+          "en": "static typing",
+          "ar": "التحديد الثابت للأنواع",
+          "kind": "word",
+          "hard": false,
+          "note": "نظام يفرض التحقق من أنواع البيانات قبل تشغيل البرنامج."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goal",
+          "ar": "الهدف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "gohl"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "TypeScript",
+          "ar": "لغة تايب سكريبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 78.48,
+      "end": 80.24,
+      "en": "One way it achieves that is by allowing",
+      "ar": "وإحدى الطرق التي تحقق بها ذلك هي السماح",
+      "note": "",
+      "words": [
+        {
+          "en": "achieves",
+          "ar": "تحقق",
+          "arMatch": "تحقق",
+          "phonetic": "uh-cheevz",
+          "kind": "word",
+          "hard": true,
+          "note": "تنتهي بصوت ڤ ثم زاي (vz) عند الإسناد للمفرد."
+        },
+        {
+          "en": "One",
+          "ar": "إحدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "way",
+          "ar": "الطرق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هي (اللغة)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "allowing",
+          "ar": "السماح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "uh-low-ing"
+        }
+      ]
+    },
+    {
+      "start": 80.24,
+      "end": 82.08,
+      "en": "you to annotate your code with types.",
+      "ar": "لك بتوصيف كودك بالأنواع.",
+      "note": "annotate تُنطق a-nuh-tayt بشدّة على المقطع الأول.",
+      "words": [
+        {
+          "en": "annotate",
+          "ar": "بتوصيف",
+          "arMatch": "بتوصيف",
+          "phonetic": "a-nuh-tayt",
+          "kind": "word",
+          "hard": true,
+          "note": "إضافة توصيف نوعي مباشر للمتغيرات والدوال داخل الكود."
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "code",
+          "ar": "كودك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kohd"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "types",
+          "ar": "الأنواع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "typs"
+        }
+      ]
+    },
+    {
+      "start": 82.08,
+      "end": 84.72,
+      "en": "We can strongly type a variable using a colon",
+      "ar": "يمكننا تحديد نوع متغير بصرامة باستخدام نقطتين رأسيتين",
+      "note": "",
+      "words": [
+        {
+          "en": "strongly type",
+          "ar": "تحديد نوع",
+          "arMatch": "تحديد نوع",
+          "phonetic": "strawng-lee typ",
+          "kind": "word",
+          "hard": true,
+          "note": "تقييد المتغير بنوع صارم لا يمكن تجاوزه دون خطأ."
+        },
+        {
+          "en": "colon",
+          "ar": "نقطتين رأسيتين",
+          "arMatch": "نقطتين رأسيتين",
+          "phonetic": "koh-lun",
+          "kind": "word",
+          "hard": true,
+          "note": "علامة (:) وتُستخدم في TypeScript للفصل بين الاسم ونوعه."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "variable",
+          "ar": "متغير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yoo-zing"
+        }
+      ]
+    },
+    {
+      "start": 84.72,
+      "end": 87.76,
+      "en": "followed by its type, like a string, boolean, or number.",
+      "ar": "يتبعهما نوعه، مثل نص أو قيمة منطقية أو رقم.",
+      "note": "",
+      "words": [
+        {
+          "en": "boolean",
+          "ar": "قيمة منطقية",
+          "arMatch": "قيمة منطقية",
+          "phonetic": "boo-lee-un",
+          "kind": "word",
+          "hard": true,
+          "note": "نوع بيانات لا يقبل إلا قيمتين: صح (true) أو خطأ (false)."
+        },
+        {
+          "en": "followed by",
+          "ar": "يتبعه",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يعني متبوعاً بشيء أو يأتي بعده مباشرة."
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "type",
+          "ar": "نوعه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "string",
+          "ar": "نص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "string",
+          "note": "في البرمجة تعني سلسلة نصية من الحروف."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "رقم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 87.76,
+      "end": 89.68,
+      "en": "That's known as an explicit type.",
+      "ar": "ويُعرف هذا بالنوع الصريح.",
+      "note": "",
+      "words": [
+        {
+          "en": "explicit",
+          "ar": "الصريح",
+          "arMatch": "الصريح",
+          "phonetic": "ik-spli-sit",
+          "kind": "word",
+          "hard": true,
+          "note": "نوع تكتبه بيدك بوضوح بدلاً من ترك المصرّف يستنتجه."
+        },
+        {
+          "en": "known as",
+          "ar": "يُعرف باسم",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني معروف باسم أو يُطلق عليه."
+        },
+        {
+          "en": "That's",
+          "ar": "هذا (اختصار That is)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 89.68,
+      "end": 91.36,
+      "en": "If we then try to assign its value",
+      "ar": "فإذا حاولنا لاحقاً إسناد قيمته",
+      "note": "assign حرف g فيها صامت تماماً: uh-syn.",
+      "words": [
+        {
+          "en": "assign",
+          "ar": "إسناد",
+          "arMatch": "إسناد",
+          "phonetic": "uh-syn",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل برمجي يعني إعطاء قيمة لمتغير باستخدام علامة (=)."
+        },
+        {
+          "en": "try to",
+          "ar": "نحاول أن",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة فعلية تعني المحاولة للقيام بفعل معين."
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "then",
+          "ar": "لاحقاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة به",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "value",
+          "ar": "قيمته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "val-yoo"
+        }
+      ]
+    },
+    {
+      "start": 91.36,
+      "end": 93.12,
+      "en": "as the wrong type, we get an error.",
+      "ar": "بنوع خاطئ، نحصل فوراً على خطأ.",
+      "note": "get an تُربط في الأمريكية بصوت Flap T إلى ge-dun.",
+      "words": [
+        {
+          "en": "as",
+          "ar": "بصفة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wrong",
+          "ar": "خاطئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "rawng"
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "نحصل على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "get",
+          "note": "تُستخدم مع error بمعنى يظهر خطأ."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "error",
+          "ar": "خطأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ehr-er"
+        }
+      ]
+    },
+    {
+      "start": 93.12,
+      "end": 95.44,
+      "en": "Alternatively, if we set an initial value,",
+      "ar": "وبدلاً من ذلك، إذا عيّنّا قيمة ابتدائية،",
+      "note": "",
+      "words": [
+        {
+          "en": "Alternatively",
+          "ar": "وبدلاً من ذلك",
+          "arMatch": "وبدلاً من ذلك",
+          "phonetic": "awl-ter-nuh-div-lee",
+          "kind": "word",
+          "hard": true,
+          "note": "ظرف للانتقال لخيار بديل؛ لاحظ Flap T وصوت ڤ."
+        },
+        {
+          "en": "initial",
+          "ar": "ابتدائية",
+          "arMatch": "ابتدائية",
+          "phonetic": "i-ni-shul",
+          "kind": "word",
+          "hard": true,
+          "note": "القيمة الأولى التي يُنشأ بها المتغير؛ ti تُنطق ش."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "set",
+          "ar": "عيّنّا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "set",
+          "note": "في البرمجة تعني تعيين قيمة أو ضبط إعداد."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 95.44,
+      "end": 97.2,
+      "en": "it will implicitly infer the type.",
+      "ar": "فسيستنتج النوع ضمنياً من تلقاء نفسه.",
+      "note": "",
+      "words": [
+        {
+          "en": "implicitly",
+          "ar": "ضمنياً",
+          "arMatch": "ضمنياً",
+          "phonetic": "im-pli-sit-lee",
+          "kind": "word",
+          "hard": true,
+          "note": "عكس explicitly؛ أي تلقائياً دون كتابة النوع صراحة."
+        },
+        {
+          "en": "infer",
+          "ar": "فسيستنتج",
+          "arMatch": "فسيستنتج",
+          "phonetic": "in-fer",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل يعني يستنتج؛ التشديد على المقطع الثاني fer."
+        },
+        {
+          "en": "it",
+          "ar": "هو (المصرّف)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "typ"
+        }
+      ]
+    },
+    {
+      "start": 97.2,
+      "end": 98.96,
+      "en": "However, there may be cases where you want",
+      "ar": "ومع ذلك، قد توجد حالات ترغب فيها",
+      "note": "",
+      "words": [
+        {
+          "en": "there may be",
+          "ar": "قد توجد",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم للإشارة إلى احتمالية وجود حالات أو استثناءات."
+        },
+        {
+          "en": "However",
+          "ar": "ومع ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "how-eh-ver"
+        },
+        {
+          "en": "cases",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kay-siz"
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "ترغب",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 98.96,
+      "end": 100.4,
+      "en": "to opt out of this behavior,",
+      "ar": "في التخلّي عن هذا السلوك،",
+      "note": "opt out تُربط في الكلام الأمريكي إلى ahp-towt.",
+      "words": [
+        {
+          "en": "opt out",
+          "ar": "التخلّي عن",
+          "arMatch": "التخلّي عن",
+          "phonetic": "ahpt owt",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل مركّب يعني اختيار عدم تطبيق قاعدة أو ميزة معينة."
+        },
+        {
+          "en": "to",
+          "ar": "في أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "behavior",
+          "ar": "السلوك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bi-hay-vyer"
+        }
+      ]
+    },
+    {
+      "start": 100.4,
+      "end": 102.96,
+      "en": "in which case you can annotate with the any type.",
+      "ar": "وفي هذه الحالة يمكنك التوصيف باستخدام النوع any.",
+      "note": "",
+      "words": [
+        {
+          "en": "any",
+          "ar": "النوع any (أي نوع)",
+          "arMatch": "any",
+          "phonetic": "eh-nee",
+          "kind": "word",
+          "hard": true,
+          "note": "نوع خاص في TypeScript يسمح بأي قيمة ويوقف فحص النوع."
+        },
+        {
+          "en": "in which case",
+          "ar": "وفي هذه الحالة",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ربط رسمية تعني عندئذٍ أو في هذه الحالة تحديداً."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "annotate",
+          "ar": "التوصيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "a-nuh-tayt",
+          "note": "إضافة نوع للمتغير باستخدام النقطتين الرأسيتين."
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 102.96,
+      "end": 106.24,
+      "en": "That allows you to loosely type or opt out of type checking.",
+      "ar": "فهذا يتيح لك التحديد المرن للأنواع أو تعطيل فحص الأنواع تماماً.",
+      "note": "",
+      "words": [
+        {
+          "en": "loosely",
+          "ar": "المرن",
+          "arMatch": "المرن",
+          "phonetic": "loos-lee",
+          "kind": "word",
+          "hard": true,
+          "note": "عكس strongly؛ أي بمرونة دون تقييد صارم للأنواع."
+        },
+        {
+          "en": "opt out",
+          "ar": "التخلّي عن",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني اختيار عدم تطبيق قاعدة أو ميزة معينة."
+        },
+        {
+          "en": "type checking",
+          "ar": "فحص الأنواع",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح برمجي يعني التحقق الآلي من سلامة أنواع البيانات."
+        },
+        {
+          "en": "That",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "allows",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "uh-lowz"
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "type",
+          "ar": "تحديد النوع",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم هنا كفعل برمجي بمعنى إسناد نوع للمتغير."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 106.24,
+      "end": 109.84,
+      "en": "When working with an array, use brackets to strongly type a list.",
+      "ar": "وعند التعامل مع مصفوفة، استخدم الأقواس المربعة لتحديد نوع القائمة بصرامة.",
+      "note": "",
+      "words": [
+        {
+          "en": "array",
+          "ar": "مصفوفة",
+          "arMatch": "مصفوفة",
+          "phonetic": "uh-ray",
+          "kind": "word",
+          "hard": true,
+          "note": "بنية بيانات مرتّبة تحفظ قائمة من العناصر؛ التشديد على ray."
+        },
+        {
+          "en": "brackets",
+          "ar": "الأقواس المربعة",
+          "arMatch": "الأقواس المربعة",
+          "phonetic": "bra-kits",
+          "kind": "word",
+          "hard": true,
+          "note": "في الأمريكية تشير brackets غالباً للأقواس المربعة []."
+        },
+        {
+          "en": "working with",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني العمل على بنية بيانات أو التعامل معها برمجياً."
+        },
+        {
+          "en": "strongly type",
+          "ar": "تحديد النوع بصرامة",
+          "kind": "word",
+          "hard": false,
+          "note": "تقييد المتغير أو القائمة بنوع صارم لا يمكن تجاوزه."
+        },
+        {
+          "en": "When",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "list",
+          "ar": "القائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "list"
+        }
+      ]
+    },
+    {
+      "start": 109.84,
+      "end": 113.28,
+      "en": "In addition, you can define your own custom types and interfaces,",
+      "ar": "بالإضافة إلى ذلك، يمكنك تعريف أنواعك المخصصة وواجهاتك الخاصة،",
+      "note": "In addition تُنطق متصلة: in-uh-di-shun.",
+      "words": [
+        {
+          "en": "custom",
+          "ar": "المخصصة",
+          "arMatch": "المخصصة",
+          "phonetic": "kus-tum",
+          "kind": "word",
+          "hard": true,
+          "note": "مصمّمة خصيصاً لاحتياجات مشروعك وليست مدمجة مسبقاً."
+        },
+        {
+          "en": "interfaces",
+          "ar": "وواجهاتك",
+          "arMatch": "وواجهاتك",
+          "phonetic": "in-ter-fay-siz",
+          "kind": "word",
+          "hard": true,
+          "note": "قوالب تحدّد شكل الكائنات وخصائصها المطلوبة في TypeScript."
+        },
+        {
+          "en": "In addition",
+          "ar": "بالإضافة إلى ذلك",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ربط تُستخدم لإضافة ميزة أو فكرة جديدة لما سبق."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "define",
+          "ar": "تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "di-fyn"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "own",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "types",
+          "ar": "أنواعك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 113.28,
+      "end": 115.84,
+      "en": "which is especially powerful when working with objects.",
+      "ar": "وهو أمر قوي للغاية عند التعامل مع الكائنات.",
+      "note": "",
+      "words": [
+        {
+          "en": "especially",
+          "ar": "للغاية",
+          "arMatch": "للغاية",
+          "phonetic": "ih-spe-shuh-lee",
+          "kind": "word",
+          "hard": true,
+          "note": "تُنطق بثلاثة أو أربعة مقاطع مع صوت ش في الوسط."
+        },
+        {
+          "en": "working with",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني العمل على الكائنات أو التعامل معها برمجياً."
+        },
+        {
+          "en": "which",
+          "ar": "وهو أمر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "powerful",
+          "ar": "قوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "pow-er-ful",
+          "note": "تُستخدم في التقنية لوصف ميزة فعالة وعالية القدرة."
+        },
+        {
+          "en": "when",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "objects",
+          "ar": "الكائنات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ahb-jekts"
+        }
+      ]
+    },
+    {
+      "start": 115.84,
+      "end": 118.32,
+      "en": "The car interface here defines various types",
+      "ar": "تحدّد واجهة car هنا أنواعاً متنوعة",
+      "note": "",
+      "words": [
+        {
+          "en": "interface",
+          "ar": "واجهة",
+          "arMatch": "واجهة",
+          "phonetic": "in-ter-fays",
+          "kind": "word",
+          "hard": true,
+          "note": "مخطّط يصف أسماء الخصائص وأنواعها داخل الكائن."
+        },
+        {
+          "en": "various",
+          "ar": "متنوعة",
+          "arMatch": "متنوعة",
+          "phonetic": "vehr-ee-us",
+          "kind": "word",
+          "hard": true,
+          "note": "صفة تعني متعدّد أو متنوّع."
+        },
+        {
+          "en": "The",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "car",
+          "ar": "السيارة (اسم الواجهة)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "defines",
+          "ar": "تحدّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "di-fynz"
+        },
+        {
+          "en": "types",
+          "ar": "أنواعاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 118.32,
+      "end": 119.92,
+      "en": "of the properties on an object.",
+      "ar": "للخصائص الموجودة داخل الكائن.",
+      "note": "properties تُنطق بصوت Flap T أمريكية: prah-per-deez.",
+      "words": [
+        {
+          "en": "properties",
+          "ar": "للخصائص",
+          "arMatch": "للخصائص",
+          "phonetic": "prah-per-deez",
+          "kind": "word",
+          "hard": true,
+          "note": "الحقول أو السمات التابعة للكائن؛ لاحظ صوت o المفتوح."
+        },
+        {
+          "en": "of",
+          "ar": "التابعة إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "object",
+          "ar": "الكائن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ahb-jekt"
+        }
+      ]
+    },
+    {
+      "start": 119.92,
+      "end": 123.04,
+      "en": "We can then apply the interface to a plain JavaScript object.",
+      "ar": "يمكننا بعد ذلك تطبيق هذه الواجهة على كائن JavaScript عادي.",
+      "note": "",
+      "words": [
+        {
+          "en": "apply",
+          "ar": "تطبيق",
+          "arMatch": "تطبيق",
+          "phonetic": "uh-ply",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل يعني تطبيق قاعدة أو واجهة على كائن معين."
+        },
+        {
+          "en": "plain JavaScript",
+          "ar": "جافا سكريبت عادية",
+          "kind": "word",
+          "hard": false,
+          "note": "تشير إلى كود أو كائن JavaScript بسيط دون إضافات أو مكتبات."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "interface",
+          "ar": "الواجهة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "in-ter-fays"
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "object",
+          "ar": "كائن",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 123.04,
+      "end": 125.12,
+      "en": "The beauty of having strongly typed code",
+      "ar": "وجمال امتلاك كود محدّد الأنواع بصرامة",
+      "note": "beauty يُنطق فيها حرف t دالاً خفيفة: byoo-dee.",
+      "words": [
+        {
+          "en": "beauty",
+          "ar": "وجمال",
+          "arMatch": "وجمال",
+          "phonetic": "byoo-dee",
+          "kind": "word",
+          "hard": true,
+          "note": "the beauty of تعبير شائع يعني أجمل ما في الأمر."
+        },
+        {
+          "en": "strongly typed",
+          "ar": "محدّد الأنواع بصرامة",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح برمجي يصف كوداً يلتزم بقواعد صارمة لأنواع البيانات."
+        },
+        {
+          "en": "The",
+          "ar": "أداة التعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "having",
+          "ar": "امتلاك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "code",
+          "ar": "كود",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 125.12,
+      "end": 127.68,
+      "en": "is that we get autocomplete everywhere in our IDE.",
+      "ar": "هو أننا نحصل على إكمال تلقائي في كل مكان داخل محرر الأكواد IDE.",
+      "note": "autocomplete تُنطق بصوت Flap T: aw-doh-kum-pleet.",
+      "words": [
+        {
+          "en": "autocomplete",
+          "ar": "إكمال تلقائي",
+          "arMatch": "إكمال تلقائي",
+          "phonetic": "aw-doh-kum-pleet",
+          "kind": "word",
+          "hard": true,
+          "note": "ميزة تقترح أسماء الخصائص والدوال تلقائياً أثناء الكتابة."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "نحصل على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "everywhere",
+          "ar": "في كل مكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ev-ree-wehr"
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "IDE",
+          "ar": "محرر الأكواد (IDE)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ay-dee-ee"
+        }
+      ]
+    },
+    {
+      "start": 127.68,
+      "end": 129.04,
+      "en": "We don't have to jump back and forth",
+      "ar": "ولا نضطر للتنقل ذهاباً وإياباً",
+      "note": "back and forth تُربط في الأمريكية إلى ba-kun-forth.",
+      "words": [
+        {
+          "en": "back and forth",
+          "ar": "ذهاباً وإياباً",
+          "arMatch": "ذهاباً وإياباً",
+          "phonetic": "bak un forth",
+          "kind": "word",
+          "hard": true,
+          "note": "تعبير شائع يعني التبديل المتكرر بين نافذتين أو ملفين."
+        },
+        {
+          "en": "have to",
+          "ar": "نضطر إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي يعني الالتزام أو الاضطرار للقيام بشيء."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "jump",
+          "ar": "للتنقل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "jump",
+          "note": "تُستخدم مجازياً بمعنى القفز السريع بين النوافذ."
+        }
+      ]
+    },
+    {
+      "start": 129.04,
+      "end": 131.44,
+      "en": "to documentation or dig through stack traces",
+      "ar": "إلى التوثيق أو التنقيب في سجلات التتبع",
+      "note": "",
+      "words": [
+        {
+          "en": "documentation",
+          "ar": "التوثيق",
+          "arMatch": "التوثيق",
+          "phonetic": "dahk-yuh-men-tay-shun",
+          "kind": "word",
+          "hard": true,
+          "note": "الدليل المرجعي الرسمي للمكتبة؛ يبدأ بصوت dahk المفتوح."
+        },
+        {
+          "en": "dig through",
+          "ar": "التنقيب في",
+          "arMatch": "التنقيب في",
+          "phonetic": "dig throo",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل مركّب بصوت گ صلبة يعني البحث المضني وسط تفاصيل كثيرة."
+        },
+        {
+          "en": "stack traces",
+          "ar": "سجلات التتبع",
+          "kind": "word",
+          "hard": false,
+          "note": "تقارير تعرض سلسلة الدوال التي أدت لحدوث خطأ وقت التشغيل."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 131.44,
+      "end": 133.28,
+      "en": "to figure out why our code's not working.",
+      "ar": "لنكتشف سبب تعطل كودنا عن العمل.",
+      "note": "figure out تُربط بصوت گ صلبة إلى fig-yer-owt.",
+      "words": [
+        {
+          "en": "figure out",
+          "ar": "لنكتشف",
+          "arMatch": "لنكتشف",
+          "phonetic": "fig-yer owt",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل مركّب شائع جداً يعني يفهم أو يتوصل لحل مشكلة."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "why",
+          "ar": "سبب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "code's",
+          "ar": "كودنا (اختصار code is)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "working",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "wur-king",
+          "note": "في التقنية تعني يعمل بشكل صحيح دون أعطال."
+        }
+      ]
+    }
+  ],
+  "titleAr": "TypeScript في 100 ثانية — فايرشيب",
+  "credit": "Fireship"
+}

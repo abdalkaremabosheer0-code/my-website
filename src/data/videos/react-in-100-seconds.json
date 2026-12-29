@@ -1,0 +1,3267 @@
+{
+  "id": "react-in-100-seconds",
+  "order": 45,
+  "title": "React in 100 Seconds — Fireship",
+  "category": "technology",
+  "ytId": "Tn6-PIqc4UM",
+  "durationSec": 127.69,
+  "summaryAr": "مقدمة سريعة ومكثّفة من قناة Fireship تشرح مكتبة React لبناء واجهات المستخدم: المكونات وصيغة JSX، وتمرير البيانات عبر props، وإدارة الحالة الداخلية باستخدام الخطافات (hooks)، والمنظومة الضخمة المفتوحة المصدر التي تحيط بها وصولاً إلى React Native.",
+  "lines": [
+    {
+      "start": 0.24,
+      "end": 3.84,
+      "en": "React: a JavaScript library for building user interfaces.",
+      "ar": "React: مكتبة جافا سكريبت لبناء واجهات المستخدم.",
+      "note": "",
+      "words": [
+        {
+          "en": "interfaces",
+          "ar": "واجهات",
+          "arMatch": "واجهات",
+          "phonetic": "in-ter-fay-siz",
+          "kind": "word",
+          "hard": true,
+          "note": "الجمع من interface وتُستخدم لوصف واجهة المستخدم في البرمجة."
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-akt",
+          "note": "اسم مكتبة جافا سكريبت الشهيرة لبناء واجهات المستخدم."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ja-vuh-skript"
+        },
+        {
+          "en": "library",
+          "ar": "مكتبة برمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ly-breh-ree",
+          "note": "مجموعة أكواد جاهزة يعتمد عليها المطورون."
+        },
+        {
+          "en": "for",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bil-ding"
+        },
+        {
+          "en": "user",
+          "ar": "المستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yoo-zer"
+        }
+      ]
+    },
+    {
+      "start": 3.84,
+      "end": 6.8,
+      "en": "Developed at Facebook and released in 2013, it's safe to say",
+      "ar": "طُوّرت في فيسبوك وأُطلقت عام 2013، ويمكن القول بكل ثقة",
+      "note": "safe to say تعبير شائع يعني من المؤكد أو يمكن القول بثقة.",
+      "words": [
+        {
+          "en": "safe to say",
+          "ar": "يمكن القول بثقة",
+          "arMatch": "ويمكن القول بكل ثقة",
+          "phonetic": "sayf-tuh-say",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير إنجليزي دارج لتقديم حقيقة واضحة لا خلاف عليها."
+        },
+        {
+          "en": "Developed",
+          "ar": "طُوّرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "di-vel-upt"
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Facebook",
+          "ar": "فيسبوك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "released",
+          "ar": "أُطلقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-leest",
+          "note": "تُستخدم لإصدار البرمجيات للجمهور."
+        },
+        {
+          "en": "in",
+          "ar": "في عام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2013",
+          "ar": "2013",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه من",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 6.8,
+      "end": 10.08,
+      "en": "React has been the most influential UI library of recent memory.",
+      "ar": "إن React كانت أكثر مكتبات واجهة المستخدم تأثيراً في الذاكرة الحديثة.",
+      "note": "",
+      "words": [
+        {
+          "en": "influential",
+          "ar": "مؤثرة",
+          "arMatch": "تأثيراً",
+          "phonetic": "in-floo-en-shul",
+          "kind": "word",
+          "hard": true,
+          "note": "المقطع tial يُنطق shul وتصف شيئاً له أثر واسع."
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-akt"
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "been",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "UI library",
+          "ar": "مكتبة واجهة المستخدم",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح تقني لمكتبة برمجية متخصصة في بناء واجهات المستخدم."
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "recent memory",
+          "ar": "الذاكرة الحديثة",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني الفترة القريبة التي لا يزال الناس يتذكرونها."
+        }
+      ]
+    },
+    {
+      "start": 10.08,
+      "end": 12.32,
+      "en": "We use it to build components that represent",
+      "ar": "نستخدمها لبناء مكونات تمثّل",
+      "note": "",
+      "words": [
+        {
+          "en": "components",
+          "ar": "مكونات",
+          "arMatch": "مكونات",
+          "phonetic": "kum-poh-nunts",
+          "kind": "word",
+          "hard": true,
+          "note": "الوحدات الأساسية المستقلة التي تتألف منها واجهة React."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "نستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bild"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "represent",
+          "ar": "تمثّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "rep-ri-zent"
+        }
+      ]
+    },
+    {
+      "start": 12.32,
+      "end": 14.56,
+      "en": "logical, reusable parts of the UI.",
+      "ar": "أجزاءً منطقية وقابلة لإعادة الاستخدام من الواجهة.",
+      "note": "",
+      "words": [
+        {
+          "en": "reusable",
+          "ar": "قابلة لإعادة الاستخدام",
+          "arMatch": "وقابلة لإعادة الاستخدام",
+          "phonetic": "ree-yoo-zuh-bul",
+          "kind": "word",
+          "hard": true,
+          "note": "البادئة re تعني التكرار، واللاحقة able تعني القابلية."
+        },
+        {
+          "en": "logical",
+          "ar": "منطقية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "lah-juh-kuhl"
+        },
+        {
+          "en": "parts",
+          "ar": "أجزاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "parts"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "UI",
+          "ar": "واجهة المستخدم",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار عبارة User Interface، أي الجزء المرئي الذي يتفاعل معه المستخدم."
+        }
+      ]
+    },
+    {
+      "start": 14.56,
+      "end": 15.92,
+      "en": "The beauty of React is that",
+      "ar": "جمال React يكمن في أن",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "beauty",
+          "ar": "جمال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "byoo-dee",
+          "note": "تُستخدم مجازاً لوصف الميزة الأروع في فكرة أو أداة."
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-akt"
+        },
+        {
+          "en": "is",
+          "ar": "يكمن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "في أن",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 15.92,
+      "end": 17.76,
+      "en": "the simplicity of building a component",
+      "ar": "بساطة بناء أي مكوّن",
+      "note": "",
+      "words": [
+        {
+          "en": "simplicity",
+          "ar": "بساطة",
+          "arMatch": "بساطة",
+          "phonetic": "sim-plis-uh-dee",
+          "kind": "word",
+          "hard": true,
+          "note": "اسم مشتق من simple، وحرف t يُنطق خفيفاً في الأمريكية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bil-ding"
+        },
+        {
+          "en": "a",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "component",
+          "ar": "مكوّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kum-poh-nunt"
+        }
+      ]
+    },
+    {
+      "start": 17.76,
+      "end": 20,
+      "en": "has been brought down to its theoretical minimum.",
+      "ar": "قد اختُزلت إلى حدّها الأدنى النظري.",
+      "note": "brought down فعل مركب يعني خُفّضت أو قُلّصت إلى أدنى حد.",
+      "words": [
+        {
+          "en": "theoretical",
+          "ar": "النظري",
+          "arMatch": "النظري",
+          "phonetic": "thee-uh-reh-duh-kuhl",
+          "kind": "word",
+          "hard": true,
+          "note": "مشتقة من theory، وتصف ما يُفترض نظرياً."
+        },
+        {
+          "en": "brought down",
+          "ar": "اختُزلت",
+          "arMatch": "اختُزلت",
+          "phonetic": "brawt-down",
+          "kind": "slang",
+          "hard": true,
+          "note": "فعل مركب يفيد التقليل أو التبسيط إلى مستوى أدنى."
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "been",
+          "ar": "تم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "حدّها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "minimum",
+          "ar": "الحد الأدنى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "min-uh-mum"
+        }
+      ]
+    },
+    {
+      "start": 20,
+      "end": 21.84,
+      "en": "It's just a JavaScript function.",
+      "ar": "إنها مجرد دالة جافا سكريبت.",
+      "note": "في الكلام السريع تُربط just a لتُسمع مثل jus-tuh.",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ja-vuh-skript"
+        },
+        {
+          "en": "function",
+          "ar": "دالة برمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fungk-shun"
+        }
+      ]
+    },
+    {
+      "start": 21.84,
+      "end": 24.08,
+      "en": "It's so easy, a caveman could do it.",
+      "ar": "إنها سهلة جداً لدرجة أن إنسان الكهف يستطيع فعلها.",
+      "note": "تعبير فكاهي أمريكي شهير للمبالغة في وصف سهولة الشيء.",
+      "words": [
+        {
+          "en": "caveman",
+          "ar": "إنسان الكهف",
+          "arMatch": "إنسان الكهف",
+          "phonetic": "kayv-man",
+          "kind": "slang",
+          "hard": true,
+          "note": "تُستخدم هنا في مزحة شعبية للإشارة إلى السهولة الفائقة."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "easy",
+          "ar": "سهلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ee-zee"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 24.08,
+      "end": 27.28,
+      "en": "The return value from this function is your HTML or UI,",
+      "ar": "القيمة المُعادة من هذه الدالة هي كود HTML أو الواجهة،",
+      "note": "",
+      "words": [
+        {
+          "en": "return value",
+          "ar": "القيمة المُعادة",
+          "arMatch": "القيمة المُعادة",
+          "phonetic": "ri-tern-val-yoo",
+          "kind": "word",
+          "hard": true,
+          "note": "مصطلح برمجي للنتيجة التي تُخرجها الدالة بعد تنفيذها."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "function",
+          "ar": "الدالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fungk-shun"
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "HTML",
+          "ar": "لغة هيكلة الويب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "aych-tee-em-el",
+          "note": "اختصار عبارة HyperText Markup Language المستخدمة لهيكلة صفحات الويب."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "UI",
+          "ar": "واجهة المستخدم",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار عبارة User Interface، أي الجزء المرئي الذي يتفاعل معه المستخدم."
+        }
+      ]
+    },
+    {
+      "start": 27.28,
+      "end": 30.08,
+      "en": "which is written in a special syntax called JSX,",
+      "ar": "وتُكتب بصيغة برمجية خاصة تُسمى JSX،",
+      "note": "",
+      "words": [
+        {
+          "en": "syntax",
+          "ar": "صيغة برمجية",
+          "arMatch": "بصيغة برمجية",
+          "phonetic": "sin-taks",
+          "kind": "word",
+          "hard": true,
+          "note": "قواعد كتابة الكود وترتيب الرموز في لغة البرمجة."
+        },
+        {
+          "en": "which",
+          "ar": "والتي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "written",
+          "ar": "تُكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "rit-un"
+        },
+        {
+          "en": "in",
+          "ar": "وفق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "special",
+          "ar": "خاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "spesh-ul"
+        },
+        {
+          "en": "called",
+          "ar": "تُسمى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "JSX",
+          "ar": "صيغة JSX",
+          "kind": "word",
+          "hard": false,
+          "note": "امتداد برمجي لجافا سكريبت يتيح كتابة عناصر تشبه HTML داخل الكود."
+        }
+      ]
+    },
+    {
+      "start": 30.08,
+      "end": 33.44,
+      "en": "allowing you to easily combine JavaScript with HTML markup.",
+      "ar": "مما يتيح لك دمج جافا سكريبت بسهولة مع وسوم HTML.",
+      "note": "",
+      "words": [
+        {
+          "en": "markup",
+          "ar": "وسوم التوصيف",
+          "arMatch": "وسوم",
+          "phonetic": "mark-up",
+          "kind": "word",
+          "hard": true,
+          "note": "كود التوصيف المستخدم لهيكلة عناصر صفحات الويب."
+        },
+        {
+          "en": "allowing",
+          "ar": "مما يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "uh-lau-ing"
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "easily",
+          "ar": "بسهولة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "combine",
+          "ar": "دمج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kum-bain"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافا سكريبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ja-vuh-skript"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "HTML",
+          "ar": "لغة HTML",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 33.44,
+      "end": 35.28,
+      "en": "If you want to pass data into a component,",
+      "ar": "إذا أردت تمرير بيانات إلى داخل مكوّن،",
+      "note": "want to تُختصر غالباً في الكلام السريع إلى wanna.",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "أردت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pass",
+          "ar": "تمرير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "pas",
+          "note": "في البرمجة تعني إرسال قيمة كمدخل إلى دالة أو مكوّن."
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "day-duh"
+        },
+        {
+          "en": "into",
+          "ar": "إلى داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "component",
+          "ar": "مكوّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kum-poh-nunt"
+        }
+      ]
+    },
+    {
+      "start": 35.28,
+      "end": 37.04,
+      "en": "you simply pass it a props argument,",
+      "ar": "فما عليك سوى تمرير مُعامل يُسمى props،",
+      "note": "",
+      "words": [
+        {
+          "en": "argument",
+          "ar": "مُعامل",
+          "arMatch": "مُعامل",
+          "phonetic": "ar-gyuh-munt",
+          "kind": "word",
+          "hard": true,
+          "note": "في البرمجة تعني القيمة المُمرَّرة للدالة، لا الجدال."
+        },
+        {
+          "en": "props",
+          "ar": "الخصائص",
+          "arMatch": "props",
+          "phonetic": "prahps",
+          "kind": "word",
+          "hard": true,
+          "note": "اختصار شائع لكلمة properties في بيئة React."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "simply",
+          "ar": "ببساطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sim-plee"
+        },
+        {
+          "en": "pass",
+          "ar": "تمرّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "pas",
+          "note": "في البرمجة تعني إرسال قيمة كمدخل إلى دالة أو مكوّن."
+        },
+        {
+          "en": "it",
+          "ar": "إليه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 37.04,
+      "end": 39.28,
+      "en": "which you can then reference inside the function body",
+      "ar": "ويمكنك بعدها الإشارة إليه داخل متن الدالة",
+      "note": "",
+      "words": [
+        {
+          "en": "reference",
+          "ar": "الإشارة إليه",
+          "arMatch": "الإشارة إليه",
+          "phonetic": "ref-runs",
+          "kind": "word",
+          "hard": true,
+          "note": "تُستخدم هنا كفعل يعني استدعاء القيمة أو الإشارة إليها."
+        },
+        {
+          "en": "which",
+          "ar": "والذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "then",
+          "ar": "بعدها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "inside",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "in-said"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "function body",
+          "ar": "متن الدالة",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح برمجي يشير إلى الكود المكتوب داخل قوسَي الدالة لتحديد ما تنفّذه."
+        }
+      ]
+    },
+    {
+      "start": 39.28,
+      "end": 41.04,
+      "en": "or in the UI using braces.",
+      "ar": "أو في الواجهة باستخدام الأقواس المعقوفة.",
+      "note": "",
+      "words": [
+        {
+          "en": "braces",
+          "ar": "الأقواس المعقوفة",
+          "arMatch": "الأقواس المعقوفة",
+          "phonetic": "bray-siz",
+          "kind": "word",
+          "hard": true,
+          "note": "الأقواس { } المستخدمة لإدراج جافا سكريبت داخل JSX."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "UI",
+          "ar": "الواجهة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yoo-zing"
+        }
+      ]
+    },
+    {
+      "start": 41.04,
+      "end": 44.96,
+      "en": "If the value changes, React will react to update the UI.",
+      "ar": "إذا تغيّرت القيمة، فستتفاعل React لتحديث الواجهة.",
+      "note": "تلاعب لفظي بين اسم المكتبة React والفعل react بمعنى يستجيب.",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "value",
+          "ar": "القيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "val-yoo"
+        },
+        {
+          "en": "changes",
+          "ar": "تغيّرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "chayn-jiz"
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-akt"
+        },
+        {
+          "en": "will react",
+          "ar": "ستتفاعل",
+          "kind": "word",
+          "hard": false,
+          "note": "تلاعب لفظي هنا بين اسم المكتبة React والفعل react بمعنى تستجيب للتغيير."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "update",
+          "ar": "تحديث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "up-dayt"
+        },
+        {
+          "en": "UI",
+          "ar": "الواجهة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 44.96,
+      "end": 47.36,
+      "en": "If we want to give our component its own internal state,",
+      "ar": "إذا أردنا منح المكوّن حالته الداخلية الخاصة،",
+      "note": "",
+      "words": [
+        {
+          "en": "internal",
+          "ar": "الداخلية",
+          "arMatch": "الداخلية",
+          "phonetic": "in-ter-nul",
+          "kind": "word",
+          "hard": true,
+          "note": "تصف البيانات المحفوظة والمُدارة داخل المكوّن نفسه."
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "أردنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "give",
+          "ar": "منح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "giv"
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "component",
+          "ar": "المكوّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kum-poh-nunt"
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة به",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "own",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "state",
+          "ar": "حالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "stayt",
+          "note": "البيانات المتغيرة التي تتحكم في مظهر المكوّن وسلوكه."
+        }
+      ]
+    },
+    {
+      "start": 47.36,
+      "end": 48.72,
+      "en": "we can use the state hook.",
+      "ar": "يمكننا استخدام خطاف الحالة.",
+      "note": "",
+      "words": [
+        {
+          "en": "hook",
+          "ar": "خطاف برمجي",
+          "arMatch": "خطاف",
+          "phonetic": "huk",
+          "kind": "word",
+          "hard": true,
+          "note": "دالة خاصة في React تتيح ربط الميزات مثل الحالة بالمكوّن."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "stayt",
+          "note": "البيانات المتغيرة التي تتحكم في وضع المكوّن في لحظة معيّنة."
+        }
+      ]
+    },
+    {
+      "start": 48.72,
+      "end": 51.44,
+      "en": "The hook is just a function that returns a value",
+      "ar": "الخطاف هو مجرد دالة تُعيد قيمة",
+      "note": "يُربط صوت s في returns مع a ليُسمع return-zuh.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hook",
+          "ar": "الخطاف البرمجي",
+          "kind": "word",
+          "hard": false,
+          "note": "دالة خاصة في React تتيح ربط الميزات مثل الحالة بالمكوّن."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "function",
+          "ar": "دالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fungk-shun"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "returns",
+          "ar": "تُعيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-ternz",
+          "note": "فعل برمجي يعني يُرجع نتيجة عند استدعاء الدالة."
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "val-yoo"
+        }
+      ]
+    },
+    {
+      "start": 51.44,
+      "end": 53.68,
+      "en": "as well as a function to change the value.",
+      "ar": "إضافةً إلى دالة أخرى لتغيير تلك القيمة.",
+      "note": "as well as رابط سلس يعني بالإضافة إلى ويُربط نطقه بسرعة.",
+      "words": [
+        {
+          "en": "as well as",
+          "ar": "إضافةً إلى",
+          "arMatch": "إضافةً إلى",
+          "phonetic": "az-wel-az",
+          "kind": "word",
+          "hard": true,
+          "note": "عبارة ربط رسمية وسلسة تجمع بين عنصرين."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "function",
+          "ar": "دالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fungk-shun"
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "change",
+          "ar": "تغيير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "chaynj"
+        },
+        {
+          "en": "the",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "value",
+          "ar": "القيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "val-yoo"
+        }
+      ]
+    },
+    {
+      "start": 53.68,
+      "end": 55.92,
+      "en": "In this case, count is our reactive state,",
+      "ar": "في هذه الحالة، المتغير count هو حالتنا التفاعلية،",
+      "note": "",
+      "words": [
+        {
+          "en": "reactive",
+          "ar": "التفاعلية",
+          "arMatch": "التفاعلية",
+          "phonetic": "ri-ak-tiv",
+          "kind": "word",
+          "hard": true,
+          "note": "تصف بيانات تُحدّث الواجهة تلقائياً فور تغيّرها."
+        },
+        {
+          "en": "In this case",
+          "ar": "في هذه الحالة",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة انتقالية شائعة لتخصيص الحديث بمثال أو موقف معيّن."
+        },
+        {
+          "en": "count",
+          "ar": "العدّاد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kownt",
+          "note": "اسم المتغير المستخدم في المثال لحفظ الرقم الحالي."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "state",
+          "ar": "حالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "stayt"
+        }
+      ]
+    },
+    {
+      "start": 55.92,
+      "end": 57.84,
+      "en": "and setCount will change the state.",
+      "ar": "والدالة setCount هي التي ستغيّر الحالة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "setCount",
+          "ar": "دالة تعديل العدّاد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "set-kownt",
+          "note": "تسمية شائعة في React تبدأ بكلمة set للدالة المسؤولة عن تحديث الحالة."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "change",
+          "ar": "تغيّر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "stayt"
+        }
+      ]
+    },
+    {
+      "start": 57.84,
+      "end": 58.96,
+      "en": "When used in the template,",
+      "ar": "عند استخدامه في القالب،",
+      "note": "",
+      "words": [
+        {
+          "en": "template",
+          "ar": "القالب",
+          "arMatch": "القالب",
+          "phonetic": "tem-plut",
+          "kind": "word",
+          "hard": true,
+          "note": "نموذج الواجهة الذي يعرض البيانات للمستخدم."
+        },
+        {
+          "en": "When",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "used",
+          "ar": "استخدامه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yoozd"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 58.96,
+      "end": 61.04,
+      "en": "the count will always show the most recent value.",
+      "ar": "سيعرض العدّاد دائماً أحدث قيمة.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "count",
+          "ar": "العدّاد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "awl-wayz"
+        },
+        {
+          "en": "show",
+          "ar": "يعرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "shoh"
+        },
+        {
+          "en": "most recent",
+          "ar": "أحدث",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير تفضيل يعني الأحدث أو الأقرب زمنياً."
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 61.04,
+      "end": 63.36,
+      "en": "Then we can bind setCount to a button click event",
+      "ar": "بعدها يمكننا ربط setCount بحدث النقر على زر",
+      "note": "حرف t المزدوج في button يُنطق غالباً بوقفة حنجرية أمريكية.",
+      "words": [
+        {
+          "en": "bind",
+          "ar": "ربط",
+          "arMatch": "ربط",
+          "phonetic": "baind",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل برمجي يعني ربط دالة بحدث معيّن في الواجهة."
+        },
+        {
+          "en": "Then",
+          "ar": "بعدها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "setCount",
+          "ar": "دالة تعديل العدّاد",
+          "kind": "word",
+          "hard": false,
+          "note": "الدالة المسؤولة عن تحديث قيمة العدّاد عند استدعائها."
+        },
+        {
+          "en": "to",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "button",
+          "ar": "زر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "buh-un"
+        },
+        {
+          "en": "click event",
+          "ar": "حدث النقر",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح برمجي يصف التفاعل الذي يلتقطه المتصفح عند نقر المستخدم على عنصر."
+        }
+      ]
+    },
+    {
+      "start": 63.36,
+      "end": 65.2,
+      "en": "so the user can change the state.",
+      "ar": "لكي يتمكن المستخدم من تغيير الحالة.",
+      "note": "",
+      "words": [
+        {
+          "en": "so",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "user",
+          "ar": "المستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yoo-zer"
+        },
+        {
+          "en": "can",
+          "ar": "يتمكن من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "change",
+          "ar": "تغيير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "chaynj"
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 65.2,
+      "end": 67.28,
+      "en": "React provides a variety of other built-in hooks",
+      "ar": "توفر React مجموعة متنوعة من الخطافات المدمجة الأخرى",
+      "note": "built-in تُربط بنطق واحد يشبه bil-tin في الكلام المتصل.",
+      "words": [
+        {
+          "en": "built-in",
+          "ar": "المدمجة",
+          "arMatch": "المدمجة",
+          "phonetic": "bil-tin",
+          "kind": "word",
+          "hard": true,
+          "note": "صفة لما يأتي جاهزاً ضمن المكتبة دون تثبيت إضافي."
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "provides",
+          "ar": "توفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "pruh-vaidz"
+        },
+        {
+          "en": "a variety of",
+          "ar": "مجموعة متنوعة من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني تشكيلة واسعة ومتنوعة من العناصر."
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hooks",
+          "ar": "الخطافات البرمجية",
+          "kind": "word",
+          "hard": false,
+          "note": "جمع hook، وهي دوال مدمجة في React لإدارة ميزات المكوّن."
+        }
+      ]
+    },
+    {
+      "start": 67.28,
+      "end": 68.8,
+      "en": "to handle common use cases,",
+      "ar": "للتعامل مع حالات الاستخدام الشائعة،",
+      "note": "",
+      "words": [
+        {
+          "en": "use cases",
+          "ar": "حالات الاستخدام",
+          "arMatch": "حالات الاستخدام",
+          "phonetic": "yoos-kay-siz",
+          "kind": "word",
+          "hard": true,
+          "note": "مصطلح تقني للسيناريوهات العملية التي تُستخدم فيها الأداة."
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "handle",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "han-dul"
+        },
+        {
+          "en": "common",
+          "ar": "الشائعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kah-mun"
+        }
+      ]
+    },
+    {
+      "start": 68.8,
+      "end": 70.56,
+      "en": "but the main reason you might want to use React",
+      "ar": "لكن السبب الرئيسي الذي قد يدفعك لاستخدام React",
+      "note": "might want to تُنطق بسرعة في الأمريكية مثل mait-wah-nuh.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "main",
+          "ar": "الرئيسي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "mayn"
+        },
+        {
+          "en": "reason",
+          "ar": "السبب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ree-zun"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "ترغب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 70.56,
+      "end": 71.84,
+      "en": "is not the library itself,",
+      "ar": "ليس المكتبة نفسها،",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "library",
+          "ar": "المكتبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ly-breh-ree"
+        },
+        {
+          "en": "itself",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "it-self"
+        }
+      ]
+    },
+    {
+      "start": 71.84,
+      "end": 74,
+      "en": "but the massive ecosystem that surrounds it.",
+      "ar": "بل المنظومة الضخمة التي تحيط بها.",
+      "note": "",
+      "words": [
+        {
+          "en": "ecosystem",
+          "ar": "المنظومة",
+          "arMatch": "المنظومة",
+          "phonetic": "ee-koh-sis-tum",
+          "kind": "word",
+          "hard": true,
+          "note": "مجموع الأدوات والمكتبات والمطورين حول تقنية معينة."
+        },
+        {
+          "en": "but",
+          "ar": "بل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "massive",
+          "ar": "الضخمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "mas-iv"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "surrounds",
+          "ar": "تحيط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "suh-rowndz"
+        },
+        {
+          "en": "it",
+          "ar": "بها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 74,
+      "end": 76.88,
+      "en": "React itself doesn't care about routing, state management,",
+      "ar": "فمكتبة React نفسها لا تهتم بالتوجيه أو إدارة الحالة،",
+      "note": "routing تُنطق في الأمريكية row-ding بتخفيف حرف t إلى d.",
+      "words": [
+        {
+          "en": "routing",
+          "ar": "التوجيه",
+          "arMatch": "بالتوجيه",
+          "phonetic": "row-ding",
+          "kind": "word",
+          "hard": true,
+          "note": "إدارة التنقل بين صفحات ومسارات التطبيق المختلفة."
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "itself",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "care about",
+          "ar": "تهتم بأمر",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني الاكتراث بشيء أو تولّي مسؤوليته."
+        },
+        {
+          "en": "state management",
+          "ar": "إدارة الحالة",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح برمجي لتنظيم البيانات المشتركة وتحديثها عبر مكونات التطبيق."
+        }
+      ]
+    },
+    {
+      "start": 76.88,
+      "end": 78.4,
+      "en": "animation, or anything like that.",
+      "ar": "أو الرسوم المتحركة، أو أي شيء من هذا القبيل.",
+      "note": "or anything like that عبارة شائعة لختم قائمة أمثلة بعفوية.",
+      "words": [
+        {
+          "en": "animation",
+          "ar": "الرسوم المتحركة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "an-uh-may-shun"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "anything like that",
+          "ar": "أي شيء من هذا القبيل",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شائعة تُختتم بها قائمة الأمثلة للإشارة إلى أشياء مشابهة."
+        }
+      ]
+    },
+    {
+      "start": 78.4,
+      "end": 82.16,
+      "en": "Instead, it lets those concerns evolve naturally within the open-source community.",
+      "ar": "بدلاً من ذلك، تترك هذه الجوانب تتطور طبيعياً داخل مجتمع المصادر المفتوحة.",
+      "note": "",
+      "words": [
+        {
+          "en": "concerns",
+          "ar": "الجوانب",
+          "arMatch": "الجوانب",
+          "phonetic": "kun-sernz",
+          "kind": "word",
+          "hard": true,
+          "note": "في هندسة البرمجيات تعني المهام أو المسؤوليات التقنية."
+        },
+        {
+          "en": "open-source",
+          "ar": "المصادر المفتوحة",
+          "arMatch": "المصادر المفتوحة",
+          "phonetic": "oh-pun-sors",
+          "kind": "word",
+          "hard": true,
+          "note": "برمجيات كودها متاح للجميع للتعديل والمشاركة."
+        },
+        {
+          "en": "Instead",
+          "ar": "بدلاً من ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "lets",
+          "ar": "تترك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "those",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "evolve",
+          "ar": "تتطور",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "i-vahlv"
+        },
+        {
+          "en": "naturally",
+          "ar": "طبيعياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "within",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "community",
+          "ar": "مجتمع",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 82.16,
+      "end": 83.36,
+      "en": "No matter what you're trying to do,",
+      "ar": "مهما كان ما تحاول فعله،",
+      "note": "حرف t المزدوج في matter يُنطق خفيفاً مثل d في الأمريكية.",
+      "words": [
+        {
+          "en": "No matter what",
+          "ar": "مهما كان",
+          "arMatch": "مهما كان",
+          "phonetic": "noh-ma-der-wut",
+          "kind": "slang",
+          "hard": true,
+          "note": "عبارة قوية تعني أياً كان الأمر أو مهما بلغ."
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trying",
+          "ar": "تحاول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "trai-ing"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "تفعل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 83.36,
+      "end": 85.44,
+      "en": "there's very likely a good supporting library",
+      "ar": "فمن المرجح جداً وجود مكتبة داعمة جيدة",
+      "note": "",
+      "words": [
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "very likely",
+          "ar": "من المرجح جداً",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يفيد ارتفاع احتمال حدوث الأمر أو وجوده."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "good",
+          "ar": "جيدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "supporting",
+          "ar": "داعمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "suh-por-ding",
+          "note": "تصف مكتبة مساعدة تكمّل وظائف المكتبة الأساسية."
+        },
+        {
+          "en": "library",
+          "ar": "مكتبة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 85.44,
+      "end": 86.48,
+      "en": "to help you get it done.",
+      "ar": "لمساعدتك على إنجازه.",
+      "note": "get it done تعبير عملي دارج يُربط نطقه مثل ge-dit-dun.",
+      "words": [
+        {
+          "en": "get it done",
+          "ar": "إنجازه",
+          "arMatch": "إنجازه",
+          "phonetic": "ge-dit-dun",
+          "kind": "slang",
+          "hard": true,
+          "note": "عبارة شائعة جداً تعني إتمام المهمة بنجاح."
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "help",
+          "ar": "مساعدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "help"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 86.48,
+      "end": 88.32,
+      "en": "Need a static site? You have Gatsby.",
+      "ar": "تحتاج إلى موقع ثابت؟ لديك Gatsby.",
+      "note": "حذف Do you في بداية السؤال أسلوب شائع وسريع في الإنجليزية.",
+      "words": [
+        {
+          "en": "static",
+          "ar": "ثابت",
+          "arMatch": "ثابت",
+          "phonetic": "sta-dik",
+          "kind": "word",
+          "hard": true,
+          "note": "موقع تُجهَّز صفحاته مسبقاً كملفات ثابتة سريعة التحميل."
+        },
+        {
+          "en": "Need",
+          "ar": "تحتاج إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "site",
+          "ar": "موقع إلكتروني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sait"
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لديك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Gatsby",
+          "ar": "غاتسبي",
+          "kind": "word",
+          "hard": false,
+          "note": "إطار عمل مبني على React لتوليد المواقع الثابتة السريعة."
+        }
+      ]
+    },
+    {
+      "start": 88.32,
+      "end": 90.16,
+      "en": "Need server-side rendering? You have Next.",
+      "ar": "تحتاج إلى التصيير من جهة الخادم؟ لديك Next.",
+      "note": "",
+      "words": [
+        {
+          "en": "server-side rendering",
+          "ar": "التصيير من جهة الخادم",
+          "arMatch": "التصيير من جهة الخادم",
+          "phonetic": "ser-ver-said-ren-der-ing",
+          "kind": "word",
+          "hard": true,
+          "note": "تجهيز صفحة الويب على الخادم قبل إرسالها للمتصفح."
+        },
+        {
+          "en": "Need",
+          "ar": "تحتاج إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "need"
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لديك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Next",
+          "ar": "نكست",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار لإطار العمل Next.js الشهير لبناء تطبيقات React بالتصيير من جهة الخادم."
+        }
+      ]
+    },
+    {
+      "start": 90.16,
+      "end": 92.88,
+      "en": "For animation, you have Spring. For forms, you have Formik.",
+      "ar": "للرسوم المتحركة لديك Spring. وللنماذج لديك Formik.",
+      "note": "",
+      "words": [
+        {
+          "en": "For",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "animation",
+          "ar": "الرسوم المتحركة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "an-uh-may-shun"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لديك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Spring",
+          "ar": "سبرينغ",
+          "kind": "word",
+          "hard": false,
+          "note": "مكتبة React Spring لتحريك عناصر الواجهة بسلاسة."
+        },
+        {
+          "en": "forms",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "formz",
+          "note": "نماذج إدخال البيانات مثل تسجيل الدخول والتواصل."
+        },
+        {
+          "en": "Formik",
+          "ar": "فورميك",
+          "kind": "word",
+          "hard": false,
+          "note": "مكتبة شهيرة في React لبناء نماذج الإدخال والتحقق منها."
+        }
+      ]
+    },
+    {
+      "start": 92.88,
+      "end": 96.72,
+      "en": "State management? You've got Redux, MobX, Flux, Recoil, XState, and more.",
+      "ar": "إدارة الحالة؟ لديك Redux وMobX وFlux وRecoil وXState وغيرها الكثير.",
+      "note": "You've got تعبير طبيعي شائع جداً بمعنى لديك أو يتوفر لك.",
+      "words": [
+        {
+          "en": "State management",
+          "ar": "إدارة الحالة",
+          "arMatch": "إدارة الحالة",
+          "phonetic": "stayt-man-ij-munt",
+          "kind": "word",
+          "hard": true,
+          "note": "تنظيم البيانات المشتركة بين عدة مكونات في التطبيق."
+        },
+        {
+          "en": "You've got",
+          "ar": "لديك",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير طبيعي شائع جداً في الإنجليزية المحكية بمعنى لديك أو يتوفر لك."
+        },
+        {
+          "en": "Redux",
+          "ar": "ريدكس",
+          "kind": "word",
+          "hard": false,
+          "note": "مكتبة شهيرة لإدارة الحالة المركزية في تطبيقات React."
+        },
+        {
+          "en": "MobX",
+          "ar": "موب إكس",
+          "kind": "word",
+          "hard": false,
+          "note": "مكتبة لإدارة الحالة التفاعلية في جافا سكريبت وReact."
+        },
+        {
+          "en": "Flux",
+          "ar": "فلكس",
+          "kind": "word",
+          "hard": false,
+          "note": "نمط معماري طوّرته فيسبوك لتنظيم تدفق البيانات في React."
+        },
+        {
+          "en": "Recoil",
+          "ar": "ريكويل",
+          "kind": "word",
+          "hard": false,
+          "note": "مكتبة حديثة لإدارة الحالة في React طوّرتها ميتا."
+        },
+        {
+          "en": "XState",
+          "ar": "إكس ستيت",
+          "kind": "word",
+          "hard": false,
+          "note": "مكتبة لإدارة الحالة باستخدام آلات الحالة المحدودة في جافا سكريبت."
+        },
+        {
+          "en": "and more",
+          "ar": "وغيرها الكثير",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ختامية تشير إلى وجود خيارات إضافية كثيرة لم تُذكر."
+        }
+      ]
+    },
+    {
+      "start": 96.72,
+      "end": 98.24,
+      "en": "You have an endless supply of choices",
+      "ar": "لديك إمداد لا ينتهي من الخيارات",
+      "note": "",
+      "words": [
+        {
+          "en": "endless",
+          "ar": "لا ينتهي",
+          "arMatch": "لا ينتهي",
+          "phonetic": "end-lus",
+          "kind": "word",
+          "hard": true,
+          "note": "اللاحقة less تعني بلا، أي بلا نهاية."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لديك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "supply",
+          "ar": "إمداد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "suh-plai"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "choices",
+          "ar": "الخيارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "choy-siz"
+        }
+      ]
+    },
+    {
+      "start": 98.24,
+      "end": 100,
+      "en": "to get things done the way you like it.",
+      "ar": "لإنجاز الأمور بالطريقة التي تناسبك.",
+      "note": "",
+      "words": [
+        {
+          "en": "get things done",
+          "ar": "إنجاز الأمور",
+          "arMatch": "لإنجاز الأمور",
+          "phonetic": "get-thingz-dun",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير عملي شائع يعني إتمام المهام بفاعلية."
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the way",
+          "ar": "بالطريقة التي",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شائعة تعني بالأسلوب أو الكيفية التي تفضلها."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "تناسبك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 100,
+      "end": 102,
+      "en": "As an added bonus, once you have React down,",
+      "ar": "وكميزة إضافية، بمجرد أن تتقن React،",
+      "note": "have something down تعبير عامي رائج يعني تتقنه تماماً.",
+      "words": [
+        {
+          "en": "added bonus",
+          "ar": "ميزة إضافية",
+          "arMatch": "وكميزة إضافية",
+          "phonetic": "a-did-boh-nus",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير شائع يعني فائدة إضافية فوق الفائدة الأصلية."
+        },
+        {
+          "en": "have React down",
+          "ar": "تتقن React",
+          "arMatch": "تتقن React",
+          "phonetic": "hav-ri-akt-down",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير أمريكي دارج يعني استيعاب المهارة وإتقانها جيداً."
+        },
+        {
+          "en": "As",
+          "ar": "بمثابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "once",
+          "ar": "بمجرد أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "wuns"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 102,
+      "end": 105.04,
+      "en": "you can easily jump into React Native and start building mobile apps.",
+      "ar": "يمكنك الانتقال بسهولة إلى React Native والبدء في بناء تطبيقات الهواتف.",
+      "note": "jump into فعل مركب يعني الدخول سريعاً في مجال جديد.",
+      "words": [
+        {
+          "en": "jump into",
+          "ar": "الانتقال إلى",
+          "arMatch": "الانتقال",
+          "phonetic": "jump-in-too",
+          "kind": "slang",
+          "hard": true,
+          "note": "فعل مركب يفيد الشروع الفوري والسلس في شيء جديد."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "easily",
+          "ar": "بسهولة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "React Native",
+          "ar": "ريأكت نيتف",
+          "kind": "word",
+          "hard": false,
+          "note": "إطار عمل مبني على React لتطوير تطبيقات الهواتف الذكية لأنظمة iOS وAndroid."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "start",
+          "ar": "البدء في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mobile apps",
+          "ar": "تطبيقات الهواتف",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح تقني شائع للتطبيقات المصممة للهواتف الذكية والأجهزة المحمولة."
+        }
+      ]
+    },
+    {
+      "start": 105.04,
+      "end": 107.68,
+      "en": "And it's no surprise that knowing this little UI library",
+      "ar": "ولا عجب أن معرفة هذه المكتبة الصغيرة للواجهات",
+      "note": "",
+      "words": [
+        {
+          "en": "no surprise",
+          "ar": "لا عجب",
+          "arMatch": "ولا عجب",
+          "phonetic": "noh-ser-praiz",
+          "kind": "word",
+          "hard": true,
+          "note": "تعبير شائع يعني أنه أمر متوقع تماماً."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "knowing",
+          "ar": "معرفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "noh-ing"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "little",
+          "ar": "الصغيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "li-dul"
+        },
+        {
+          "en": "UI library",
+          "ar": "مكتبة للواجهات",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح تقني لمكتبة برمجية متخصصة في بناء واجهات المستخدم."
+        }
+      ]
+    },
+    {
+      "start": 107.68,
+      "end": 110.64,
+      "en": "is one of the most in-demand skills for front-end developers today.",
+      "ar": "تُعدّ من أكثر المهارات المطلوبة لمطوري الواجهات الأمامية اليوم.",
+      "note": "",
+      "words": [
+        {
+          "en": "in-demand",
+          "ar": "المطلوبة",
+          "arMatch": "المطلوبة",
+          "phonetic": "in-di-mand",
+          "kind": "slang",
+          "hard": true,
+          "note": "صفة مركبة لما عليه إقبال كبير في سوق العمل."
+        },
+        {
+          "en": "front-end",
+          "ar": "الواجهات الأمامية",
+          "arMatch": "الواجهات الأمامية",
+          "phonetic": "frunt-end",
+          "kind": "word",
+          "hard": true,
+          "note": "الجزء المرئي من الموقع الذي يتفاعل معه المستخدم."
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one of",
+          "ar": "واحدة من",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شائع للإشارة إلى عنصر ضمن مجموعة بارزة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "skills",
+          "ar": "المهارات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "developers",
+          "ar": "مطوري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "di-vel-uh-perz"
+        },
+        {
+          "en": "today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 110.64,
+      "end": 112.64,
+      "en": "This has been React in 100 Seconds.",
+      "ar": "كان هذا شرح React في 100 ثانية.",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "been",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-akt"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "100",
+          "ar": "100",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Seconds",
+          "ar": "ثانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sek-undz"
+        }
+      ]
+    },
+    {
+      "start": 112.64,
+      "end": 114.32,
+      "en": "If you want to see more short videos like this,",
+      "ar": "إذا أردت مشاهدة المزيد من الفيديوهات القصيرة كهذا،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "أردت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "مشاهدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "المزيد من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "short",
+          "ar": "القصيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "short"
+        },
+        {
+          "en": "videos",
+          "ar": "الفيديوهات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "vid-ee-ohz"
+        },
+        {
+          "en": "like this",
+          "ar": "كهذا",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة إشارة تعني من هذا النوع أو على هذا النمط."
+        }
+      ]
+    },
+    {
+      "start": 114.32,
+      "end": 115.76,
+      "en": "make sure to like and subscribe,",
+      "ar": "فتأكد من الإعجاب والاشتراك،",
+      "note": "make sure to تُخفف في النطق السريع إلى make shur-duh.",
+      "words": [
+        {
+          "en": "make sure",
+          "ar": "تأكد من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي شائع يعني احرص على أو تأكد من فعل شيء ما."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "الإعجاب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "subscribe",
+          "ar": "الاشتراك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sub-skraib"
+        }
+      ]
+    },
+    {
+      "start": 115.76,
+      "end": 118.56,
+      "en": "and check out more advanced React content on Fireship.io.",
+      "ar": "واطّلع على محتوى React الأكثر تقدماً على موقع Fireship.io.",
+      "note": "check out فعل مركب شائع يعني تصفّح أو اطّلع على.",
+      "words": [
+        {
+          "en": "check out",
+          "ar": "اطّلع على",
+          "arMatch": "واطّلع على",
+          "phonetic": "chek-owt",
+          "kind": "slang",
+          "hard": true,
+          "note": "فعل مركب دارج لدعوة المستمع لتجربة أو تصفّح شيء ما."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advanced",
+          "ar": "تقدماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ud-vanst"
+        },
+        {
+          "en": "React",
+          "ar": "ريأكت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "content",
+          "ar": "محتوى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kahn-tent"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Fireship",
+          "ar": "فايرشيب",
+          "kind": "word",
+          "hard": false,
+          "note": "اسم القناة والموقع التعليمي المتخصص في شروحات البرمجة السريعة."
+        },
+        {
+          "en": "io",
+          "ar": "نطاق io",
+          "kind": "word",
+          "hard": false,
+          "note": "نطاق إنترنت شائع بين مواقع التقنية والبرمجة، ويكمل عنوان Fireship.io."
+        }
+      ]
+    },
+    {
+      "start": 118.56,
+      "end": 120.16,
+      "en": "And if you're curious how I make these videos,",
+      "ar": "وإذا كنت فضولياً لمعرفة كيف أصنع هذه الفيديوهات،",
+      "note": "",
+      "words": [
+        {
+          "en": "curious",
+          "ar": "فضولياً",
+          "arMatch": "فضولياً",
+          "phonetic": "kyoor-ee-us",
+          "kind": "word",
+          "hard": true,
+          "note": "صفة تعني راغباً في المعرفة أو الاستطلاع."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you're",
+          "ar": "كنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "أصنع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "mayk"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "videos",
+          "ar": "الفيديوهات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 120.16,
+      "end": 122,
+      "en": "make sure to check out my new personal channel",
+      "ar": "فتأكد من متابعة قناتي الشخصية الجديدة",
+      "note": "",
+      "words": [
+        {
+          "en": "make sure",
+          "ar": "تأكد من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير فعلي شائع يعني احرص على أو تأكد من فعل شيء ما."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "check out",
+          "ar": "متابعة",
+          "kind": "slang",
+          "hard": false,
+          "note": "فعل مركب دارج يعني تصفّح أو اطّلع على محتوى معيّن."
+        },
+        {
+          "en": "my",
+          "ar": "الخاصة بي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "new",
+          "ar": "الجديدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "personal",
+          "ar": "الشخصية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "per-suh-nul"
+        },
+        {
+          "en": "channel",
+          "ar": "قناة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "chan-ul"
+        }
+      ]
+    },
+    {
+      "start": 122,
+      "end": 123.52,
+      "en": "and video on that topic.",
+      "ar": "والفيديو الذي يتناول ذلك الموضوع.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "vid-ee-oh"
+        },
+        {
+          "en": "on",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "topic",
+          "ar": "الموضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "tah-pik"
+        }
+      ]
+    },
+    {
+      "start": 123.52,
+      "end": 126.13,
+      "en": "Thanks for watching, and I will see you in the next one.",
+      "ar": "شكراً على المشاهدة، وسأراكم في الفيديو القادم.",
+      "note": "the next one عبارة ودودة شائعة لختم الفيديوهات.",
+      "words": [
+        {
+          "en": "Thanks for",
+          "ar": "شكراً على",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شكر ودودة ومختصرة تُستخدم كثيراً في ختام الفيديوهات."
+        },
+        {
+          "en": "watching",
+          "ar": "المشاهدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "wah-ching"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see you",
+          "ar": "أراكم",
+          "kind": "word",
+          "hard": false,
+          "note": "تحية وداع ودودة تعني إلى اللقاء."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the next one",
+          "ar": "الفيديو القادم",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع لختم الفيديوهات يُقصد به المقطع أو الحلقة القادمة."
+        }
+      ]
+    }
+  ],
+  "titleAr": "React في 100 ثانية — فايرشيب",
+  "credit": "Fireship"
+}

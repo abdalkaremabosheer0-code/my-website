@@ -11,10 +11,11 @@
 }
 
 .mw-mascot {
-  width: 112px;
+  width: 118px;
   margin: 0 auto 10px;
   display: block;
-  filter: drop-shadow(0 14px 24px rgba(0, 0, 0, .45));
+  filter: drop-shadow(0 14px 26px rgba(0, 0, 0, .55));
+  animation: sayitBob 4.6s ease-in-out infinite;
 }
 
 /* ---------- Empty State ---------- */
@@ -249,17 +250,54 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  background: #141418;
-  border: 1.5px solid rgba(255, 255, 255, .12);
+  background:
+    radial-gradient(200px circle at 94% 12%, rgba(242, 208, 36, .18), transparent 72%),
+    linear-gradient(165deg, #1b1822 0%, #121218 100%);
+  border: 2px solid rgba(242, 208, 36, .48);
+  box-shadow: 5px 5px 0 rgba(240, 24, 95, .62);
   border-radius: 22px;
-  padding: 20px 20px 18px;
+  padding: 22px 20px 18px;
   transition: transform .22s, border-color .22s, box-shadow .22s;
 }
 
+.mw-card:nth-child(3n+2) {
+  background:
+    radial-gradient(200px circle at 94% 12%, rgba(240, 24, 95, .2), transparent 72%),
+    linear-gradient(165deg, #221520 0%, #121218 100%);
+  border-color: rgba(240, 24, 95, .52);
+  box-shadow: 5px 5px 0 rgba(242, 208, 36, .62);
+}
+
+.mw-card:nth-child(3n) {
+  background:
+    radial-gradient(200px circle at 94% 12%, rgba(56, 189, 248, .2), transparent 72%),
+    linear-gradient(165deg, #131e26 0%, #121218 100%);
+  border-color: rgba(56, 189, 248, .52);
+  box-shadow: 5px 5px 0 rgba(240, 24, 95, .62);
+}
+
+.mw-card::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 60px;
+  height: 16px;
+  border-radius: 3px;
+  background: rgba(242, 208, 36, .88);
+  transform: translateX(-50%) rotate(-2.5deg);
+  pointer-events: none;
+}
+
+.mw-card:nth-child(even)::before {
+  background: rgba(240, 24, 95, .86);
+  transform: translateX(-50%) rotate(2.2deg);
+}
+
 .mw-card:hover {
-  transform: translateY(-4px);
+  transform: translate(-2px, -5px);
   border-color: var(--yellow);
-  box-shadow: 5px 5px 0 var(--pink);
+  box-shadow: 7px 7px 0 var(--pink);
 }
 
 .mw-card-top {
@@ -311,6 +349,12 @@
   border-color: rgba(52, 211, 153, .45);
   background: rgba(52, 211, 153, .12);
   color: #6ee7b7;
+}
+
+.mw-src-badge.expressions {
+  border-color: rgba(251, 146, 60, .5);
+  background: rgba(251, 146, 60, .14);
+  color: #fdba74;
 }
 
 .mw-slang-badge {

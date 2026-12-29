@@ -1,0 +1,2390 @@
+{
+  "id": "walk-or-run-in-the-rain",
+  "order": 12,
+  "ytId": "3MqYE2UuN24",
+  "title": "Is It Better to Walk or Run in the Rain? — MinutePhysics",
+  "titleAr": "هل الأفضل أن تمشي أم تركض تحت المطر؟ — مينت فيزيكس",
+  "category": "physics",
+  "credit": "minutephysics / Henry Reich",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "يحلّ هنري رايش من قناة MinutePhysics لغزاً يومياً شائعاً بفيزياء بسيطة وممتعة: هل تبتلّ أقل إذا مشيت أم ركضت تحت المطر؟ ويكشف بالمنطق الهندسي لماذا يكون الركض بأسرع ما يمكن هو الخيار الأفضل لتقليل البلل.",
+  "learnAr": [
+    "تعابير إنجليزية طبيعية للمقارنة والشرط والمنطق اليومي (مثل regardless of وnothing to do with)",
+    "مفردات الفيزياء والهندسة المبسطة باللغة الإنجليزية (مثل stationary وslant وminimize)",
+    "إيقاع السرد السريع والربط الصوتي مع صوت Flap T في الجمل المتوازية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "out of the way",
+      "ar": "بعيداً عن الطريق / خارج المسار"
+    },
+    {
+      "en": "regardless of",
+      "ar": "بغضّ النظر عن"
+    },
+    {
+      "en": "standing still",
+      "ar": "الوقوف ساكناً"
+    },
+    {
+      "en": "won't do you much good",
+      "ar": "لن يفيدك كثيراً"
+    },
+    {
+      "en": "nothing to do with",
+      "ar": "لا علاقة له بهذا / لا يرتبط به"
+    },
+    {
+      "en": "figure that out",
+      "ar": "يستنتج ذلك / يكتشف الحل"
+    }
+  ],
+  "connected": [
+    {
+      "en": "want to → wanna",
+      "ar": "اختصار want to إلى wanna في الكلام الأمريكي اليومي"
+    },
+    {
+      "en": "should you → shud-joo",
+      "ar": "دمج d + y إلى صوت «ج» (كما في job) في الكلام المتصل"
+    },
+    {
+      "en": "out of the way → ou-da the way",
+      "ar": "Flap T على out وتخفيف of إلى شوا"
+    },
+    {
+      "en": "depend at all → de-pen-duh-dall",
+      "ar": "ربط الساكن d وFlap T على at مع all"
+    },
+    {
+      "en": "no matter how → no ma-der how",
+      "ar": "Flap T على tt في matter"
+    },
+    {
+      "en": "getting out of → ge-ding ou-da",
+      "ar": "Flap T مزدوجة في getting وout مع تخفيف of"
+    }
+  ],
+  "tags": [
+    "physics",
+    "rain",
+    "minutephysics",
+    "everyday science",
+    "geometry",
+    "math",
+    "problem solving"
+  ],
+  "lines": [
+    {
+      "start": 0.21,
+      "end": 2.95,
+      "en": "On those cold, rainy days when you forget your rain jacket or umbrella,",
+      "ar": "في تلك الأيام الباردة الممطرة حين تنسى معطف المطر أو المظلة،",
+      "note": "rain jacket كلمة مركّبة شائعة تعني «معطف المطر».",
+      "words": [
+        {
+          "en": "rain jacket",
+          "ar": "معطف المطر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "معطف المطر",
+          "note": "كلمة مركّبة شائعة تعني معطفاً واقياً من المطر."
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cold",
+          "ar": "الباردة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rainy",
+          "ar": "الممطرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "days",
+          "ar": "الأيام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "when",
+          "ar": "حين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "forget",
+          "ar": "تنسى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "umbrella",
+          "ar": "المظلة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 2.95,
+      "end": 4.98,
+      "en": "and you want to stay as dry as possible,",
+      "ar": "وتريد أن تبقى جافاً قدر الإمكان،",
+      "note": "عبارة want to تُختصر في الأمريكية السريعة إلى wanna، وas dry as possible تعني «جافاً قدر الإمكان».",
+      "words": [
+        {
+          "en": "as dry as possible",
+          "ar": "جافاً قدر الإمكان",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "جافاً قدر الإمكان",
+          "note": "تعبير شائع بصيغة as + صفة + as possible يعني بأقصى درجة ممكنة."
+        },
+        {
+          "en": "want to",
+          "ar": "تريد أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يومي أساسي يُختصر غالباً إلى wanna في الكلام الأمريكي السريع."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "stay",
+          "ar": "تبقى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 4.98,
+      "end": 7.32,
+      "en": "should you walk and spend more time in the rain,",
+      "ar": "هل ينبغي أن تمشي وتقضي وقتاً أطول تحت المطر،",
+      "note": "should you تُدمج في الكلام المتصل فتُسمع «شُدْجُو» (تحوّل d + y إلى صوت «ج» كما في job).",
+      "words": [
+        {
+          "en": "in the rain",
+          "ar": "تحت المطر",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني تحت المطر، حيث تُستخدم in بدلاً من under في الإنجليزية."
+        },
+        {
+          "en": "should",
+          "ar": "هل ينبغي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "walk",
+          "ar": "تمشي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spend",
+          "ar": "تقضي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أطول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "وقتاً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 7.32,
+      "end": 11.16,
+      "en": "or should you run, which means you'll be hitting more raindrops from the side?",
+      "ar": "أم ينبغي أن تركض، مما يعني أنك ستصطدم بمزيد من قطرات المطر من الجانب؟",
+      "note": "كلمة hitting تُنطق في الأمريكية بصوت Flap T «هِدِينغ»؛ وraindrops كلمة مركّبة تعني «قطرات المطر».",
+      "words": [
+        {
+          "en": "raindrops",
+          "ar": "قطرات المطر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "قطرات المطر",
+          "note": "كلمة مركّبة من rain وdrops تعني قطرات المطر المتساقطة."
+        },
+        {
+          "en": "which means",
+          "ar": "مما يعني",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط شائعة لتوضيح النتيجة المنطقية لما قبلها."
+        },
+        {
+          "en": "from the side",
+          "ar": "من الجانب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي شائع يصف حركة أو اصطداماً جانبياً."
+        },
+        {
+          "en": "or",
+          "ar": "أم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "run",
+          "ar": "تركض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you will للدلالة على المستقبل."
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hitting",
+          "ar": "تصطدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "مزيداً من",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 11.16,
+      "end": 15.36,
+      "en": "Assuming you haven't been fully soaked yet and you aren't jumping into puddles, the answer is simple.",
+      "ar": "بافتراض أنك لم تتبلّل تماماً بعد وأنك لا تقفز في برك الماء، فإن الإجابة بسيطة.",
+      "note": "fully soaked تعبير قوي يعني «مبتلّ حتى العظم / مبلول تماماً»؛ وpuddles تعني «برك مياه المطر».",
+      "words": [
+        {
+          "en": "assuming",
+          "ar": "بافتراض",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بافتراض",
+          "note": "تُستخدم في بداية الجملة لطرح شرط أو افتراض منطقي."
+        },
+        {
+          "en": "fully soaked",
+          "ar": "مبتلّ تماماً",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تتبلّل تماماً",
+          "note": "تعبير قوي يعني مبلولاً بالكامل حتى يتشبّع بالماء."
+        },
+        {
+          "en": "puddles",
+          "ar": "برك الماء",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "برك الماء",
+          "note": "جمع puddle وتعني التجمعات الصغيرة لمياه المطر على الأرض."
+        },
+        {
+          "en": "jumping into",
+          "ar": "تقفز في",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر يصف القفز إلى داخل شيء ما."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "haven't",
+          "ar": "لم",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار have not لنفي المضارع التام."
+        },
+        {
+          "en": "been",
+          "ar": "تكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "yet",
+          "ar": "بعد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "aren't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار are not لنفي الفعل المضارع."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "answer",
+          "ar": "الإجابة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 15.36,
+      "end": 19.09,
+      "en": "As you move out of the way of one falling raindrop, you move into the way of another.",
+      "ar": "فكلما ابتعدت عن مسار قطرة مطر ساقطة، دخلت في مسار قطرة أخرى.",
+      "note": "out of the way تعبير أمريكي شائع جداً يعني «خارج الطريق / بعيداً عن المسار»، وتُنطق out of بسرعة «آودَ».",
+      "words": [
+        {
+          "en": "out of the way",
+          "ar": "خارج المسار",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "ابتعدت عن مسار",
+          "note": "تعبير أمريكي شائع يعني الابتعاد عن طريق أو مسار شيء ما."
+        },
+        {
+          "en": "move into",
+          "ar": "تدخل في",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر يعني الانتقال أو الدخول إلى مسار أو موضع جديد."
+        },
+        {
+          "en": "as",
+          "ar": "كلما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "move",
+          "ar": "تتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "falling",
+          "ar": "ساقطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "raindrop",
+          "ar": "قطرة مطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "way",
+          "ar": "مسار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "another",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 19.09,
+      "end": 22.92,
+      "en": "So the amount of rain hitting the top of you is constant, regardless of how fast you're going.",
+      "ar": "لذا فإن كمية المطر التي تصيب أعلى رأسك ثابتة، بغضّ النظر عن مدى سرعتك.",
+      "note": "عبارة regardless of تعني «بغضّ النظر عن»، وهي من أهم أدوات الربط الأكاديمية واليومية.",
+      "words": [
+        {
+          "en": "constant",
+          "ar": "ثابتة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ثابتة",
+          "note": "صفة علمية ويومية تعني ثابتاً لا يتغير."
+        },
+        {
+          "en": "regardless of",
+          "ar": "بغضّ النظر عن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "بغضّ النظر عن",
+          "note": "أداة ربط شائعة جداً تعني صرف النظر عن عامل معيّن."
+        },
+        {
+          "en": "the top of",
+          "ar": "أعلى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مكاني يشير إلى الجزء العلوي من الشيء أو الجسم."
+        },
+        {
+          "en": "how fast",
+          "ar": "مدى سرعة",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع للإشارة إلى مقدار السرعة."
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "amount",
+          "ar": "كمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hitting",
+          "ar": "التي تصيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "رأسك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are في الكلام اليومي."
+        },
+        {
+          "en": "going",
+          "ar": "تسير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 22.92,
+      "end": 25.59,
+      "en": "To see this, you can picture that the raindrops themselves are stationary,",
+      "ar": "ولرؤية ذلك بوضوح، يمكنك أن تتخيل أن قطرات المطر نفسها ثابتة في مكانها،",
+      "note": "فعل picture هنا يعني «يتخيّل أو يرسم صورة في ذهنه»؛ وstationary صفة علمية تعني «ثابت بلا حركة».",
+      "words": [
+        {
+          "en": "picture",
+          "ar": "يتخيل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تتخيل",
+          "note": "تُستخدم هنا كفعل بمعنى يتخيّل أو يرسم صورة في ذهنه."
+        },
+        {
+          "en": "stationary",
+          "ar": "ثابتة في مكانها",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ثابتة في مكانها",
+          "note": "صفة علمية دقيقة تعني ساكناً بلا حركة."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "raindrops",
+          "ar": "قطرات المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "themselves",
+          "ar": "نفسها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 25.59,
+      "end": 28.92,
+      "en": "and you and the Earth beneath you are moving upwards through the rain.",
+      "ar": "وأنك أنت والأرض من تحتك تتحركان صعوداً عبر المطر.",
+      "note": "beneath كلمة فصيحة تعني «تحت / أسفل»، وupwards تعني «صعوداً نحو الأعلى».",
+      "words": [
+        {
+          "en": "beneath",
+          "ar": "تحت",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تحتك",
+          "note": "حرف جر فصيح يعني أسفل أو تحت شيء ما."
+        },
+        {
+          "en": "upwards",
+          "ar": "صعوداً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صعوداً",
+          "note": "ظرف اتجاه يعني نحو الأعلى."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Earth",
+          "ar": "الأرض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكونان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "moving",
+          "ar": "تتحركان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 28.92,
+      "end": 33.48,
+      "en": "And since the volume of a parallelepiped — that's a 3D parallelogram — doesn't depend at all on its slant,",
+      "ar": "وبما أن حجم متوازي السطوح — وهو متوازي أضلاع ثلاثي الأبعاد — لا يعتمد إطلاقاً على ميلانه،",
+      "note": "depend at all تُربط بصوت Flap T فتُسمع «دِبِندَ دول»؛ وكلمة slant تعني «الميلان أو الانحراف».",
+      "words": [
+        {
+          "en": "parallelepiped",
+          "ar": "متوازي السطوح",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متوازي السطوح",
+          "note": "مصطلح هندسي لشكل ثلاثي الأبعاد وجوهه الستة متوازيات أضلاع."
+        },
+        {
+          "en": "parallelogram",
+          "ar": "متوازي الأضلاع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متوازي أضلاع",
+          "note": "شكل هندسي رباعي فيه كل ضلعين متقابلين متوازيان."
+        },
+        {
+          "en": "slant",
+          "ar": "ميلان",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ميلانه",
+          "note": "تعني درجة الميل أو الانحراف عن الخط العمودي."
+        },
+        {
+          "en": "at all",
+          "ar": "إطلاقاً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم مع النفي لتأكيد المعنى بمعنى على الإطلاق."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "since",
+          "ar": "بما أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "volume",
+          "ar": "حجم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "وهو",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار that is لتوضيح أو تعريف ما سبق."
+        },
+        {
+          "en": "3D",
+          "ar": "ثلاثي الأبعاد",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار three-dimensional أي ذو ثلاثة أبعاد."
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار does not لنفي الفعل المضارع مع المفرد."
+        },
+        {
+          "en": "depend",
+          "ar": "يعتمد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 33.48,
+      "end": 35.39,
+      "en": "then no matter how fast you're moving horizontally,",
+      "ar": "فمهما كانت سرعتك أفقياً،",
+      "note": "no matter how تعبير أساسي يعني «مهما كان / بغضّ النظر عن مدى»؛ وكلمة matter تُنطق بصوت Flap T «مادَر».",
+      "words": [
+        {
+          "en": "no matter how",
+          "ar": "مهما",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "مهما",
+          "note": "تعبير شائع جداً يعني بغضّ النظر عن مدى أو درجة شيء ما."
+        },
+        {
+          "en": "horizontally",
+          "ar": "أفقياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أفقياً",
+          "note": "ظرف يعني بشكل أفقي موازٍ للأرض."
+        },
+        {
+          "en": "then",
+          "ar": "إذن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fast",
+          "ar": "سريعاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are في الكلام اليومي."
+        },
+        {
+          "en": "moving",
+          "ar": "تتحرك",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 35.39,
+      "end": 38.46,
+      "en": "the same amount of rain will land on top of you each second.",
+      "ar": "فإن الكمية نفسها من المطر ستسقط فوقك في كل ثانية.",
+      "note": "on top of you تُربط بسلاسة وتُخفَّف of إلى «أَڤ» فتُسمع «أون تابَڤ يو».",
+      "words": [
+        {
+          "en": "on top of",
+          "ar": "فوق",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مكاني شائع يعني أعلى الشيء أو فوقه مباشرةً."
+        },
+        {
+          "en": "the same",
+          "ar": "نفسها",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع للدلالة على التطابق وعدم التغيير."
+        },
+        {
+          "en": "amount",
+          "ar": "الكمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "land",
+          "ar": "تسقط",
+          "hard": false,
+          "kind": "word",
+          "note": "يُستخدم الفعل land هنا بمعنى تهبط أو تسقط على السطح."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "second",
+          "ar": "ثانية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 38.46,
+      "end": 41.51,
+      "en": "Now, if you're not moving, the rain from the top is all you'll get.",
+      "ar": "الآن، إذا لم تكن تتحرك، فالمطر الساقط من الأعلى هو كل ما سيصيبك.",
+      "note": "all you'll get تعبير مباشر وطبيعي يعني «كل ما ستحصل عليه أو سيصيبك».",
+      "words": [
+        {
+          "en": "from the top",
+          "ar": "من الأعلى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي يشير إلى السقوط أو القدوم من فوق."
+        },
+        {
+          "en": "all you'll get",
+          "ar": "كل ما سيصيبك",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير طبيعي شائع يعني كل ما ستحصل عليه أو تتعرّض له."
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are في الكلام اليومي."
+        },
+        {
+          "en": "not",
+          "ar": "لم تكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "moving",
+          "ar": "تتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 41.51,
+      "end": 45.52,
+      "en": "But if you are moving, you'll also run into raindrops from the side and you'll get wetter.",
+      "ar": "أما إذا كنت تتحرك، فستصطدم أيضاً بقطرات المطر من الجانب وستصبح أكثر بللاً.",
+      "note": "فعل run into يعني «يصطدم بشيء» (ويُستخدم أيضاً بمعنى «يقابل صدفةً»)؛ وكلمة wetter تُنطق بصوت Flap T «وِدَر».",
+      "words": [
+        {
+          "en": "run into",
+          "ar": "يصطدم بشيء",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "فستصطدم",
+          "note": "فعل مركّب يعني يصطدم بشيء في طريقه، ويُستخدم أيضاً بمعنى يقابل شخصاً صدفةً."
+        },
+        {
+          "en": "from the side",
+          "ar": "من الجانب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي يشير إلى الاصطدام الجانبي."
+        },
+        {
+          "en": "get wetter",
+          "ar": "تصبح أكثر بللاً",
+          "hard": false,
+          "kind": "word",
+          "note": "استخدام get قبل صفة المقارنة يعني تزداد أو تصبح أكثر."
+        },
+        {
+          "en": "but",
+          "ar": "أما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "moving",
+          "ar": "تتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you will للدلالة على المستقبل."
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "raindrops",
+          "ar": "قطرات المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 45.52,
+      "end": 50.54,
+      "en": "So in any given second, you stay driest by standing still, and the faster you move, the wetter you become.",
+      "ar": "لذا في أي ثانية معيّنة، تبقى أكثر جفافاً بالوقوف ساكناً، وكلما تحركت أسرع زاد بللك.",
+      "note": "تركيب the faster..., the wetter... أسلوب مقارنة إنجليزي أنيق يعني «كلما زاد... ازداد...».",
+      "words": [
+        {
+          "en": "in any given second",
+          "ar": "في أي ثانية معيّنة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "في أي ثانية معيّنة",
+          "note": "تعبير علمي ويومي شائع يعني في أي ثانية مفترضة نختارها للقياس."
+        },
+        {
+          "en": "standing still",
+          "ar": "الوقوف ساكناً دون حركة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "بالوقوف ساكناً",
+          "note": "تعبير شائع يعني البقاء واقفاً في مكانك بلا أي حركة."
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "stay",
+          "ar": "تبقى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "driest",
+          "ar": "الأكثر جفافاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "كلما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "move",
+          "ar": "تتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wetter",
+          "ar": "أكثر بللاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "become",
+          "ar": "تصبح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 50.54,
+      "end": 54.67,
+      "en": "But if you're trying to get from point A to point B, then standing still won't do you much good.",
+      "ar": "لكن إذا كنت تحاول الانتقال من النقطة أ إلى النقطة ب، فلن يفيدك كثيراً الوقوف ساكناً.",
+      "note": "عبارة won't do you much good تعبير إنجليزي أصيل يعني «لن يعود عليك بفائدة كبيرة».",
+      "words": [
+        {
+          "en": "won't do you much good",
+          "ar": "لن يفيدك كثيراً",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "لن يفيدك كثيراً",
+          "note": "تعبير إنجليزي أصيل يعني أن أمراً ما لن يعود عليك بفائدة تذكر."
+        },
+        {
+          "en": "standing still",
+          "ar": "الوقوف ساكناً",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "الوقوف ساكناً",
+          "note": "تعبير شائع يعني البقاء واقفاً دون حركة."
+        },
+        {
+          "en": "trying to",
+          "ar": "تحاول أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني السعي أو المحاولة للقيام بفعل ما."
+        },
+        {
+          "en": "point A",
+          "ar": "النقطة أ",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير قياسي يُستخدم في الشرح والفيزياء للدلالة على نقطة البداية."
+        },
+        {
+          "en": "point B",
+          "ar": "النقطة ب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير قياسي يُستخدم للدلالة على الوجهة أو نقطة النهاية."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are في الكلام اليومي."
+        },
+        {
+          "en": "get",
+          "ar": "تنتقل",
+          "hard": false,
+          "kind": "word",
+          "note": "يُستخدم الفعل get مع from وto بمعنى الانتقال من مكان إلى آخر."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "إذن",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 54.67,
+      "end": 58.91,
+      "en": "And en route from point A to point B, the total amount of rain you run into from the side",
+      "ar": "وفي الطريق من النقطة أ إلى النقطة ب، فإن إجمالي المطر الذي تصطدم به من الجانب",
+      "note": "en route (تُنطق «آن روت» أو «آن راوت») تعبير مستعار من الفرنسية ومستخدم بكثرة بمعنى «في الطريق إلى».",
+      "words": [
+        {
+          "en": "en route",
+          "ar": "في الطريق",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "في الطريق",
+          "note": "تعبير فرنسي الأصل شائع جداً في الإنجليزية بمعنى أثناء السير نحو الوجهة."
+        },
+        {
+          "en": "run into",
+          "ar": "تصطدم به",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تصطدم به",
+          "note": "فعل مركّب يعني يصطدم بشيء في طريقه."
+        },
+        {
+          "en": "point A",
+          "ar": "النقطة أ",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير قياسي يُستخدم للإشارة إلى نقطة البداية."
+        },
+        {
+          "en": "point B",
+          "ar": "النقطة ب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير قياسي يُستخدم للإشارة إلى نقطة النهاية."
+        },
+        {
+          "en": "from the side",
+          "ar": "من الجانب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي يشير إلى المطر القادم جانبياً."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "total",
+          "ar": "إجمالي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "amount",
+          "ar": "كمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 58.91,
+      "end": 61.09,
+      "en": "has nothing to do with how fast you're going.",
+      "ar": "لا علاقة له إطلاقاً بمدى سرعتك.",
+      "note": "عبارة has nothing to do with تعبير أمريكي شائع جداً يعني «لا علاقة له إطلاقاً بهذا».",
+      "words": [
+        {
+          "en": "nothing to do with",
+          "ar": "لا علاقة له به",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "لا علاقة له",
+          "note": "تعبير أمريكي شائع جداً يعني عدم وجود أي صلة أو تأثير بين أمرين."
+        },
+        {
+          "en": "how fast",
+          "ar": "مدى سرعة",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع للإشارة إلى مقدار السرعة."
+        },
+        {
+          "en": "has",
+          "ar": "له",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are في الكلام اليومي."
+        },
+        {
+          "en": "going",
+          "ar": "تسير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 61.09,
+      "end": 65.3,
+      "en": "Just like how a snowplow will plow the same amount of snow from a stretch of road,",
+      "ar": "تماماً كما تجرف كاسحة الثلج الكمية نفسها من الثلج على امتداد طريق معيّن،",
+      "note": "a stretch of road تعبير طبيعي يعني «امتداد أو مقطع من الطريق»؛ وsnowplow هي «كاسحة الثلج».",
+      "words": [
+        {
+          "en": "snowplow",
+          "ar": "كاسحة الثلج",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كاسحة الثلج",
+          "note": "مركبة أو شفرة مخصّصة لجرف الثلج عن الطرق."
+        },
+        {
+          "en": "stretch of road",
+          "ar": "امتداد من الطريق",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "امتداد طريق",
+          "note": "تعبير طبيعي يعني مقطعاً أو مسافة ممتدة من الطريق."
+        },
+        {
+          "en": "just like",
+          "ar": "تماماً مثل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تشبيه شائع جداً للمقارنة بين حالتين متماثلتين."
+        },
+        {
+          "en": "the same",
+          "ar": "نفسها",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع للدلالة على التطابق."
+        },
+        {
+          "en": "how",
+          "ar": "كما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "plow",
+          "ar": "تجرف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "amount",
+          "ar": "الكمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "snow",
+          "ar": "الثلج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 65.3,
+      "end": 67.06,
+      "en": "regardless of the exact speed it drives.",
+      "ar": "بغضّ النظر عن السرعة التي تسير بها بالتحديد.",
+      "note": "speed it drives تُربط مع إخفاء T قبل حرف d فتُسمع «سپيدِ درايڤز».",
+      "words": [
+        {
+          "en": "regardless of",
+          "ar": "بغضّ النظر عن",
+          "hard": false,
+          "kind": "slang",
+          "note": "أداة ربط شائعة تعني صرف النظر عن عامل معيّن."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "exact",
+          "ar": "بالتحديد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "drives",
+          "ar": "تسير بها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 67.06,
+      "end": 71.16,
+      "en": "In the case of running through the rain, you can figure that out using parallelepipeds again.",
+      "ar": "وفي حالة الركض تحت المطر، يمكنك استنتاج ذلك باستخدام متوازيات السطوح مجدداً.",
+      "note": "فعل figure out من أهم الأفعال المركّبة في الأمريكية ويعني «يكتشف أو يستنتج الحل»، وتُربط figure that out بسرعة مع Flap T «فِگيَر ذاد آوت».",
+      "words": [
+        {
+          "en": "figure that out",
+          "ar": "يستنتج ذلك",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "استنتاج ذلك",
+          "note": "من أهم الأفعال المركّبة في الأمريكية (figure out) ويعني يكتشف الحل أو يستنتجه."
+        },
+        {
+          "en": "in the case of",
+          "ar": "في حالة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "في حالة",
+          "note": "عبارة ربط شائعة لتقديم مثال أو حالة محدّدة."
+        },
+        {
+          "en": "running through",
+          "ar": "الركض عبر",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر يصف الركض وسط شيء أو عبره."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "parallelepipeds",
+          "ar": "متوازيات السطوح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "again",
+          "ar": "مجدداً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 71.16,
+      "end": 74.49,
+      "en": "So over a given period of time, the same amount of rain will hit you from the top,",
+      "ar": "إذن خلال فترة زمنية محدّدة، ستصيبك الكمية نفسها من المطر من الأعلى،",
+      "note": "period of time تُربط وتُخفَّف of إلى «أَ» فتُسمع «پيريَدَ تايم».",
+      "words": [
+        {
+          "en": "period of time",
+          "ar": "فترة زمنية",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع جداً يُستخدم لوصف مدة زمنية محدّدة."
+        },
+        {
+          "en": "the same",
+          "ar": "نفسها",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع للدلالة على التطابق."
+        },
+        {
+          "en": "from the top",
+          "ar": "من الأعلى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي يشير إلى السقوط من فوق."
+        },
+        {
+          "en": "so",
+          "ar": "إذن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "over",
+          "ar": "خلال",
+          "hard": false,
+          "kind": "word",
+          "note": "يُستخدم حرف الجر over مع الفترات الزمنية بمعنى خلال أو على مدار."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "given",
+          "ar": "محدّدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "amount",
+          "ar": "الكمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hit",
+          "ar": "تصيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 74.49,
+      "end": 75.68,
+      "en": "regardless of how fast you're going.",
+      "ar": "بغضّ النظر عن مدى سرعتك.",
+      "note": "how fast you're going عبارة إيقاعية متكررة للتأكيد على الفكرة الأساسية.",
+      "words": [
+        {
+          "en": "regardless of",
+          "ar": "بغضّ النظر عن",
+          "hard": false,
+          "kind": "slang",
+          "note": "أداة ربط شائعة تعني صرف النظر عن عامل معيّن."
+        },
+        {
+          "en": "how fast",
+          "ar": "مدى سرعة",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع للإشارة إلى مقدار السرعة."
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are في الكلام اليومي."
+        },
+        {
+          "en": "going",
+          "ar": "تسير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 75.68,
+      "end": 78.94,
+      "en": "And over a given distance, you will hit the same amount of rain from the side,",
+      "ar": "وعبر مسافة محدّدة، ستصطدم بالكمية نفسها من المطر من الجانب،",
+      "note": "كلمة distance تعني «مسافة»؛ لاحظ التوازي الإيقاعي بين هذه الجملة وجملة الفترة الزمنية قبل قليل.",
+      "words": [
+        {
+          "en": "the same",
+          "ar": "نفسها",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع للدلالة على التطابق."
+        },
+        {
+          "en": "from the side",
+          "ar": "من الجانب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي يشير إلى الاصطدام الجانبي."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "over",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "given",
+          "ar": "محدّدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "distance",
+          "ar": "مسافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hit",
+          "ar": "تصطدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "amount",
+          "ar": "الكمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 78.94,
+      "end": 80.91,
+      "en": "again regardless of how fast you're going.",
+      "ar": "مجدداً بغضّ النظر عن مدى سرعتك.",
+      "note": "تكرار العبارة مع again للتأكيد الإيقاعي على أن السرعة لا تغيّر النتيجة.",
+      "words": [
+        {
+          "en": "regardless of",
+          "ar": "بغضّ النظر عن",
+          "hard": false,
+          "kind": "slang",
+          "note": "أداة ربط شائعة تعني صرف النظر عن عامل معيّن."
+        },
+        {
+          "en": "how fast",
+          "ar": "مدى سرعة",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع للإشارة إلى مقدار السرعة."
+        },
+        {
+          "en": "again",
+          "ar": "مجدداً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are في الكلام اليومي."
+        },
+        {
+          "en": "going",
+          "ar": "تسير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 80.91,
+      "end": 84.39,
+      "en": "So your total wetness is equal to the wetness per second for rain from the top",
+      "ar": "وبالتالي فإن إجمالي بللك يساوي البلل في الثانية للمطر الساقط من الأعلى",
+      "note": "per second تعني «في كل ثانية»؛ وis equal to تعني «يساوي».",
+      "words": [
+        {
+          "en": "wetness",
+          "ar": "البلل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بللك",
+          "note": "اسم مشتق من wet يعني مقدار البلل أو الرطوبة."
+        },
+        {
+          "en": "per second",
+          "ar": "في الثانية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "في الثانية",
+          "note": "تعبير قياس ومعدّل يعني لكل ثانية واحدة."
+        },
+        {
+          "en": "is equal to",
+          "ar": "يساوي",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير رياضي ومنطقي شائع يعني يعادل أو يساوي (=)."
+        },
+        {
+          "en": "from the top",
+          "ar": "من الأعلى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي يشير إلى المطر الساقط من فوق."
+        },
+        {
+          "en": "so",
+          "ar": "وبالتالي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "total",
+          "ar": "إجمالي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 84.39,
+      "end": 86.49,
+      "en": "times the amount of time you spend in the rain,",
+      "ar": "مضروباً في مقدار الوقت الذي تقضيه تحت المطر،",
+      "note": "في الرياضيات المنطوقة بالإنجليزية، تُستخدم كلمة times بمعنى «مضروباً في (×)».",
+      "words": [
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مضروباً في",
+          "note": "تُستخدم في الرياضيات المنطوقة بالإنجليزية بمعنى ضرب (×)."
+        },
+        {
+          "en": "in the rain",
+          "ar": "تحت المطر",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني تحت المطر."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "amount",
+          "ar": "مقدار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spend",
+          "ar": "تقضيه",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 86.49,
+      "end": 90.48,
+      "en": "plus the wetness per meter for rain from the side times the number of meters you travel.",
+      "ar": "زائد البلل لكل متر للمطر القادم من الجانب مضروباً في عدد الأمتار التي تقطعها.",
+      "note": "meter تُنطق بالأمريكية بصوت Flap T «ميدَر»؛ وكلمة travel هنا تعني «تقطعها من مسافة».",
+      "words": [
+        {
+          "en": "per meter",
+          "ar": "لكل متر",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير قياس ومعدّل يعني لكل متر واحد من المسافة."
+        },
+        {
+          "en": "from the side",
+          "ar": "من الجانب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي يشير إلى المطر القادم جانبياً."
+        },
+        {
+          "en": "the number of",
+          "ar": "عدد",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير كمّي شائع يعني عدد الأشياء أو الوحدات."
+        },
+        {
+          "en": "plus",
+          "ar": "زائد (+)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wetness",
+          "ar": "البلل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "meters",
+          "ar": "الأمتار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "travel",
+          "ar": "تقطعها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 90.48,
+      "end": 92.47,
+      "en": "So to stay driest getting from one point to another,",
+      "ar": "لذا لكي تبقى أكثر جفافاً أثناء الانتقال من نقطة إلى أخرى،",
+      "note": "getting تُنطق بالأمريكية بصوت Flap T «گِدِينغ».",
+      "words": [
+        {
+          "en": "to stay",
+          "ar": "لكي تبقى",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم to قبل الفعل للتعبير عن الغاية أو الهدف بمعنى لكي."
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "driest",
+          "ar": "الأكثر جفافاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "getting",
+          "ar": "الانتقال",
+          "hard": false,
+          "kind": "word",
+          "note": "يُستخدم الفعل get مع from وto بمعنى الانتقال من مكان إلى آخر."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "point",
+          "ar": "نقطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "another",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 92.47,
+      "end": 95.48,
+      "en": "you should try to minimize the amount of water falling onto you from above.",
+      "ar": "عليك أن تحاول تقليل كمية الماء الساقط عليك من الأعلى إلى أدنى حد.",
+      "note": "فعل minimize يعني «يقلّل إلى أدنى حدّ ممكن»؛ وكلمة water تُنطق بالأمريكية بصوت Flap T «وادَر».",
+      "words": [
+        {
+          "en": "minimize",
+          "ar": "يقلّل إلى أدنى حد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تقليل",
+          "note": "فعل دقيق يعني خفض الشيء إلى أقل مقدار ممكن."
+        },
+        {
+          "en": "try to",
+          "ar": "تحاول أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يومي شائع يعني السعي للقيام بفعل ما."
+        },
+        {
+          "en": "falling onto",
+          "ar": "الساقط على",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر يصف سقوط شيء على سطح أو جسم."
+        },
+        {
+          "en": "from above",
+          "ar": "من الأعلى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير اتجاهي شائع يعني من فوق."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "amount",
+          "ar": "كمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "water",
+          "ar": "الماء",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 95.48,
+      "end": 98.48,
+      "en": "And quite simply, that means getting out of the rain as fast as possible.",
+      "ar": "وبكل بساطة، يعني ذلك الخروج من المطر بأسرع ما يمكن.",
+      "note": "getting out of تُنطق بسرعة مع Flap T «گِدِينغ آودَ»؛ وquite simply تعني «بكل بساطة».",
+      "words": [
+        {
+          "en": "quite simply",
+          "ar": "بكل بساطة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "بكل بساطة",
+          "note": "تعبير تمهيدي شائع لتلخيص الفكرة بأوضح وأبسط صورة."
+        },
+        {
+          "en": "getting out of",
+          "ar": "الخروج من",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "الخروج من",
+          "note": "فعل مركّب شائع جداً يعني المغادرة أو الخروج من مكان أو وضع."
+        },
+        {
+          "en": "as fast as possible",
+          "ar": "بأسرع ما يمكن",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير شائع جداً بصيغة as + ظرف + as possible يعني بأقصى سرعة ممكنة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    }
+  ]
+}

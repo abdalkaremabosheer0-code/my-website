@@ -3,6 +3,7 @@ import { supabase, isSupabaseConfigured } from './supabase.js'
 export const SYNC_KEYS = [
   'sayit-speaking-stats',
   'sayit-days',
+  'sayit-daily-spark',
   'sayit-studio-history',
   'sayit-known-words',
   'sayit-vocab-favs',
@@ -22,6 +23,8 @@ export const SYNC_KEYS = [
   'sayit-reading-favs',
   'sayit-reading-done',
   'sayit-reading-highlights-v1',
+  'sayit-last-reading',
+  'sayit-reading-progress',
   'sayit-last-episode',
   'sayit-series-progress',
   'sayit-series-favs',
@@ -46,6 +49,7 @@ const UNION_ARRAY_KEYS = new Set([
 
 const MAX_NUMBER_MAP_KEYS = new Set([
   'sayit-days',
+  'sayit-daily-spark',
 ])
 
 const MEDIA_PROGRESS_KEYS = new Set([
@@ -168,6 +172,43 @@ function mergeMediaProgressMaps(localVal, cloudVal) {
   return out
 }
 
+function mergeReadingProgressMaps(localVal, cloudVal) {
+  const aMap = localVal && typeof localVal === 'object' && !Array.isArray(localVal) ? localVal : {}
+  const bMap = cloudVal && typeof cloudVal === 'object' && !Array.isArray(cloudVal) ? cloudVal : {}
+  const keys = new Set([...Object.keys(aMap), ...Object.keys(bMap)])
+  const out = {}
+  for (const id of keys) {
+    const a = aMap[id] && typeof aMap[id] === 'object' ? aMap[id] : null
+    const b = bMap[id] && typeof bMap[id] === 'object' ? bMap[id] : null
+    if (!a && !b) continue
+    if (!a) {
+      out[id] = {
+        lastTime: Math.max(0, Number(b.lastTime) || 0),
+        duration: Math.max(0, Number(b.duration) || 0),
+        updatedAt: Number(b.updatedAt) || 0,
+      }
+      continue
+    }
+    if (!b) {
+      out[id] = {
+        lastTime: Math.max(0, Number(a.lastTime) || 0),
+        duration: Math.max(0, Number(a.duration) || 0),
+        updatedAt: Number(a.updatedAt) || 0,
+      }
+      continue
+    }
+    const aUp = Number(a.updatedAt) || 0
+    const bUp = Number(b.updatedAt) || 0
+    const newer = aUp >= bUp ? a : b
+    out[id] = {
+      lastTime: Math.max(0, Number(newer.lastTime) || Math.max(Number(a.lastTime) || 0, Number(b.lastTime) || 0)),
+      duration: Math.max(0, Number(a.duration) || 0, Number(b.duration) || 0),
+      updatedAt: Math.max(aUp, bUp),
+    }
+  }
+  return out
+}
+
 function mergeReadingHighlights(localVal, cloudVal) {
   const aMap = localVal && typeof localVal === 'object' && !Array.isArray(localVal) ? localVal : {}
   const bMap = cloudVal && typeof cloudVal === 'object' && !Array.isArray(cloudVal) ? cloudVal : {}
@@ -222,6 +263,34 @@ function mergeStudioHistory(localVal, cloudVal) {
   return merged.slice(0, 40)
 }
 
+function mergeVocabUserSentences(localVal, cloudVal) {
+  const aMap = localVal && typeof localVal === 'object' && !Array.isArray(localVal) ? localVal : {}
+  const bMap = cloudVal && typeof cloudVal === 'object' && !Array.isArray(cloudVal) ? cloudVal : {}
+  const slugs = new Set([...Object.keys(aMap), ...Object.keys(bMap)])
+  const out = {}
+  for (const slug of slugs) {
+    const listA = Array.isArray(aMap[slug]) ? aMap[slug] : []
+    const listB = Array.isArray(bMap[slug]) ? bMap[slug] : []
+    const seen = new Set()
+    const mergedList = []
+    for (const item of [...listA, ...listB]) {
+      if (!item || typeof item !== 'object') continue
+      const cleanText = String(item.text || '').trim()
+      if (!cleanText) continue
+      const key = `${item.id || ''}:${cleanText.toLowerCase()}`
+      const textOnlyKey = `txt:${cleanText.toLowerCase()}`
+      if (seen.has(key) || seen.has(textOnlyKey)) continue
+      seen.add(key)
+      seen.add(textOnlyKey)
+      mergedList.push({ id: item.id || Date.now(), text: cleanText })
+    }
+    if (mergedList.length > 0) {
+      out[slug] = mergedList
+    }
+  }
+  return out
+}
+
 export function mergeProgress(localData, cloudData) {
   const merged = {}
   const local = localData && typeof localData === 'object' ? localData : {}
@@ -250,6 +319,10 @@ export function mergeProgress(localData, cloudData) {
       merged[key] = mergeReadingHighlights(local[key], cloud[key])
       continue
     }
+    if (key === 'sayit-reading-progress') {
+      merged[key] = mergeReadingProgressMaps(local[key], cloud[key])
+      continue
+    }
     if (key === 'sayit-my-words') {
       merged[key] = mergeMyWords(local[key], cloud[key])
       continue
@@ -273,10 +346,7 @@ export function mergeProgress(localData, cloudData) {
     } else if (key === 'sayit-studio-history') {
       merged[key] = mergeStudioHistory(local[key], cloud[key])
     } else if (key === 'sayit-vocab-user-sentences') {
-      merged[key] = {
-        ...(local[key] && typeof local[key] === 'object' ? local[key] : {}),
-        ...(cloud[key] && typeof cloud[key] === 'object' ? cloud[key] : {}),
-      }
+      merged[key] = mergeVocabUserSentences(local[key], cloud[key])
     } else {
       // Active decks & last-opened items: prefer non-empty cloud, else local
       const c = cloud[key]

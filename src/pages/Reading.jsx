@@ -3,11 +3,13 @@ import { useSearchParams } from 'react-router-dom'
 import {
   READINGS,
   READING_LEVELS,
+  getCachedReading,
+  loadReadingById,
   READING_TYPES,
   READING_WORD_DICT,
   readingTypeLabel,
 } from '../data/reading.js'
-import { VOCAB_WORDS } from '../data/vocabulary.js'
+import { VOCAB_MINI as VOCAB_WORDS } from 'virtual:sayit-vocab-mini'
 import './Reading.css'
 
 const FAVS_KEY = 'sayit-reading-favs'
@@ -100,6 +102,7 @@ function formatClock(sec) {
 }
 
 function buildTimedParagraphs(story, accentKey = null) {
+  if (!story) return []
   const rawParagraphs = Array.isArray(story.paragraphs)
     ? story.paragraphs
     : [{ ar: story.sentences?.map((s) => s.ar).filter(Boolean).join(' ') || '', sentences: story.sentences || [] }]
@@ -108,33 +111,66 @@ function buildTimedParagraphs(story, accentKey = null) {
     ? story.accents[accentKey].timings
     : null
 
+  // Index multi-word phrasal verbs and fixed idioms (story.phrases) by first word
+  // for O(N) single-click grouping (just like hyphenated words such as "middle-sized").
+  const phraseByFirst = new Map()
+  if (story.phrases && typeof story.phrases === 'object') {
+    const entries = Object.entries(story.phrases)
+      .map(([rawKey, val]) => {
+        const key = String(rawKey || '')
+          .toLowerCase()
+          .replace(/[\u2018\u2019]/g, "'")
+          .replace(/\s+/g, ' ')
+          .trim()
+        const parts = key.split(' ').filter(Boolean)
+        const ar = typeof val === 'string' ? val : String(val?.ar || '')
+        const note = typeof val === 'string' ? '' : String(val?.note || '')
+        return { key, parts, ar, note }
+      })
+      .filter((p) => p.parts.length >= 2 && p.parts.length <= 5 && p.ar)
+      .sort((a, b) => b.parts.length - a.parts.length)
+    for (const p of entries) {
+      const first = p.parts[0]
+      if (!phraseByFirst.has(first)) phraseByFirst.set(first, [])
+      phraseByFirst.get(first).push(p)
+    }
+  }
+
   return rawParagraphs.map((para, pIdx) => {
     const words = []
     let pStart = Infinity
     let pEnd = 0
     ;(para.sentences || []).forEach((sent, sIdx) => {
+      if (!sent || typeof sent.en !== 'string') return
       const tokens = sent.en.split(/\s+/).filter(Boolean)
       const override = accentTimings?.[pIdx]?.[sIdx]
       const start = Number(override?.start ?? sent.start) || 0
       const end = Number(override?.end ?? sent.end) || start + tokens.length * 0.42
       if (start < pStart) pStart = start
       if (end > pEnd) pEnd = end
-      const span = Math.max(0.2, end - start)
+      const span = Math.max(0.05, end - start)
 
       const weights = tokens.map((tok) => {
         const len = Math.max(2, tok.replace(/[^a-zA-Zé]/g, '').length)
-        const pauseBonus = /[,;:—]$/.test(tok) ? 2.6 : /[.!?]$/.test(tok) ? 3.8 : 0
+        const pauseBonus = /[,;:—]["”’'\)\]]*$/.test(tok)
+          ? 2.6
+          : /[.!?]["”’'\)\]]*$/.test(tok)
+            ? 3.8
+            : 0
         return len + pauseBonus
       })
       const totalWeight = weights.reduce((a, b) => a + b, 0) || 1
 
       let cursor = start
-      tokens.forEach((tok, wIdx) => {
+      const sentWords = tokens.map((tok, wIdx) => {
         const dur = (weights[wIdx] / totalWeight) * span
         const wStart = cursor
         const wEnd = wIdx === tokens.length - 1 ? end : cursor + dur
         cursor = wEnd
-        words.push({
+        const localContext = tokens
+          .slice(Math.max(0, wIdx - 3), Math.min(tokens.length, wIdx + 4))
+          .join(' ')
+        return {
           id: `${pIdx}-${sIdx}-${wIdx}`,
           raw: tok,
           clean: cleanWord(tok),
@@ -142,8 +178,64 @@ function buildTimedParagraphs(story, accentKey = null) {
           end: wEnd,
           sentStart: start,
           sentEn: sent.en,
-        })
+          localContext,
+        }
       })
+
+      if (phraseByFirst.size === 0) {
+        words.push(...sentWords)
+      } else {
+        let i = 0
+        while (i < sentWords.length) {
+          let matched = null
+          const firstKey = sentWords[i].clean.replace(/[\u2018\u2019]/g, "'")
+          const candidates = phraseByFirst.get(firstKey) || []
+          for (const pEntry of candidates) {
+            const len = pEntry.parts.length
+            if (i + len > sentWords.length) continue
+            let ok = true
+            for (let k = 0; k < len; k++) {
+              const sw = sentWords[i + k]
+              const cNorm = sw.clean.replace(/[\u2018\u2019]/g, "'")
+              if (cNorm !== pEntry.parts[k]) {
+                ok = false
+                break
+              }
+              if (k < len - 1 && /[,;:.!?—]["”’'\)\]]*$/.test(sw.raw)) {
+                ok = false
+                break
+              }
+            }
+            if (ok) {
+              matched = pEntry
+              break
+            }
+          }
+          if (matched) {
+            const len = matched.parts.length
+            const slice = sentWords.slice(i, i + len)
+            const first = slice[0]
+            const last = slice[len - 1]
+            words.push({
+              id: first.id,
+              raw: slice.map((x) => x.raw).join(' '),
+              clean: matched.key,
+              start: first.start,
+              end: last.end,
+              sentStart: first.sentStart,
+              sentEn: first.sentEn,
+              localContext: first.localContext,
+              isPhrase: true,
+              phraseAr: matched.ar,
+              phraseNote: matched.note,
+            })
+            i += len
+          } else {
+            words.push(sentWords[i])
+            i += 1
+          }
+        }
+      }
     })
     return {
       pIdx,
@@ -206,6 +298,17 @@ export default function Reading() {
     () => (activeId ? READINGS.find((r) => r.id === activeId) || null : null),
     [activeId]
   )
+
+  const [, setReadTick] = useState(0)
+  const fullStory = activeStory ? getCachedReading(activeStory.id) : null
+  useEffect(() => {
+    if (!activeStory || getCachedReading(activeStory.id)) return undefined
+    let cancelled = false
+    loadReadingById(activeStory.id)
+      .catch(() => null)
+      .then(() => { if (!cancelled) setReadTick((n) => n + 1) })
+    return () => { cancelled = true }
+  }, [activeStory])
 
   const activeBookGroup = useMemo(() => {
     if (!activeBookId) return null
@@ -329,6 +432,17 @@ export default function Reading() {
     return items
   }, [filtered])
 
+  if (activeStory && !fullStory) {
+    return (
+      <main className="page grid-bg rd-reader-page" style={{ display: 'grid', placeItems: 'center', textAlign: 'center' }} aria-busy="true">
+        <div>
+          <div className="label">loading</div>
+          <p className="ar-sub" dir="rtl" style={{ marginTop: 10 }}>جاري تحميل القصة…</p>
+        </div>
+      </main>
+    )
+  }
+
   if (activeStory) {
     const chIdx = storyBookChapters.findIndex((c) => c.id === activeStory.id)
     const prevChapter = chIdx > 0 ? storyBookChapters[chIdx - 1] : null
@@ -338,7 +452,7 @@ export default function Reading() {
     return (
       <StoryReader
         key={activeStory.id}
-        story={activeStory}
+        story={fullStory}
         partNumber={partNumber}
         isFav={favs.includes(activeStory.id)}
         isDone={doneIds.includes(activeStory.id)}
@@ -532,7 +646,7 @@ export default function Reading() {
             const r = item.story
             const isFav = favs.includes(r.id)
             const isDone = doneIds.includes(r.id)
-            const hardCount = Object.keys(r.glossary || {}).length
+            const hardCount = r.glossaryCount ?? Object.keys(r.glossary || {}).length
             return (
               <article
                 key={r.id}
@@ -617,6 +731,7 @@ function StoryReader({
   const audioRef = useRef(null)
   const rafRef = useRef(0)
   const pendingSeekRef = useRef(null)
+  const isScrubbingRef = useRef(false)
   const paraRefs = useRef({})
 
   const [playing, setPlaying] = useState(false)
@@ -735,27 +850,62 @@ function StoryReader({
       cancelAnimationFrame(rafRef.current)
       return
     }
+    // نحدّث الواجهة فقط عند عبور حدّ كلمة/فقرة (نفس نتيجة التظليل تماماً) أو كل 250ms لشريط التقدم،
+    // بدل 60 مرة في الثانية، دون أي تغيير في التوقيتات.
+    const bounds = []
+    timedParagraphs.forEach((p) => {
+      bounds.push(p.start - 0.08, p.start, p.end, p.end + 0.08, p.end + 0.15)
+      p.words.forEach((w) => bounds.push(w.start, w.end))
+    })
+    bounds.sort((a, b) => a - b)
+    const keyAt = (tm) => {
+      let lo = 0
+      let hi = bounds.length
+      while (lo < hi) {
+        const mid = (lo + hi) >> 1
+        if (bounds[mid] <= tm) lo = mid + 1
+        else hi = mid
+      }
+      return lo
+    }
+    let lastKey = -1
+    let lastAt = 0
     const tick = () => {
       const el = audioRef.current
-      if (el) setCurrentTime(el.currentTime)
+      if (el && !el.seeking && !isScrubbingRef.current) {
+        const tm = el.currentTime
+        const k = keyAt(tm)
+        const nowMs = performance.now()
+        if (k !== lastKey || nowMs - lastAt >= 250) {
+          lastKey = k
+          lastAt = nowMs
+          setCurrentTime(tm)
+        }
+      }
       rafRef.current = requestAnimationFrame(tick)
     }
     rafRef.current = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(rafRef.current)
-  }, [playing])
+  }, [playing, timedParagraphs])
 
   useEffect(() => {
     const el = audioRef.current
     if (el) el.playbackRate = speed
   }, [speed, audioSrc])
 
-  // Determine active paragraph index while playing
+  // Determine active paragraph index while playing (exact-first, no 350ms lag)
   const activeParaIdx = useMemo(() => {
     if (!playing && currentTime <= 0.1) return -1
-    const found = timedParagraphs.find(
-      (p) => currentTime >= p.start - 0.1 && currentTime <= p.end + 0.35
+    const exact = timedParagraphs.find((p, idx) =>
+      idx === timedParagraphs.length - 1
+        ? currentTime >= p.start && currentTime <= p.end + 0.15
+        : currentTime >= p.start && currentTime < p.end
     )
-    return found ? found.pIdx : -1
+    if (exact) return exact.pIdx
+    const near = timedParagraphs.find(
+      (p) => currentTime >= p.start - 0.08 && currentTime <= p.end + 0.08
+    )
+    return near ? near.pIdx : -1
   }, [playing, currentTime, timedParagraphs])
 
   // Gentle auto-scroll to active paragraph in Focus Mode
@@ -777,23 +927,32 @@ function StoryReader({
     let targetTime = 0
     const nextTimings = story.accents[nextCode]?.timings
     if (nextTimings && curT > 0.1) {
-      let found = false
+      let bestMatch = null
+      let bestDist = Infinity
       for (const para of timedParagraphs) {
         for (const sm of para.sentencesMeta || []) {
-          if (curT >= sm.start - 0.5 && curT <= sm.end + 0.8) {
-            const span = Math.max(0.2, sm.end - sm.start)
-            const frac = Math.max(0, Math.min(1, (curT - sm.start) / span))
-            const dest = nextTimings[para.pIdx]?.[sm.sIdx]
-            if (dest) {
-              targetTime = dest.start + frac * Math.max(0.2, dest.end - dest.start)
-              found = true
-              break
-            }
+          if (curT >= sm.start && curT <= sm.end) {
+            bestMatch = { pIdx: para.pIdx, sm }
+            bestDist = 0
+            break
+          }
+          const d = curT < sm.start ? sm.start - curT : curT - sm.end
+          if (d < bestDist) {
+            bestDist = d
+            bestMatch = { pIdx: para.pIdx, sm }
           }
         }
-        if (found) break
+        if (bestDist === 0) break
       }
-      if (!found && duration > 0) {
+      if (bestMatch) {
+        const { pIdx, sm } = bestMatch
+        const span = Math.max(0.05, sm.end - sm.start)
+        const frac = Math.max(0, Math.min(1, (curT - sm.start) / span))
+        const dest = nextTimings[pIdx]?.[sm.sIdx]
+        if (dest) {
+          targetTime = dest.start + frac * Math.max(0.05, dest.end - dest.start)
+        }
+      } else if (duration > 0) {
         const nextDur = story.accents[nextCode].duration || duration
         targetTime = (curT / duration) * nextDur
       }
@@ -801,7 +960,11 @@ function StoryReader({
 
     if (el) el.pause()
     setPlaying(false)
-    pendingSeekRef.current = { targetTime, resume: wasPlaying }
+    pendingSeekRef.current = {
+      targetTime,
+      resume: wasPlaying,
+      src: story.accents[nextCode].audio || '',
+    }
     setAccent(nextCode)
     setCurrentTime(targetTime)
     setDuration(story.accents[nextCode].duration || story.duration || 0)
@@ -813,14 +976,14 @@ function StoryReader({
     const realDur = el.duration || activeAccent?.duration || story.duration || 0
     setDuration(realDur)
     el.playbackRate = speed
-    if (pendingSeekRef.current) {
-      const { targetTime, resume } = pendingSeekRef.current
+    const pending = pendingSeekRef.current
+    if (pending && (!pending.src || pending.src === audioSrc)) {
       pendingSeekRef.current = null
-      const clamped = Math.max(0, Math.min(realDur - 0.2, targetTime))
+      const clamped = Math.max(0, Math.min(Math.max(0, realDur - 0.1), pending.targetTime))
       el.currentTime = clamped
       setCurrentTime(clamped)
-      if (resume) {
-        el.play().then(() => setPlaying(true)).catch(() => {})
+      if (pending.resume) {
+        el.play().then(() => setPlaying(true)).catch(() => setPlaying(false))
       }
     }
   }
@@ -893,9 +1056,19 @@ function StoryReader({
     return ''
   }
 
-  const lookupWord = (wObj) => {
+  const lookupWord = (wObj, evt = null) => {
     const clean = wObj.clean
     if (!clean) return
+    if (evt?.currentTarget instanceof HTMLElement && typeof window !== 'undefined') {
+      const rect = evt.currentTarget.getBoundingClientRect()
+      const safeBottom = window.innerHeight - (window.innerWidth <= 820 ? 375 : 325)
+      if (rect.bottom > safeBottom) {
+        window.scrollBy({
+          top: rect.bottom - safeBottom + 28,
+          behavior: 'smooth',
+        })
+      }
+    }
     const el = audioRef.current
     if (el && playing) {
       el.pause()
@@ -924,18 +1097,60 @@ function StoryReader({
       (base !== clean ? (story.wordDict?.[base] || READING_WORD_DICT[base]) : '') ||
       ''
 
+    const normCtx = (s) =>
+      String(s || '')
+        .toLowerCase()
+        .replace(/[\u2018\u2019]/g, "'")
+        .replace(/[^a-z0-9'\s-]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim()
+    const localNorm = normCtx(wObj.localContext || wObj.sentEn)
+    const sentNorm = normCtx(wObj.sentEn)
+    const ctxList =
+      story.wordContext?.[clean] ||
+      story.wordContext?.[curly] ||
+      (base !== clean ? story.wordContext?.[base] : null)
+    let ctxMatch = null
+    if (Array.isArray(ctxList) && sentNorm) {
+      const sorted = [...ctxList].sort(
+        (a, b) => String(b?.match || '').length - String(a?.match || '').length
+      )
+      // Pass 1: match inside the 7-word local window around the clicked word
+      for (const entry of sorted) {
+        const needle = normCtx(entry?.match)
+        if (needle && localNorm.includes(needle)) {
+          ctxMatch = entry
+          break
+        }
+      }
+      // Pass 2: fallback to full sentence match
+      if (!ctxMatch) {
+        for (const entry of sorted) {
+          const needle = normCtx(entry?.match)
+          if (needle && sentNorm.includes(needle)) {
+            ctxMatch = entry
+            break
+          }
+        }
+      }
+    }
+
     setSelectedWord({
       id: wObj.id,
       wordId: wObj.wordId || wObj.id,
       word: clean,
-      ar: gloss?.ar || dictAr || vocabMatch?.ar || '',
+      ar: (wObj.isPhrase && wObj.phraseAr) || ctxMatch?.ar || gloss?.ar || dictAr || vocabMatch?.ar || '',
       note:
-        gloss?.note ||
-        story.wordNotes?.[clean] ||
-        story.wordNotes?.[curly] ||
-        (base !== clean ? story.wordNotes?.[base] : '') ||
-        vocabMatch?.definition ||
-        '',
+        wObj.isPhrase && typeof wObj.phraseNote === 'string'
+          ? wObj.phraseNote
+          : ctxMatch && typeof ctxMatch.note === 'string'
+            ? ctxMatch.note
+            : gloss?.note ||
+              story.wordNotes?.[clean] ||
+              story.wordNotes?.[curly] ||
+              (base !== clean ? story.wordNotes?.[base] : '') ||
+              vocabMatch?.definition ||
+              '',
       start: wObj.start,
       sentence: wObj.sentEn || '',
     })
@@ -957,6 +1172,12 @@ function StoryReader({
           src={audioSrc}
           preload="metadata"
           onLoadedMetadata={handleLoadedMetadata}
+          onPlay={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+          onSeeked={(e) => {
+            isScrubbingRef.current = false
+            setCurrentTime(e.currentTarget.currentTime)
+          }}
           onError={() => {
             setPlaying(false)
             setAudioError(true)
@@ -1102,8 +1323,8 @@ function StoryReader({
               >
                 <p className="rd-para-en">
                   {para.words.map((w, wIdx) => {
-                    const isSpoken = playing && currentTime >= w.start && currentTime <= w.end + 0.08
-                    const rawSegments = w.raw.includes('—') ? w.raw.split('—') : null
+                    const isSpoken = playing && currentTime >= w.start && currentTime < w.end
+                    const rawSegments = !w.isPhrase && w.raw.includes('—') ? w.raw.split('—') : null
                     const hasMultiWords =
                       rawSegments && rawSegments.filter((seg) => cleanWord(seg)).length > 1
 
@@ -1129,11 +1350,11 @@ function StoryReader({
                                     role="button"
                                     tabIndex={0}
                                     className={`rd-w ${segHard ? 'hard' : ''} ${isSpoken ? 'spoken' : ''} ${segPicked ? 'picked' : ''} ${segDropCap ? 'dropcap' : ''}`}
-                                    onClick={() => lookupWord(segObj)}
+                                    onClick={(e) => lookupWord(segObj, e)}
                                     onKeyDown={(e) => {
                                       if (e.key === 'Enter' || e.key === ' ') {
                                         e.preventDefault()
-                                        lookupWord(segObj)
+                                        lookupWord(segObj, e)
                                       }
                                     }}
                                   >
@@ -1161,8 +1382,8 @@ function StoryReader({
                           role="button"
                           tabIndex={0}
                           className={`rd-w ${isHard ? 'hard' : ''} ${isSpoken ? 'spoken' : ''} ${isPicked ? 'picked' : ''} ${isDropCap ? 'dropcap' : ''}`}
-                          onClick={() => lookupWord(w)}
-                          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lookupWord(w) } }}
+                          onClick={(e) => lookupWord(w, e)}
+                          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lookupWord(w, e) } }}
                         >
                           {w.raw}
                         </span>{' '}
@@ -1428,6 +1649,11 @@ function StoryReader({
             max={duration || 1}
             step={0.1}
             value={Math.min(currentTime, duration || 1)}
+            onPointerDown={() => { isScrubbingRef.current = true }}
+            onPointerUp={() => { isScrubbingRef.current = false }}
+            onTouchStart={() => { isScrubbingRef.current = true }}
+            onTouchEnd={() => { isScrubbingRef.current = false }}
+            onBlur={() => { isScrubbingRef.current = false }}
             onChange={(e) => seekTo(Number(e.target.value))}
             aria-label="Audio progress"
           />
@@ -1723,7 +1949,7 @@ function parseChapterMeta(ch, idx) {
   const isFinale = /finale|خاتمة/i.test(rawTitle + ' ' + rawAr + ' ' + rawLbl)
 
   const firstPlate = (ch.paragraphs || []).find((p) => p?.plate?.image)?.plate
-  const thumb = firstPlate?.image || ch.cover || ''
+  const thumb = firstPlate?.image || ch.firstPlateImage || ch.cover || ''
 
   return {
     storyKey: `story-${storyNum}-${storyTitle.toLowerCase()}`,
@@ -1936,7 +2162,7 @@ function BookView({
                 const isDone = doneIds.includes(ch.id)
                 const isFav = favs.includes(ch.id)
                 const isNext = storyNextUnread && storyNextUnread.id === ch.id && !isDone
-                const keyWordsCount = Object.keys(ch.glossary || {}).length
+                const keyWordsCount = ch.glossaryCount ?? Object.keys(ch.glossary || {}).length
                 const hasDual = ch.accents && Object.keys(ch.accents).length > 1
                 const partNumStr = String(ch._storyPartNum).padStart(2, '0')
                 const { partLabelEn, partLabelAr, isFinale, thumb } = ch._meta

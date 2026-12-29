@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
-import { VOCAB_LEVELS, VOCAB_TOPICS, VOCAB_WORDS, getWordOfTheDay, topicLabel, speakWord } from '../data/vocabulary.js'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { VOCAB_LEVELS, VOCAB_TOPICS, VOCAB_WORDS, PHRASAL_WORDS, REGULAR_WORDS, getWordOfTheDay, topicLabel, speakWord } from '../data/vocabulary.js'
 import './Vocabulary.css'
 
 const KNOWN_KEY = 'sayit-known-words'
@@ -8,6 +8,7 @@ const FAVS_KEY = 'sayit-vocab-favs'
 const DECK_KEY = 'sayit-vocab-study-set'
 const STUDIED_KEY = 'sayit-vocab-studied'
 const FREE_KEY = 'sayit-vocab-free-set'
+const MY_WORDS_KEY = 'sayit-my-words'
 const MIN_STUDY = 5
 const MAX_STUDY = 10
 
@@ -64,6 +65,21 @@ function HeartIcon({ filled }) {
   )
 }
 
+function buildWordFormsRegex(target) {
+  const rawForms = [
+    target.word,
+    ...(Array.isArray(target.family) ? target.family.map((f) => f?.form) : []),
+  ].filter(Boolean)
+  const stems = new Set(rawForms)
+  const lw = String(target.word || '').toLowerCase()
+  if (lw.length >= 5 && lw.endsWith('e')) stems.add(lw.slice(0, -1))
+  if (lw.length >= 5 && lw.endsWith('y')) stems.add(`${lw.slice(0, -1)}i`)
+  const escaped = [...stems]
+    .sort((a, b) => b.length - a.length)
+    .map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+  return escaped.length ? new RegExp(`\\b(?:${escaped.join('|')})\\w*\\b`, 'gi') : null
+}
+
 // يبني أسئلة متنوعة: (معنى عربي، عكسي إنجليزي، أكمل الفراغ من المثال، مرادف/ضد)
 function buildVariedQuiz(pool, allWords) {
   if (!pool.length) return []
@@ -71,10 +87,8 @@ function buildVariedQuiz(pool, allWords) {
 
   return items.map((target, idx) => {
     const others = shuffle(allWords.filter((w) => w.slug !== target.slug))
-    const canBlank = Boolean(
-      target.examples[0] &&
-        new RegExp(`\\b${target.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*\\b`, 'i').test(target.examples[0].en),
-    )
+    const blankRe = buildWordFormsRegex(target)
+    const canBlank = Boolean(target.examples[0] && blankRe && blankRe.test(target.examples[0].en))
     const synList = (target.synonyms || []).filter(Boolean)
     const antList = (target.antonyms || []).filter(Boolean)
 
@@ -102,9 +116,9 @@ function buildVariedQuiz(pool, allWords) {
       }
     }
 
-    if (qType === 'fill-blank') {
-      const re = new RegExp(`\\b${target.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*\\b`, 'gi')
-      const blanked = target.examples[0].en.replace(re, '______')
+    if (qType === 'fill-blank' && blankRe) {
+      blankRe.lastIndex = 0
+      const blanked = target.examples[0].en.replace(blankRe, '______')
       const distractors = others.slice(0, 3).map((w) => ({ id: w.slug, label: w.word, rtl: false }))
       return {
         type: 'fill-blank',
@@ -183,15 +197,45 @@ function buildVariedQuiz(pool, allWords) {
 
 export default function Vocabulary() {
   const navigate = useNavigate()
-  const [tab, setTab] = useState(() => {
-    const t = new URLSearchParams(window.location.search).get('tab')
-    return t === 'flashcards' || t === 'quiz' ? t : 'browse'
-  })
+  const [searchParams, setSearchParams] = useSearchParams()
+  const rawTab = searchParams.get('tab')
+  const tab = rawTab === 'phrasal' || rawTab === 'flashcards' || rawTab === 'quiz' ? rawTab : 'browse'
+  const isPhrasalTab = tab === 'phrasal'
+  const isListTab = tab === 'browse' || isPhrasalTab
+  const rawLvl = searchParams.get('level')
+  const level = VOCAB_LEVELS.includes(rawLvl) ? rawLvl : 'All'
+  const rawTopic = searchParams.get('topic')
+  const topic = VOCAB_TOPICS.some((t) => t.id === rawTopic) ? rawTopic : 'all'
+  const favOnly = searchParams.get('favs') === '1'
+
+  const updateUrlParams = (patch, push = false) => {
+    setSearchParams(
+      (prev) => {
+        const next = new URLSearchParams(prev)
+        for (const [k, v] of Object.entries(patch)) {
+          if (!v || v === 'browse' || v === 'All' || v === 'all' || v === '0') {
+            next.delete(k)
+          } else {
+            next.set(k, String(v))
+          }
+        }
+        return next
+      },
+      { replace: !push },
+    )
+  }
+
+  const setTab = (nextTab) =>
+    updateUrlParams({ tab: nextTab, ...(nextTab === 'phrasal' ? { topic: 'all' } : {}) }, true)
+  const setLevel = (nextLvl) => updateUrlParams({ level: nextLvl, favs: '0' }, false)
+  const setTopic = (nextTopic) => updateUrlParams({ topic: nextTopic, favs: '0' }, false)
+  const setFavOnly = (updater) => {
+    const val = typeof updater === 'function' ? updater(favOnly) : Boolean(updater)
+    updateUrlParams({ favs: val ? '1' : '0' }, false)
+  }
+
   // 'study' = مسار الدراسة المنظم | 'free' = مراجعة واختبار حر منفصل
   const [practiceSource, setPracticeSource] = useState('study')
-  const [level, setLevel] = useState('All')
-  const [topic, setTopic] = useState('all')
-  const [favOnly, setFavOnly] = useState(false)
   const [query, setQuery] = useState('')
   const [freeQuery, setFreeQuery] = useState('')
   const [notice, setNotice] = useState('')
@@ -201,6 +245,7 @@ export default function Vocabulary() {
   const [studied, setStudied] = useState(() => loadList(STUDIED_KEY))
   const [selected, setSelected] = useState(() => loadList(DECK_KEY).slice(0, MAX_STUDY))
   const [freeSlugs, setFreeSlugs] = useState(() => loadList(FREE_KEY))
+  const [myWords, setMyWords] = useState(() => loadList(MY_WORDS_KEY))
 
   // Flashcards state
   const [fcIdx, setFcIdx] = useState(0)
@@ -220,9 +265,25 @@ export default function Vocabulary() {
       setStudied(loadList(STUDIED_KEY))
       setSelected(loadList(DECK_KEY).slice(0, MAX_STUDY))
       setFreeSlugs(loadList(FREE_KEY))
+      setMyWords(loadList(MY_WORDS_KEY))
     }
+    const refreshWords = () => setMyWords(loadList(MY_WORDS_KEY))
     window.addEventListener('sayit:synced', refresh)
-    return () => window.removeEventListener('sayit:synced', refresh)
+    window.addEventListener('sayit:words', refreshWords)
+    return () => {
+      window.removeEventListener('sayit:synced', refresh)
+      window.removeEventListener('sayit:words', refreshWords)
+    }
+  }, [])
+
+  useEffect(() => {
+    return () => {
+      try {
+        window.speechSynthesis?.cancel()
+      } catch {
+        /* ignore */
+      }
+    }
   }, [])
 
   useEffect(() => saveList(KNOWN_KEY, known), [known])
@@ -254,13 +315,44 @@ export default function Vocabulary() {
     setFreeSlugs((s) => (s.includes(slug) ? s.filter((x) => x !== slug) : [...s, slug]))
   }
 
+  const isSavedInMyWords = (wordText) => {
+    const lw = String(wordText || '').trim().toLowerCase()
+    return Boolean(lw) && myWords.some((item) => String(item.en || '').trim().toLowerCase() === lw)
+  }
+
+  const saveWordToMyWords = (entry) => {
+    if (!entry?.word) return
+    const lw = entry.word.trim().toLowerCase()
+    setMyWords((prev) => {
+      if (prev.some((item) => String(item.en || '').trim().toLowerCase() === lw)) {
+        return prev
+      }
+      const nextItem = {
+        id: `vocabulary:${entry.slug}`,
+        en: entry.word,
+        ar: entry.ar || '',
+        source: 'vocabulary',
+        ...(entry.examples?.[0]?.en ? { sentence: entry.examples[0].en } : {}),
+        ...(entry.examples?.[0]?.ar ? { sentenceAr: entry.examples[0].ar } : {}),
+        videoTitle: `Vocabulary · ${entry.level}`,
+        at: Date.now(),
+      }
+      const next = [nextItem, ...prev]
+      saveList(MY_WORDS_KEY, next)
+      window.dispatchEvent(new Event('sayit:words'))
+      flashNotice(`تمت إضافة "${entry.word}" إلى صفحة My Words ✓`)
+      return next
+    })
+  }
+
   const q = query.trim().toLowerCase()
+  const tabPool = isPhrasalTab ? PHRASAL_WORDS : REGULAR_WORDS
   const list = useMemo(
     () =>
-      VOCAB_WORDS.filter((w) => {
+      tabPool.filter((w) => {
         if (favOnly && !favs.includes(w.slug)) return false
         if (level !== 'All' && w.level !== level) return false
-        if (topic !== 'all' && w.topic !== topic) return false
+        if (!isPhrasalTab && topic !== 'all' && w.topic !== topic) return false
         if (!q) return true
         return (
           w.word.toLowerCase().includes(q) ||
@@ -269,7 +361,7 @@ export default function Vocabulary() {
           w.synonyms.some((s) => s.toLowerCase().includes(q))
         )
       }),
-    [favOnly, favs, level, topic, q],
+    [tabPool, isPhrasalTab, favOnly, favs, level, topic, q],
   )
 
   const wordMap = useMemo(() => new Map(VOCAB_WORDS.map((w) => [w.slug, w])), [])
@@ -342,21 +434,8 @@ export default function Vocabulary() {
     setTab('flashcards')
   }
 
-  // Auto-init quiz if landing with ?tab=quiz
-  useEffect(() => {
-    if (tab === 'quiz' && practiceSource === 'study' && readyForReview && qzRound.length === 0) {
-      startQuizFrom(studyDeck)
-    }
-  }, [tab, practiceSource, readyForReview])
-
-  useEffect(() => {
-    if (fcIdx >= activeDeck.length && activeDeck.length > 0) {
-      setFcIdx(0)
-      setFcFlipped(false)
-    }
-  }, [activeDeck.length, fcIdx])
-
-  const fcCard = activeDeck[fcIdx] || null
+  const safeFcIdx = activeDeck.length > 0 ? fcIdx % activeDeck.length : 0
+  const fcCard = activeDeck[safeFcIdx] || null
   const canUseFlashcards = practiceSource === 'free' ? freeDeck.length > 0 : readyForReview
 
   // Keyboard shortcuts for Flashcards
@@ -384,13 +463,11 @@ export default function Vocabulary() {
 
   const knownCount = VOCAB_WORDS.filter((w) => known.includes(w.word)).length
   const pct = VOCAB_WORDS.length ? Math.round((knownCount / VOCAB_WORDS.length) * 100) : 0
-  const hasFilter = level !== 'All' || topic !== 'all' || favOnly || Boolean(q)
+  const hasFilter = level !== 'All' || (!isPhrasalTab && topic !== 'all') || favOnly || Boolean(q)
   const wotd = getWordOfTheDay()
 
   const resetFilters = () => {
-    setLevel('All')
-    setTopic('all')
-    setFavOnly(false)
+    updateUrlParams({ level: 'All', topic: 'all', favs: '0' }, false)
     setQuery('')
   }
 
@@ -586,7 +663,9 @@ export default function Vocabulary() {
               <span className="vb-topic">{topicLabel(wotd.topic)}</span>
             </div>
             <div className="vb-wotd-main">
-              <Link className="vb-wotd-word" to={`/vocabulary/${wotd.slug}`}>{wotd.word}</Link>
+              <Link className="vb-wotd-word" to={`/vocabulary/${wotd.slug}`} state={{ backSearch: searchParams.toString() }}>
+                {wotd.word}
+              </Link>
               <span className="vb-wotd-ar" dir="rtl">{wotd.ar}</span>
             </div>
             <p className="vb-wotd-def">{wotd.definition}</p>
@@ -598,7 +677,14 @@ export default function Vocabulary() {
             <button type="button" className="vb-slow-btn" onClick={() => speakWord(wotd.word, 0.62)} title="Slow pronunciation">
               0.7x
             </button>
-            <Link className="vb-wotd-go" to={`/vocabulary/${wotd.slug}`}>
+            <button
+              type="button"
+              className={`vb-save-mw ${isSavedInMyWords(wotd.word) ? 'saved' : ''}`}
+              onClick={() => saveWordToMyWords(wotd)}
+            >
+              {isSavedInMyWords(wotd.word) ? '✓ My Words' : '+ My Words'}
+            </button>
+            <Link className="vb-wotd-go" to={`/vocabulary/${wotd.slug}`} state={{ backSearch: searchParams.toString() }}>
               Open word →
             </Link>
           </div>
@@ -609,7 +695,10 @@ export default function Vocabulary() {
         {/* Mode tabs */}
         <div className="vb-tabs" role="tablist">
           <button type="button" className={`vb-tab ${tab === 'browse' ? 'on' : ''}`} onClick={() => setTab('browse')}>
-            Browse ({VOCAB_WORDS.length})
+            Words ({REGULAR_WORDS.length})
+          </button>
+          <button type="button" className={`vb-tab ${tab === 'phrasal' ? 'on' : ''}`} onClick={() => setTab('phrasal')}>
+            Phrasal Verbs ({PHRASAL_WORDS.length})
           </button>
           <button type="button" className={`vb-tab ${tab === 'flashcards' ? 'on' : ''}`} onClick={() => openFlashcardsTab(practiceSource)}>
             Flashcards
@@ -620,7 +709,7 @@ export default function Vocabulary() {
         </div>
 
         {/* Active Study Set Bar (only shows Random 5 / Random 10 when Study Set is EMPTY so it never wipes active study!) */}
-        {tab === 'browse' && (
+        {isListTab && (
           <div className="vb-deck-bar">
             <div className="vb-deck-info">
               <span className="vb-deck-badge">Study Set: <b>{studyDeck.length} / {MAX_STUDY}</b></span>
@@ -673,8 +762,8 @@ export default function Vocabulary() {
           </div>
         )}
 
-        {/* ===================== TAB 1: BROWSE ===================== */}
-        {tab === 'browse' && (
+        {/* ===================== TAB 1 & 2: WORDS / PHRASAL VERBS ===================== */}
+        {isListTab && (
           <>
             <div className="vb-toolbar">
               <div className="vb-search-wrap">
@@ -682,7 +771,7 @@ export default function Vocabulary() {
                 <input
                   className="vb-search"
                   type="search"
-                  placeholder="Search word, meaning, or synonym… ابحث عن كلمة"
+                  placeholder={isPhrasalTab ? 'Search phrasal verb or meaning… ابحث عن فعل مركّب' : 'Search word, meaning, or synonym… ابحث عن كلمة'}
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                 />
@@ -706,30 +795,34 @@ export default function Vocabulary() {
                     key={l}
                     type="button"
                     className={`vb-chip ${level === l ? 'on' : ''}`}
-                    onClick={() => { setLevel(l); setFavOnly(false) }}
+                    onClick={() => setLevel(l)}
                   >
                     {l}
                   </button>
                 ))}
               </div>
 
-              <div className="vb-chip-row">
-                <span className="vb-row-label">Topic</span>
-                {VOCAB_TOPICS.map((t) => (
-                  <button
-                    key={t.id}
-                    type="button"
-                    className={`vb-chip ${topic === t.id ? 'on' : ''}`}
-                    onClick={() => { setTopic(t.id); setFavOnly(false) }}
-                  >
-                    {t.label}
-                  </button>
-                ))}
-              </div>
+              {!isPhrasalTab && (
+                <div className="vb-chip-row">
+                  <span className="vb-row-label">Topic</span>
+                  {VOCAB_TOPICS.map((t) => (
+                    <button
+                      key={t.id}
+                      type="button"
+                      className={`vb-chip ${topic === t.id ? 'on' : ''}`}
+                      onClick={() => setTopic(t.id)}
+                    >
+                      {t.label}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
 
             <div className="vb-meta-bar">
-              <p className="vb-count">{list.length} of {VOCAB_WORDS.length} words</p>
+              <p className="vb-count">
+                {list.length} of {tabPool.length} {isPhrasalTab ? 'phrasal verbs' : 'words'}
+              </p>
               {hasFilter && (
                 <button type="button" className="vb-reset" onClick={resetFilters}>Reset filters</button>
               )}
@@ -776,7 +869,7 @@ export default function Vocabulary() {
                         </div>
                       </div>
 
-                      <Link className="vb-card-link" to={`/vocabulary/${w.slug}`}>
+                      <Link className="vb-card-link" to={`/vocabulary/${w.slug}`} state={{ backSearch: searchParams.toString() }}>
                         <h3>{w.word}</h3>
                         <div className="vb-say">{w.pos} · {w.say}</div>
                         <div className="vb-ar" dir="rtl">{w.ar}</div>
@@ -791,14 +884,24 @@ export default function Vocabulary() {
                       </Link>
 
                       <div className="vb-card-foot">
-                        <button
-                          type="button"
-                          className={`vb-select-btn ${isSelected ? 'on' : ''} ${deckFull ? 'full' : ''}`}
-                          onClick={() => toggleSelect(w.slug)}
-                        >
-                          {isSelected ? '✓ In Study' : '+ Study'}
-                        </button>
-                        <Link className="vb-open-btn" to={`/vocabulary/${w.slug}`}>
+                        <div className="vb-foot-btns">
+                          <button
+                            type="button"
+                            className={`vb-select-btn ${isSelected ? 'on' : ''} ${deckFull ? 'full' : ''}`}
+                            onClick={() => toggleSelect(w.slug)}
+                          >
+                            {isSelected ? '✓ In Study' : '+ Study'}
+                          </button>
+                          <button
+                            type="button"
+                            className={`vb-save-mw compact ${isSavedInMyWords(w.word) ? 'saved' : ''}`}
+                            onClick={() => saveWordToMyWords(w)}
+                            title="Save to My Words"
+                          >
+                            {isSavedInMyWords(w.word) ? '✓ Saved' : '+ My Words'}
+                          </button>
+                        </div>
+                        <Link className="vb-open-btn" to={`/vocabulary/${w.slug}`} state={{ backSearch: searchParams.toString() }}>
                           Study word →
                         </Link>
                       </div>
@@ -823,7 +926,7 @@ export default function Vocabulary() {
             ) : (
               <>
                 <div className="vb-fc-top">
-                  <span className="vb-count">Card {fcIdx + 1} / {activeDeck.length}</span>
+                  <span className="vb-count">Card {safeFcIdx + 1} / {activeDeck.length}</span>
                   <div className="vb-fc-meta">
                     <button
                       type="button"
@@ -890,8 +993,15 @@ export default function Vocabulary() {
                           </button>
                         </div>
                       )}
-                      <div onClick={(e) => e.stopPropagation()}>
-                        <Link className="vb-open-btn" to={`/vocabulary/${fcCard.slug}`}>
+                      <div className="vb-fc-back-links" onClick={(e) => e.stopPropagation()}>
+                        <button
+                          type="button"
+                          className={`vb-save-mw ${isSavedInMyWords(fcCard.word) ? 'saved' : ''}`}
+                          onClick={() => saveWordToMyWords(fcCard)}
+                        >
+                          {isSavedInMyWords(fcCard.word) ? '✓ In My Words' : '+ Save to My Words'}
+                        </button>
+                        <Link className="vb-open-btn" to={`/vocabulary/${fcCard.slug}`} state={{ backSearch: searchParams.toString() }}>
                           Open full word page ↗
                         </Link>
                       </div>
@@ -1005,7 +1115,21 @@ export default function Vocabulary() {
                           </button>
                         </>
                       )}
+                      {qzCurrent.hintText && !qzPicked && (
+                        <button
+                          type="button"
+                          className={`vb-slow-btn ${qzHint ? 'on' : ''}`}
+                          onClick={() => setQzHint((h) => !h)}
+                        >
+                          {qzHint ? 'Hide hint' : '💡 Hint'}
+                        </button>
+                      )}
                     </div>
+                    {qzHint && !qzPicked && qzCurrent.hintText && (
+                      <div className="vb-qz-hint" dir={qzCurrent.hintRtl ? 'rtl' : 'ltr'}>
+                        {qzCurrent.hintText}
+                      </div>
+                    )}
                   </div>
 
                   <div className="vb-qz-opts">
@@ -1065,6 +1189,14 @@ export default function Vocabulary() {
                   )}
                 </div>
               </>
+            ) : practiceSource === 'study' && readyForReview ? (
+              <div className="vb-qz-done">
+                <h3 dir="rtl">مجموعتك جاهزة للاختبار ({studyDeck.length} كلمات)</h3>
+                <p dir="rtl">اختبر نفسك في الأنماط الأربعة للحصول على شارة ★ Mastered.</p>
+                <button type="button" className="vb-fc-btn pink" onClick={() => startQuizFrom(studyDeck)}>
+                  Start Study Quiz ({studyDeck.length}) →
+                </button>
+              </div>
             ) : null}
           </div>
         )}

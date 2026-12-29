@@ -1,0 +1,3519 @@
+{
+  "id": "css-in-100-seconds",
+  "order": 411,
+  "ytId": "OEV8gMkCHXQ",
+  "title": "CSS in 100 Seconds",
+  "titleAr": "لغة «CSS» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:10",
+  "durationSec": 130,
+  "description": "يقدّم هذا الدرس السريع من قناة «Fireship» شرحاً مبسّطاً للغة تنسيق الويب «CSS»، بدءاً من المحدّدات والتعاقب والتخصيص والوراثة وصولاً إلى نموذج الصندوق وتخطيط «Flex» و«grid» واستعلامات الوسائط والرسوم المتحرّكة.",
+  "summaryAr": "يشرح الدرس أساسيات «CSS» وكيفية تحويل مستندات «HTML» البسيطة إلى صفحات ويب جذّابة، موضّحاً قواعد التنسيق والتعاقب ونموذج الصندوق والتصميم المتجاوب والانتقالات.",
+  "thumbnail": "https://i.ytimg.com/vi/OEV8gMkCHXQ/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات تصميم الويب الأساسية مثل «stylesheet language» و«declaration block» و«CSS rule»",
+    "فهم المفاهيم الثلاثة الحاكمة في «CSS» وهي «cascade» و«specificity» و«inheritance»",
+    "استيعاب نموذج الصندوق في «HTML» وعناصره من «padding» و«border» و«margin»",
+    "التعرّف على أدوات التخطيط والتفاعل الحديثة مثل «Flex layout» و«grid layout» و«media queries»",
+    "استخدام عبارات الشرح التقني الطبيعية مثل «by default» و«in other words» و«real estate»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "stylesheet language",
+      "ar": "لغة أوراق الأنماط",
+      "note": "لغة متخصّصة في وصف المظهر البصري وتنسيق المستندات على الويب."
+    },
+    {
+      "en": "declaration block",
+      "ar": "كتلة التصريح",
+      "note": "القسم المحصور بين قوسين معقوفين ويضم خصائص التنسيق وقيمها."
+    },
+    {
+      "en": "CSS rule",
+      "ar": "قاعدة «CSS»",
+      "note": "الوحدة الأساسية في «CSS» المكوّنة من محدّد وكتلة تصريح."
+    },
+    {
+      "en": "Flex layout",
+      "ar": "تخطيط «Flex»",
+      "note": "نظام تخطيط مرن يوزّع العناصر ويحاذيها في صف أو عمود واحد."
+    },
+    {
+      "en": "grid layout",
+      "ar": "تخطيط الشبكة",
+      "note": "نظام تخطيط ثنائي الأبعاد ينظّم العناصر في صفوف وأعمدة دقيقة."
+    },
+    {
+      "en": "pseudo selectors",
+      "ar": "المحدّدات الزائفة",
+      "note": "محدّدات تستهدف حالة خاصّة للعنصر مثل مرور المؤشّر فوقه عبر «hover»."
+    },
+    {
+      "en": "custom properties",
+      "ar": "الخصائص المخصّصة",
+      "note": "متغيّرات داخل «CSS» تُخزَّن فيها قيم التنسيق لإعادة استخدامها."
+    },
+    {
+      "en": "media queries",
+      "ar": "استعلامات الوسائط",
+      "note": "قواعد تطبّق أنماطاً مختلفة تبعاً لحجم الشاشة أو نوع الجهاز."
+    }
+  ],
+  "connected": [
+    {
+      "written": "by default",
+      "spoken": "bai di-fawlt",
+      "ar": "ربط «by» مع «default» بانسيابية مع تشديد المقطع الثاني في «default».",
+      "phonetic": "باي دِفولت"
+    },
+    {
+      "written": "in other words",
+      "spoken": "i-nə-thər wurdz",
+      "ar": "وصل صوت «n» في «in» ببداية «other» لتُنطق العبارة كوحدة متصلة.",
+      "phonetic": "إِنَذَر وَيردز"
+    },
+    {
+      "written": "to get started",
+      "spoken": "tə get star-did",
+      "ar": "تخفيف «to» وتليين حرف «t» في «started» في النطق الأمريكي السريع.",
+      "phonetic": "تَ گِت ستاردِد"
+    },
+    {
+      "written": "open up a",
+      "spoken": "oh-pə-nə-pə",
+      "ar": "وصل «open» و«up» و«a» معاً دون توقّف بين الكلمات.",
+      "phonetic": "أوبَنَبَ"
+    },
+    {
+      "written": "bump into each other",
+      "spoken": "bəm-pin-too ee-chə-thər",
+      "ar": "دمج «bump» مع «into» ووصل «each» مع «other» بسلاسة.",
+      "phonetic": "بَمبِنتو إيتشَذَر"
+    }
+  ],
+  "tags": [
+    "css",
+    "web-development",
+    "frontend",
+    "html",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Cascading Stylesheets, or CSS, is a stylesheet language",
+      "ar": "أوراق الأنماط المتتالية، أو «CSS»، هي لغة أوراق أنماط",
+      "note": "«CSS» اختصار لعبارة «Cascading Stylesheets» لتنسيق الويب.",
+      "start": 0.12,
+      "end": 3.88,
+      "words": [
+        {
+          "en": "Cascading Stylesheets",
+          "ar": "أوراق الأنماط المتتالية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَاسكَيدِنگ ستايلشيتس",
+          "note": "الاسم الكامل للغة «CSS» المسؤولة عن تصميم ومظهر صفحات الويب.",
+          "arMatch": "أوراق الأنماط المتتالية"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "CSS",
+          "ar": "سي إس إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس",
+          "note": "لغة صفحات الأنماط المتتالية المستخدمة في تنسيق وتصميم مظهر صفحات الويب."
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "stylesheet language",
+          "ar": "لغة أوراق أنماط",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستايلشيت لَنگوِج",
+          "note": "لغة مخصّصة لتحديد الألوان والخطوط والتخطيط البصري للمستندات.",
+          "arMatch": "لغة أوراق أنماط"
+        }
+      ]
+    },
+    {
+      "en": "famous for making websites look pretty.",
+      "ar": "مشهورة بجعل مواقع الويب تبدو جميلة.",
+      "note": "",
+      "start": 3.88,
+      "end": 6.12,
+      "words": [
+        {
+          "en": "famous",
+          "ar": "مشهورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيمَس",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "بسبب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "making",
+          "ar": "جعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "websites",
+          "ar": "مواقع الويب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَبسايتس",
+          "note": ""
+        },
+        {
+          "en": "look",
+          "ar": "تبدو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوك",
+          "note": ""
+        },
+        {
+          "en": "pretty",
+          "ar": "جميلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِتي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "By default, a browser will render HTML",
+      "ar": "افتراضياً، سيعرض المتصفّح لغة «HTML»",
+      "note": "«render» تعني معالجة الشيفرة وعرضها بصرياً على الشاشة.",
+      "start": 6.12,
+      "end": 8.8,
+      "words": [
+        {
+          "en": "By default",
+          "ar": "افتراضياً",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "باي دِفولت",
+          "note": "تعبير تقني شائع يعني الإعداد التلقائي قبل أي تعديل من المستخدم.",
+          "arMatch": "افتراضياً"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفّح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براوزَر",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "render",
+          "ar": "يعرض",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رَندَر",
+          "note": "فعل تقني يعني تحويل شيفرة الصفحة إلى عناصر مرئية على الشاشة.",
+          "arMatch": "يعرض"
+        },
+        {
+          "en": "HTML",
+          "ar": "إتش تي إم إل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إَيتش تي إِم إِل",
+          "note": "لغة ترميز النص الفائق التي تشكل البنية الأساسية لصفحات الويب."
+        }
+      ]
+    },
+    {
+      "en": "as a boring black and white document.",
+      "ar": "كمستند مملّ بالأبيض والأسود.",
+      "note": "",
+      "start": 8.8,
+      "end": 10.8,
+      "words": [
+        {
+          "en": "as",
+          "ar": "بوصفه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "boring",
+          "ar": "مملّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بورِنگ",
+          "note": ""
+        },
+        {
+          "en": "black and white",
+          "ar": "بالأبيض والأسود",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بلَاك أَند وايت",
+          "note": "عبارة تصف مظهراً بسيطاً خالياً من الألوان والتنسيق."
+        },
+        {
+          "en": "document",
+          "ar": "مستند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دوكيومِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "CSS allows you to describe the presentation of this markup",
+      "ar": "تتيح لك «CSS» وصف المظهر التقديمي لهذا الترميز",
+      "note": "«markup» يشير هنا إلى وسوم «HTML» التي تبني هيكل الصفحة.",
+      "start": 10.8,
+      "end": 14.64,
+      "words": [
+        {
+          "en": "CSS",
+          "ar": "سي إس إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس",
+          "note": "لغة صفحات الأنماط المتتالية المستخدمة في تنسيق وتصميم مظهر صفحات الويب."
+        },
+        {
+          "en": "allows",
+          "ar": "تتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوز",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "describe",
+          "ar": "وصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكرايب",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "presentation",
+          "ar": "المظهر التقديمي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برَزِنتَيشِن",
+          "note": "الطريقة البصرية التي يظهر بها المحتوى أمام المستخدم.",
+          "arMatch": "المظهر التقديمي"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "markup",
+          "ar": "الترميز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماركَاب",
+          "note": "مصطلح تقني يشير إلى شيفرة الوسوم مثل «HTML» التي تحدّد بنية المستند.",
+          "arMatch": "الترميز"
+        }
+      ]
+    },
+    {
+      "en": "by modifying the size, color, positioning, and layout of HTML elements.",
+      "ar": "عن طريق تعديل الحجم واللون والتموضع وتخطيط عناصر «HTML».",
+      "note": "",
+      "start": 14.64,
+      "end": 19.08,
+      "words": [
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "modifying",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مودِفايِنگ",
+          "note": "اسم مصدر رسمي يعني تغيير خصائص العنصر وتحديثها.",
+          "arMatch": "تعديل"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "size",
+          "ar": "الحجم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايز",
+          "note": ""
+        },
+        {
+          "en": "color",
+          "ar": "اللون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَلَر",
+          "note": ""
+        },
+        {
+          "en": "positioning",
+          "ar": "التموضع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَزِشِنِنگ",
+          "note": "تحديد الموقع الدقيق للعنصر داخل صفحة الويب.",
+          "arMatch": "التموضع"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "layout",
+          "ar": "تخطيط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "لَياوت",
+          "note": "ترتيب العناصر وتوزيعها البصري داخل صفحة الويب.",
+          "arMatch": "تخطيط"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "HTML",
+          "ar": "إتش تي إم إل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إَيتش تي إِم إِل",
+          "note": "لغة ترميز النص الفائق التي تشكل البنية الأساسية لصفحات الويب."
+        },
+        {
+          "en": "elements",
+          "ar": "عناصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It was first released in 1996 and evolved into CSS3 by 1999.",
+      "ar": "أُطلقت أول مرة عام 1996 وتطوّرت إلى «CSS3» بحلول عام 1999.",
+      "note": "",
+      "start": 19.08,
+      "end": 24.4,
+      "words": [
+        {
+          "en": "It",
+          "ar": "ضمير يعود على اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "أول مرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيرست",
+          "note": ""
+        },
+        {
+          "en": "released",
+          "ar": "أُطلقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِليسد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "عام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "1996",
+          "ar": "1996",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين ناينتي سِكس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "evolved",
+          "ar": "تطوّرت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِڤولڤد",
+          "note": "فعل رسمي يعني النمو والتطوّر التدريجي عبر الإصدارات.",
+          "arMatch": "تطوّرت"
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "CSS3",
+          "ar": "سي إس إس 3",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس ثري",
+          "note": "الإصدار الثالث من لغة تنسيق الويب الذي أضاف ميزات التصميم والتأثيرات الحديثة."
+        },
+        {
+          "en": "by",
+          "ar": "بحلول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "1999",
+          "ar": "1999",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين ناينتي ناين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The language continues to evolve to this day with new features,",
+      "ar": "تواصل اللغة التطوّر حتى يومنا هذا بميزات جديدة،",
+      "note": "",
+      "start": 24.4,
+      "end": 27.32,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "language",
+          "ar": "اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَنگوِج",
+          "note": ""
+        },
+        {
+          "en": "continues",
+          "ar": "تواصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتِنيوز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "evolve",
+          "ar": "التطوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤولڤ",
+          "note": ""
+        },
+        {
+          "en": "to this day",
+          "ar": "حتى يومنا هذا",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "تو ذِس دَي",
+          "note": "تعبير شائع يعني استمرار الأمر منذ الماضي وحتى الوقت الحاضر."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "features",
+          "ar": "ميزات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيتشَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but there will never be a CSS4,",
+      "ar": "لكن لن يكون هناك إصدار «CSS4» أبداً،",
+      "note": "",
+      "start": 27.32,
+      "end": 28.52,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "never",
+          "ar": "أبداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَڤَر",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "CSS4",
+          "ar": "سي إس إس 4",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس فور",
+          "note": "مصطلح غير رسمي يُطلق أحياناً على الميزات المستقبلية للغة تنسيق صفحات الويب."
+        }
+      ]
+    },
+    {
+      "en": "just updates to the existing language.",
+      "ar": "مجرد تحديثات على اللغة القائمة.",
+      "note": "",
+      "start": 29.2,
+      "end": 31.2,
+      "words": [
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "updates",
+          "ar": "تحديثات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبدَيتس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "existing",
+          "ar": "القائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزِستِنگ",
+          "note": ""
+        },
+        {
+          "en": "language",
+          "ar": "اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَنگوِج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The typical CSS rule starts with a selector",
+      "ar": "تبدأ قاعدة «CSS» النموذجية بمحدّد",
+      "note": "«selector» هو الجزء الذي يحدّد أي عنصر ستُطبَّق عليه التنسيقات.",
+      "start": 31.2,
+      "end": 33.84,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "typical",
+          "ar": "النموذجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِبِكَل",
+          "note": ""
+        },
+        {
+          "en": "CSS rule",
+          "ar": "قاعدة «CSS»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سي إِس إِس رول",
+          "note": "الوحدة البنائية في «CSS» التي تربط محدّداً بمجموعة خصائص تنسيق.",
+          "arMatch": "قاعدة «CSS»"
+        },
+        {
+          "en": "starts",
+          "ar": "تبدأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارتس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "selector",
+          "ar": "محدّد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِلَكتَر",
+          "note": "نمط في «CSS» يختار عناصر «HTML» المستهدَفة بالتنسيق.",
+          "arMatch": "محدّد"
+        }
+      ]
+    },
+    {
+      "en": "that can be matched to an element in the HTML document.",
+      "ar": "يمكن مطابقته مع عنصر في مستند «HTML».",
+      "note": "",
+      "start": 33.84,
+      "end": 36.8,
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "matched",
+          "ar": "مطابقته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَاتشت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "element",
+          "ar": "عنصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "HTML document",
+          "ar": "مستند «HTML»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إَيتش تي إِم إِل دوكيومِنت",
+          "note": "ملف صفحة الويب المكتوب بوسوم «HTML»."
+        }
+      ]
+    },
+    {
+      "en": "You then use braces to create a declaration block",
+      "ar": "ثم تستخدم الأقواس المعقوفة لإنشاء كتلة تصريح",
+      "note": "«braces» هي الأقواس المعقوفة التي تضم خصائص القاعدة.",
+      "start": 36.8,
+      "end": 39.56,
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَن",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "braces",
+          "ar": "الأقواس المعقوفة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برَيسِز",
+          "note": "رمزا القوسين المعقوفين اللذان يحيطان بخصائص التنسيق في «CSS».",
+          "arMatch": "الأقواس المعقوفة"
+        },
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "declaration block",
+          "ar": "كتلة تصريح",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَكلَرَيشِن بلوك",
+          "note": "مجموعة أزواج الخصائص والقيم المحصورة داخل الأقواس المعقوفة.",
+          "arMatch": "كتلة تصريح"
+        }
+      ]
+    },
+    {
+      "en": "that contains properties that change the appearance of that element.",
+      "ar": "تحتوي على خصائص تغيّر مظهر ذلك العنصر.",
+      "note": "",
+      "start": 39.56,
+      "end": 42.68,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "contains",
+          "ar": "تحتوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَينز",
+          "note": ""
+        },
+        {
+          "en": "properties",
+          "ar": "خصائص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بروبَرتيز",
+          "note": "صفات التنسيق مثل اللون والحجم التي تحدّد شكل العنصر في «CSS».",
+          "arMatch": "خصائص"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "appearance",
+          "ar": "مظهر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبيرَنس",
+          "note": "الشكل الخارجي المرئي للعنصر على صفحة الويب.",
+          "arMatch": "مظهر"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "element",
+          "ar": "العنصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "This is known as a CSS rule.",
+      "ar": "يُعرف هذا باسم قاعدة «CSS».",
+      "note": "",
+      "start": 42.68,
+      "end": 44.76,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "known as",
+          "ar": "يُعرف باسم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نون أَز",
+          "note": "عبارة تعريفية تُستخدم لتقديم المصطلح التقني الرسمي."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "CSS rule",
+          "ar": "قاعدة «CSS»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سي إِس إِس رول",
+          "note": "قاعدة التنسيق الكاملة المكوّنة من المحدّد وكتلة التصريح."
+        }
+      ]
+    },
+    {
+      "en": "But the tricky thing is that stylesheets cascade.",
+      "ar": "لكن الأمر المخادع هو أن أوراق الأنماط تتعاقب.",
+      "note": "«cascade» تعني تدرّج القواعد وتراكمها بترتيب أولوية محدد.",
+      "start": 44.76,
+      "end": 47.44,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "tricky",
+          "ar": "المخادع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترِكي",
+          "note": ""
+        },
+        {
+          "en": "thing",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "stylesheets",
+          "ar": "أوراق الأنماط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستايلشيتس",
+          "note": ""
+        },
+        {
+          "en": "cascade",
+          "ar": "تتعاقب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَاسكَيد",
+          "note": "فعل تقني يعني سريان القواعد بتدرّج وأولوية تحدّد النمط النهائي.",
+          "arMatch": "تتعاقب"
+        }
+      ]
+    },
+    {
+      "en": "A stylesheet might contain multiple rules that apply to the same element.",
+      "ar": "قد تحتوي ورقة الأنماط على قواعد متعددة تنطبق على العنصر نفسه.",
+      "note": "",
+      "start": 47.44,
+      "end": 51.12,
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "stylesheet",
+          "ar": "ورقة الأنماط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستايلشيت",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "contain",
+          "ar": "تحتوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَين",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "متعددة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبَل",
+          "note": ""
+        },
+        {
+          "en": "rules",
+          "ar": "قواعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رولز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "apply to",
+          "ar": "تنطبق على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَبلاي تو",
+          "note": "عبارة فعلية تعني سريان القاعدة أو الأثر على عنصر معيّن."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيم",
+          "note": ""
+        },
+        {
+          "en": "element",
+          "ar": "العنصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "This creates a hierarchy, and rules that are more specific",
+      "ar": "ينشئ هذا تسلسلاً هرمياً، والقواعد الأكثر تخصيصاً",
+      "note": "«hierarchy» تشير إلى ترتيب الأولويات بين قواعد التنسيق.",
+      "start": 51.12,
+      "end": 54.08,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "creates",
+          "ar": "ينشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hierarchy",
+          "ar": "تسلسلاً هرمياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هايَراركي",
+          "note": "تدرّج من المستويات يحدّد أي القواعد يعلو على غيره في الأولوية.",
+          "arMatch": "تسلسلاً هرمياً"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "rules",
+          "ar": "القواعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رولز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "specific",
+          "ar": "تخصيصاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبَسِفِك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "will overwrite the rules of their parents.",
+      "ar": "ستتجاوز قواعد عناصرها الأبوية.",
+      "note": "",
+      "start": 54.08,
+      "end": 55.96,
+      "words": [
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "overwrite",
+          "ar": "تتجاوز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوڤَررايت",
+          "note": "فعل تقني يعني استبدال قيمة أو قاعدة سابقة بقيمة أحدث أو أقوى.",
+          "arMatch": "تتجاوز"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "rules",
+          "ar": "قواعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رولز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "parents",
+          "ar": "عناصرها الأبوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيرَنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "In other words, the order of your CSS rules matters.",
+      "ar": "بعبارة أخرى، فإن ترتيب قواعد «CSS» لديك مهم.",
+      "note": "«In other words» عبارة ربط لإعادة صياغة الفكرة بأسلوب أوضح.",
+      "start": 55.96,
+      "end": 58.88,
+      "words": [
+        {
+          "en": "In other words",
+          "ar": "بعبارة أخرى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أَذَر وَيردز",
+          "note": "عبارة انتقال شائعة تُستخدم لتبسيط فكرة سبق ذكرها بصيغة أوضح."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "order",
+          "ar": "ترتيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوردَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "لديك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "CSS",
+          "ar": "سي إس إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس",
+          "note": "لغة صفحات الأنماط المتتالية المستخدمة في تنسيق وتصميم مظهر صفحات الويب."
+        },
+        {
+          "en": "rules",
+          "ar": "قواعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رولز",
+          "note": ""
+        },
+        {
+          "en": "matters",
+          "ar": "مهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَاتَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "In addition, some elements will inherit the styles of their parent,",
+      "ar": "بالإضافة إلى ذلك، سترث بعض العناصر أنماط العنصر الأب لها،",
+      "note": "",
+      "start": 58.88,
+      "end": 62.28,
+      "words": [
+        {
+          "en": "In addition",
+          "ar": "بالإضافة إلى ذلك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن أَدِشِن",
+          "note": "عبارة ربط رسمية لإضافة معلومة جديدة متّصلة بالسياق."
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "elements",
+          "ar": "العناصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنتس",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "inherit",
+          "ar": "ترث",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنهَيرِت",
+          "note": "فعل تقني يعني انتقال خصائص التنسيق تلقائياً من العنصر الأب إلى أبنائه.",
+          "arMatch": "ترث"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "styles",
+          "ar": "أنماط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستايلز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "لها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "parent",
+          "ar": "العنصر الأب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيرَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but others will not.",
+      "ar": "لكن عناصر أخرى لن ترثها.",
+      "note": "",
+      "start": 62.28,
+      "end": 63.36,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "others",
+          "ar": "عناصر أخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَرز",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Ultimately, the browser uses the concepts of cascade, specificity, and inheritance",
+      "ar": "في النهاية، يستخدم المتصفّح مفاهيم التعاقب والتخصيص والوراثة",
+      "note": "هذه المفاهيم الثلاثة تحكم أولوية التنسيق في «CSS».",
+      "start": 63.36,
+      "end": 68.4,
+      "words": [
+        {
+          "en": "Ultimately",
+          "ar": "في النهاية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَلتِمِتلي",
+          "note": "ظرف رسمي يُستخدم لتلخيص النتيجة النهائية بعد الشرح.",
+          "arMatch": "في النهاية"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفّح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براوزَر",
+          "note": ""
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "concepts",
+          "ar": "مفاهيم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونسَبتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "cascade",
+          "ar": "التعاقب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَاسكَيد",
+          "note": ""
+        },
+        {
+          "en": "specificity",
+          "ar": "التخصيص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبَسِفِسِتي",
+          "note": "درجة دقّة المحدّد التي تحدّد أولويته عند تعارض أكثر من قاعدة.",
+          "arMatch": "التخصيص"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "inheritance",
+          "ar": "الوراثة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنهَيرِتَنس",
+          "note": "آلية انتقال بعض خصائص التنسيق من العنصر الأب إلى العناصر بداخله.",
+          "arMatch": "الوراثة"
+        }
+      ]
+    },
+    {
+      "en": "to control which styles are applied to an element.",
+      "ar": "للتحكّم في الأنماط التي تُطبَّق على عنصر ما.",
+      "note": "",
+      "start": 68.4,
+      "end": 70.8,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "control",
+          "ar": "التحكّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتْرول",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "styles",
+          "ar": "الأنماط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستايلز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "applied",
+          "ar": "تُطبَّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلايد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "element",
+          "ar": "عنصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "To get started, open up a style tag in any HTML document.",
+      "ar": "للبدء، افتح وسم «style» في أي مستند «HTML».",
+      "note": "",
+      "start": 70.8,
+      "end": 74.56,
+      "words": [
+        {
+          "en": "To get started",
+          "ar": "للبدء",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "تو گِت ستارتِد",
+          "note": "عبارة افتتاحية شائعة في الدروس العملية للانتقال إلى التطبيق."
+        },
+        {
+          "en": "open up",
+          "ar": "افتح",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوبَن أَب",
+          "note": "فعل مركّب يعني فتح وسم أو ملف لبدء الكتابة داخله."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "style tag",
+          "ar": "وسم «style»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستايل تَاگ",
+          "note": "وسم «HTML» يُكتب بداخله كود «CSS» مباشرة داخل الصفحة.",
+          "arMatch": "وسم «style»"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "HTML document",
+          "ar": "مستند «HTML»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إَيتش تي إِم إِل دوكيومِنت",
+          "note": "ملف صفحة الويب الذي يحتوي على عناصر «HTML»."
+        }
+      ]
+    },
+    {
+      "en": "A selector can target all HTML elements of a certain type,",
+      "ar": "يمكن للمحدّد استهداف جميع عناصر «HTML» من نوع معيّن،",
+      "note": "",
+      "start": 74.56,
+      "end": 77.96,
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "selector",
+          "ar": "المحدّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِلَكتَر",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "target",
+          "ar": "استهداف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تارگِت",
+          "note": "فعل تقني يعني تحديد عناصر معينة لتطبيق القاعدة عليها.",
+          "arMatch": "استهداف"
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "HTML",
+          "ar": "إتش تي إم إل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إَيتش تي إِم إِل",
+          "note": "لغة ترميز النص الفائق التي تشكل البنية الأساسية لصفحات الويب."
+        },
+        {
+          "en": "elements",
+          "ar": "عناصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "certain",
+          "ar": "معيّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيرتِن",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "multiple related elements with a custom class,",
+      "ar": "أو عدة عناصر مترابطة عبر فئة مخصّصة،",
+      "note": "",
+      "start": 77.96,
+      "end": 80.44,
+      "words": [
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبَل",
+          "note": ""
+        },
+        {
+          "en": "related",
+          "ar": "مترابطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلَيتِد",
+          "note": ""
+        },
+        {
+          "en": "elements",
+          "ar": "عناصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنتس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "custom",
+          "ar": "مخصّصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَستَم",
+          "note": ""
+        },
+        {
+          "en": "class",
+          "ar": "فئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلَاس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "or a single element with an ID.",
+      "ar": "أو عنصراً واحداً عبر معرّف «ID».",
+      "note": "",
+      "start": 80.44,
+      "end": 82.36,
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "element",
+          "ar": "عنصراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "ID",
+          "ar": "معرّف «ID»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي دي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now think of every HTML element like a box.",
+      "ar": "الآن فكّر في كل عنصر «HTML» وكأنه صندوق.",
+      "note": "هذا التصوّر يُعرف في تصميم الويب باسم نموذج الصندوق.",
+      "start": 82.36,
+      "end": 85.32,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "think of",
+          "ar": "فكّر في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ثِنك أَڤ",
+          "note": "عبارة تُستخدم لدعوة المستمع إلى تخيّل فكرة بصورة مبسّطة."
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "HTML",
+          "ar": "إتش تي إم إل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إَيتش تي إِم إِل",
+          "note": "لغة ترميز النص الفائق التي تشكل البنية الأساسية لصفحات الويب."
+        },
+        {
+          "en": "element",
+          "ar": "عنصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنت",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "box",
+          "ar": "صندوق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The content is in the middle, followed by padding, border, and a margin.",
+      "ar": "المحتوى في المنتصف، يليه الحشو الداخلي والحدّ والهامش الخارجي.",
+      "note": "«padding» مسافة داخلية، بينما «margin» مسافة خارجية حول العنصر.",
+      "start": 85.32,
+      "end": 89.2,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "content",
+          "ar": "المحتوى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونتَنت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "middle",
+          "ar": "المنتصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِدَل",
+          "note": ""
+        },
+        {
+          "en": "followed by",
+          "ar": "يليه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فولود باي",
+          "note": "عبارة ترتيبية تذكر العنصر التالي مباشرة في التسلسل."
+        },
+        {
+          "en": "padding",
+          "ar": "الحشو الداخلي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَادِنگ",
+          "note": "المسافة الداخلية الفاصلة بين محتوى العنصر وحدوده.",
+          "arMatch": "الحشو الداخلي"
+        },
+        {
+          "en": "border",
+          "ar": "الحدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوردَر",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "margin",
+          "ar": "الهامش الخارجي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مارجِن",
+          "note": "المسافة الخارجية المحيطة بحدود العنصر لفصله عن غيره.",
+          "arMatch": "الهامش الخارجي"
+        }
+      ]
+    },
+    {
+      "en": "The amount of real estate used by every area in the box",
+      "ar": "مقدار المساحة التي تشغلها كل منطقة داخل الصندوق",
+      "note": "«real estate» تعني هنا مجازياً المساحة المتاحة على الشاشة.",
+      "start": 89.2,
+      "end": 92.12,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "amount",
+          "ar": "مقدار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَماونت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "real estate",
+          "ar": "المساحة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "ريل إِستَيت",
+          "note": "تعبير مجازي شائع في التصميم يعني المساحة المرئية المتاحة على الشاشة.",
+          "arMatch": "المساحة"
+        },
+        {
+          "en": "used",
+          "ar": "تشغلها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "area",
+          "ar": "منطقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيريا",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "box",
+          "ar": "الصندوق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "can be customized by defining properties like padding and margin.",
+      "ar": "يمكن تخصيصه عبر تعريف خصائص مثل الحشو الداخلي والهامش الخارجي.",
+      "note": "",
+      "start": 92.12,
+      "end": 95.72,
+      "words": [
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "customized",
+          "ar": "تخصيصه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَستَمايزد",
+          "note": "فعل يعني تعديل الإعدادات أو الأبعاد لتناسب الحاجة المطلوبة.",
+          "arMatch": "تخصيصه"
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "defining",
+          "ar": "تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفاينِنگ",
+          "note": ""
+        },
+        {
+          "en": "properties",
+          "ar": "خصائص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَرتيز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "padding",
+          "ar": "الحشو الداخلي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَادِنگ",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "margin",
+          "ar": "الهامش الخارجي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مارجِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "They can take explicit pixel values or responsive values",
+      "ar": "يمكنها أن تأخذ قيماً صريحة بالبكسل أو قيماً متجاوبة",
+      "note": "«explicit» تعني ثابتة ومحددة بدقّة، عكس «responsive» المتجاوبة.",
+      "start": 95.72,
+      "end": 98.76,
+      "words": [
+        {
+          "en": "They",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "take",
+          "ar": "تأخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيك",
+          "note": ""
+        },
+        {
+          "en": "explicit",
+          "ar": "صريحة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبلِسِت",
+          "note": "صفة تعني قيمة محددة بدقّة وثابتة لا تتغيّر تلقائياً.",
+          "arMatch": "صريحة"
+        },
+        {
+          "en": "pixel",
+          "ar": "بالبكسل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكسَل",
+          "note": ""
+        },
+        {
+          "en": "values",
+          "ar": "قيماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليوز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "responsive",
+          "ar": "متجاوبة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِسبونسِڤ",
+          "note": "صفة في تصميم الويب تعني التكيّف تلقائياً مع حجم الشاشة.",
+          "arMatch": "متجاوبة"
+        },
+        {
+          "en": "values",
+          "ar": "قيماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that are relative to the parent element",
+      "ar": "تكون نسبية بالنسبة إلى العنصر الأب",
+      "note": "",
+      "start": 98.76,
+      "end": 100.64,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "relative to",
+          "ar": "نسبية بالنسبة إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رَلَتِڤ تو",
+          "note": "عبارة تقنية تعني أن القيمة تُحسَب قياساً إلى عنصر مرجعي آخر.",
+          "arMatch": "نسبية بالنسبة إلى"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "parent",
+          "ar": "الأب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيرَنت",
+          "note": ""
+        },
+        {
+          "en": "element",
+          "ar": "العنصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِمِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "or a percentage of the viewport itself.",
+      "ar": "أو نسبة مئوية من منفذ العرض نفسه.",
+      "note": "«viewport» هو الجزء المرئي من صفحة الويب داخل نافذة المتصفّح.",
+      "start": 100.64,
+      "end": 102.84,
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "percentage",
+          "ar": "نسبة مئوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرسَنتِج",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "viewport",
+          "ar": "منفذ العرض",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤيوبورت",
+          "note": "المساحة المرئية لصفحة الويب التي يراها المستخدم داخل نافذة المتصفّح.",
+          "arMatch": "منفذ العرض"
+        },
+        {
+          "en": "itself",
+          "ar": "نفسه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتسَلف",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now these boxes will bump into each other",
+      "ar": "الآن ستصطدم هذه الصناديق بعضها ببعض",
+      "note": "",
+      "start": 102.84,
+      "end": 104.72,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "boxes",
+          "ar": "الصناديق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوكسِز",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "bump into",
+          "ar": "تصطدم مع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَمب إِنتو",
+          "note": "فعل مركّب يعني الاصطدام أو التلاصق المباشر بين عنصرين."
+        },
+        {
+          "en": "each other",
+          "ar": "بعضها البعض",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيتش أَذَر",
+          "note": "عبارة تدلّ على التفاعل المتبادل بين العناصر."
+        }
+      ]
+    },
+    {
+      "en": "to make up a web page,",
+      "ar": "لتشكّل صفحة ويب،",
+      "note": "",
+      "start": 104.72,
+      "end": 106.08,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make up",
+          "ar": "تشكّل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَيك أَب",
+          "note": "فعل مركّب يعني تكوين كلّ واحد من عدة أجزاء."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "web page",
+          "ar": "صفحة ويب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وَب بَيج",
+          "note": "صفحة واحدة متكاملة تُعرض داخل متصفّح الإنترنت."
+        }
+      ]
+    },
+    {
+      "en": "but you can use tools like Flex layout and grid layout",
+      "ar": "لكن يمكنك استخدام أدوات مثل تخطيط «Flex» وتخطيط الشبكة",
+      "note": "«Flex layout» للبعد الواحد، و«grid layout» للصفوف والأعمدة معاً.",
+      "start": 106.08,
+      "end": 109.08,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "tools",
+          "ar": "أدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Flex layout",
+          "ar": "تخطيط «Flex»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فلَكس لَياوت",
+          "note": "نظام تخطيط مرن في «CSS» يرتّب العناصر بسهولة في صف أو عمود.",
+          "arMatch": "تخطيط «Flex»"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "grid layout",
+          "ar": "تخطيط الشبكة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گرِد لَياوت",
+          "note": "نظام تخطيط ثنائي الأبعاد يوزّع العناصر بدقّة في صفوف وأعمدة.",
+          "arMatch": "تخطيط الشبكة"
+        }
+      ]
+    },
+    {
+      "en": "to control how they float together in a sophisticated way.",
+      "ar": "للتحكّم في كيفية انسيابها معاً بطريقة متطوّرة.",
+      "note": "",
+      "start": 109.08,
+      "end": 111.96,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "control",
+          "ar": "التحكّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتْرول",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "float",
+          "ar": "انسيابها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلوت",
+          "note": ""
+        },
+        {
+          "en": "together",
+          "ar": "معاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توگَذَر",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "بأسلوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "sophisticated",
+          "ar": "متطوّرة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَفِستِكَيتِد",
+          "note": "صفة تعني متقدّم ودقيق ومتقن في التصميم أو الأداء.",
+          "arMatch": "متطوّرة"
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It can also detect user interaction with pseudo selectors like hover.",
+      "ar": "كما يمكنها رصد تفاعل المستخدم عبر المحدّدات الزائفة مثل «hover».",
+      "note": "«hover» يطبّق تنسيقاً خاصاً عند مرور مؤشّر الفأرة فوق العنصر.",
+      "start": 111.96,
+      "end": 115.68,
+      "words": [
+        {
+          "en": "It",
+          "ar": "ضمير يعود على اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "detect",
+          "ar": "رصد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِتَكت",
+          "note": "فعل تقني يعني اكتشاف حدث أو تفاعل يجريه المستخدم.",
+          "arMatch": "رصد"
+        },
+        {
+          "en": "user",
+          "ar": "المستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزَر",
+          "note": ""
+        },
+        {
+          "en": "interaction",
+          "ar": "تفاعل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرَاكشِن",
+          "note": "استجابة الصفحة لإجراءات المستخدم مثل النقر أو التمرير.",
+          "arMatch": "تفاعل"
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "pseudo selectors",
+          "ar": "المحدّدات الزائفة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سودو سِلَكتَرز",
+          "note": "محدّدات تستهدف حالة خاصّة للعنصر مثل التمرير أو النقر.",
+          "arMatch": "المحدّدات الزائفة"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "hover",
+          "ar": "التحويم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَڤَر",
+          "note": "محدد زائف في لغة سي إس إس يطبق تنسيقاً خاصاً عند تمرير مؤشر الفأرة فوق عنصر."
+        }
+      ]
+    },
+    {
+      "en": "CSS also makes it possible to add logic to your code",
+      "ar": "تجعل «CSS» من الممكن أيضاً إضافة المنطق إلى شيفرتك",
+      "note": "",
+      "start": 115.68,
+      "end": 118.72,
+      "words": [
+        {
+          "en": "CSS",
+          "ar": "سي إس إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي إِس إِس",
+          "note": "لغة صفحات الأنماط المتتالية المستخدمة في تنسيق وتصميم مظهر صفحات الويب."
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "makes it possible",
+          "ar": "تجعل من الممكن",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "مَيكس إِت بوسِبَل",
+          "note": "تعبير شائع يعني إتاحة إمكانية تنفيذ أمر معيّن."
+        },
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "add",
+          "ar": "إضافة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَاد",
+          "note": ""
+        },
+        {
+          "en": "logic",
+          "ar": "المنطق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوجِك",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "with variables or custom properties,",
+      "ar": "باستخدام المتغيّرات أو الخصائص المخصّصة،",
+      "note": "",
+      "start": 118.72,
+      "end": 120.92,
+      "words": [
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "variables",
+          "ar": "المتغيّرات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤَيريَبَلز",
+          "note": "رموز مسمّاة تُخزَّن فيها قيم قابلة لإعادة الاستخدام في الشيفرة.",
+          "arMatch": "المتغيّرات"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "custom properties",
+          "ar": "الخصائص المخصّصة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَستَم بروبَرتيز",
+          "note": "متغيّرات في «CSS» تحفظ قيماً متكررة مثل الألوان لتسهيل تعديلها.",
+          "arMatch": "الخصائص المخصّصة"
+        }
+      ]
+    },
+    {
+      "en": "and by making media queries that can apply styles conditionally",
+      "ar": "وعبر إنشاء استعلامات الوسائط التي تطبّق الأنماط بشروط محددة",
+      "note": "«media queries» هي أساس التصميم المتجاوب للهواتف والحواسيب.",
+      "start": 120.92,
+      "end": 124.16,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "making",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "media queries",
+          "ar": "استعلامات الوسائط",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ميديا كويريز",
+          "note": "قواعد في «CSS» تتحقّق من أبعاد الشاشة لتطبيق تنسيقات مناسبة.",
+          "arMatch": "استعلامات الوسائط"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "apply",
+          "ar": "تطبّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلاي",
+          "note": ""
+        },
+        {
+          "en": "styles",
+          "ar": "الأنماط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستايلز",
+          "note": ""
+        },
+        {
+          "en": "conditionally",
+          "ar": "بشروط محددة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَندِشِنَلي",
+          "note": "ظرف يعني تنفيذ الأمر فقط عند تحقّق شرط معيّن.",
+          "arMatch": "بشروط محددة"
+        }
+      ]
+    },
+    {
+      "en": "based on the size or type of device,",
+      "ar": "استناداً إلى حجم الجهاز أو نوعه،",
+      "note": "",
+      "start": 124.16,
+      "end": 126.32,
+      "words": [
+        {
+          "en": "based on",
+          "ar": "استناداً إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَيسد أون",
+          "note": "عبارة تعني الاعتماد على معيار محدد لاتخاذ قرار."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "size",
+          "ar": "حجم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "device",
+          "ar": "الجهاز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤايس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and it can even handle complex animations with transitions and keyframes.",
+      "ar": "ويمكنها حتى التعامل مع الرسوم المتحرّكة المعقّدة عبر الانتقالات والإطارات المفتاحية.",
+      "note": "«keyframes» تحدّد مراحل الحركة وتوقيتها في رسوم «CSS» المتحرّكة.",
+      "start": 126.32,
+      "end": 130,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير يعود على اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "handle",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاندَل",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "المعقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلَكس",
+          "note": ""
+        },
+        {
+          "en": "animations",
+          "ar": "الرسوم المتحرّكة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنِمَيشِنز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "transitions",
+          "ar": "الانتقالات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترَانزِشِنز",
+          "note": "تأثيرات تحوّل سلسة تغيّر خصائص العنصر تدريجياً خلال مدة محددة.",
+          "arMatch": "الانتقالات"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "keyframes",
+          "ar": "الإطارات المفتاحية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كيفرَيمز",
+          "note": "نقاط زمنية تحدّد مراحل الرسوم المتحرّكة في «CSS» بدقّة.",
+          "arMatch": "الإطارات المفتاحية"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5408 @@
+{
+  "id": "quantum-machine-learning-explained",
+  "order": 416,
+  "ytId": "NqHKr9CGWJ0",
+  "title": "Quantum Machine Learning Explained",
+  "titleAr": "شرح تعلّم الآلة الكمّي",
+  "channel": "IBM Technology",
+  "credit": "IBM Technology",
+  "category": "technology",
+  "level": "متقدم",
+  "difficulty": "متقدم",
+  "duration": "5:35",
+  "durationSec": 335,
+  "description": "يشرح هذا الدرس من قناة «IBM Technology» كيف تسهم الحوسبة الكمّية في تطوير تعلّم الآلة، بدءاً من مسألة التصنيف الخطّي وفضاء السمات ودوالّ النواة، وصولاً إلى النوى الكمّية وبناء الخوارزميات عبر «Qiskit Runtime» والوحدة الأساسية «Sampler».",
+  "summaryAr": "يقدّم الفيديو مدخلاً واضحاً إلى تعلّم الآلة الكمّي عبر مثال التصنيف الخطّي، موضّحاً دور دوالّ النواة وفضاءات السمات عالية الأبعاد، ثم يشرح كيف تحقّق النوى الكمّية تسريعاً أسّياً وكيف تُستخدم أدوات «Qiskit Runtime» لتوليد مصفوفة نواة تُغذّى في آلة متّجهات الدعم التقليدية.",
+  "thumbnail": "https://i.ytimg.com/vi/NqHKr9CGWJ0/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات تعلّم الآلة الكمّي مثل «linear classification» و«feature space» و«kernel functions» و«quantum kernels»",
+    "فهم كيفية إسقاط البيانات في «higher-dimensional space» وتكوين «kernel matrix» لاستخدامها في «support vector machine»",
+    "التعرّف على أدوات «IBM» العملية مثل «Qiskit Runtime» و«Sampler primitive» ومفهوم «quasi-probabilities»",
+    "توظيف تعابير الربط والشرح الأكاديمي مثل «to get started» و«in order to» و«as well as» و«as you can see»",
+    "تطوير طلاقة التظليل الصوتي مع نصوص تقنية متقدّمة تجمع بين الدقّة العلمية والأسلوب التوضيحي المباشر"
+  ],
+  "keyPhrases": [
+    {
+      "en": "linear classification",
+      "ar": "التصنيف الخطّي",
+      "note": "طريقة تصنيف تفصل البيانات إلى فئات باستخدام خطّ أو مستوًى مستقيم."
+    },
+    {
+      "en": "feature space",
+      "ar": "فضاء السمات",
+      "note": "الفضاء الرياضي الذي تُعرض فيه خصائص البيانات لتسهيل فصلها وتصنيفها."
+    },
+    {
+      "en": "kernel functions",
+      "ar": "دوالّ النواة",
+      "note": "دوالّ رياضية تحسب التشابه بين البيانات ضمن فضاءات عالية الأبعاد."
+    },
+    {
+      "en": "time series forecasting",
+      "ar": "التنبّؤ بالسلاسل الزمنية",
+      "note": "تحليل بيانات مرتّبة زمنياً لتوقّع القيم والاتجاهات المستقبلية."
+    },
+    {
+      "en": "exponential speedup",
+      "ar": "تسريع أسّي",
+      "note": "قفزة هائلة في سرعة الحساب تتفوّق على الخوارزميات التقليدية."
+    },
+    {
+      "en": "kernel alignment",
+      "ar": "محاذاة النواة",
+      "note": "تقنية لضبط دالّة النواة بحيث تلائم بنية البيانات المستهدفة بدقّة."
+    },
+    {
+      "en": "Sampler primitive",
+      "ar": "الوحدة الأساسية «Sampler»",
+      "note": "أداة مدمجة في «Qiskit Runtime» تستخرج توزيعات شبه الاحتمالات من الدوائر الكمّية."
+    },
+    {
+      "en": "support vector machine",
+      "ar": "آلة متّجهات الدعم",
+      "note": "خوارزمية تصنيف تقليدية شهيرة تُعرف باسم «SVM» لتحديد الفئات بدقّة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "going to",
+      "spoken": "gaw-nə",
+      "ar": "تخفيف «going to» في الحديث السريع لتقترب من مقطع متّصل وسلس.",
+      "phonetic": "گونَ"
+    },
+    {
+      "written": "lots of",
+      "spoken": "lot-səv",
+      "ar": "وصل صوت «s» في نهاية «lots» مباشرة بكلمة «of» المخفّفة.",
+      "phonetic": "لوتسَڤ"
+    },
+    {
+      "written": "in order to",
+      "spoken": "i-nor-dər-tə",
+      "ar": "ربط «in» مع «order» وتخفيف «to» في نهاية العبارة.",
+      "phonetic": "إِنوردَرتَ"
+    },
+    {
+      "written": "as well as",
+      "spoken": "əz-we-ləz",
+      "ar": "وصل «well» مع «as» مع تخفيف صوتي في بدايتها ونهايتها.",
+      "phonetic": "أَزوِلَز"
+    },
+    {
+      "written": "built-in",
+      "spoken": "bil-tin",
+      "ar": "ربط صوت «t» في نهاية «built» مباشرة ببداية «in».",
+      "phonetic": "بِلتِن"
+    }
+  ],
+  "tags": [
+    "quantum-machine-learning",
+    "quantum-computing",
+    "machine-learning",
+    "kernel-functions",
+    "qiskit",
+    "technology"
+  ],
+  "lines": [
+    {
+      "start": 0.12,
+      "end": 2.04,
+      "en": "Today, I'm going to talk to you",
+      "ar": "اليوم، سأتحدّث إليكم",
+      "note": "",
+      "words": [
+        {
+          "en": "Today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُدي",
+          "note": ""
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيم",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوِنگ تو",
+          "note": "صيغة مستقبلية تُستخدم لتقديم موضوع الحديث في البداية."
+        },
+        {
+          "en": "talk",
+          "ar": "أتحدّث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توك",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 2.04,
+      "end": 5.4,
+      "en": "about quantum computing applications in machine learning.",
+      "ar": "عن تطبيقات الحوسبة الكمّية في تعلّم الآلة.",
+      "note": "",
+      "words": [
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "quantum computing",
+          "ar": "الحوسبة الكمّية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوانتَم كَمبيوتِنگ",
+          "note": "مجال حوسبة يوظّف مبادئ ميكانيكا الكمّ لحلّ مسائل معقّدة.",
+          "arMatch": "الحوسبة الكمّية"
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكيشَنز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "machine learning",
+          "ar": "تعلّم الآلة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مَشين ليرنِنگ",
+          "note": "فرع من الذكاء الاصطناعي يمكّن الأنظمة من التعلّم من البيانات.",
+          "arMatch": "تعلّم الآلة"
+        }
+      ]
+    },
+    {
+      "start": 5.4,
+      "end": 9.48,
+      "en": "This is a very exciting area of quantum computing research,",
+      "ar": "هذا مجال مثير للغاية في أبحاث الحوسبة الكمّية،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "exciting",
+          "ar": "مثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسايتِنگ",
+          "note": ""
+        },
+        {
+          "en": "area",
+          "ar": "مجال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيريَا",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "quantum computing",
+          "ar": "الحوسبة الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتِنگ",
+          "note": "مصطلح يشير إلى استخدام الأنظمة الكمّية في المعالجة الحسابية."
+        },
+        {
+          "en": "research",
+          "ar": "أبحاث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسيرتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 9.48,
+      "end": 14.28,
+      "en": "and lots of classical machine learning developers are understandably excited",
+      "ar": "وكثير من مطوّري تعلّم الآلة التقليدي متحمّسون لسببٍ مفهوم",
+      "note": "الظرف «understandably» يعني لسببٍ مفهوم ومبرّر.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "lots of",
+          "ar": "كثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوتس أَڤ",
+          "note": "تعبير كمّي شائع في الحديث التقني بمعنى عدد كبير من."
+        },
+        {
+          "en": "classical",
+          "ar": "التقليدي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِكَل",
+          "note": ""
+        },
+        {
+          "en": "machine learning",
+          "ar": "تعلّم الآلة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَشين ليرنِنگ",
+          "note": "تعلّم الآلة القائم على الحواسيب التقليدية غير الكمّية."
+        },
+        {
+          "en": "developers",
+          "ar": "مطوّرو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤِلَبرز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "يكونون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "understandably",
+          "ar": "لسببٍ مفهوم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَندَرستاندَبلي",
+          "note": "ظرف يدلّ على أنّ ردّة الفعل طبيعية ومبرّرة تماماً.",
+          "arMatch": "لسببٍ مفهوم"
+        },
+        {
+          "en": "excited",
+          "ar": "متحمّسون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسايتِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 14.28,
+      "end": 17.93,
+      "en": "about the potential applications within their own field.",
+      "ar": "بشأن التطبيقات المحتملة ضمن مجالهم الخاصّ.",
+      "note": "",
+      "words": [
+        {
+          "en": "about",
+          "ar": "بشأن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "potential",
+          "ar": "المحتملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بُتِنشَل",
+          "note": ""
+        },
+        {
+          "en": "applications",
+          "ar": "التطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكيشَنز",
+          "note": ""
+        },
+        {
+          "en": "within",
+          "ar": "ضمن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذِن",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصّ بهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "الخاصّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "مجال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 18.6,
+      "end": 22.98,
+      "en": "So, to get started, let's talk about a classical machine learning problem",
+      "ar": "لذا، للبدء، لنتحدّث عن مسألة تقليدية في تعلّم الآلة",
+      "note": "عبارة «to get started» انتقال سلس لبداية الشرح العملي.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "get started",
+          "ar": "نبدأ",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "گِت ستارتِد",
+          "note": "تعبير شائع يُستخدم لافتتاح الشرح أو الخطوة الأولى.",
+          "arMatch": "للبدء"
+        },
+        {
+          "en": "let's",
+          "ar": "دعونا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "talk",
+          "ar": "نتحدّث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توك",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "classical",
+          "ar": "تقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِكَل",
+          "note": ""
+        },
+        {
+          "en": "machine learning",
+          "ar": "تعلّم الآلة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَشين ليرنِنگ",
+          "note": "فرع الذكاء الاصطناعي المعني ببناء نماذج تتعلّم من البيانات."
+        },
+        {
+          "en": "problem",
+          "ar": "مسألة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 22.98,
+      "end": 26.39,
+      "en": "that is one that's very common: linear classification.",
+      "ar": "وهي مسألة شائعة للغاية: التصنيف الخطّي.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "التي هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "common",
+          "ar": "شائعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومَن",
+          "note": ""
+        },
+        {
+          "en": "linear classification",
+          "ar": "التصنيف الخطّي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لِنيَر كلاسِفِكيشَن",
+          "note": "طريقة تصنيف تفصل البيانات إلى فئات باستخدام خطّ أو مستوًى مستقيم.",
+          "arMatch": "التصنيف الخطّي"
+        }
+      ]
+    },
+    {
+      "start": 27.12,
+      "end": 30.42,
+      "en": "So if we start with two sets of data",
+      "ar": "لذا إذا بدأنا بمجموعتين من البيانات",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "start",
+          "ar": "بدأنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "sets",
+          "ar": "مجموعات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 30.42,
+      "end": 33.48,
+      "en": "that we want to classify into two separate categories,",
+      "ar": "نريد تصنيفهما إلى فئتين منفصلتين،",
+      "note": "الفعل «classify into» يرتبط بحرف الجرّ «into» لتحديد الفئات.",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "نريد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "classify",
+          "ar": "نصنّف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كلاسِفاي",
+          "note": "فعل تقني يعني توزيع عناصر البيانات على فئات محدّدة.",
+          "arMatch": "تصنيفهما"
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "separate",
+          "ar": "منفصلتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِبَرَت",
+          "note": ""
+        },
+        {
+          "en": "categories",
+          "ar": "فئتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاتِگوريز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 33.48,
+      "end": 34.98,
+      "en": "let's draw them here.",
+      "ar": "فلنرسمهما هنا.",
+      "note": "",
+      "words": [
+        {
+          "en": "let's",
+          "ar": "دعونا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "draw",
+          "ar": "نرسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "درو",
+          "note": ""
+        },
+        {
+          "en": "them",
+          "ar": "إيّاهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 34.98,
+      "end": 41.24,
+      "en": "We're just going to have three dots and three crosses,",
+      "ar": "سنضع فقط ثلاث نقاط وثلاث علامات تقاطع،",
+      "note": "",
+      "words": [
+        {
+          "en": "We're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوِنگ تو",
+          "note": "صيغة تُستخدم لوصف خطوة فورية في العرض التوضيحي."
+        },
+        {
+          "en": "have",
+          "ar": "نضع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "ثلاث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "dots",
+          "ar": "نقاط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دوتس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "ثلاث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "crosses",
+          "ar": "علامات تقاطع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كروسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 41.24,
+      "end": 44.4,
+      "en": "all on a single linear plane here.",
+      "ar": "كلّها على مستوًى خطّي واحد هنا.",
+      "note": "",
+      "words": [
+        {
+          "en": "all",
+          "ar": "كلّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "linear plane",
+          "ar": "مستوًى خطّي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لِنيَر بلين",
+          "note": "سطح هندسي مستوٍ ثنائي الأبعاد تُعرض عليه نقاط البيانات.",
+          "arMatch": "مستوًى خطّي"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 44.4,
+      "end": 47.18,
+      "en": "If we arrange, if the data is arranged like this,",
+      "ar": "إذا رتّبنا، إذا كانت البيانات مرتّبةً على هذا النحو،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "arrange",
+          "ar": "رتّبنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَرينج",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "arranged",
+          "ar": "مرتّبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَرينجد",
+          "note": ""
+        },
+        {
+          "en": "like this",
+          "ar": "على هذا النحو",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لايك ذِس",
+          "note": "عبارة إشارية تشير إلى الشكل المرسوم أمام المشاهد."
+        }
+      ]
+    },
+    {
+      "start": 47.18,
+      "end": 51.12,
+      "en": "it can be pretty easy to classify this into two discrete groups.",
+      "ar": "قد يكون من السهل جدّاً تصنيفها إلى مجموعتين منفصلتين.",
+      "note": "الصفة «discrete» تعني منفصلة ومتميّزة بوضوح في الرياضيات.",
+      "words": [
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "pretty",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِتي",
+          "note": ""
+        },
+        {
+          "en": "easy",
+          "ar": "سهلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "classify",
+          "ar": "نصنّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِفاي",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "discrete groups",
+          "ar": "مجموعتين منفصلتين",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دِسكريت گروبس",
+          "note": "فئات مستقلّة ومحدّدة بوضوح دون تداخل بينها.",
+          "arMatch": "مجموعتين منفصلتين"
+        }
+      ]
+    },
+    {
+      "start": 51.12,
+      "end": 53.4,
+      "en": "We can draw a single line in the middle here,",
+      "ar": "يمكننا رسم خطّ واحد في المنتصف هنا،",
+      "note": "",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "draw",
+          "ar": "نرسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "درو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "خطّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "middle",
+          "ar": "المنتصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِدَل",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 53.4,
+      "end": 55.67,
+      "en": "and now we've classified them.",
+      "ar": "والآن نكون قد صنّفناها.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "قد قمنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "classified",
+          "ar": "صنّفنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِفايد",
+          "note": ""
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 56.88,
+      "end": 58.86,
+      "en": "But this can be a lot harder",
+      "ar": "لكنّ هذا قد يكون أصعب بكثير",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "a lot",
+          "ar": "بكثير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت",
+          "note": "عبارة لتقوية صفة المقارنة بمعنى بدرجة أكبر بكثير."
+        },
+        {
+          "en": "harder",
+          "ar": "أصعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاردَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 58.86,
+      "end": 61.62,
+      "en": "if our data is more complex.",
+      "ar": "إذا كانت بياناتنا أكثر تعقيداً.",
+      "note": "",
+      "words": [
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 61.62,
+      "end": 64.86,
+      "en": "For example, if our data is arranged like this,",
+      "ar": "على سبيل المثال، إذا كانت بياناتنا مرتّبةً هكذا،",
+      "note": "",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبَل",
+          "note": "عبارة تمهيدية لتقديم حالة توضيحية ملموسة."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "arranged",
+          "ar": "مرتّبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَرينجد",
+          "note": ""
+        },
+        {
+          "en": "like this",
+          "ar": "هكذا",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لايك ذِس",
+          "note": "عبارة إشارية إلى توزيع البيانات المعروض."
+        }
+      ]
+    },
+    {
+      "start": 64.86,
+      "end": 67.74,
+      "en": "perhaps with the crosses in the middle,",
+      "ar": "ربّما مع وجود علامات التقاطع في المنتصف،",
+      "note": "",
+      "words": [
+        {
+          "en": "perhaps",
+          "ar": "ربّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرهَبس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "crosses",
+          "ar": "علامات التقاطع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كروسِز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "middle",
+          "ar": "المنتصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِدَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 67.74,
+      "end": 71.58,
+      "en": "now there isn't a single line that we can draw",
+      "ar": "الآن لا يوجد خطّ واحد يمكننا رسمه",
+      "note": "",
+      "words": [
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "isn't",
+          "ar": "لا يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِزَنت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "خطّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "draw",
+          "ar": "رسمه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "درو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 71.58,
+      "end": 76.49,
+      "en": "um, on this plane to classify the data into two discrete groups.",
+      "ar": "همم، على هذا المستوى لتصنيف البيانات إلى مجموعتين منفصلتين.",
+      "note": "",
+      "words": [
+        {
+          "en": "um",
+          "ar": "همم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَم",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "plane",
+          "ar": "المستوى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلين",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "classify",
+          "ar": "نصنّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِفاي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "discrete groups",
+          "ar": "مجموعتين منفصلتين",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دِسكريت گروبس",
+          "note": "مجموعتان متمايزتان لا تتداخل عناصرهما."
+        }
+      ]
+    },
+    {
+      "start": 78.12,
+      "end": 81.6,
+      "en": "So in order to solve this problem and classify this data,",
+      "ar": "لذا من أجل حلّ هذه المسألة وتصنيف هذه البيانات،",
+      "note": "التركيب «in order to» يوضّح الغاية بأسلوب أكاديمي منضبط.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "in order to",
+          "ar": "من أجل",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن أوردَر تو",
+          "note": "تركيب رسمي يُستخدم لبيان الهدف أو الغاية بوضوح.",
+          "arMatch": "من أجل"
+        },
+        {
+          "en": "solve",
+          "ar": "حلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولڤ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "problem",
+          "ar": "المسألة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلَم",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "classify",
+          "ar": "تصنيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِفاي",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 81.6,
+      "end": 84.78,
+      "en": "what we need to do is we need to map this data",
+      "ar": "ما نحتاج إلى فعله هو إسقاط هذه البيانات",
+      "note": "الفعل «map» يعني إسقاط البيانات أو تحويلها لفضاء آخر.",
+      "words": [
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "map",
+          "ar": "إسقاط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماب",
+          "note": "فعل رياضي يعني تحويل نقاط البيانات من فضاء إلى آخر.",
+          "arMatch": "إسقاط"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 84.78,
+      "end": 91.13,
+      "en": "into a higher-dimensional space, which we're going to call a feature space.",
+      "ar": "في فضاء أعلى أبعاداً سنسمّيه فضاء السمات.",
+      "note": "«feature space» مصطلح محوري يمثّل فضاء الخصائص الهندسية للبيانات.",
+      "words": [
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "higher-dimensional space",
+          "ar": "فضاء أعلى أبعاداً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هايَر دِمِنشَنَل سبيس",
+          "note": "فضاء رياضي يضمّ أبعاداً أكثر لتسهيل فصل البيانات المعقّدة.",
+          "arMatch": "فضاء أعلى أبعاداً"
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "we're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوِنگ تو",
+          "note": "صيغة مستقبلية تُستخدم هنا لتقديم تسمية علمية."
+        },
+        {
+          "en": "call",
+          "ar": "نسمّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كول",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "feature space",
+          "ar": "فضاء السمات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فيتشَر سبيس",
+          "note": "الفضاء الرياضي الذي تُعرض فيه خصائص البيانات لتسهيل تصنيفها.",
+          "arMatch": "فضاء السمات"
+        }
+      ]
+    },
+    {
+      "start": 96.24,
+      "end": 100.55,
+      "en": "Then, if we've mapped the data, for example, like this,",
+      "ar": "ثمّ، إذا أسقطنا البيانات، على سبيل المثال، على هذا النحو،",
+      "note": "",
+      "words": [
+        {
+          "en": "Then",
+          "ar": "ثمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "قد قمنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "mapped",
+          "ar": "أسقطنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مابت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "for example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبَل",
+          "note": "تعبير شائع لإدخال مثال توضيحي وسط الجملة."
+        },
+        {
+          "en": "like this",
+          "ar": "على هذا النحو",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لايك ذِس",
+          "note": "عبارة إشارية تصف التمثيل البصري الجديد للبيانات."
+        }
+      ]
+    },
+    {
+      "start": 103.44,
+      "end": 107.6,
+      "en": "we can now see, because we've mapped this data into a high-dimensional space,",
+      "ar": "يمكننا الآن أن نرى، لأنّنا أسقطنا هذه البيانات في فضاء عالي الأبعاد،",
+      "note": "",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "أن نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "قد قمنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "mapped",
+          "ar": "أسقطنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مابت",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "high-dimensional space",
+          "ar": "فضاء عالي الأبعاد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هاي دِمِنشَنَل سبيس",
+          "note": "فضاء رياضي متعدّد الأبعاد يتيح فصلاً خطّياً أوضح للبيانات.",
+          "arMatch": "فضاء عالي الأبعاد"
+        }
+      ]
+    },
+    {
+      "start": 107.6,
+      "end": 112.32,
+      "en": "there is now a much easier way to classify this.",
+      "ar": "أنّ هناك الآن طريقة أسهل بكثير لتصنيف هذا.",
+      "note": "",
+      "words": [
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "easier",
+          "ar": "أسهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزيَر",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "classify",
+          "ar": "نصنّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِفاي",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 112.32,
+      "end": 117.24,
+      "en": "So how do we do this step of, uh, transferring our data,",
+      "ar": "إذن كيف ننفّذ هذه الخطوة، آه، المتمثّلة في نقل بياناتنا،",
+      "note": "سؤال بلاغي للانتقال من الفكرة الهندسية إلى الأداة الرياضية.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "ننفّذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "step",
+          "ar": "الخطوة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِب",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "uh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "transferring",
+          "ar": "نقل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترانسفِرِنگ",
+          "note": "فعل يعني تحويل البيانات أو نقل تمثيلها إلى فضاء جديد.",
+          "arMatch": "نقل"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 117.24,
+      "end": 119.94,
+      "en": "mapping it into a higher-dimensional feature space?",
+      "ar": "وإسقاطها في فضاء سمات أعلى أبعاداً؟",
+      "note": "",
+      "words": [
+        {
+          "en": "mapping",
+          "ar": "إسقاط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مابِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "higher-dimensional feature space",
+          "ar": "فضاء سمات أعلى أبعاداً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هايَر دِمِنشَنَل فيتشَر سبيس",
+          "note": "فضاء خصائص بأبعاد إضافية يجعل فصل الفئات المتداخلة ممكناً.",
+          "arMatch": "فضاء سمات أعلى أبعاداً"
+        }
+      ]
+    },
+    {
+      "start": 119.94,
+      "end": 123.47,
+      "en": "To do this, we can use kernel functions.",
+      "ar": "وللقيام بذلك، يمكننا استخدام دوالّ النواة.",
+      "note": "«kernel functions» من أهم أدوات التصنيف في تعلّم الآلة.",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "نقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "بذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "kernel functions",
+          "ar": "دوالّ النواة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كيرنَل فَنكشَنز",
+          "note": "دوالّ رياضية تحسب التشابه بين البيانات في فضاءات عالية الأبعاد.",
+          "arMatch": "دوالّ النواة"
+        }
+      ]
+    },
+    {
+      "start": 128.28,
+      "end": 132.66,
+      "en": "Kernel functions work by taking some underlying features",
+      "ar": "تعمل دوالّ النواة عبر أخذ بعض السمات الكامنة",
+      "note": "الصفة «underlying» تشير للخصائص الجوهرية الكامنة.",
+      "words": [
+        {
+          "en": "Kernel functions",
+          "ar": "دوالّ النواة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كيرنَل فَنكشَنز",
+          "note": "دوالّ رياضية تنقل البيانات ضمنياً إلى فضاء سمات أوسع."
+        },
+        {
+          "en": "work",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويرك",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "taking",
+          "ar": "أخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "underlying",
+          "ar": "الكامنة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَندَرلايِنگ",
+          "note": "صفة تعني الأساسية أو الجوهرية الكامنة تحت السطح.",
+          "arMatch": "الكامنة"
+        },
+        {
+          "en": "features",
+          "ar": "السمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيتشَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 132.66,
+      "end": 134.04,
+      "en": "of the original data set,",
+      "ar": "في مجموعة البيانات الأصلية،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "original",
+          "ar": "الأصلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورِجِنَل",
+          "note": ""
+        },
+        {
+          "en": "data set",
+          "ar": "مجموعة البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديتا سِت",
+          "note": "مجموعة منظّمة من القيم والعناصر تُستخدم لتدريب النماذج.",
+          "arMatch": "مجموعة البيانات"
+        }
+      ]
+    },
+    {
+      "start": 134.04,
+      "end": 136.98,
+      "en": "and using that to map those data points",
+      "ar": "واستخدام ذلك لإسقاط نقاط البيانات تلك",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "using",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "map",
+          "ar": "نسقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماب",
+          "note": ""
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "data points",
+          "ar": "نقاط البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديتا بوينتس",
+          "note": "العناصر الفردية الممثّلة للبيانات داخل الفضاء الرياضي.",
+          "arMatch": "نقاط البيانات"
+        }
+      ]
+    },
+    {
+      "start": 136.98,
+      "end": 139.44,
+      "en": "into this high-dimensional feature space.",
+      "ar": "في فضاء السمات عالي الأبعاد هذا.",
+      "note": "",
+      "words": [
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "high-dimensional feature space",
+          "ar": "فضاء السمات عالي الأبعاد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي دِمِنشَنَل فيتشَر سبيس",
+          "note": "فضاء سمات ذو أبعاد كثيرة يسهّل الفصل بين الفئات."
+        }
+      ]
+    },
+    {
+      "start": 139.44,
+      "end": 143.7,
+      "en": "Kernel functions are incredibly powerful and incredibly versatile,",
+      "ar": "دوالّ النواة قويّة للغاية ومتعدّدة الاستخدامات على نحوٍ مذهل،",
+      "note": "الصفة «versatile» تصف أداةً مرنةً تصلح لتطبيقات متعدّدة.",
+      "words": [
+        {
+          "en": "Kernel functions",
+          "ar": "دوالّ النواة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كيرنَل فَنكشَنز",
+          "note": "أداة رياضية أساسية لتحويل البيانات وتصنيفها."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "incredibly",
+          "ar": "على نحوٍ مذهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِدَبلي",
+          "note": ""
+        },
+        {
+          "en": "powerful",
+          "ar": "قويّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوُرفُل",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "incredibly",
+          "ar": "إلى حدّ مذهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِدَبلي",
+          "note": ""
+        },
+        {
+          "en": "versatile",
+          "ar": "متعدّدة الاستخدامات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤيرسَتايل",
+          "note": "صفة تعني مرنة وقادرة على التكيّف مع استخدامات متنوّعة.",
+          "arMatch": "متعدّدة الاستخدامات"
+        }
+      ]
+    },
+    {
+      "start": 143.7,
+      "end": 145.56,
+      "en": "but they do face problems.",
+      "ar": "لكنّها تواجه مشكلاتٍ بالفعل.",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "بالفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "face",
+          "ar": "تواجه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيس",
+          "note": ""
+        },
+        {
+          "en": "problems",
+          "ar": "مشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلَمز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 145.56,
+      "end": 148.01,
+      "en": "Sometimes they just give poor results,",
+      "ar": "أحياناً تعطي نتائج ضعيفة فحسب،",
+      "note": "",
+      "words": [
+        {
+          "en": "Sometimes",
+          "ar": "أحياناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمتايمز",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "give",
+          "ar": "تعطي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤ",
+          "note": ""
+        },
+        {
+          "en": "poor",
+          "ar": "ضعيفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بور",
+          "note": ""
+        },
+        {
+          "en": "results",
+          "ar": "نتائج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِزَلتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 148.68,
+      "end": 152.16,
+      "en": "um, and also the compute runtime can explode",
+      "ar": "همم، وأيضاً قد يتضخّم زمن التنفيذ الحاسوبي بشكلٍ هائل",
+      "note": "الفعل «explode» مجاز تقني يعني التزايد المتسارع الهائل.",
+      "words": [
+        {
+          "en": "um",
+          "ar": "همم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَم",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "compute runtime",
+          "ar": "زمن التنفيذ الحاسوبي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَمبيوت رَنتايم",
+          "note": "الوقت الذي يستغرقه الحاسوب لإتمام العمليات الحسابية المطلوبة.",
+          "arMatch": "زمن التنفيذ الحاسوبي"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "explode",
+          "ar": "يتضخّم بشكلٍ هائل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبلود",
+          "note": "فعل يُستخدم مجازياً لوصف الزيادة الأسّية المفاجئة في الزمن أو الحجم.",
+          "arMatch": "يتضخّم"
+        }
+      ]
+    },
+    {
+      "start": 152.16,
+      "end": 155.7,
+      "en": "as the complexity of the data sets increase.",
+      "ar": "مع ازدياد تعقيد مجموعات البيانات.",
+      "note": "",
+      "words": [
+        {
+          "en": "as",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "complexity",
+          "ar": "تعقيد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبلِكسِتي",
+          "note": "مدى تشابك البنية الرياضية أو حجم الأبعاد في البيانات.",
+          "arMatch": "تعقيد"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data sets",
+          "ar": "مجموعات البيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ديتا سِتس",
+          "note": "مجموعات بيانات متعدّدة تُستخدم في التدريب والتحليل."
+        },
+        {
+          "en": "increase",
+          "ar": "ازدياد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكريس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 155.7,
+      "end": 158.96,
+      "en": "If you're an experienced machine learning developer,",
+      "ar": "إذا كنتَ مطوّر تعلّم آلة ذا خبرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "كنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "experienced",
+          "ar": "ذا خبرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبيريَنست",
+          "note": ""
+        },
+        {
+          "en": "machine learning",
+          "ar": "تعلّم الآلة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَشين ليرنِنگ",
+          "note": "مجال تطوير النماذج التنبؤية والخوارزميات المتعلّمة."
+        },
+        {
+          "en": "developer",
+          "ar": "مطوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤِلَبَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 158.96,
+      "end": 161.52,
+      "en": "perhaps you've seen this already",
+      "ar": "فربّما تكون قد واجهتَ هذا من قبل",
+      "note": "",
+      "words": [
+        {
+          "en": "perhaps",
+          "ar": "ربّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرهَبس",
+          "note": ""
+        },
+        {
+          "en": "you've",
+          "ar": "قد قمتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوڤ",
+          "note": ""
+        },
+        {
+          "en": "seen",
+          "ar": "واجهتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سين",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "already",
+          "ar": "من قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولرِدي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 161.52,
+      "end": 164.16,
+      "en": "if you're dealing with data that has very strong correlations,",
+      "ar": "إذا كنتَ تتعامل مع بيانات ذات ارتباطات قويّة جدّاً،",
+      "note": "الفعل المركّب «deal with» يعني التعامل مع مشكلة أو نوع بيانات.",
+      "words": [
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "كنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "dealing with",
+          "ar": "تتعامل مع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديلِنگ وِذ",
+          "note": "فعل مركّب يعني معالجة مسألة أو العمل على نوع محدّد من البيانات.",
+          "arMatch": "تتعامل مع"
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "strong correlations",
+          "ar": "ارتباطات قويّة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سترونگ كورَليشَنز",
+          "note": "علاقات إحصائية وثيقة تجعل المتغيّرات تتأثّر ببعضها بشدّة.",
+          "arMatch": "ارتباطات قويّة"
+        }
+      ]
+    },
+    {
+      "start": 164.16,
+      "end": 168.48,
+      "en": "or perhaps if you're dealing with time series forecasting,",
+      "ar": "أو ربّما إذا كنتَ تتعامل مع التنبّؤ بالسلاسل الزمنية،",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "perhaps",
+          "ar": "ربّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرهَبس",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "كنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "dealing with",
+          "ar": "تتعامل مع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ديلِنگ وِذ",
+          "note": "فعل مركّب يُستخدم للإشارة إلى معالجة مهمّة تقنية."
+        },
+        {
+          "en": "time series forecasting",
+          "ar": "التنبّؤ بالسلاسل الزمنية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تايم سيريز فوركاستِنگ",
+          "note": "تحليل بيانات مرتّبة زمنياً لتوقّع القيم والاتجاهات المستقبلية.",
+          "arMatch": "التنبّؤ بالسلاسل الزمنية"
+        }
+      ]
+    },
+    {
+      "start": 168.48,
+      "end": 171.95,
+      "en": "where the data is very complex and at a high frequency.",
+      "ar": "حيث تكون البيانات معقّدة جدّاً وبتردّدٍ عالٍ.",
+      "note": "",
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "high frequency",
+          "ar": "تردّدٍ عالٍ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هاي فريكوَنسي",
+          "note": "وتيرة متسارعة لتدفّق البيانات وتسجيل القياسات في فترات قصيرة.",
+          "arMatch": "تردّدٍ عالٍ"
+        }
+      ]
+    },
+    {
+      "start": 173.34,
+      "end": 175.92,
+      "en": "But quantum computers have the potential",
+      "ar": "لكنّ الحواسيب الكمّية تمتلك الإمكانية",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "أجهزة حوسبة تعتمد على الكيوبتات والظواهر الكمّية."
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "potential",
+          "ar": "الإمكانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بُتِنشَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 175.92,
+      "end": 181.14,
+      "en": "to, um, provide an advantage in this space.",
+      "ar": "لتحقيق، همم، ميزةٍ في هذا المجال.",
+      "note": "كلمة «space» هنا تعني المجال التقني وليس الفضاء الهندسي.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "um",
+          "ar": "همم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَم",
+          "note": ""
+        },
+        {
+          "en": "provide",
+          "ar": "تحقّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤايد",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "advantage",
+          "ar": "ميزة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَدڤانتِج",
+          "note": "تفوّق عملي أو حسابي على الحلول التقليدية المتاحة.",
+          "arMatch": "ميزةٍ"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "space",
+          "ar": "المجال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 181.14,
+      "end": 185.7,
+      "en": "They can be useful because quantum computers can access",
+      "ar": "يمكن أن تكون مفيدةً لأنّ الحواسيب الكمّية تستطيع الوصول إلى",
+      "note": "",
+      "words": [
+        {
+          "en": "They",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "useful",
+          "ar": "مفيدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوسفُل",
+          "note": ""
+        },
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "أجهزة قادرة على معالجة حالات كمّية متراكبة في آنٍ واحد."
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "access",
+          "ar": "الوصول إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكسِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 185.7,
+      "end": 190.02,
+      "en": "much, uh, more complex and higher-dimensional feature spaces",
+      "ar": "فضاءات سماتٍ، آه، أكثر تعقيداً وأعلى أبعاداً بكثير",
+      "note": "",
+      "words": [
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "uh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "higher-dimensional feature spaces",
+          "ar": "فضاءات سماتٍ أعلى أبعاداً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هايَر دِمِنشَنَل فيتشَر سبيسِز",
+          "note": "فضاءات رياضية واسعة الأبعاد تفوق قدرة الحوسبة التقليدية."
+        }
+      ]
+    },
+    {
+      "start": 190.02,
+      "end": 192.41,
+      "en": "than their classical counterparts can.",
+      "ar": "ممّا تستطيع نظيراتها التقليدية.",
+      "note": "كلمة «counterparts» تُستخدم بكثرة لمقارنة الأنظمة المتقابلة.",
+      "words": [
+        {
+          "en": "than",
+          "ar": "ممّا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصّة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "classical counterparts",
+          "ar": "نظيراتها التقليدية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كلاسِكَل كاونتَربارتس",
+          "note": "الحواسيب أو الخوارزميات التقليدية المقابلة للأنظمة الكمّية.",
+          "arMatch": "نظيراتها التقليدية"
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 194.1,
+      "end": 197.94,
+      "en": "And they can do this because quantum computers can,",
+      "ar": "وهي تستطيع فعل ذلك لأنّ الحواسيب الكمّية يمكنها،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "الأنظمة الحسابية المعتمدة على ميكانيكا الكمّ."
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 197.94,
+      "end": 200.52,
+      "en": "we can encode our data into quantum circuits,",
+      "ar": "يمكننا ترميز بياناتنا داخل دوائر كمّية،",
+      "note": "الفعل «encode» هنا يعني تمثيل البيانات كحالات داخل دائرة كمّية.",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "encode",
+          "ar": "ترميز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكود",
+          "note": "فعل تقني يعني تحويل البيانات إلى صيغة تفهمها الدائرة الكمّية.",
+          "arMatch": "ترميز"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "quantum circuits",
+          "ar": "دوائر كمّية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوانتَم سيركِتس",
+          "note": "تسلسلات من البوّابات الكمّية تنفّذ عمليات حسابية على الكيوبتات.",
+          "arMatch": "دوائر كمّية"
+        }
+      ]
+    },
+    {
+      "start": 200.52,
+      "end": 204.6,
+      "en": "and the resulting kernel functions could be very difficult",
+      "ar": "وقد تكون دوالّ النواة الناتجة صعبةً للغاية",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "resulting",
+          "ar": "الناتجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِزَلتِنگ",
+          "note": ""
+        },
+        {
+          "en": "kernel functions",
+          "ar": "دوالّ النواة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كيرنَل فَنكشَنز",
+          "note": "دوالّ النواة المتولّدة عن ترميز البيانات كمّياً."
+        },
+        {
+          "en": "could",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُد",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "difficult",
+          "ar": "صعبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفِكَلت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 204.6,
+      "end": 207.9,
+      "en": "or even impossible to replicate on a classical machine.",
+      "ar": "أو حتّى مستحيلة المحاكاة على حاسوب تقليدي.",
+      "note": "الفعل «replicate» يعني إعادة إنتاج النتيجة أو محاكاتها بدقّة.",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَن",
+          "note": ""
+        },
+        {
+          "en": "impossible",
+          "ar": "مستحيلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبوسِبَل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "replicate",
+          "ar": "نحاكيها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِبلِكيت",
+          "note": "فعل علمي يعني تكرار نتيجة أو إعادة إنتاج سلوك نظام بدقّة.",
+          "arMatch": "المحاكاة"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "classical machine",
+          "ar": "حاسوب تقليدي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كلاسِكَل مَشين",
+          "note": "حاسوب عادي يعمل بالبتّات الثنائية لا بالكيوبتات الكمّية.",
+          "arMatch": "حاسوب تقليدي"
+        }
+      ]
+    },
+    {
+      "start": 207.9,
+      "end": 211.91,
+      "en": "As well as this, those kind of functions also can perform better.",
+      "ar": "وبالإضافة إلى ذلك، يمكن لهذا النوع من الدوالّ أن يؤدّي أداءً أفضل أيضاً.",
+      "note": "عبارة «As well as this» رابط سلس لإضافة ميزة جديدة.",
+      "words": [
+        {
+          "en": "As well as",
+          "ar": "بالإضافة إلى",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "آز وِل آز",
+          "note": "تعبير ربط يُستخدم لإضافة نقطة داعمة إلى ما سبق.",
+          "arMatch": "وبالإضافة إلى"
+        },
+        {
+          "en": "this",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "kind",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كايند",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "functions",
+          "ar": "الدوالّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَنكشَنز",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "perform",
+          "ar": "أن يؤدّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرفورم",
+          "note": ""
+        },
+        {
+          "en": "better",
+          "ar": "أفضل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 212.76,
+      "end": 218.76,
+      "en": "Uh, in 2021, IBM researchers, um, actually proved",
+      "ar": "آه، في عام 2021، أثبت باحثو «IBM»، همم، فعلياً",
+      "note": "",
+      "words": [
+        {
+          "en": "Uh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "2021",
+          "ar": "2021",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توِنْتي توِنْتي وَن",
+          "note": ""
+        },
+        {
+          "en": "IBM researchers",
+          "ar": "باحثو «IBM»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آي بي إِم رِسيرتشَرز",
+          "note": "الباحثون العلميون في مختبرات شركة «IBM» للتقنية."
+        },
+        {
+          "en": "um",
+          "ar": "همم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَم",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكتشوَلي",
+          "note": ""
+        },
+        {
+          "en": "proved",
+          "ar": "أثبتوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروڤد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 218.76,
+      "end": 223.08,
+      "en": "that quantum kernels can provide an exponential speedup",
+      "ar": "أنّ النوى الكمّية يمكن أن توفّر تسريعاً أسّياً",
+      "note": "«exponential speedup» تعني قفزة هائلة في سرعة الحلّ الحسابي.",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "quantum kernels",
+          "ar": "النوى الكمّية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوانتَم كيرنَلز",
+          "note": "دوالّ نواة تُحسب عبر دوائر كمّية لاستكشاف فضاءات عالية الأبعاد.",
+          "arMatch": "النوى الكمّية"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "provide",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤايد",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "exponential speedup",
+          "ar": "تسريعاً أسّياً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِكسبَنِنشَل سبيدَب",
+          "note": "تضاعف هائل في سرعة الحساب مقارنةً بالخوارزميات التقليدية.",
+          "arMatch": "تسريعاً أسّياً"
+        }
+      ]
+    },
+    {
+      "start": 223.08,
+      "end": 225.54,
+      "en": "over their classical counterparts",
+      "ar": "مقارنةً بنظيراتها التقليدية",
+      "note": "",
+      "words": [
+        {
+          "en": "over",
+          "ar": "مقارنةً مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصّة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "classical counterparts",
+          "ar": "نظيراتها التقليدية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كلاسِكَل كاونتَربارتس",
+          "note": "الخوارزميات التقليدية التي تؤدّي المهمّة نفسها."
+        }
+      ]
+    },
+    {
+      "start": 225.54,
+      "end": 230.3,
+      "en": "for certain, uh, classes of classification problems.",
+      "ar": "لفئاتٍ معيّنة، آه، من مسائل التصنيف.",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "certain",
+          "ar": "معيّنة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيرتَن",
+          "note": ""
+        },
+        {
+          "en": "uh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "classes",
+          "ar": "فئات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "classification problems",
+          "ar": "مسائل التصنيف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كلاسِفِكيشَن بروبلَمز",
+          "note": "مهامّ تعلّم آلي تهدف إلى فرز البيانات ضمن فئات محدّدة.",
+          "arMatch": "مسائل التصنيف"
+        }
+      ]
+    },
+    {
+      "start": 235.56,
+      "end": 238.32,
+      "en": "Um, as well as this, there is a lot of research",
+      "ar": "همم، وبالإضافة إلى ذلك، هناك الكثير من الأبحاث",
+      "note": "",
+      "words": [
+        {
+          "en": "Um",
+          "ar": "همم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَم",
+          "note": ""
+        },
+        {
+          "en": "as well as",
+          "ar": "بالإضافة إلى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آز وِل آز",
+          "note": "رابط إضافي للانتقال إلى اتجاه بحثي آخر."
+        },
+        {
+          "en": "this",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a lot of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "تعبير كمّي شائع يدلّ على الوفرة والكثرة."
+        },
+        {
+          "en": "research",
+          "ar": "الأبحاث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسيرتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 238.32,
+      "end": 244.52,
+      "en": "going into improving quantum kernels with structured data and kernel alignment.",
+      "ar": "الموجّهة لتحسين النوى الكمّية عبر البيانات المهيكلة ومحاذاة النواة.",
+      "note": "«structured data» و«kernel alignment» من أبرز أبحاث التحسين.",
+      "words": [
+        {
+          "en": "going into",
+          "ar": "الموجّهة إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گوِنگ إِنتو",
+          "note": "فعل مركّب يعني توجيه الجهد أو البحث نحو مجال معيّن.",
+          "arMatch": "الموجّهة"
+        },
+        {
+          "en": "improving",
+          "ar": "تحسين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبروڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "quantum kernels",
+          "ar": "النوى الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كيرنَلز",
+          "note": "دوالّ النواة المنفّذة على الأنظمة الكمّية."
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "structured data",
+          "ar": "البيانات المهيكلة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سترَكتشَرد ديتا",
+          "note": "بيانات ذات بنية رياضية أو تنظيمية واضحة يمكن استثمارها كمّياً.",
+          "arMatch": "البيانات المهيكلة"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "kernel alignment",
+          "ar": "محاذاة النواة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كيرنَل أَلاينمَنت",
+          "note": "تقنية لضبط دالّة النواة بحيث تلائم توزيع البيانات المستهدفة بدقّة.",
+          "arMatch": "محاذاة النواة"
+        }
+      ]
+    },
+    {
+      "start": 244.52,
+      "end": 248.52,
+      "en": "So as you can see, this field is incredibly exciting.",
+      "ar": "لذا كما ترون، هذا المجال مثيرٌ على نحوٍ مذهل.",
+      "note": "عبارة «as you can see» تلخّص النقطة وتربطها بما سبق شرحه.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "as you can see",
+          "ar": "كما ترون",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "آز يو كان سي",
+          "note": "عبارة تواصلية تُستخدم لاستنتاج فكرة واضحة ممّا عُرض.",
+          "arMatch": "كما ترون"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "المجال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "incredibly",
+          "ar": "على نحوٍ مذهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِدَبلي",
+          "note": ""
+        },
+        {
+          "en": "exciting",
+          "ar": "مثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسايتِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 248.52,
+      "end": 252.35,
+      "en": "There's a lot of research going on in this space,",
+      "ar": "هناك الكثير من الأبحاث الجارية في هذا المجال،",
+      "note": "",
+      "words": [
+        {
+          "en": "There's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a lot of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "تعبير كمّي يشير إلى حجم كبير من العمل البحثي."
+        },
+        {
+          "en": "research",
+          "ar": "الأبحاث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسيرتش",
+          "note": ""
+        },
+        {
+          "en": "going on",
+          "ar": "الجارية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گوِنگ أون",
+          "note": "فعل مركّب يعني مستمرّة أو قيد التنفيذ حالياً.",
+          "arMatch": "الجارية"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "space",
+          "ar": "المجال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 253.68,
+      "end": 256.46,
+      "en": "um, and you can use Qiskit Runtime",
+      "ar": "همم، ويمكنكم استخدام «Qiskit Runtime»",
+      "note": "«Qiskit Runtime» بيئة سحابية من «IBM» للبرامج الكمّية.",
+      "words": [
+        {
+          "en": "um",
+          "ar": "همم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَم",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنكم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "Qiskit Runtime",
+          "ar": "«Qiskit Runtime»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كِسكِت رَنتايم",
+          "note": "خدمة وبيئة تشغيل من «IBM» لتحسين تنفيذ الخوارزميات الكمّية.",
+          "arMatch": "«Qiskit Runtime»"
+        }
+      ]
+    },
+    {
+      "start": 265.2,
+      "end": 268.56,
+      "en": "to easily build a quantum machine learning algorithms",
+      "ar": "لبناء خوارزميات تعلّم الآلة الكمّي بسهولة",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "easily",
+          "ar": "بسهولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزِلي",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "تبنوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "quantum machine learning",
+          "ar": "تعلّم الآلة الكمّي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوانتَم مَشين ليرنِنگ",
+          "note": "مجال يدمج الحوسبة الكمّية مع خوارزميات تعلّم الآلة.",
+          "arMatch": "تعلّم الآلة الكمّي"
+        },
+        {
+          "en": "algorithms",
+          "ar": "خوارزميات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَلگورِذَمز",
+          "note": "خطوات رياضية ومنطقية منظّمة لحلّ مسألة حاسوبية محدّدة.",
+          "arMatch": "خوارزميات"
+        }
+      ]
+    },
+    {
+      "start": 268.56,
+      "end": 273.02,
+      "en": "with built-in tools such as the Sampler primitive,",
+      "ar": "باستخدام أدوات مدمجة مثل الوحدة الأساسية «Sampler»،",
+      "note": "«built-in» صفة مركّبة تعني مدمجة وجاهزة داخل النظام.",
+      "words": [
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "built-in tools",
+          "ar": "أدوات مدمجة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بِلت إِن تولز",
+          "note": "أدوات جاهزة مضمّنة داخل المنصّة دون الحاجة لبنائها من الصفر.",
+          "arMatch": "أدوات مدمجة"
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "تعبير رسمي يُستخدم لتقديم مثال محدّد."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Sampler primitive",
+          "ar": "الوحدة الأساسية «Sampler»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سامبلَر برِمِتِڤ",
+          "note": "أداة أساسية في «Qiskit Runtime» تحسب توزيعات الاحتمالات من الدوائر الكمّية.",
+          "arMatch": "الوحدة الأساسية «Sampler»"
+        }
+      ]
+    },
+    {
+      "start": 273.02,
+      "end": 278.84,
+      "en": "which primitives are unique to, uh, the IBM's Qiskit Runtime.",
+      "ar": "وهي وحدات أساسية حصرية، آه، ببيئة «Qiskit Runtime» من «IBM».",
+      "note": "الصفة «unique to» تعني حصرية أو خاصّة بمنصّة بعينها.",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "primitives",
+          "ar": "وحدات أساسية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برِمِتِڤز",
+          "note": "لبنات برمجية جاهزة ومبسّطة لتنفيذ مهامّ كمّية متكرّرة بكفاءة.",
+          "arMatch": "وحدات أساسية"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "unique",
+          "ar": "فريدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يونيك",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "uh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "IBM's",
+          "ar": "التابعة لشركة «IBM»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي بي إِمز",
+          "note": ""
+        },
+        {
+          "en": "Qiskit Runtime",
+          "ar": "«Qiskit Runtime»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كِسكِت رَنتايم",
+          "note": "بيئة التنفيذ السحابية للخوارزميات الكمّية من «IBM»."
+        }
+      ]
+    },
+    {
+      "start": 278.84,
+      "end": 284.78,
+      "en": "These are essentially predefined programs that help us to optimize workflows",
+      "ar": "هذه في جوهرها برامج معرّفة مسبقاً تساعدنا على تحسين سير العمل",
+      "note": "«optimize workflows» تعبير شائع في هندسة البرمجيات لرفع الكفاءة.",
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "essentially",
+          "ar": "في جوهرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِسِنشَلي",
+          "note": ""
+        },
+        {
+          "en": "predefined programs",
+          "ar": "برامج معرّفة مسبقاً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بريدِفايند بروگرامز",
+          "note": "برامج جاهزة ومعدّة سلفاً لتنفيذ مهامّ حوسبة شائعة بسرعة.",
+          "arMatch": "برامج معرّفة مسبقاً"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "help",
+          "ar": "تساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلب",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إيّانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "optimize",
+          "ar": "تحسين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبتِمايز",
+          "note": "فعل تقني يعني ضبط الأداء للوصول إلى أعلى كفاءة ممكنة.",
+          "arMatch": "تحسين"
+        },
+        {
+          "en": "workflows",
+          "ar": "سير العمل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ويركفلوز",
+          "note": "تسلسل الخطوات والمهامّ البرمجية اللازمة لإنجاز عملية تقنية.",
+          "arMatch": "سير العمل"
+        }
+      ]
+    },
+    {
+      "start": 284.78,
+      "end": 289.34,
+      "en": "and execute them efficiently on quantum systems.",
+      "ar": "وتنفيذها بكفاءة على الأنظمة الكمّية.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "execute",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسِكيوت",
+          "note": "فعل حاسوبي يعني تشغيل برنامج أو خوارزمية فعلياً.",
+          "arMatch": "وتنفيذها"
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        },
+        {
+          "en": "efficiently",
+          "ar": "بكفاءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِفِشَنتلي",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "quantum systems",
+          "ar": "الأنظمة الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم سِستَمز",
+          "note": "المعالجات والأجهزة الكمّية التي تُشغَّل عليها الدوائر."
+        }
+      ]
+    },
+    {
+      "start": 289.5,
+      "end": 293.16,
+      "en": "Let's take, for example, our linear classification problem.",
+      "ar": "لنأخذ، على سبيل المثال، مسألة التصنيف الخطّي لدينا.",
+      "note": "",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعونا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "take",
+          "ar": "نأخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيك",
+          "note": ""
+        },
+        {
+          "en": "for example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبَل",
+          "note": "تعبير تمهيدي للعودة إلى المثال التطبيقي."
+        },
+        {
+          "en": "our",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "linear classification",
+          "ar": "التصنيف الخطّي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لِنيَر كلاسِفِكيشَن",
+          "note": "مهمّة فصل البيانات إلى فئتين باستخدام فاصل خطّي."
+        },
+        {
+          "en": "problem",
+          "ar": "مسألة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 293.16,
+      "end": 294.84,
+      "en": "Let's say we have our data",
+      "ar": "لنفترض أنّ لدينا بياناتنا",
+      "note": "",
+      "words": [
+        {
+          "en": "Let's say",
+          "ar": "لنفترض",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "لِتس سي",
+          "note": "تعبير شفوي يُستخدم لافتراض حالة تطبيقية بغرض الشرح.",
+          "arMatch": "لنفترض"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "بياناتنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 294.84,
+      "end": 299.96,
+      "en": "and we've encoded it into a quantum circuit.",
+      "ar": "وقد رمّزناها داخل دائرة كمّية.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "قد قمنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "encoded",
+          "ar": "رمّزنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكودِد",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "quantum circuit",
+          "ar": "دائرة كمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم سيركِت",
+          "note": "مخطّط بوّابات كمّية يمثّل البيانات ويعالجها."
+        }
+      ]
+    },
+    {
+      "start": 300.3,
+      "end": 311.12,
+      "en": "We can then use the Sampler primitive to obtain quasi-probabilities",
+      "ar": "يمكننا بعد ذلك استخدام الوحدة الأساسية «Sampler» للحصول على شبه الاحتمالات",
+      "note": "«quasi-probabilities» قيم شبيهة بالاحتمالات قد تكون سالبة.",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Sampler primitive",
+          "ar": "الوحدة الأساسية «Sampler»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سامبلَر برِمِتِڤ",
+          "note": "الوحدة التي تستخرج توزيعات النتائج من الدائرة الكمّية."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "obtain",
+          "ar": "نحصل على",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبتين",
+          "note": "فعل رسمي يعني استخراج قيمة أو الحصول على نتيجة حسابية.",
+          "arMatch": "للحصول على"
+        },
+        {
+          "en": "quasi-probabilities",
+          "ar": "شبه الاحتمالات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوازي بروبَبِلِتيز",
+          "note": "توزيعات رياضية شبيهة بالاحتمالات قد تتضمّن قيماً سالبة بعد تخفيف الضوضاء.",
+          "arMatch": "شبه الاحتمالات"
+        }
+      ]
+    },
+    {
+      "start": 311.12,
+      "end": 317.7,
+      "en": "indicating the relationships between the different data points,",
+      "ar": "التي تشير إلى العلاقات بين نقاط البيانات المختلفة،",
+      "note": "",
+      "words": [
+        {
+          "en": "indicating",
+          "ar": "التي تشير إلى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِندِكيتِنگ",
+          "note": "اسم فاعل رسمي يُستخدم لبيان ما تدلّ عليه النتائج أو القيم.",
+          "arMatch": "التي تشير إلى"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "relationships",
+          "ar": "العلاقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِليشَنشِبس",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "المختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "data points",
+          "ar": "نقاط البيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ديتا بوينتس",
+          "note": "العناصر الفردية المكوّنة لمجموعة البيانات."
+        }
+      ]
+    },
+    {
+      "start": 317.7,
+      "end": 322.49,
+      "en": "and these relationships can constitute our kernel matrix.",
+      "ar": "ويمكن لهذه العلاقات أن تشكّل مصفوفة النواة لدينا.",
+      "note": "الفعل «constitute» رسمي ويعني تشكّل أو تكوّن بنيةً ما.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "relationships",
+          "ar": "العلاقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِليشَنشِبس",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "constitute",
+          "ar": "تشكّل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونستِتيوت",
+          "note": "فعل أكاديمي يعني تكوّن أو تشكّل عنصراً أو بنية رياضية.",
+          "arMatch": "تشكّل"
+        },
+        {
+          "en": "our",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "kernel matrix",
+          "ar": "مصفوفة النواة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كيرنَل ميتريكس",
+          "note": "مصفوفة رياضية تضمّ قيم التشابه بين كلّ زوج من نقاط البيانات.",
+          "arMatch": "مصفوفة النواة"
+        }
+      ]
+    },
+    {
+      "start": 324.78,
+      "end": 328.44,
+      "en": "And that kernel matrix can then be evaluated",
+      "ar": "ويمكن بعد ذلك تقييم مصفوفة النواة تلك",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "kernel matrix",
+          "ar": "مصفوفة النواة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كيرنَل ميتريكس",
+          "note": "المصفوفة الناتجة عن حساب العلاقات بين نقاط البيانات."
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "evaluated",
+          "ar": "تقييمها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِڤاليوويتِد",
+          "note": "فعل تقني يعني حساب قيمة مصفوفة أو تقييم أدائها.",
+          "arMatch": "تقييم"
+        }
+      ]
+    },
+    {
+      "start": 328.44,
+      "end": 333.08,
+      "en": "and used in even a classical support vector machine",
+      "ar": "واستخدامها حتّى في آلة متّجهات الدعم التقليدية",
+      "note": "«support vector machine» خوارزمية تصنيف شهيرة تُختصر باسم «SVM».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "استخدامها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "classical",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاسِكَل",
+          "note": ""
+        },
+        {
+          "en": "support vector machine",
+          "ar": "آلة متّجهات الدعم",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سَبورت ڤِكتَر مَشين",
+          "note": "خوارزمية تصنيف تقليدية تُعرف باسم «SVM» تفصل الفئات بأفضل هامش ممكن.",
+          "arMatch": "آلة متّجهات الدعم"
+        }
+      ]
+    },
+    {
+      "start": 333.08,
+      "end": 335.0,
+      "en": "to predict new classification labels.",
+      "ar": "للتنبّؤ بتسميات تصنيف جديدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "predict",
+          "ar": "نتنبّأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِدِكت",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "classification labels",
+          "ar": "تسميات تصنيف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كلاسِفِكيشَن ليبَلز",
+          "note": "الوسوم أو الفئات التي يسندها النموذج للبيانات الجديدة.",
+          "arMatch": "تسميات تصنيف"
+        }
+      ]
+    }
+  ]
+}

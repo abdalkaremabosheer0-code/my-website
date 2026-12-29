@@ -1,0 +1,4089 @@
+{
+  "id": "einsteins-proof-of-e-equals-mc2",
+  "order": 384,
+  "ytId": "hW7DW9NIO9M",
+  "title": "Einstein's Proof of E=mc²",
+  "titleAr": "إثبات أينشتاين لمعادلة «E=mc²»",
+  "channel": "minutephysics",
+  "credit": "minutephysics",
+  "category": "physics",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "2:07",
+  "durationSec": 127,
+  "description": "يشرح هذا الدرس من قناة «minutephysics» كيف اشتقّ ألبرت أينشتاين عام 1905 أشهر معادلة في الفيزياء «E=mc²» انطلاقاً من النسبية الخاصة، وذلك عبر تجربة ذهنية بسيطة لقطّة تطفو في الفضاء وتُصدر ومضة ضوء، مع مقارنة الطاقة من منظورين مختلفين.",
+  "summaryAr": "يقدّم الدرس برهاناً ذهنياً واضحاً لمعادلة «E=mc²» يجمع بين مبدأ حفظ الطاقة، والطاقة الحركية، وتأثير دوبلر النسبي، ليُثبت أن انبعاث الضوء من جسم ما يقتضي بالضرورة تغيّراً في كتلته يساوي طاقة الضوء مقسومةً على مربع سرعة الضوء.",
+  "thumbnail": "https://i.ytimg.com/vi/hW7DW9NIO9M/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات الفيزياء النسبية مثل «special relativity» و«conservation of energy» و«relativistic Doppler effect»",
+    "فهم قراءة المعادلات الرياضية باللغة الإنجليزية مثل «E equals m c squared» و«v squared over two c squared»",
+    "استخدام الأفعال المركّبة الشائعة في الشرح العلمي مثل «zoom off» و«take off» و«account for» و«cancel things out»",
+    "توظيف عبارات الربط والاستنتاج مثل «out of the blue» و«never mind» و«on the other hand» و«thus»",
+    "متابعة خطوات البرهان الذهني السريع والربط بين السبب والنتيجة في الفيزياء النظرية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "out of the blue",
+      "ar": "فجأةً من العدم",
+      "note": "تعبير اصطلاحي يعني حدوث أمرٍ بشكل مفاجئ تماماً ومن دون أيّ تمهيد مسبق."
+    },
+    {
+      "en": "special relativity",
+      "ar": "النسبية الخاصة",
+      "note": "نظرية ألبرت أينشتاين التي تربط بين المكان والزمان للأجسام المتحركة بسرعة منتظمة."
+    },
+    {
+      "en": "conservation of energy",
+      "ar": "حفظ الطاقة",
+      "note": "مبدأ فيزيائي ينصّ على أن الطاقة الكلّية في نظام معزول تبقى ثابتة لا تفنى ولا تُستحدث."
+    },
+    {
+      "en": "zoom off",
+      "ar": "ينطلق مسرعاً",
+      "note": "فعل مركّب حيوي يصف الاندفاع أو المغادرة بسرعة عالية جداً."
+    },
+    {
+      "en": "kinetic energy",
+      "ar": "الطاقة الحركية",
+      "note": "الطاقة التي يمتلكها الجسم بسبب حركته وتساوي نصف كتلته في مربع سرعته."
+    },
+    {
+      "en": "relativistic Doppler effect",
+      "ar": "تأثير دوبلر النسبي",
+      "note": "تغيّر تردّد الضوء وطاقته المرصودة عند تحرّك المراقب بالنسبة إلى مصدر الضوء."
+    },
+    {
+      "en": "account for",
+      "ar": "يُفسّر سبباً",
+      "note": "فعل مركّب علمي يعني تقديم تفسير منطقي لفرق أو نتيجة ملحوظة."
+    },
+    {
+      "en": "cancel things out",
+      "ar": "يختصر الحدود المتشابهة",
+      "note": "عبارة رياضية تعني شطب المقادير المتساوية من طرفي المعادلة لتبسيطها."
+    }
+  ],
+  "connected": [
+    {
+      "written": "out of the blue",
+      "spoken": "ow-təv-thə-bloo",
+      "ar": "تخفيف «of» وربطها بنهاية «out» بانسيابية في النطق السريع.",
+      "phonetic": "آوتَڤذَبلو"
+    },
+    {
+      "written": "zoom off",
+      "spoken": "zoo-mof",
+      "ar": "وصل صوت «m» في نهاية «zoom» مباشرة ببداية «off».",
+      "phonetic": "زوموف"
+    },
+    {
+      "written": "take off",
+      "spoken": "tay-kof",
+      "ar": "ربط صوت «k» في نهاية «take» ببداية «off» كمقطع متّصل.",
+      "phonetic": "تيكوف"
+    },
+    {
+      "written": "amounts to",
+      "spoken": "ə-mownts-tə",
+      "ar": "تخفيف «to» ودمجها مباشرةً بعد نهاية «amounts».",
+      "phonetic": "أَماونتستَ"
+    },
+    {
+      "written": "account for",
+      "spoken": "ə-kownt-fər",
+      "ar": "تخفيف «for» ووصلها بنهاية «account» دون توقّف.",
+      "phonetic": "أَكاونتفَر"
+    }
+  ],
+  "tags": [
+    "e-equals-mc2",
+    "einstein",
+    "special-relativity",
+    "physics",
+    "kinetic-energy",
+    "doppler-effect"
+  ],
+  "lines": [
+    {
+      "start": 0.2,
+      "end": 2.6,
+      "en": "In mid 1905, Albert Einstein derived",
+      "ar": "في منتصف عام 1905، اشتقّ ألبرت أينشتاين",
+      "note": "«derived» تعني اشتقّ معادلةً رياضياً من مبادئ سابقة.",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "mid",
+          "ar": "منتصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِد",
+          "note": ""
+        },
+        {
+          "en": "1905",
+          "ar": "عام 1905",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين أو فايف",
+          "note": ""
+        },
+        {
+          "en": "Albert Einstein",
+          "ar": "ألبرت أينشتاين",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَلبَرت آينستاين",
+          "note": "عالم الفيزياء الشهير صاحب نظرية النسبية."
+        },
+        {
+          "en": "derived",
+          "ar": "اشتقّ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِرايڤد",
+          "note": "فعل علمي يعني استنتاج معادلة أو نتيجة عبر خطوات منطقية ورياضية.",
+          "arMatch": "اشتقّ"
+        }
+      ]
+    },
+    {
+      "start": 2.6,
+      "end": 4.9,
+      "en": "what is now the most famous equation in the world,",
+      "ar": "ما يُعدّ الآن أشهر معادلة في العالم،",
+      "note": "",
+      "words": [
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "famous",
+          "ar": "شهرةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيمَس",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "معادلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكويجَن",
+          "note": "تعبير رياضي يثبت تساوي طرفين باستخدام علامة المساواة.",
+          "arMatch": "معادلة"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "world",
+          "ar": "العالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وورلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 4.9,
+      "end": 6.8,
+      "en": "E equals m c squared.",
+      "ar": "«E» تساوي «m» مضروبةً في مربع «c».",
+      "note": "«squared» تُستخدم لقراءة الأسّ التربيعي في المعادلات.",
+      "words": [
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "تساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "m",
+          "ar": "الرمز «m» للكتلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "تربيع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكويرد",
+          "note": "مصطلح رياضي يعني ضرب القيمة في نفسها للحصول على مربعها.",
+          "arMatch": "مربع"
+        }
+      ]
+    },
+    {
+      "start": 6.8,
+      "end": 8.7,
+      "en": "But he didn't just write this down out of the blue.",
+      "ar": "لكنه لم يكتبها هكذا فجأةً من العدم.",
+      "note": "«out of the blue» تعبير شائع يعني فجأةً ودون مقدّمات.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "didn't",
+          "ar": "لم يفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِدَنت",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "write this down",
+          "ar": "يكتب هذا",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رايت ذِس داون",
+          "note": "عبارة فعلية تعني تدوين فكرة أو معادلة على الورق."
+        },
+        {
+          "en": "out of the blue",
+          "ar": "فجأةً من العدم",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "آوت أَڤ ذَ بلو",
+          "note": "تعبير اصطلاحي يعني حدوث أمرٍ بشكل مفاجئ تماماً ومن دون تمهيد.",
+          "arMatch": "فجأةً من العدم"
+        }
+      ]
+    },
+    {
+      "start": 8.7,
+      "end": 11.0,
+      "en": "It followed directly from his paper on special relativity",
+      "ar": "بل نتجت مباشرةً من ورقته البحثية حول النسبية الخاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "followed",
+          "ar": "نتجت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولود",
+          "note": ""
+        },
+        {
+          "en": "directly",
+          "ar": "مباشرةً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديرِكتلي",
+          "note": "ظرف يعني بصورة فورية ومباشرة دون خطوات وسيطة.",
+          "arMatch": "مباشرةً"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "his",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِز",
+          "note": ""
+        },
+        {
+          "en": "paper",
+          "ar": "ورقة بحثية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبَر",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تدرس العلاقة بين المكان والزمان للأجسام المتحركة بسرعة ثابتة.",
+          "arMatch": "النسبية الخاصة"
+        }
+      ]
+    },
+    {
+      "start": 11.0,
+      "end": 12.8,
+      "en": "that we talked about in last week's video,",
+      "ar": "التي تحدّثنا عنها في فيديو الأسبوع الماضي،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "talked about",
+          "ar": "تحدّثنا عنها",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توكت أَباوت",
+          "note": "عبارة فعلية شائعة تعني تناول موضوع ما بالحديث أو الشرح."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "last",
+          "ar": "الماضي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاست",
+          "note": ""
+        },
+        {
+          "en": "week's",
+          "ar": "الأسبوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويكس",
+          "note": ""
+        },
+        {
+          "en": "video",
+          "ar": "فيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 12.8,
+      "end": 14.2,
+      "en": "and here's how he did it.",
+      "ar": "وإليك كيف فعل ذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "here's",
+          "ar": "إليك هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرز",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "did",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِد",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 14.2,
+      "end": 17.2,
+      "en": "Suppose you're watching a cat float freely in empty space,",
+      "ar": "افترض أنّك تشاهد قطّةً تطفو بحرّية في الفضاء الفارغ،",
+      "note": "«Suppose» أسلوب شائع لبدء تجربةٍ ذهنية في الشرح العلمي.",
+      "words": [
+        {
+          "en": "Suppose",
+          "ar": "افترض",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَبوز",
+          "note": "فعل يُستخدم لافتراض حالة تخيّلية بغرض الشرح أو البرهان.",
+          "arMatch": "افترض"
+        },
+        {
+          "en": "you're",
+          "ar": "أنّك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "watching",
+          "ar": "تشاهد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووتشِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "قطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        },
+        {
+          "en": "float",
+          "ar": "تطفو",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فلوت",
+          "note": "فعل يعني البقاء معلّقاً في الفضاء أو فوق سائل دون سقوط.",
+          "arMatch": "تطفو"
+        },
+        {
+          "en": "freely",
+          "ar": "بحرّية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فريلي",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "empty space",
+          "ar": "الفضاء الفارغ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِمبتي سبيس",
+          "note": "مصطلح فيزيائي يصف فراغاً يخلو من المادة والجاذبية المؤثّرة.",
+          "arMatch": "الفضاء الفارغ"
+        }
+      ]
+    },
+    {
+      "start": 17.2,
+      "end": 19.7,
+      "en": "when suddenly it emits a flash of light in all directions.",
+      "ar": "حين تُصدر فجأةً ومضةَ ضوء في جميع الاتجاهات.",
+      "note": "",
+      "words": [
+        {
+          "en": "when",
+          "ar": "حين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "suddenly",
+          "ar": "فجأةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَدَنلي",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "emits",
+          "ar": "تُصدر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمِتس",
+          "note": "فعل علمي يعني إطلاق ضوء أو حرارة أو إشعاع من مصدر معيّن.",
+          "arMatch": "تُصدر"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "flash of light",
+          "ar": "ومضةَ ضوء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فلاش أَڤ لايت",
+          "note": "عبارة تصف انبعاثاً ضوئياً سريعاً ومفاجئاً.",
+          "arMatch": "ومضةَ ضوء"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "directions",
+          "ar": "الاتجاهات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديرِكشَنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 19.7,
+      "end": 22.4,
+      "en": "The light carries away some energy; we'll call it E.",
+      "ar": "الضوء يحمل بعيداً بعض الطاقة؛ سنسمّيها «E».",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "carries away",
+          "ar": "يحمل بعيداً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كاريز أَوي",
+          "note": "فعل مركّب يعني نقل شيء وإبعاده عن مصدره.",
+          "arMatch": "يحمل بعيداً"
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "we'll",
+          "ar": "سوف نقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويل",
+          "note": ""
+        },
+        {
+          "en": "call",
+          "ar": "نسمّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كول",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "تلك الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 22.4,
+      "end": 25.8,
+      "en": "So by conservation of energy, the cat must have lost energy E.",
+      "ar": "لذا وبموجب حفظ الطاقة، لا بدّ أن القطّة فقدت طاقة مقدارها «E».",
+      "note": "«must have lost» تُستخدم للاستنتاج المؤكّد بشأن حدثٍ ماضٍ.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بموجب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "conservation of energy",
+          "ar": "حفظ الطاقة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كونسَرڤيشَن أَڤ إِنَرجي",
+          "note": "مبدأ فيزيائي أساسي ينصّ على أن الطاقة لا تفنى ولا تُستحدث بل تتحوّل فقط.",
+          "arMatch": "حفظ الطاقة"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        },
+        {
+          "en": "must",
+          "ar": "لا بدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَست",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "lost",
+          "ar": "فقدت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوست",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 25.8,
+      "end": 28.5,
+      "en": "But since the light was emitted symmetrically in all directions,",
+      "ar": "لكن بما أن الضوء انبعث بشكلٍ متماثل في جميع الاتجاهات،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "emitted",
+          "ar": "انبعث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمِتِد",
+          "note": ""
+        },
+        {
+          "en": "symmetrically",
+          "ar": "بشكلٍ متماثل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِمِترِكلي",
+          "note": "ظرف يعني التوزيع المتساوي والمتطابق في كل الجهات دون ميل لطرف.",
+          "arMatch": "بشكلٍ متماثل"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "directions",
+          "ar": "الاتجاهات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديرِكشَنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 28.5,
+      "end": 30.3,
+      "en": "it won't have changed the cat's velocity.",
+      "ar": "فلن يكون قد غيّر السرعة المتّجهة للقطّة.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "won't",
+          "ar": "لن يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "changed",
+          "ar": "غيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينجد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat's",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاتس",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "السرعة المتّجهة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤِلوسِتي",
+          "note": "كمّية فيزيائية تحدّد مقدار السرعة واتجاه الحركة معاً.",
+          "arMatch": "السرعة المتّجهة"
+        }
+      ]
+    },
+    {
+      "start": 30.3,
+      "end": 32.5,
+      "en": "So where did the energy for the light come from?",
+      "ar": "إذاً من أين جاءت طاقة ذلك الضوء؟",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "where",
+          "ar": "أين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "did",
+          "ar": "فعل مساعد للاستفهام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "come",
+          "ar": "تأتي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَم",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 32.5,
+      "end": 34.4,
+      "en": "Never mind that. Now let's imagine you get bored",
+      "ar": "لا عليك من ذلك. الآن لنتخيّل أنّك شعرت بالملل",
+      "note": "«Never mind that» عبارة محكية تعني تجاوز النقطة مؤقتاً.",
+      "words": [
+        {
+          "en": "Never mind",
+          "ar": "لا عليك",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "نِڤَر مايند",
+          "note": "تعبير يومي يُستخدم لتجاهل تفصيل معيّن والانتقال مباشرة إلى الفكرة التالية.",
+          "arMatch": "لا عليك"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "imagine",
+          "ar": "نتخيّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِماجِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "تشعر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "bored",
+          "ar": "بالملل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بورد",
+          "note": "صفة تصف الشعور بالضجر أو فقدان الاهتمام أثناء الانتظار.",
+          "arMatch": "بالملل"
+        }
+      ]
+    },
+    {
+      "start": 34.4,
+      "end": 36.8,
+      "en": "and zoom off in a spaceship in the middle of the experiment.",
+      "ar": "وتنطلق مسرعاً في مركبة فضائية في منتصف التجربة.",
+      "note": "«zoom off» فعل مركّب حيوي يصف الانطلاق بسرعة كبيرة.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "zoom off",
+          "ar": "تنطلق مسرعاً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "زوم أوف",
+          "note": "فعل مركّب يعني المغادرة أو الاندفاع بعيداً بسرعة عالية.",
+          "arMatch": "تنطلق مسرعاً"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "spaceship",
+          "ar": "مركبة فضائية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبيسشِب",
+          "note": "مركبة مصمّمة للسفر والتحليق في الفضاء الخارجي.",
+          "arMatch": "مركبة فضائية"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "middle",
+          "ar": "منتصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِدَل",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "experiment",
+          "ar": "التجربة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبيرِمَنت",
+          "note": "إجراء علمي منظّم لاختبار فرضية أو إثبات حقيقة فيزيائية.",
+          "arMatch": "التجربة"
+        }
+      ]
+    },
+    {
+      "start": 36.8,
+      "end": 39.5,
+      "en": "But from your new perspective, you're sitting still in your spaceship,",
+      "ar": "لكن من منظورك الجديد، أنت جالسٌ ساكناً في مركبتك الفضائية،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "الجديد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "perspective",
+          "ar": "منظور",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَرسبيكتِڤ",
+          "note": "زاوية النظر أو الإطار المرجعي الذي تراقب منه الحدث.",
+          "arMatch": "منظورك"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "sitting",
+          "ar": "جالس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِتِنگ",
+          "note": ""
+        },
+        {
+          "en": "still",
+          "ar": "ساكناً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستِل",
+          "note": "ظرف يعني دون حركة أو في حالة سكون تام.",
+          "arMatch": "ساكناً"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "spaceship",
+          "ar": "مركبة فضائية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيسشِب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 39.5,
+      "end": 41.8,
+      "en": "and the cat is the one moving past outside the window.",
+      "ar": "والقطّة هي التي تتحرّك عابرةً خارج النافذة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "moving",
+          "ar": "تتحرّك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "past",
+          "ar": "عابرةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باست",
+          "note": ""
+        },
+        {
+          "en": "outside",
+          "ar": "خارج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوتسايد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "window",
+          "ar": "النافذة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِندو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 41.8,
+      "end": 44.18,
+      "en": "Therefore, you'll calculate that the cat has some kinetic energy,",
+      "ar": "لذلك، ستحسب أن للقطّة بعض الطاقة الحركية،",
+      "note": "",
+      "words": [
+        {
+          "en": "Therefore",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ذيرفور",
+          "note": "أداة ربط رسمية تعني وبناءً على ذلك أو نتيجةً لما سبق.",
+          "arMatch": "لذلك"
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف تقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "calculate",
+          "ar": "تحسب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كالكيوليت",
+          "note": "فعل يعني إيجاد قيمة عددية باستخدام العمليات الرياضية.",
+          "arMatch": "ستحسب"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "kinetic energy",
+          "ar": "الطاقة الحركية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كِنِتِك إِنَرجي",
+          "note": "الطاقة التي يكتسبها أيّ جسم نتيجة حركته وتعتمد على كتلته وسرعته.",
+          "arMatch": "الطاقة الحركية"
+        }
+      ]
+    },
+    {
+      "start": 44.4,
+      "end": 45.9,
+      "en": "that is, energy of motion.",
+      "ar": "أي طاقة الحركة.",
+      "note": "«that is» عبارة تفسيرية تعني أي أو بعبارةٍ أخرى.",
+      "words": [
+        {
+          "en": "that is",
+          "ar": "أي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ذات إِز",
+          "note": "عبارة توضيحية تُستخدم لإعادة صياغة مصطلح بطريقة أبسط."
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "motion",
+          "ar": "الحركة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "موشَن",
+          "note": "اسم علمي يصف تغيّر موضع الجسم مع مرور الزمن.",
+          "arMatch": "الحركة"
+        }
+      ]
+    },
+    {
+      "start": 45.9,
+      "end": 47.9,
+      "en": "And when you see the cat emit the flash of light,",
+      "ar": "وعندما ترى القطّة تُصدر ومضة الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        },
+        {
+          "en": "emit",
+          "ar": "تُصدر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمِت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "flash of light",
+          "ar": "ومضة الضوء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فلاش أَڤ لايت",
+          "note": "عبارة تصف انبعاثاً ضوئياً سريعاً ومفاجئاً."
+        }
+      ]
+    },
+    {
+      "start": 47.9,
+      "end": 51.1,
+      "en": "you'll again measure that its energy decreases by the energy of the light.",
+      "ar": "ستقيس مجدّداً أن طاقتها تنخفض بمقدار طاقة الضوء.",
+      "note": "",
+      "words": [
+        {
+          "en": "you'll",
+          "ar": "سوف تقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "again",
+          "ar": "مجدّداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَگِن",
+          "note": ""
+        },
+        {
+          "en": "measure",
+          "ar": "تقيس",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِجَر",
+          "note": "فعل علمي يعني تحديد مقدار كمّية فيزيائية بدقّة.",
+          "arMatch": "ستقيس"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "decreases",
+          "ar": "تنخفض",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديكريسِز",
+          "note": "فعل يعني نقصان الكمّية أو تراجع قيمتها.",
+          "arMatch": "تنخفض"
+        },
+        {
+          "en": "by",
+          "ar": "بمقدار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 51.1,
+      "end": 53.7,
+      "en": "Except now that you're moving, special relativity tells us",
+      "ar": "غير أنه الآن وبعد أن أصبحتَ متحرّكاً، تخبرنا النسبية الخاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "Except",
+          "ar": "غير أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسِبت",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "حيث أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "moving",
+          "ar": "متحرّك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين حول المكان والزمان للأجسام المتحركة بسرعة منتظمة."
+        },
+        {
+          "en": "tells",
+          "ar": "تخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِلز",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إيّانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 53.7,
+      "end": 56.1,
+      "en": "that time passes at different rates for you and the cat,",
+      "ar": "أن الزمن يمرّ بمعدّلات مختلفة بالنسبة لك وللقطّة،",
+      "note": "«at different rates» تعني بسرعاتٍ أو وتائر متفاوتة.",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الزمن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "passes",
+          "ar": "يمرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باسِز",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "rates",
+          "ar": "معدّلات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريتس",
+          "note": "سرعة أو وتيرة حدوث أمر معيّن نسبةً إلى الزمن.",
+          "arMatch": "بمعدّلات"
+        },
+        {
+          "en": "for",
+          "ar": "بالنسبة إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 56.1,
+      "end": 58.4,
+      "en": "so you'll measure a different value for the frequency,",
+      "ar": "لذا ستقيس قيمةً مختلفة لتردّد الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف تقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "measure",
+          "ar": "تقيس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِجَر",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤاليو",
+          "note": "المقدار العددي الذي يمثّل نتيجة قياس أو حساب.",
+          "arMatch": "قيمةً"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "frequency",
+          "ar": "التردّد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فريكوَنسي",
+          "note": "عدد الذبذبات أو الموجات التي تعبر نقطة ما في الثانية الواحدة.",
+          "arMatch": "لتردّد"
+        }
+      ]
+    },
+    {
+      "start": 58.4,
+      "end": 60.3,
+      "en": "and thus energy of the light.",
+      "ar": "وبالتالي لطاقة الضوء.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "thus",
+          "ar": "بالتالي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ذَس",
+          "note": "أداة ربط رسمية تعني ونتيجةً لذلك أو وبناءً عليه.",
+          "arMatch": "وبالتالي"
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 60.3,
+      "end": 62.4,
+      "en": "This is the relativistic Doppler effect,",
+      "ar": "هذا هو تأثير دوبلر النسبي،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "relativistic Doppler effect",
+          "ar": "تأثير دوبلر النسبي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِلَتِڤِستِك دوبلَر إِفِكت",
+          "note": "تغيّر تردّد الضوء المرصود بسبب الحركة النسبية بين المصدر والمراقب.",
+          "arMatch": "تأثير دوبلر النسبي"
+        }
+      ]
+    },
+    {
+      "start": 62.4,
+      "end": 65.4,
+      "en": "and for our purposes, it amounts to multiplying the energy of the light",
+      "ar": "ولأغراضنا هنا، فالأمر يؤول إلى ضرب طاقة الضوء",
+      "note": "«amounts to» فعل مركّب يعني يُعادل في نتيجته النهائية.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "purposes",
+          "ar": "أغراض",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَربَسِز",
+          "note": "الأهداف المحدّدة التي نسعى إليها في هذا السياق.",
+          "arMatch": "ولأغراضنا"
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "amounts to",
+          "ar": "يؤول إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَماونتس تو",
+          "note": "عبارة فعلية تعني أن الشيء يعادل نتيجة معيّنة في المحصّلة.",
+          "arMatch": "يؤول إلى"
+        },
+        {
+          "en": "multiplying",
+          "ar": "ضرب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَلتِبلايِنگ",
+          "note": "عملية الضرب الحسابية لزيادة قيمة بمقدار معامل معيّن.",
+          "arMatch": "ضرب"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 65.4,
+      "end": 67.3,
+      "en": "by one plus your velocity squared",
+      "ar": "في واحد زائد مربع سرعتك",
+      "note": "",
+      "words": [
+        {
+          "en": "by",
+          "ar": "بمقدار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "plus",
+          "ar": "زائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَس",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِلوسِتي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 67.3,
+      "end": 69.4,
+      "en": "divided by twice the speed of light squared.",
+      "ar": "مقسوماً على ضعفي مربع سرعة الضوء.",
+      "note": "",
+      "words": [
+        {
+          "en": "divided",
+          "ar": "مقسوماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِڤايدِد",
+          "note": "مصطلح رياضي يدلّ على إجراء عملية القسمة.",
+          "arMatch": "مقسوماً"
+        },
+        {
+          "en": "by",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "twice",
+          "ar": "ضعفي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "توايس",
+          "note": "ظرف عددي يعني مرّتين أو ضرب القيمة في اثنين.",
+          "arMatch": "ضعفي"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبيد أَڤ لايت",
+          "note": "السرعة القصوى في الكون وتبلغ نحو 300 ألف كيلومتر في الثانية.",
+          "arMatch": "سرعة الضوء"
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 69.4,
+      "end": 71.7,
+      "en": "So to recap, if you take off at velocity v,",
+      "ar": "لذا للتلخيص، إذا انطلقتَ بسرعة مقدارها «v»،",
+      "note": "«to recap» اختصار شائع لعبارة إعادة التلخيص السريع.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "recap",
+          "ar": "التلخيص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريكاب",
+          "note": "فعل مختصر يعني استعراض النقاط الرئيسية بسرعة لتثبيت الفهم.",
+          "arMatch": "للتلخيص"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "take off",
+          "ar": "تنطلق",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تيك أوف",
+          "note": "فعل مركّب يعني الإقلاع أو الانطلاق المفاجئ من حالة السكون.",
+          "arMatch": "انطلقتَ"
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِلوسِتي",
+          "note": ""
+        },
+        {
+          "en": "v",
+          "ar": "الرمز «v» للسرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 71.7,
+      "end": 74.3,
+      "en": "you'll see the cat gain some kinetic energy KE1.",
+      "ar": "سترى القطّة تكتسب بعض الطاقة الحركية «KE1».",
+      "note": "",
+      "words": [
+        {
+          "en": "you'll",
+          "ar": "سوف تقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        },
+        {
+          "en": "gain",
+          "ar": "تكتسب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گين",
+          "note": "فعل يعني زيادة في الكمّية أو الحصول على مقدار إضافي.",
+          "arMatch": "تكتسب"
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "kinetic energy",
+          "ar": "الطاقة الحركية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كِنِتِك إِنَرجي",
+          "note": "الطاقة المرتبطة بحركة الجسم."
+        },
+        {
+          "en": "KE1",
+          "ar": "الرمز «KE1» للطاقة الحركية الأولى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي إي وَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 74.3,
+      "end": 76.5,
+      "en": "Then, at the flash, you'll see the cat's energy decrease",
+      "ar": "ثم، عند الومضة، سترى طاقة القطّة تنخفض",
+      "note": "",
+      "words": [
+        {
+          "en": "Then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "flash",
+          "ar": "الومضة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلاش",
+          "note": ""
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف تقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat's",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاتس",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "decrease",
+          "ar": "تنخفض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديكريس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 76.5,
+      "end": 79.4,
+      "en": "by E times one plus v squared over two c squared.",
+      "ar": "بمقدار «E» مضروباً في واحد زائد مربع «v» على ضعفي مربع «c».",
+      "note": "«over» تُستخدم لقراءة خطّ القسمة في الكسور الرياضية.",
+      "words": [
+        {
+          "en": "by",
+          "ar": "بمقدار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "plus",
+          "ar": "زائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَس",
+          "note": ""
+        },
+        {
+          "en": "v",
+          "ar": "الرمز «v» للسرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "مقسوماً على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 79.4,
+      "end": 81.0,
+      "en": "On the other hand, if you wait,",
+      "ar": "من ناحية أخرى، إذا انتظرتَ،",
+      "note": "«On the other hand» أداة ربط لعرض السيناريو المقابل.",
+      "words": [
+        {
+          "en": "On the other hand",
+          "ar": "من ناحية أخرى",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أون ذي أَذَر هاند",
+          "note": "عبارة ربط أساسية تُستخدم لتقديم حالة مقابلة أو مقارنة بين خيارين.",
+          "arMatch": "من ناحية أخرى"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "wait",
+          "ar": "انتظرتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 81.0,
+      "end": 83.1,
+      "en": "you'll see the cat's energy decrease by E,",
+      "ar": "سترى طاقة القطّة تنخفض بمقدار «E»،",
+      "note": "",
+      "words": [
+        {
+          "en": "you'll",
+          "ar": "سوف تقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat's",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاتس",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "decrease",
+          "ar": "تنخفض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديكريس",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بمقدار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 83.1,
+      "end": 86.03,
+      "en": "and now when you take off, you'll see it gain kinetic energy KE2.",
+      "ar": "والآن حين تنطلق، ستراها تكتسب طاقة حركية مقدارها «KE2».",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "حين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "take off",
+          "ar": "تنطلق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تيك أوف",
+          "note": "فعل مركّب يعني الانطلاق بعيداً."
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف تقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "تلك القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "gain",
+          "ar": "تكتسب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گين",
+          "note": ""
+        },
+        {
+          "en": "kinetic energy",
+          "ar": "طاقة حركية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كِنِتِك إِنَرجي",
+          "note": "الطاقة الناتجة عن حركة الجسم."
+        },
+        {
+          "en": "KE2",
+          "ar": "الرمز «KE2» للطاقة الحركية الثانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي إي تو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 86.7,
+      "end": 87.8,
+      "en": "But this is silly.",
+      "ar": "لكن هذا أمرٌ سخيف.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "silly",
+          "ar": "سخيف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِلي",
+          "note": "صفة تُستخدم للإشارة إلى نتيجة غير منطقية أو متناقضة.",
+          "arMatch": "سخيف"
+        }
+      ]
+    },
+    {
+      "start": 87.8,
+      "end": 90.5,
+      "en": "You never touch or otherwise influence the cat in either case,",
+      "ar": "فأنت لا تلمس القطّة ولا تؤثّر فيها بأيّ طريقة أخرى في كلتا الحالتين،",
+      "note": "«or otherwise» تُستخدم لتوسيع المعنى ليشمل أيّ وسيلة بديلة.",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "never",
+          "ar": "أبداً لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِڤَر",
+          "note": ""
+        },
+        {
+          "en": "touch",
+          "ar": "تلمس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَتش",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "otherwise",
+          "ar": "بأيّ طريقة أخرى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَذَروايز",
+          "note": "ظرف يعني بطريقة مغايرة أو بأيّ أسلوب آخر غير المذكور.",
+          "arMatch": "بأيّ طريقة أخرى"
+        },
+        {
+          "en": "influence",
+          "ar": "تؤثّر في",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنفلوَنس",
+          "note": "فعل يعني إحداث أثر أو تغيير في حالة شيء ما.",
+          "arMatch": "تؤثّر فيها"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "either",
+          "ar": "كلتا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيذَر",
+          "note": ""
+        },
+        {
+          "en": "case",
+          "ar": "الحالتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 90.5,
+      "end": 92.8,
+      "en": "so we should get the same total energy at the end.",
+      "ar": "لذا ينبغي أن نحصل على الطاقة الكلّية نفسها في النهاية.",
+      "note": "",
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شُد",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "نحصل على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "total energy",
+          "ar": "الطاقة الكلّية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "توتَل إِنَرجي",
+          "note": "مجموع كل أشكال الطاقة الموجودة في النظام الفيزيائي.",
+          "arMatch": "الطاقة الكلّية"
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "end",
+          "ar": "النهاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 92.8,
+      "end": 94.9,
+      "en": "Rearranging, we see that the kinetic energies",
+      "ar": "وبإعادة الترتيب، نرى أن الطاقتين الحركيتين",
+      "note": "«Rearranging» مصطلح جبري يعني نقل حدود المعادلة وتبسيطها.",
+      "words": [
+        {
+          "en": "Rearranging",
+          "ar": "بإعادة الترتيب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريأَرينجِنگ",
+          "note": "إعادة تنظيم حدود المعادلة الرياضية لعزل المجهول أو المقارنة.",
+          "arMatch": "وبإعادة الترتيب"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "kinetic",
+          "ar": "الحركيتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِنِتِك",
+          "note": ""
+        },
+        {
+          "en": "energies",
+          "ar": "الطاقتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجيز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 94.9,
+      "end": 97.4,
+      "en": "before and after the flash must be different.",
+      "ar": "قبل الومضة وبعدها لا بدّ أن تكونا مختلفتين.",
+      "note": "",
+      "words": [
+        {
+          "en": "before",
+          "ar": "قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِفور",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آفتَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "flash",
+          "ar": "الومضة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلاش",
+          "note": ""
+        },
+        {
+          "en": "must",
+          "ar": "لا بدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَست",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن تكونا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلفتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 97.4,
+      "end": 98.9,
+      "en": "And the kinetic energy of an object",
+      "ar": "والطاقة الحركية لأيّ جسم",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "kinetic energy",
+          "ar": "الطاقة الحركية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كِنِتِك إِنَرجي",
+          "note": "الطاقة التي يمتلكها الجسم بسبب حركته."
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "object",
+          "ar": "جسم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبجِكت",
+          "note": "اسم علمي عام يطلق على أيّ جسم مادي يخضع لقوانين الفيزياء.",
+          "arMatch": "جسم"
+        }
+      ]
+    },
+    {
+      "start": 98.9,
+      "end": 101.4,
+      "en": "is one half of its mass times its velocity squared.",
+      "ar": "تساوي نصف كتلته مضروبةً في مربع سرعته.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "تساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "half",
+          "ar": "نصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاف",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "mass",
+          "ar": "كتلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماس",
+          "note": "كمّية المادة في الجسم ومقياس مقاومته للتسارع.",
+          "arMatch": "كتلته"
+        },
+        {
+          "en": "times",
+          "ar": "مضروبةً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِلوسِتي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 101.4,
+      "end": 103.8,
+      "en": "But we know that the velocity was the same in both cases.",
+      "ar": "لكننا نعلم أن السرعة كانت نفسها في كلتا الحالتين.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "نعلم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِلوسِتي",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "both",
+          "ar": "كلتا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوث",
+          "note": ""
+        },
+        {
+          "en": "cases",
+          "ar": "الحالتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 103.8,
+      "end": 105.03,
+      "en": "So in order to account for the difference,",
+      "ar": "لذا ولكي نُفسّر هذا الفرق،",
+      "note": "«account for» فعل مركّب رسمي يعني يُفسّر سبباً أو فرقاً.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "in order to",
+          "ar": "لكي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن أوردَر تو",
+          "note": "عبارة ربط رسمية تُستخدم لبيان الغاية أو الهدف.",
+          "arMatch": "ولكي"
+        },
+        {
+          "en": "account for",
+          "ar": "نُفسّر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَكاونت فور",
+          "note": "فعل مركّب علمي يعني تقديم تفسير منطقي لسبب وجود فرق أو ظاهرة.",
+          "arMatch": "نُفسّر"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "difference",
+          "ar": "الفرق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِفرَنس",
+          "note": "الاختلاف أو التباين بين قيمتين أو حالتين.",
+          "arMatch": "الفرق"
+        }
+      ]
+    },
+    {
+      "start": 105.5,
+      "end": 108.2,
+      "en": "the cat's mass must change when it emits the flash of light.",
+      "ar": "لا بدّ أن كتلة القطّة تتغيّر عندما تُصدر ومضة الضوء.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat's",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاتس",
+          "note": ""
+        },
+        {
+          "en": "mass",
+          "ar": "كتلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماس",
+          "note": ""
+        },
+        {
+          "en": "must",
+          "ar": "لا بدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَست",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تتغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينج",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "emits",
+          "ar": "تُصدر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمِتس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "flash of light",
+          "ar": "ومضة الضوء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فلاش أَڤ لايت",
+          "note": "انبعاث ضوئي سريع ومفاجئ."
+        }
+      ]
+    },
+    {
+      "start": 108.2,
+      "end": 110.0,
+      "en": "Now, if we cancel things out, you can see",
+      "ar": "الآن، إذا اختصرنا الحدود المتشابهة، يمكنك أن ترى",
+      "note": "«cancel things out» تعني شطب الحدود المتقابلة في المعادلة.",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "cancel things out",
+          "ar": "اختصرنا الحدود المتشابهة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كانسَل ثِنگز آوت",
+          "note": "عبارة رياضية تعني شطب المقادير المتساوية من طرفي المعادلة لتبسيطها.",
+          "arMatch": "اختصرنا الحدود المتشابهة"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "أن ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 110.0,
+      "end": 111.4,
+      "en": "that the change in mass of the cat",
+      "ar": "أن التغيّر في كتلة القطّة",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "التغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينج",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "mass",
+          "ar": "كتلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat",
+          "ar": "القطّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 111.4,
+      "end": 113.3,
+      "en": "must be equal to the energy of the light emitted",
+      "ar": "لا بدّ أن يساوي طاقة الضوء المنبعث",
+      "note": "",
+      "words": [
+        {
+          "en": "must",
+          "ar": "لا بدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَست",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "equal",
+          "ar": "مساوياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيكوَل",
+          "note": "صفة رياضية تعني التطابق التام في القيمة أو المقدار.",
+          "arMatch": "يساوي"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "emitted",
+          "ar": "المنبعث",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمِتِد",
+          "note": "صفة مأخوذة من الفعل تعني الصادر أو المُنطلق من مصدر ضوئي.",
+          "arMatch": "المنبعث"
+        }
+      ]
+    },
+    {
+      "start": 113.3,
+      "end": 116.2,
+      "en": "divided by c squared, or as you've heard before,",
+      "ar": "مقسوماً على مربع «c»، أو كما سمعتَ من قبل،",
+      "note": "",
+      "words": [
+        {
+          "en": "divided",
+          "ar": "مقسوماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤايدِد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "you've",
+          "ar": "قد سبق لك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوڤ",
+          "note": ""
+        },
+        {
+          "en": "heard",
+          "ar": "سمعتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرد",
+          "note": ""
+        },
+        {
+          "en": "before",
+          "ar": "من قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِفور",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 116.2,
+      "end": 117.82,
+      "en": "E equals m c squared.",
+      "ar": "«E» تساوي «m» مضروبةً في مربع «c».",
+      "note": "ختام البرهان بربط الكتلة والطاقة عبر مربع سرعة الضوء.",
+      "words": [
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "تساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "m",
+          "ar": "الرمز «m» للكتلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "تربيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

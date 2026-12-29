@@ -1,0 +1,4811 @@
+{
+  "id": "how-computer-memory-works",
+  "order": 240,
+  "ytId": "p3q5zWCw8J4",
+  "title": "How computer memory works - Kanawat Senanan",
+  "titleAr": "كيف تعمل ذاكرة الحاسوب؟ - كاناوات سينانان",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "education",
+  "level": "hard",
+  "difficulty": "hard",
+  "duration": "5:05",
+  "durationSec": 305,
+  "description": "يشرح هذا الفيديو من TED-Ed آلية عمل ذاكرة الحاسوب بدءاً من البتّات وخلايا الذاكرة وصولاً إلى الفروق بين الذاكرة قصيرة المدى (DRAM وSRAM) ووسائط التخزين طويلة المدى المغناطيسية والبصرية والإلكترونية، موضحاً سبب تآكل البيانات بمرور الزمن.",
+  "summaryAr": "يشرح هذا الفيديو من TED-Ed آلية عمل ذاكرة الحاسوب بدءاً من البتّات وخلايا الذاكرة وصولاً إلى الفروق بين الذاكرة قصيرة المدى (DRAM وSRAM) ووسائط التخزين طويلة المدى المغناطيسية والبصرية والإلكترونية، موضحاً سبب تآكل البيانات بمرور الزمن.",
+  "thumbnail": "https://i.ytimg.com/vi/p3q5zWCw8J4/maxresdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات الحوسبة الأساسية مثل binary digits وcentral processing unit وRandom Access Memory وsolid state drives",
+    "اكتساب تعبيرات وأفعال مركّبة علمية ويومية مثل leak away وmade up of وtakes up وturned off وout of reach",
+    "فهم مفردات تقنية متقدمة مثل latency وcapacitor وcorrodes وdemagnetize وlife expectancy وquantum level",
+    "التدرّب على إيقاع الشرح التقني المتسلسل والمكثّف في دروس TED-Ed المتقدمة"
+  ],
+  "keyPhrases": [
+    {
+      "en": "binary digits",
+      "ar": "أرقام ثنائية"
+    },
+    {
+      "en": "memory cell",
+      "ar": "خلية ذاكرة"
+    },
+    {
+      "en": "central processing unit",
+      "ar": "وحدة المعالجة المركزية"
+    },
+    {
+      "en": "Random Access Memory",
+      "ar": "ذاكرة الوصول العشوائي"
+    },
+    {
+      "en": "leak away",
+      "ar": "يتسرب تدريجياً"
+    },
+    {
+      "en": "made up of",
+      "ar": "يتكوّن من"
+    },
+    {
+      "en": "takes up",
+      "ar": "يشغل مساحة"
+    },
+    {
+      "en": "solid state drives",
+      "ar": "أقراص الحالة الصلبة"
+    },
+    {
+      "en": "life expectancy",
+      "ar": "العمر الافتراضي"
+    },
+    {
+      "en": "out of reach",
+      "ar": "بعيد المنال"
+    }
+  ],
+  "connected": [
+    {
+      "en": "consist of → kun-sis-tuv",
+      "ar": "ربط نهاية consist مباشرة بحرف الجر of المخفّف"
+    },
+    {
+      "en": "made up of → may-du-puv",
+      "ar": "وصل الكلمات الثلاث بسلاسة في النطق الطبيعي السريع"
+    },
+    {
+      "en": "takes up → tayk-sup",
+      "ar": "ربط صوت s في نهاية takes ببداية up دون توقف"
+    },
+    {
+      "en": "turned off → turnd-of",
+      "ar": "وصل نهاية turned الساكنة بحرف الجر off مباشرة"
+    },
+    {
+      "en": "in order to → in-or-dur-tuh",
+      "ar": "تخفيف to ودمج العبارة كاملة بإيقاع سريع"
+    },
+    {
+      "en": "out of reach → ow-duv-reech",
+      "ar": "تخفيف t في out وربطها مع of قبل reach"
+    }
+  ],
+  "tags": [
+    "computer memory",
+    "RAM",
+    "CPU",
+    "technology",
+    "computer science",
+    "TED-Ed"
+  ],
+  "lines": [
+    {
+      "start": 6.76,
+      "end": 9.92,
+      "en": "In many ways, our memories make us who we are,",
+      "ar": "من نواحٍ عديدة، تصنع ذكرياتنا هويتنا الحقيقية،",
+      "note": "",
+      "words": [
+        {
+          "en": "In many ways",
+          "ar": "من نواحٍ عديدة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة افتتاحية تعني من جوانب وزوايا متعددة."
+        },
+        {
+          "en": "our",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memories",
+          "ar": "ذكرياتنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "تصنع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "who",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "نكون",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 9.92,
+      "end": 14.08,
+      "en": "helping us remember our past, learn and retain skills,",
+      "ar": "إذ تساعدنا على تذكّر ماضينا، وتعلّم المهارات والاحتفاظ بها،",
+      "note": "يعني الفعل retain الاحتفاظ بالمعلومة أو المهارة دون فقدانها.",
+      "words": [
+        {
+          "en": "helping",
+          "ar": "تساعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "remember",
+          "ar": "تذكّر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "past",
+          "ar": "ماضينا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "learn",
+          "ar": "تعلّم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "retain",
+          "ar": "الاحتفاظ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الاحتفاظ",
+          "phonetic": "رِ-تاين",
+          "note": "فعل رسمي يعني الحفاظ على شيء وإبقاؤه في الذاكرة أو المخزون."
+        },
+        {
+          "en": "skills",
+          "ar": "المهارات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 14.08,
+      "end": 16.16,
+      "en": "and plan for the future.",
+      "ar": "والتخطيط للمستقبل.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "plan",
+          "ar": "التخطيط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "future",
+          "ar": "المستقبل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 16.16,
+      "end": 20.08,
+      "en": "And for the computers that often act as extensions of ourselves,",
+      "ar": "وبالنسبة للحواسيب التي تعمل غالباً بوصفها امتدادات لأنفسنا،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "بالنسبة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "act as",
+          "ar": "تعمل بوصفها",
+          "kind": "phrase",
+          "hard": false,
+          "note": "فعل مركّب يعني يؤدي دور شيء آخر أو يقوم مقامه."
+        },
+        {
+          "en": "extensions",
+          "ar": "امتدادات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "امتدادات",
+          "phonetic": "إك-ستِنشِنز",
+          "note": "إضافات توسّع قدرات الإنسان أو تمتد بوظائفه."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ourselves",
+          "ar": "أنفسنا",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 20.08,
+      "end": 22.24,
+      "en": "memory plays much the same role.",
+      "ar": "تؤدي الذاكرة الدور نفسه تقريباً.",
+      "note": "",
+      "words": [
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "plays",
+          "ar": "تؤدي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "much",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "role",
+          "ar": "الدور",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 22.24,
+      "end": 25.36,
+      "en": "Whether it's a 2-hour movie, a two-word text file,",
+      "ar": "سواء أكان فيلماً مدته ساعتان، أم ملفاً نصياً من كلمتين،",
+      "note": "",
+      "words": [
+        {
+          "en": "Whether",
+          "ar": "سواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2-hour",
+          "ar": "مدته ساعتان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "movie",
+          "ar": "فيلماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two-word",
+          "ar": "من كلمتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "text",
+          "ar": "نصياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "file",
+          "ar": "ملفاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 25.36,
+      "end": 28.16,
+      "en": "or the instructions for opening either,",
+      "ar": "أم التعليمات اللازمة لفتح أيٍّ منهما،",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "instructions",
+          "ar": "التعليمات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "opening",
+          "ar": "فتح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "either",
+          "ar": "أيٍّ منهما",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 28.16,
+      "end": 30.88,
+      "en": "everything in a computer's memory takes the form",
+      "ar": "فإن كل شيء في ذاكرة الحاسوب يتخذ شكل",
+      "note": "",
+      "words": [
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computer's",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "ذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "takes",
+          "ar": "يتخذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "form",
+          "ar": "شكل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 30.88,
+      "end": 35.84,
+      "en": "of basic units called bits, or binary digits.",
+      "ar": "وحدات أساسية تُسمّى بتّات، أو أرقاماً ثنائية.",
+      "note": "كلمة bit اختصار لعبارة binary digit (رقم ثنائي).",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "basic",
+          "ar": "أساسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "units",
+          "ar": "وحدات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bits",
+          "ar": "بتّات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary digits",
+          "ar": "أرقاماً ثنائية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "أرقاماً ثنائية",
+          "phonetic": "باي-نَري دِجِتس",
+          "note": "أصغر وحدة بيانات في الحوسبة وتأخذ القيمة صفر أو واحد."
+        }
+      ]
+    },
+    {
+      "start": 35.84,
+      "end": 38.52,
+      "en": "Each of these is stored in a memory cell",
+      "ar": "يُخزّن كل منها في خلية ذاكرة",
+      "note": "",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كل واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stored",
+          "ar": "يُخزّن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory cell",
+          "ar": "خلية ذاكرة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "خلية ذاكرة",
+          "phonetic": "مِمَري سِل",
+          "note": "أصغر وحدة بناء إلكترونية تخزّن بتّاً واحداً من البيانات."
+        }
+      ]
+    },
+    {
+      "start": 38.52,
+      "end": 40.52,
+      "en": "that can switch between two states",
+      "ar": "يمكنها التبديل بين حالتين",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "switch",
+          "ar": "التبديل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "states",
+          "ar": "حالتين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 40.52,
+      "end": 43.96,
+      "en": "for two possible values, zero and one.",
+      "ar": "لقيمتين محتملتين، هما الصفر والواحد.",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "possible",
+          "ar": "محتملتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "values",
+          "ar": "قيمتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "zero",
+          "ar": "الصفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "الواحد",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 43.96,
+      "end": 47.4,
+      "en": "Files and programs consist of millions of these bits,",
+      "ar": "الملفات والبرامج تتألف من ملايين من هذه البتّات،",
+      "note": "",
+      "words": [
+        {
+          "en": "Files",
+          "ar": "الملفات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "programs",
+          "ar": "البرامج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "consist of",
+          "ar": "تتألف من",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تتألف من",
+          "phonetic": "كَن-سِست أڤ",
+          "note": "فعل مركّب يعني يتكوّن من عناصر أو أجزاء محددة."
+        },
+        {
+          "en": "millions",
+          "ar": "ملايين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 47.4,
+      "end": 51.56,
+      "en": "all processed in the central processing unit, or CPU,",
+      "ar": "وتُعالج جميعها في وحدة المعالجة المركزية، أو CPU،",
+      "note": "الاختصار CPU يُنطق حرفاً حرفاً «سي-بي-يو».",
+      "words": [
+        {
+          "en": "all",
+          "ar": "جميعها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "processed",
+          "ar": "تُعالج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "central processing unit",
+          "ar": "وحدة المعالجة المركزية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "وحدة المعالجة المركزية",
+          "phonetic": "سِن-ترَل بروسِسِنگ يونِت",
+          "note": "المعالج الرئيسي الذي ينفّذ التعليمات والعمليات الحسابية في الحاسوب."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج CPU",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 51.56,
+      "end": 54.08,
+      "en": "that acts as the computer's brain.",
+      "ar": "التي تعمل بوصفها دماغ الحاسوب.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "acts as",
+          "ar": "تعمل بوصفها",
+          "kind": "phrase",
+          "hard": false,
+          "note": "فعل مركّب يعني يقوم بدور شيء معيّن."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computer's",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "brain",
+          "ar": "دماغ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 54.08,
+      "end": 58.84,
+      "en": "And as the number of bits needing to be processed grows exponentially,",
+      "ar": "ومع تزايد عدد البتّات التي تحتاج إلى معالجة على نحو متسارع،",
+      "note": "تُستخدم exponentially لوصف نمو يتضاعف بسرعة فائقة.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "needing",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "processed",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "grows",
+          "ar": "تزايد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exponentially",
+          "ar": "على نحو متسارع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "على نحو متسارع",
+          "phonetic": "إك-سبَ-نِنشَلي",
+          "note": "ظرف علمي يعني بمعدل متضاعف وسريع للغاية."
+        }
+      ]
+    },
+    {
+      "start": 58.84,
+      "end": 66.32,
+      "en": "computer designers face a constant struggle between size, cost, and speed.",
+      "ar": "يواجه مصممو الحواسيب صراعاً مستمراً بين الحجم والتكلفة والسرعة.",
+      "note": "",
+      "words": [
+        {
+          "en": "computer",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "designers",
+          "ar": "مصممو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "face",
+          "ar": "يواجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "constant",
+          "ar": "مستمراً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مستمراً",
+          "phonetic": "كون-ستَنت",
+          "note": "صفة تعني دائم ومستمر لا يتوقف."
+        },
+        {
+          "en": "struggle",
+          "ar": "صراعاً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "صراعاً",
+          "phonetic": "سترَ-گِل",
+          "note": "تحدٍّ صعب يتطلب موازنة دقيقة وجهداً متواصلاً."
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "size",
+          "ar": "الحجم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cost",
+          "ar": "التكلفة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 66.32,
+      "end": 70.24,
+      "en": "Like us, computers have short-term memory for immediate tasks,",
+      "ar": "مثلنا تماماً، تمتلك الحواسيب ذاكرة قصيرة المدى للمهام الفورية،",
+      "note": "",
+      "words": [
+        {
+          "en": "Like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "short-term memory",
+          "ar": "ذاكرة قصيرة المدى",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "ذاكرة قصيرة المدى",
+          "phonetic": "شورت-تيرم مِمَري",
+          "note": "ذاكرة سريعة ومؤقتة يحتفظ فيها الحاسوب بالبيانات قيد التشغيل."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "immediate",
+          "ar": "الفورية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفورية",
+          "phonetic": "إ-ميديَ-ت",
+          "note": "صفة تعني آنيّ ومباشر يحدث في اللحظة نفسها."
+        },
+        {
+          "en": "tasks",
+          "ar": "المهام",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 70.24,
+      "end": 73.84,
+      "en": "and long-term memory for more permanent storage.",
+      "ar": "وذاكرة طويلة المدى لتخزين أكثر ديمومة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "long-term memory",
+          "ar": "ذاكرة طويلة المدى",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "ذاكرة طويلة المدى",
+          "phonetic": "لونگ-تيرم مِمَري",
+          "note": "مساحة تخزين تحتفظ بالملفات والبيانات فترات طويلة."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "permanent",
+          "ar": "ديمومة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ديمومة",
+          "phonetic": "بير-مَ-نَنت",
+          "note": "صفة تعني دائم ومستقر لا يزول سريعاً."
+        },
+        {
+          "en": "storage",
+          "ar": "تخزين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 73.84,
+      "end": 77.44,
+      "en": "When you run a program, your operating system allocates area",
+      "ar": "عندما تشغّل برنامجاً، يخصص نظام التشغيل مساحة",
+      "note": "الفعل allocates يعني يخصّص مورداً أو مساحة لغرض محدد.",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "run",
+          "ar": "تشغّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "program",
+          "ar": "برنامجاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "لديك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "operating system",
+          "ar": "نظام التشغيل",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "نظام التشغيل",
+          "phonetic": "أوبَ-رايتِنگ سِستِم",
+          "note": "البرنامج الأساسي الذي يدير موارد الحاسوب وبرامجه."
+        },
+        {
+          "en": "allocates",
+          "ar": "يخصص",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يخصص",
+          "phonetic": "ألَ-كايتس",
+          "note": "فعل يعني يوزّع أو يحجز جزءاً من الموارد لمهمة محددة."
+        },
+        {
+          "en": "area",
+          "ar": "مساحة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 77.44,
+      "end": 81,
+      "en": "within the short-term memory for performing those instructions.",
+      "ar": "داخل الذاكرة قصيرة المدى لتنفيذ تلك التعليمات.",
+      "note": "",
+      "words": [
+        {
+          "en": "within",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "short-term memory",
+          "ar": "الذاكرة قصيرة المدى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "الذاكرة المؤقتة السريعة المخصصة للبرامج المفتوحة حالياً."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "performing",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تنفيذ",
+          "phonetic": "بَر-فورمِنگ",
+          "note": "أداء مهمة أو تشغيل تعليمات برمجية بدقة."
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "instructions",
+          "ar": "التعليمات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 81,
+      "end": 84.6,
+      "en": "For example, when you press a key in a word processor,",
+      "ar": "فعلى سبيل المثال، عندما تضغط مفتاحاً في معالج النصوص،",
+      "note": "",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة شائعة لتقديم مثال عملي يوضح الفكرة."
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "press",
+          "ar": "تضغط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "key",
+          "ar": "مفتاحاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "word processor",
+          "ar": "معالج النصوص",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "معالج النصوص",
+          "phonetic": "وُرد بروسِسَر",
+          "note": "برنامج يُستخدم لكتابة المستندات النصية وتحريرها وتنسيقها."
+        }
+      ]
+    },
+    {
+      "start": 84.6,
+      "end": 87.6,
+      "en": "the CPU will access one of these locations",
+      "ar": "سيصل المعالج إلى أحد هذه المواقع",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "access",
+          "ar": "يصل إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "أحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "locations",
+          "ar": "المواقع",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 87.6,
+      "end": 89.45,
+      "en": "to retrieve bits of data.",
+      "ar": "لاسترجاع بتّات من البيانات.",
+      "note": "تُشدد retrieve على المقطع الثاني «رِ-تريڤ».",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "retrieve",
+          "ar": "استرجاع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "استرجاع",
+          "phonetic": "رِ-تريڤ",
+          "note": "فعل تقني يعني جلب البيانات المخزّنة وإعادتها للاستخدام."
+        },
+        {
+          "en": "bits",
+          "ar": "بتّات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 90.6,
+      "end": 94.32,
+      "en": "It could also modify them or create new ones.",
+      "ar": "كما يمكنه تعديلها أو إنشاء بتّات جديدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "يمكنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "modify",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تعديل",
+          "phonetic": "مودِ-فاي",
+          "note": "فعل يعني إدخال تغييرات جزئية على بيانات أو محتوى قائم."
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ones",
+          "ar": "بتّات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 94.32,
+      "end": 99.4,
+      "en": "The time this takes is known as the memory's latency.",
+      "ar": "ويُعرف الوقت الذي يستغرقه هذا بزمن استجابة الذاكرة.",
+      "note": "مصطلح latency أساسي في الحوسبة ويعني زمن التأخير أو الاستجابة.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "takes",
+          "ar": "يستغرقه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "known as",
+          "ar": "يُعرف باسم",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة شائعة لتقديم مصطلح أو تسمية رسمية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory's",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "latency",
+          "ar": "زمن استجابة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "زمن استجابة",
+          "phonetic": "لاي-تَنسي",
+          "note": "المدة الزمنية الفاصلة بين طلب البيانات والوصول إليها."
+        }
+      ]
+    },
+    {
+      "start": 99.4,
+      "end": 104,
+      "en": "And because program instructions must be processed quickly and continuously,",
+      "ar": "ولأن تعليمات البرنامج يجب أن تُعالج بسرعة واستمرار،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "program",
+          "ar": "البرنامج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "instructions",
+          "ar": "تعليمات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "must",
+          "ar": "يجب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "processed",
+          "ar": "تُعالج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "quickly",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "continuously",
+          "ar": "استمرار",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "استمرار",
+          "phonetic": "كَن-تِن-يو-وَسلي",
+          "note": "ظرف يعني بشكل متواصل دون انقطاع."
+        }
+      ]
+    },
+    {
+      "start": 104,
+      "end": 108.76,
+      "en": "all locations within the short-term memory can be accessed in any order,",
+      "ar": "يمكن الوصول إلى جميع المواقع داخل الذاكرة قصيرة المدى بأي ترتيب،",
+      "note": "",
+      "words": [
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "locations",
+          "ar": "المواقع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "within",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "short-term memory",
+          "ar": "الذاكرة قصيرة المدى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "الذاكرة المؤقتة التي يعتمد عليها المعالج أثناء العمل."
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "accessed",
+          "ar": "الوصول إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "order",
+          "ar": "ترتيب",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 108.76,
+      "end": 111.52,
+      "en": "hence the name Random Access Memory.",
+      "ar": "ومن هنا جاءت تسمية ذاكرة الوصول العشوائي.",
+      "note": "كلمة hence رسمية وتعني «ومن هنا» أو «ولهذا السبب».",
+      "words": [
+        {
+          "en": "hence",
+          "ar": "من هنا",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "من هنا",
+          "phonetic": "هِنس",
+          "note": "أداة ربط رسمية تعني ولهذا السبب أو نتيجةً لذلك."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "name",
+          "ar": "تسمية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Random Access Memory",
+          "ar": "ذاكرة الوصول العشوائي",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "ذاكرة الوصول العشوائي",
+          "phonetic": "راندَم أكسِس مِمَري",
+          "note": "الاسم الكامل لذاكرة RAM التي تتيح قراءة أي موقع مباشرة."
+        }
+      ]
+    },
+    {
+      "start": 111.52,
+      "end": 115.56,
+      "en": "The most common type of RAM is dynamic RAM, or DRAM.",
+      "ar": "أكثر أنواع RAM شيوعاً هي الذاكرة العشوائية الديناميكية، أو DRAM.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "common",
+          "ar": "شيوعاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "type",
+          "ar": "أنواع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "RAM",
+          "ar": "ذاكرة RAM",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dynamic RAM",
+          "ar": "الذاكرة العشوائية الديناميكية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الذاكرة العشوائية الديناميكية",
+          "phonetic": "داي-نامِك رام",
+          "note": "نوع شائع من الذاكرة يحتاج إلى إنعاش كهربائي متكرر لحفظ البيانات."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "DRAM",
+          "ar": "ذاكرة DRAM",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 116.2,
+      "end": 119.92,
+      "en": "There, each memory cell consists of a tiny transistor",
+      "ar": "وهناك، تتألف كل خلية ذاكرة من ترانزستور دقيق",
+      "note": "",
+      "words": [
+        {
+          "en": "There",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory cell",
+          "ar": "خلية ذاكرة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "الوحدة الأساسية التي تخزّن بتّاً واحداً داخل شريحة الذاكرة."
+        },
+        {
+          "en": "consists of",
+          "ar": "تتألف من",
+          "kind": "phrase",
+          "hard": false,
+          "note": "فعل مركّب يعني يتركّب أو يتكوّن من."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tiny",
+          "ar": "دقيق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "transistor",
+          "ar": "ترانزستور",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ترانزستور",
+          "phonetic": "تران-زِستَر",
+          "note": "مكوّن إلكتروني دقيق يعمل مفتاحاً للتحكم في التيار الكهربائي."
+        }
+      ]
+    },
+    {
+      "start": 119.92,
+      "end": 123.16,
+      "en": "and a capacitor that store electrical charges:",
+      "ar": "ومكثّف يخزّنان الشحنات الكهربائية:",
+      "note": "تُشدد capacitor على المقطع الثاني «كَ-باسِتَر».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "capacitor",
+          "ar": "مكثّف",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مكثّف",
+          "phonetic": "كَ-باسِتَر",
+          "note": "عنصر إلكتروني يخزّن شحنة كهربائية مؤقتة داخل الدائرة."
+        },
+        {
+          "en": "that",
+          "ar": "اللذان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "store",
+          "ar": "يخزّنان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "electrical",
+          "ar": "الكهربائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "charges",
+          "ar": "الشحنات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 123.16,
+      "end": 127.44,
+      "en": "a zero when there's no charge, or a one when charged.",
+      "ar": "صفر حين لا توجد شحنة، أو واحد حين يكون مشحوناً.",
+      "note": "",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "zero",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "حين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "there's",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "charge",
+          "ar": "شحنة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "حين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "charged",
+          "ar": "مشحوناً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 127.44,
+      "end": 131.72,
+      "en": "Such memory is called dynamic because it only holds charges briefly",
+      "ar": "تُسمّى هذه الذاكرة ديناميكية لأنها لا تحتفظ بالشحنات إلا لوقت وجيز",
+      "note": "",
+      "words": [
+        {
+          "en": "Such",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dynamic",
+          "ar": "ديناميكية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "because",
+          "ar": "لأنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "holds",
+          "ar": "تحتفظ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "charges",
+          "ar": "الشحنات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "briefly",
+          "ar": "لوقت وجيز",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "لوقت وجيز",
+          "phonetic": "بريفلي",
+          "note": "ظرف يعني لمدة قصيرة جداً."
+        }
+      ]
+    },
+    {
+      "start": 131.72,
+      "end": 136.56,
+      "en": "before they leak away, requiring periodic recharging to retain data.",
+      "ar": "قبل أن تتسرب، مما يتطلب إعادة شحن دورية للاحتفاظ بالبيانات.",
+      "note": "يعني الفعل المركّب leak away «يتسرّب تدريجياً حتى يزول».",
+      "words": [
+        {
+          "en": "before",
+          "ar": "قبل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "leak away",
+          "ar": "تتسرب",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "تتسرب",
+          "phonetic": "ليك أَ-واي",
+          "note": "فعل مركّب يعني يضيع أو يتسرّب ببطء إلى الخارج."
+        },
+        {
+          "en": "requiring",
+          "ar": "يتطلب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "periodic",
+          "ar": "دورية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "دورية",
+          "phonetic": "بيري-ودِك",
+          "note": "صفة تعني متكرر على فترات زمنية منتظمة."
+        },
+        {
+          "en": "recharging",
+          "ar": "إعادة شحن",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "إعادة شحن",
+          "phonetic": "ري-تشارجِنگ",
+          "note": "عملية تزويد الخلية أو البطارية بشحنة كهربائية من جديد."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "retain",
+          "ar": "الاحتفاظ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 136.56,
+      "end": 139.52,
+      "en": "But even its low latency of 100 nanoseconds",
+      "ar": "لكن حتى زمن استجابتها المنخفض البالغ 100 نانوثانية",
+      "note": "النانوثانية هي جزء من مليار جزء من الثانية.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "لديها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "low",
+          "ar": "المنخفض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "latency",
+          "ar": "زمن استجابتها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "البالغ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "100",
+          "ar": "100",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "nanoseconds",
+          "ar": "نانوثانية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نانوثانية",
+          "phonetic": "نانو-سِكِندز",
+          "note": "وحدة زمنية دقيقة تساوي جزءاً من مليار من الثانية."
+        }
+      ]
+    },
+    {
+      "start": 140.16,
+      "end": 142.76,
+      "en": "is too long for modern CPUs.",
+      "ar": "يُعدّ طويلاً جداً بالنسبة للمعالجات الحديثة.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يُعدّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "too",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "long",
+          "ar": "طويلاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "بالنسبة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "modern",
+          "ar": "الحديثة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "CPUs",
+          "ar": "المعالجات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 142.76,
+      "end": 146.88,
+      "en": "So there's also a small high-speed internal memory cache",
+      "ar": "لذا توجد أيضاً ذاكرة تخزين مؤقت داخلية صغيرة فائقة السرعة",
+      "note": "تُنطق كلمة cache «كاش» تماماً مثل كلمة cash.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "there's",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "small",
+          "ar": "صغيرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "high-speed",
+          "ar": "فائقة السرعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "internal",
+          "ar": "داخلية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "ذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cache",
+          "ar": "تخزين مؤقت",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تخزين مؤقت",
+          "phonetic": "كاش",
+          "note": "ذاكرة بالغة السرعة قريبة من المعالج لتسريع الوصول للبيانات المتكررة."
+        }
+      ]
+    },
+    {
+      "start": 146.88,
+      "end": 149.56,
+      "en": "made from static RAM that's usually made up of",
+      "ar": "مصنوعة من الذاكرة العشوائية الساكنة التي عادةً ما تتكوّن من",
+      "note": "الفعل المركّب made up of يعني «مكوّن من» عدة عناصر.",
+      "words": [
+        {
+          "en": "made",
+          "ar": "مصنوعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "static RAM",
+          "ar": "الذاكرة العشوائية الساكنة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الذاكرة العشوائية الساكنة",
+          "phonetic": "ستاتِك رام",
+          "note": "ذاكرة سريعة جداً لا تحتاج إلى إعادة شحن دوري ما دامت موصولة بالطاقة."
+        },
+        {
+          "en": "that's",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "usually",
+          "ar": "عادةً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "made up of",
+          "ar": "تتكوّن من",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "تتكوّن من",
+          "phonetic": "مايد أب أڤ",
+          "note": "عبارة شائعة تعني يتألف أو يُبنى من مكونات محددة."
+        }
+      ]
+    },
+    {
+      "start": 149.56,
+      "end": 153.48,
+      "en": "six interlocked transistors, which don't need refreshing.",
+      "ar": "ستة ترانزستورات متشابكة، ولا تحتاج إلى إنعاش.",
+      "note": "",
+      "words": [
+        {
+          "en": "six",
+          "ar": "ستة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "interlocked",
+          "ar": "متشابكة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متشابكة",
+          "phonetic": "إنتَر-لوكت",
+          "note": "صفة تعني مترابطة ومتعشّقة معاً بإحكام."
+        },
+        {
+          "en": "transistors",
+          "ar": "ترانزستورات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "refreshing",
+          "ar": "إنعاش",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "إنعاش",
+          "phonetic": "رِ-فرِشِنگ",
+          "note": "عملية تجديد الشحنة الكهربائية دورياً للحفاظ على البيانات."
+        }
+      ]
+    },
+    {
+      "start": 153.48,
+      "end": 156.84,
+      "en": "SRAM is the fastest memory in a computer system,",
+      "ar": "تُعدّ SRAM أسرع ذاكرة في نظام الحاسوب،",
+      "note": "",
+      "words": [
+        {
+          "en": "SRAM",
+          "ar": "ذاكرة SRAM",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fastest",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "ذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "system",
+          "ar": "نظام",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 156.84,
+      "end": 158.68,
+      "en": "but also the most expensive",
+      "ar": "لكنها أيضاً الأغلى ثمناً",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "expensive",
+          "ar": "الأغلى ثمناً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 158.68,
+      "end": 162.44,
+      "en": "and takes up three times more space than DRAM.",
+      "ar": "وتشغل مساحة أكبر بثلاثة أضعاف من DRAM.",
+      "note": "يعني الفعل المركّب takes up «يشغل حيّزاً أو وقتاً».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "takes up",
+          "ar": "تشغل",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "تشغل",
+          "phonetic": "تايكس أب",
+          "note": "فعل مركّب يعني يستهلك مساحة أو وقتاً معيناً."
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "times",
+          "ar": "أضعاف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "space",
+          "ar": "مساحة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "DRAM",
+          "ar": "ذاكرة DRAM",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 162.44,
+      "end": 164.88,
+      "en": "But RAM and cache can only hold data",
+      "ar": "لكن ذاكرة RAM والذاكرة المؤقتة لا يمكنهما الاحتفاظ بالبيانات",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "RAM",
+          "ar": "ذاكرة RAM",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cache",
+          "ar": "الذاكرة المؤقتة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنهما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hold",
+          "ar": "الاحتفاظ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 164.88,
+      "end": 166.44,
+      "en": "as long as they're powered.",
+      "ar": "إلا ما دامتا مزوّدتين بالطاقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "as long as",
+          "ar": "ما دامتا",
+          "kind": "phrase",
+          "hard": false,
+          "note": "أداة ربط شرطية تعني طوال المدة التي يستمر فيها الشرط."
+        },
+        {
+          "en": "they're",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "powered",
+          "ar": "مزوّدتين بالطاقة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مزوّدتين بالطاقة",
+          "phonetic": "باو-وَرد",
+          "note": "صفة تعني موصول بمصدر كهرباء ويعمل بالطاقة."
+        }
+      ]
+    },
+    {
+      "start": 166.44,
+      "end": 169.64,
+      "en": "For data to remain once the device is turned off,",
+      "ar": "ولكي تبقى البيانات بعد إيقاف تشغيل الجهاز،",
+      "note": "",
+      "words": [
+        {
+          "en": "For",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "remain",
+          "ar": "تبقى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "once",
+          "ar": "بمجرد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "device",
+          "ar": "الجهاز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "turned off",
+          "ar": "إيقاف تشغيل",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "إيقاف تشغيل",
+          "phonetic": "تيرند أوف",
+          "note": "فعل مركّب يعني إطفاء جهاز كهربائي أو فصله عن العمل."
+        }
+      ]
+    },
+    {
+      "start": 169.64,
+      "end": 173.2,
+      "en": "it must be transferred into a long-term storage device,",
+      "ar": "يجب نقلها إلى جهاز تخزين طويل المدى،",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "must",
+          "ar": "يجب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "transferred",
+          "ar": "نقلها",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نقلها",
+          "phonetic": "ترانس-فيرد",
+          "note": "فعل يعني تحويل البيانات أو تحريكها من موضع إلى آخر."
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "long-term storage",
+          "ar": "تخزين طويل المدى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "وسيط يحفظ البيانات بشكل دائم حتى بعد إيقاف الجهاز."
+        },
+        {
+          "en": "device",
+          "ar": "جهاز",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 173.2,
+      "end": 175.36,
+      "en": "which comes in three major types.",
+      "ar": "الذي يتوفر بثلاثة أنواع رئيسية.",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "comes",
+          "ar": "يتوفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "major",
+          "ar": "رئيسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "types",
+          "ar": "أنواع",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 175.36,
+      "end": 178.04,
+      "en": "In magnetic storage, which is the cheapest,",
+      "ar": "في التخزين المغناطيسي، وهو الأرخص ثمناً،",
+      "note": "",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "magnetic",
+          "ar": "المغناطيسي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المغناطيسي",
+          "phonetic": "ماگ-نِتِك",
+          "note": "صفة تتعلق بالمغناطيسية واستخدامها في حفظ البيانات."
+        },
+        {
+          "en": "storage",
+          "ar": "التخزين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cheapest",
+          "ar": "الأرخص ثمناً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 178.04,
+      "end": 180.28,
+      "en": "data is stored as a magnetic pattern",
+      "ar": "تُخزّن البيانات على هيئة نمط مغناطيسي",
+      "note": "",
+      "words": [
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stored",
+          "ar": "تُخزّن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "على هيئة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "magnetic",
+          "ar": "مغناطيسي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pattern",
+          "ar": "نمط",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نمط",
+          "phonetic": "باتَرن",
+          "note": "ترتيب منتظم ومميّز من الإشارات أو الأشكال."
+        }
+      ]
+    },
+    {
+      "start": 180.28,
+      "end": 183.72,
+      "en": "on a spinning disc coated with magnetic film.",
+      "ar": "على قرص دوّار مطلي بغشاء مغناطيسي.",
+      "note": "تعني coated with «مغطّى بطبقة رقيقة من» مادة معينة.",
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spinning",
+          "ar": "دوّار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "disc",
+          "ar": "قرص",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coated",
+          "ar": "مطلي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مطلي",
+          "phonetic": "كو-تِد",
+          "note": "صفة تعني مغطّى بطبقة رقيقة واقية أو وظيفية."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "magnetic",
+          "ar": "مغناطيسي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "film",
+          "ar": "غشاء",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 183.72,
+      "end": 187.2,
+      "en": "But because the disc must rotate to where the data is located",
+      "ar": "لكن لأن القرص يجب أن يدور إلى الموضع الذي توجد فيه البيانات",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "disc",
+          "ar": "القرص",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "must",
+          "ar": "يجب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rotate",
+          "ar": "يدور",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يدور",
+          "phonetic": "رو-تايت",
+          "note": "فعل يعني يلتف حول محوره بحركة دائرية."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "where",
+          "ar": "الموضع الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "located",
+          "ar": "توجد فيه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 187.2,
+      "end": 190.36,
+      "en": "in order to be read, the latency for such drives",
+      "ar": "لكي تُقرأ، فإن زمن الاستجابة لمثل هذه الأقراص",
+      "note": "",
+      "words": [
+        {
+          "en": "in order to",
+          "ar": "لكي",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة رسمية لبيان الغاية أو الهدف."
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "read",
+          "ar": "تُقرأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "latency",
+          "ar": "زمن الاستجابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "such",
+          "ar": "مثل هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "drives",
+          "ar": "الأقراص",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 190.36,
+      "end": 194.36,
+      "en": "is 100,000 times slower than that of DRAM.",
+      "ar": "أبطأ بمقدار 100,000 مرة من زمن استجابة DRAM.",
+      "note": "انتبه لربط 100,000 times بوحدة مقارنة واحدة في النطق.",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "100,000 times",
+          "ar": "100,000 مرة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "تعبير عددي يُبرز الفارق الهائل في السرعة."
+        },
+        {
+          "en": "slower",
+          "ar": "أبطأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "الخاص بذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "DRAM",
+          "ar": "ذاكرة الوصول العشوائي الديناميكية",
+          "kind": "word",
+          "hard": false,
+          "note": "نوع من ذاكرة الحاسوب السريعة يُستخدم لحفظ البيانات أثناء تشغيل البرامج."
+        }
+      ]
+    },
+    {
+      "start": 194.36,
+      "end": 198.76,
+      "en": "On the other hand, optical-based storage like DVD and Blu-ray",
+      "ar": "من ناحية أخرى، فإن التخزين البصري مثل أقراص DVD وBlu-ray",
+      "note": "عبارة On the other hand تنتقل بسلاسة إلى نوع أو جانب مقابل.",
+      "words": [
+        {
+          "en": "On the other hand",
+          "ar": "من ناحية أخرى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة انتقالية لعرض فكرة مقابلة أو نوع آخر."
+        },
+        {
+          "en": "optical-based",
+          "ar": "البصري",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "البصري",
+          "phonetic": "أوب-تِكال-بايست",
+          "note": "صفة تقنية تعني يعتمد على الضوء أو أشعة الليزر في القراءة."
+        },
+        {
+          "en": "storage",
+          "ar": "التخزين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "DVD",
+          "ar": "أقراص DVD",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Blu-ray",
+          "ar": "بلو راي",
+          "kind": "word",
+          "hard": false,
+          "note": "قرص تخزين بصري عالي السعة يُستخدم عادة للأفلام عالية الدقة."
+        }
+      ]
+    },
+    {
+      "start": 198.76,
+      "end": 202.04,
+      "en": "also uses spinning discs, but with a reflective coating.",
+      "ar": "يستخدم أيضاً أقراصاً دوّارة، لكن مع طبقة عاكسة.",
+      "note": "",
+      "words": [
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spinning",
+          "ar": "دوّارة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "discs",
+          "ar": "أقراصاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reflective",
+          "ar": "عاكسة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "عاكسة",
+          "phonetic": "رِ-فلِكتِڤ",
+          "note": "صفة تصف سطحاً يعكس الضوء أو أشعة الليزر."
+        },
+        {
+          "en": "coating",
+          "ar": "طبقة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "طبقة",
+          "phonetic": "كو-تِنگ",
+          "note": "غشاء أو طلاء رقيق يغطّي سطح جسم ما."
+        }
+      ]
+    },
+    {
+      "start": 202.64,
+      "end": 205.48,
+      "en": "Bits are encoded as light and dark spots",
+      "ar": "تُرمّز البتّات على هيئة بقع مضيئة ومظلمة",
+      "note": "يعني الفعل encoded «تُحوّل إلى رموز وإشارات قابلة للقراءة».",
+      "words": [
+        {
+          "en": "Bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "encoded",
+          "ar": "تُرمّز",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تُرمّز",
+          "phonetic": "إن-كو-دِد",
+          "note": "فعل تقني يعني تحويل المعلومات إلى رموز أو أنماط مقروءة آلياً."
+        },
+        {
+          "en": "as",
+          "ar": "على هيئة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "light",
+          "ar": "مضيئة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dark",
+          "ar": "مظلمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spots",
+          "ar": "بقع",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 205.48,
+      "end": 208.24,
+      "en": "using a dye that can be read by a laser.",
+      "ar": "باستخدام صبغة يمكن قراءتها بواسطة الليزر.",
+      "note": "كلمة dye (صبغة) تُنطق «داي» تماماً مثل die.",
+      "words": [
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dye",
+          "ar": "صبغة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "صبغة",
+          "phonetic": "داي",
+          "note": "مادة كيميائية ملوّنة تتأثر بحرارة الليزر لتسجيل البيانات."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "read",
+          "ar": "قراءتها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "laser",
+          "ar": "الليزر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 208.24,
+      "end": 211.28,
+      "en": "While optical storage media are cheap and removable,",
+      "ar": "ومع أن وسائط التخزين البصري رخيصة وقابلة للإزالة،",
+      "note": "",
+      "words": [
+        {
+          "en": "While",
+          "ar": "مع أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "optical",
+          "ar": "البصري",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "storage",
+          "ar": "التخزين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "media",
+          "ar": "وسائط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cheap",
+          "ar": "رخيصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "removable",
+          "ar": "قابلة للإزالة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "قابلة للإزالة",
+          "phonetic": "رِ-مو-ڤَ-بِل",
+          "note": "صفة تعني يمكن إخراجها ونقلها بسهولة من جهاز إلى آخر."
+        }
+      ]
+    },
+    {
+      "start": 211.28,
+      "end": 214.72,
+      "en": "they have even slower latencies than magnetic storage,",
+      "ar": "فإن لها أزمنة استجابة أبطأ حتى من التخزين المغناطيسي،",
+      "note": "",
+      "words": [
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "slower",
+          "ar": "أبطأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "latencies",
+          "ar": "أزمنة استجابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "magnetic",
+          "ar": "المغناطيسي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "storage",
+          "ar": "التخزين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 214.72,
+      "end": 217.2,
+      "en": "and lower capacity as well.",
+      "ar": "وسعة تخزينية أقل كذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "lower",
+          "ar": "أقل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "capacity",
+          "ar": "سعة تخزينية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "سعة تخزينية",
+          "phonetic": "كَ-باسِتي",
+          "note": "الحد الأقصى من البيانات التي يمكن للوسيط استيعابها."
+        },
+        {
+          "en": "as well",
+          "ar": "كذلك",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تأتي في نهاية الجملة بمعنى أيضاً."
+        }
+      ]
+    },
+    {
+      "start": 217.2,
+      "end": 221,
+      "en": "Finally, the newest and fastest types of long-term storage",
+      "ar": "وأخيراً، فإن أحدث وأسرع أنواع التخزين طويل المدى",
+      "note": "",
+      "words": [
+        {
+          "en": "Finally",
+          "ar": "أخيراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "newest",
+          "ar": "أحدث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fastest",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "types",
+          "ar": "أنواع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "long-term storage",
+          "ar": "التخزين طويل المدى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "وسائط الحفظ الدائم للبيانات على الحاسوب."
+        }
+      ]
+    },
+    {
+      "start": 221,
+      "end": 224.32,
+      "en": "are solid state drives like flash sticks.",
+      "ar": "هي أقراص الحالة الصلبة مثل ذاكرات الفلاش.",
+      "note": "مصطلح solid state drives يُختصر عادةً إلى SSD.",
+      "words": [
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "solid state drives",
+          "ar": "أقراص الحالة الصلبة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "أقراص الحالة الصلبة",
+          "phonetic": "سولِد ستايت درايڤز",
+          "note": "أقراص تخزين حديثة تعتمد على الرقائق الإلكترونية دون أجزاء متحركة."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flash sticks",
+          "ar": "ذاكرات الفلاش",
+          "kind": "phrase",
+          "hard": false,
+          "note": "وحدات تخزين محمولة صغيرة توصل بمنفذ USB."
+        }
+      ]
+    },
+    {
+      "start": 224.32,
+      "end": 228.92,
+      "en": "These have no moving parts, instead using floating gate transistors",
+      "ar": "لا تحتوي هذه على أجزاء متحركة، بل تستخدم بدلاً من ذلك ترانزستورات البوابة العائمة",
+      "note": "",
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "تحتوي على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving",
+          "ar": "متحركة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "parts",
+          "ar": "أجزاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "instead",
+          "ar": "بدلاً من ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "floating gate transistors",
+          "ar": "ترانزستورات البوابة العائمة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "ترانزستورات البوابة العائمة",
+          "phonetic": "فلو-تِنگ گايت تران-زِستَرز",
+          "note": "نوع متطور من الترانزستورات يحبس الشحنة الكهربائية لحفظ البيانات دون طاقة."
+        }
+      ]
+    },
+    {
+      "start": 228.92,
+      "end": 233.24,
+      "en": "that store bits by trapping or removing electrical charges",
+      "ar": "التي تخزّن البتّات عبر حبس الشحنات الكهربائية أو إزالتها",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "store",
+          "ar": "تخزّن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trapping",
+          "ar": "حبس",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حبس",
+          "phonetic": "ترا-بِنگ",
+          "note": "فعل يعني احتجاز شيء داخل حيّز مغلق ومنعه من التسرب."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "removing",
+          "ar": "إزالة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "electrical",
+          "ar": "الكهربائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "charges",
+          "ar": "الشحنات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 233.24,
+      "end": 237.04,
+      "en": "within their specially designed internal structures.",
+      "ar": "داخل بناها الداخلية المصمّمة خصيصاً لذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "within",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "لديها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "specially",
+          "ar": "خصيصاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "designed",
+          "ar": "المصمّمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "internal",
+          "ar": "الداخلية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "structures",
+          "ar": "بناها",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بناها",
+          "phonetic": "سترَك-تشَرز",
+          "note": "الهياكل والتراكيب الدقيقة المكوّنة لجهاز أو شريحة."
+        }
+      ]
+    },
+    {
+      "start": 237.04,
+      "end": 240,
+      "en": "So how reliable are these billions of bits?",
+      "ar": "إذاً، ما مدى موثوقية هذه المليارات من البتّات؟",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "ما مدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reliable",
+          "ar": "موثوقية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "موثوقية",
+          "phonetic": "رِ-لايَ-بِل",
+          "note": "صفة تعني جدير بالثقة ويعمل بثبات دون أعطال متكررة."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "billions",
+          "ar": "المليارات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 240,
+      "end": 243.6,
+      "en": "We tend to think of computer memory as stable and permanent,",
+      "ar": "نميل إلى اعتبار ذاكرة الحاسوب مستقرة ودائمة،",
+      "note": "عبارة tend to تعبّر عن ميل أو عادة شائعة في التفكير أو السلوك.",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tend to",
+          "ar": "نميل إلى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة شائعة تعني يغلب عليه أن يفعل أو يعتقد شيئاً."
+        },
+        {
+          "en": "think of",
+          "ar": "اعتبار",
+          "kind": "phrase",
+          "hard": false,
+          "note": "فعل مركّب يعني ينظر إلى شيء أو يتصوّره بصورة معينة."
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "ذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stable",
+          "ar": "مستقرة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مستقرة",
+          "phonetic": "ستاي-بِل",
+          "note": "صفة تعني ثابت لا يتغير ولا يتلف بسهولة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "permanent",
+          "ar": "دائمة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 243.6,
+      "end": 246.2,
+      "en": "but it actually degrades fairly quickly.",
+      "ar": "لكنها في الواقع تتدهور بسرعة ملحوظة.",
+      "note": "الفعل degrades يعني يتراجع أداؤه أو يتلف تدريجياً مع الوقت.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actually",
+          "ar": "في الواقع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "degrades",
+          "ar": "تتدهور",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تتدهور",
+          "phonetic": "دِ-گرايدز",
+          "note": "فعل يعني يتآكل أو تتراجع جودته وكفاءته بمرور الزمن."
+        },
+        {
+          "en": "fairly",
+          "ar": "ملحوظة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "quickly",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 246.2,
+      "end": 249.12,
+      "en": "The heat generated from a device and its environment",
+      "ar": "فالحرارة الناتجة عن الجهاز وبيئته المحيطة",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heat",
+          "ar": "الحرارة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "generated",
+          "ar": "الناتجة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الناتجة",
+          "phonetic": "جِنَ-رايتِد",
+          "note": "صفة تعني متولّدة أو ناتجة عن عملية فيزيائية أو كهربائية."
+        },
+        {
+          "en": "from",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "device",
+          "ar": "الجهاز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "لديه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "environment",
+          "ar": "بيئته",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 249.12,
+      "end": 251.84,
+      "en": "will eventually demagnetize hard drives,",
+      "ar": "ستُفقد الأقراص الصلبة مغنطتها في نهاية المطاف،",
+      "note": "البادئة de في demagnetize تعني إزالة الصفة أو عكسها.",
+      "words": [
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "eventually",
+          "ar": "في نهاية المطاف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "demagnetize",
+          "ar": "تُفقد مغنطتها",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تُفقد",
+          "phonetic": "دي-ماگ-نِ-تايز",
+          "note": "فعل علمي يعني إزالة الخواص المغناطيسية من مادة أو قرص."
+        },
+        {
+          "en": "hard drives",
+          "ar": "الأقراص الصلبة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الأقراص الصلبة",
+          "phonetic": "هارد درايڤز",
+          "note": "وحدات التخزين المغناطيسية التقليدية في الحواسيب."
+        }
+      ]
+    },
+    {
+      "start": 251.84,
+      "end": 254.12,
+      "en": "degrade the dye in optical media,",
+      "ar": "وتُتلف الصبغة في الوسائط البصرية،",
+      "note": "",
+      "words": [
+        {
+          "en": "degrade",
+          "ar": "تُتلف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dye",
+          "ar": "الصبغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "optical",
+          "ar": "البصرية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "media",
+          "ar": "الوسائط",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 254.12,
+      "end": 257.04,
+      "en": "and cause charge leakage in floating gates.",
+      "ar": "وتسبب تسرّب الشحنة في البوابات العائمة.",
+      "note": "تُشدد leakage على المقطع الأول «لي-كِج».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cause",
+          "ar": "تسبب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "charge",
+          "ar": "الشحنة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "leakage",
+          "ar": "تسرّب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تسرّب",
+          "phonetic": "لي-كِج",
+          "note": "خروج تدريجي غير مرغوب فيه للشحنة الكهربائية أو السائل."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "floating gates",
+          "ar": "البوابات العائمة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "المكوّن الداخلي المسؤول عن احتجاز الشحنة في أقراص SSD."
+        }
+      ]
+    },
+    {
+      "start": 257.04,
+      "end": 260.28,
+      "en": "Solid state drives also have an additional weakness.",
+      "ar": "كما أن لأقراص الحالة الصلبة نقطة ضعف إضافية.",
+      "note": "",
+      "words": [
+        {
+          "en": "Solid state drives",
+          "ar": "أقراص الحالة الصلبة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "محركات التخزين الإلكترونية السريعة المعروفة اختصاراً باسم SSD."
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "additional",
+          "ar": "إضافية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "weakness",
+          "ar": "نقطة ضعف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 260.28,
+      "end": 264.36,
+      "en": "Repeatedly writing to floating gate transistors corrodes them,",
+      "ar": "فالكتابة المتكررة على ترانزستورات البوابة العائمة تؤدي إلى تآكلها،",
+      "note": "الفعل corrodes يعني يُسبب تآكلاً تدريجياً يُضعف البنية.",
+      "words": [
+        {
+          "en": "Repeatedly",
+          "ar": "المتكررة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المتكررة",
+          "phonetic": "رِ-بي-تِدلي",
+          "note": "ظرف يعني مراراً وتكراراً على نحو متتابع."
+        },
+        {
+          "en": "writing",
+          "ar": "الكتابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "floating gate transistors",
+          "ar": "ترانزستورات البوابة العائمة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "الترانزستورات الحافظة للشحنة داخل أقراص SSD."
+        },
+        {
+          "en": "corrodes",
+          "ar": "تآكلها",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تآكلها",
+          "phonetic": "كَ-رودز",
+          "note": "فعل يعني يُضعف المادة ويُتلفها تدريجياً بمرور الاستعمال."
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 264.36,
+      "end": 266.76,
+      "en": "eventually rendering them useless.",
+      "ar": "مما يجعلها في النهاية عديمة الفائدة.",
+      "note": "تأتي rendering هنا بمعنى رسمي هو «جعلها تصبح في حالة ما».",
+      "words": [
+        {
+          "en": "eventually",
+          "ar": "في النهاية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rendering",
+          "ar": "يجعلها",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يجعلها",
+          "phonetic": "رِندَ-رِنگ",
+          "note": "فعل رسمي يعني يتسبب في تحوّل شيء إلى حالة معينة."
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "useless",
+          "ar": "عديمة الفائدة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 266.76,
+      "end": 269.36,
+      "en": "With data on most current storage media",
+      "ar": "ومع أن البيانات على معظم وسائط التخزين الحالية",
+      "note": "",
+      "words": [
+        {
+          "en": "With",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "معظم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "current",
+          "ar": "الحالية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "storage",
+          "ar": "التخزين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "media",
+          "ar": "وسائط",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 269.36,
+      "end": 271.56,
+      "en": "having less than a 10-year life expectancy,",
+      "ar": "لا يتجاوز عمرها الافتراضي عشر سنوات،",
+      "note": "مصطلح life expectancy يعني «العمر الافتراضي المتوقع».",
+      "words": [
+        {
+          "en": "having",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "less",
+          "ar": "أقل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "10-year",
+          "ar": "عشر سنوات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "life expectancy",
+          "ar": "عمرها الافتراضي",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "عمرها الافتراضي",
+          "phonetic": "لايف إك-سبِكتَنسي",
+          "note": "المدة الزمنية المتوقعة لبقاء جهاز أو بيانات صالحة للعمل."
+        }
+      ]
+    },
+    {
+      "start": 272.32,
+      "end": 276.76,
+      "en": "scientists are working to exploit the physical properties of materials",
+      "ar": "يعمل العلماء على استثمار الخصائص الفيزيائية للمواد",
+      "note": "يأتي الفعل exploit في السياق العلمي بمعنى إيجابي هو «استثمار».",
+      "words": [
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "يكونون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "working",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exploit",
+          "ar": "استثمار",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "استثمار",
+          "phonetic": "إك-سبلويت",
+          "note": "فعل يعني الاستفادة القصوى من ميزة أو خاصية علمية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physical",
+          "ar": "الفيزيائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "properties",
+          "ar": "الخصائص",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الخصائص",
+          "phonetic": "بروبَرتيز",
+          "note": "السمات والصفات المميّزة لمادة معينة."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "materials",
+          "ar": "المواد",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 276.76,
+      "end": 280.52,
+      "en": "down to the quantum level in the hopes of making memory devices",
+      "ar": "وصولاً إلى المستوى الكمي على أمل صنع أجهزة ذاكرة",
+      "note": "عبارة in the hopes of تعني «على أمل تحقيق» هدف مستقبلي.",
+      "words": [
+        {
+          "en": "down",
+          "ar": "وصولاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "quantum level",
+          "ar": "المستوى الكمي",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "المستوى الكمي",
+          "phonetic": "كوانتَم لِڤِل",
+          "note": "المستوى الذري ودون الذري حيث تحكم قوانين ميكانيكا الكم."
+        },
+        {
+          "en": "in the hopes of",
+          "ar": "على أمل",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة رسمية تعبّر عن التطلّع إلى تحقيق نتيجة مرجوة."
+        },
+        {
+          "en": "making",
+          "ar": "صنع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "ذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "devices",
+          "ar": "أجهزة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 280.52,
+      "end": 283.48,
+      "en": "faster, smaller, and more durable.",
+      "ar": "أسرع وأصغر وأكثر متانة.",
+      "note": "",
+      "words": [
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "durable",
+          "ar": "متانة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متانة",
+          "phonetic": "دورَ-بِل",
+          "note": "صفة تعني متين وقادر على الصمود والعمل طويلاً دون تلف."
+        }
+      ]
+    },
+    {
+      "start": 283.48,
+      "end": 289.48,
+      "en": "For now, immortality remains out of reach for humans and computers alike.",
+      "ar": "أما الآن، فيبقى الخلود بعيد المنال عن البشر والحواسيب على حدٍّ سواء.",
+      "note": "تعبير out of reach يعني «بعيد المنال» أو يصعب بلوغه حالياً.",
+      "words": [
+        {
+          "en": "For now",
+          "ar": "أما الآن",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تعني في الوقت الراهن ومؤقتاً حتى يتغير الوضع."
+        },
+        {
+          "en": "immortality",
+          "ar": "الخلود",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الخلود",
+          "phonetic": "إمور-تالِتي",
+          "note": "البقاء الدائم إلى الأبد دون فناء أو زوال."
+        },
+        {
+          "en": "remains",
+          "ar": "يبقى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "out of reach",
+          "ar": "بعيد المنال",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "بعيد المنال",
+          "phonetic": "آوت أڤ ريتش",
+          "note": "تعبير مجازي يعني غير ممكن التحقيق أو يصعب الوصول إليه."
+        },
+        {
+          "en": "for",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "humans",
+          "ar": "البشر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "alike",
+          "ar": "على حدٍّ سواء",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "على حدٍّ سواء",
+          "phonetic": "أَ-لايك",
+          "note": "ظرف يأتي في نهاية الجملة ليشير إلى تساوي طرفين في الحكم."
+        }
+      ]
+    }
+  ]
+}

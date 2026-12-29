@@ -1,0 +1,5906 @@
+{
+  "id": "what-is-vllm-ai-inference",
+  "order": 422,
+  "ytId": "McLdlg5Gc9s",
+  "title": "What is vLLM? Efficient AI Inference for Large Language Models",
+  "titleAr": "ما هو «vLLM»؟ استدلال سريع للنماذج اللغوية الكبيرة",
+  "channel": "IBM Technology",
+  "credit": "IBM Technology",
+  "category": "technology",
+  "level": "متقدم",
+  "difficulty": "متقدم",
+  "duration": "4:37",
+  "durationSec": 277,
+  "description": "يشرح هذا الدرس من قناة «IBM Technology» مشروع «vLLM» مفتوح المصدر الذي طُوِّر في جامعة «UC Berkeley» لتسريع استدلال النماذج اللغوية الكبيرة «LLMs»، ويستعرض تحدّيات احتكار الذاكرة واختناقات الدُّفعات والتوسّع، ثم يوضّح آلية «PagedAttention» و«KV cache» والتجميع المستمر للدفعات.",
+  "summaryAr": "يقدّم الدرس دليلاً متقدّماً لاستدلال النماذج اللغوية عبر ثلاثة محاور: تحدّيات الذاكرة والكمون والتوسّع في الإنتاج، وشرح خوارزمية «PagedAttention» وإدارة ذاكرة «KV» المؤقّتة والتجميع المستمر، ثم خطوات نشر «vLLM» عبر «pip» ونقطة نهاية متوافقة مع «OpenAI API».",
+  "thumbnail": "https://i.ytimg.com/vi/McLdlg5Gc9s/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات استدلال النماذج الكبيرة مثل «large language model» و«open-source project» و«KV cache»",
+    "فهم تحدّيات البنية التحتية عبر «memory hoarding» و«GPU memory» و«batch processing bottlenecks» و«memory fragmentation»",
+    "شرح آليات التسريع المتقدّمة مثل «PagedAttention» و«virtual memory» و«continuous batching»",
+    "التحدّث عن بيئات النشر والتشغيل بمصطلحات «virtual machine» و«Kubernetes cluster» و«CUDA drivers»",
+    "توظيف لغة التكامل البرمجي عبر «OpenAI API endpoint» و«Hugging Face Transformers»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "large language model",
+      "ar": "نموذج لغوي كبير",
+      "note": "نموذج ذكاء اصطناعي مدرَّب على نصوص ضخمة لفهم اللغة وتوليدها."
+    },
+    {
+      "en": "memory hoarding",
+      "ar": "احتكار الذاكرة",
+      "note": "حجز مساحات كبيرة من الذاكرة مسبقاً من دون استغلالها بالكامل أثناء التشغيل."
+    },
+    {
+      "en": "batch processing bottlenecks",
+      "ar": "اختناقات معالجة الدُّفعات",
+      "note": "تباطؤ ينتج عن انتظار اكتمال أبطأ طلب داخل المجموعة قبل متابعة التنفيذ."
+    },
+    {
+      "en": "memory fragmentation",
+      "ar": "تجزئة الذاكرة",
+      "note": "تبعثر المساحات الفارغة في الذاكرة إلى قطع صغيرة يصعب توظيفها بكفاءة."
+    },
+    {
+      "en": "KV cache",
+      "ar": "ذاكرة «KV» المؤقّتة",
+      "note": "ذاكرة مؤقّتة تحفظ مفاتيح الانتباه وقيمه لتسريع توليد الرموز التالية."
+    },
+    {
+      "en": "continuous batching",
+      "ar": "التجميع المستمر للدفعات",
+      "note": "آلية تُدخل طلبات جديدة إلى بطاقة المعالجة فوراً عند انتهاء أي تسلسل سابق."
+    },
+    {
+      "en": "Kubernetes cluster",
+      "ar": "عنقود «Kubernetes»",
+      "note": "مجموعة خوادم مترابطة تدير نشر الحاويات والتطبيقات وتوسيعها تلقائياً."
+    },
+    {
+      "en": "OpenAI API endpoint",
+      "ar": "نقطة نهاية «OpenAI API»",
+      "note": "واجهة برمجية متوافقة مع معيار «OpenAI» تسهّل دمج النماذج في التطبيقات القائمة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "behind the scenes",
+      "spoken": "bə-hain-dhə-seenz",
+      "ar": "تخفيف «the» وربطها مباشرة بنهاية «behind» في إيقاع متّصل.",
+      "phonetic": "بِهايند ذَ سينز"
+    },
+    {
+      "written": "run into",
+      "spoken": "rə-nin-tə",
+      "ar": "وصل صوت «n» في «run» مباشرة ببداية «into» دون وقفة فاصلة.",
+      "phonetic": "رَنِنتَ"
+    },
+    {
+      "written": "as soon as",
+      "spoken": "əz-soo-nəz",
+      "ar": "تخفيف «as» الأولى والثانية وربطهما مباشرة بكلمة «soon».",
+      "phonetic": "أَز سونَز"
+    },
+    {
+      "written": "in order to",
+      "spoken": "i-nor-dər-tə",
+      "ar": "دمج «in» مع «order» وتخفيف «to» في نهاية العبارة.",
+      "phonetic": "إِنوردَرتَ"
+    },
+    {
+      "written": "referred to as",
+      "spoken": "rə-fərd-tə-əz",
+      "ar": "ربط «to» مع «as» بسرعة وانسيابية بعد تشديد «referred».",
+      "phonetic": "رِفِردتَ آز"
+    }
+  ],
+  "tags": [
+    "technology",
+    "vllm",
+    "llm",
+    "ai-inference",
+    "gpu",
+    "kubernetes"
+  ],
+  "lines": [
+    {
+      "start": 0.1,
+      "end": 3.5,
+      "en": "Have you ever wondered how AI powered applications like chatbots,",
+      "ar": "هل تساءلت يوماً كيف يمكن للتطبيقات المدعومة بالذكاء الاصطناعي مثل روبوتات الدردشة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Have",
+          "ar": "هل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "ever",
+          "ar": "يوماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤَر",
+          "note": ""
+        },
+        {
+          "en": "wondered",
+          "ar": "تساءلت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَندَرد",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "AI powered",
+          "ar": "مدعومة بالذكاء الاصطناعي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيه آي باوِرد",
+          "note": "تطبيقات تعتمد على نماذج الذكاء الاصطناعي في أداء وظائفها."
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكيشَنز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "chatbots",
+          "ar": "روبوتات الدردشة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشات بوتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 3.5,
+      "end": 6.13,
+      "en": "code assistants and more can respond so quickly?",
+      "ar": "ومساعدات البرمجة وغيرها أن تستجيب بهذه السرعة؟",
+      "note": "",
+      "words": [
+        {
+          "en": "code assistants",
+          "ar": "مساعدات البرمجة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كود أَسِستَنتس",
+          "note": "أدوات ذكية تساعد المطوّرين على كتابة الشيفرة وتصحيحها."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "غيرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "respond",
+          "ar": "تستجيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبوند",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "بهذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "quickly",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِكلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 6.8,
+      "end": 10,
+      "en": "Or perhaps you've experienced the frustration of waiting for",
+      "ar": "أو ربما شعرت بالإحباط أثناء انتظار",
+      "note": "",
+      "words": [
+        {
+          "en": "Or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "perhaps",
+          "ar": "ربما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِرهابس",
+          "note": ""
+        },
+        {
+          "en": "you've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوڤ",
+          "note": ""
+        },
+        {
+          "en": "experienced",
+          "ar": "شعرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبيريَنست",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "frustration",
+          "ar": "الإحباط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَستريشَن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "waiting for",
+          "ar": "انتظار",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ويتِنگ فور",
+          "note": "فعل مركّب يعني الترقّب حتى يكتمل ردّ النظام أو العملية."
+        }
+      ]
+    },
+    {
+      "start": 10,
+      "end": 12.7,
+      "en": "a large language model to provide you a response,",
+      "ar": "نموذج لغوي كبير لكي يقدّم لك إجابة،",
+      "note": "تُدمج «large language model» كمصطلح تقني موحّد.",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "large language model",
+          "ar": "نموذج لغوي كبير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لارج لانگويج مودِل",
+          "note": "نموذج ذكاء اصطناعي مدرَّب على نصوص ضخمة لفهم اللغة وتوليدها.",
+          "arMatch": "نموذج لغوي كبير"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "provide",
+          "ar": "يقدّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروڤايد",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "response",
+          "ar": "إجابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبونس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 12.7,
+      "end": 15.6,
+      "en": "and you're wondering, hey, what's taking so long?",
+      "ar": "وتتساءل في نفسك: ما الذي يستغرق كل هذا الوقت؟",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "wondering",
+          "ar": "تتساءل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَندَرِنگ",
+          "note": ""
+        },
+        {
+          "en": "hey",
+          "ar": "مهلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "what's",
+          "ar": "ما الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واتس",
+          "note": ""
+        },
+        {
+          "en": "taking",
+          "ar": "يستغرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "so long",
+          "ar": "كل هذا الوقت",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "سو لونگ",
+          "note": "تعبير شفهي شائع يُستخدم عند التذمّر من البطء أو التأخّر."
+        }
+      ]
+    },
+    {
+      "start": 15.6,
+      "end": 18.1,
+      "en": "Well, behind the scenes, there's an open-source project",
+      "ar": "حسناً، خلف الكواليس يوجد مشروع مفتوح المصدر",
+      "note": "تعبير «behind the scenes» شائع جداً في الشروح التقنية.",
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "behind the scenes",
+          "ar": "خلف الكواليس",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "بِهايند ذَ سينز",
+          "note": "تعبير اصطلاحي يشير إلى العمليات الداخلية غير المرئية للمستخدم."
+        },
+        {
+          "en": "there's",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِرز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "open-source project",
+          "ar": "مشروع مفتوح المصدر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبِن سورس بروجِكت",
+          "note": "برنامج يُتاح رمزه المصدري للجميع للاستخدام والتطوير والمشاركة.",
+          "arMatch": "مشروع مفتوح المصدر"
+        }
+      ]
+    },
+    {
+      "start": 18.1,
+      "end": 22.4,
+      "en": "that's aimed at making inference or responses from models",
+      "ar": "يهدف إلى جعل الاستدلال أو توليد الردود من النماذج",
+      "note": "«inference» هو مرحلة توليد الردّ من النموذج بعد التدريب.",
+      "words": [
+        {
+          "en": "that's",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "aimed at",
+          "ar": "يهدف إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيمد آت",
+          "note": "تركيب يدل على الغاية الأساسية من مشروع أو تصميم."
+        },
+        {
+          "en": "making",
+          "ar": "جعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميكِنگ",
+          "note": ""
+        },
+        {
+          "en": "inference",
+          "ar": "الاستدلال",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنفَرَنس",
+          "note": "عملية تشغيل النموذج المدرَّب لتوليد إجابة أو توقّع جديد.",
+          "arMatch": "الاستدلال"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "responses",
+          "ar": "الردود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبونسِز",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 22.4,
+      "end": 27,
+      "en": "more efficient and fast. So vLLM, which is originally",
+      "ar": "أكثر كفاءة وسرعة. لذا فإن «vLLM»، الذي طُوِّر أساساً",
+      "note": "",
+      "words": [
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "efficient",
+          "ar": "كفاءة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِفِشَنت",
+          "note": "صفة تعني أداء المهمة بسرعة وبأقل قدر من الموارد.",
+          "arMatch": "كفاءة"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "fast",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاست",
+          "note": ""
+        },
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "vLLM",
+          "ar": "في إل إل إم (vLLM)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي إِل إِل إِم",
+          "note": "مكتبة ومُحرك استدلال مفتوح المصدر عالي الكفاءة والسرعة لخدمة وتشغيل النماذج اللغوية الكبيرة."
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "originally",
+          "ar": "أساساً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورِجِنَلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 27,
+      "end": 30.6,
+      "en": "developed at UC Berkeley, was specifically designed",
+      "ar": "في جامعة «UC Berkeley»، قد صُمِّم خصّيصاً",
+      "note": "",
+      "words": [
+        {
+          "en": "developed",
+          "ar": "طُوِّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤِلَبت",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "UC Berkeley",
+          "ar": "«UC Berkeley»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "يو سي بِركلي",
+          "note": "جامعة كاليفورنيا في بيركلي، من أبرز مراكز أبحاث الحوسبة والذكاء الاصطناعي."
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واز",
+          "note": ""
+        },
+        {
+          "en": "specifically",
+          "ar": "خصّيصاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبِسِفِكلي",
+          "note": "ظرف يعني لغرض معيّن ومحدّد دون غيره.",
+          "arMatch": "خصّيصاً"
+        },
+        {
+          "en": "designed",
+          "ar": "صُمِّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِزايند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 30.6,
+      "end": 32.8,
+      "en": "to address the speed and memory challenges",
+      "ar": "لمعالجة تحدّيات السرعة والذاكرة",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "address",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَدرِس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيد",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        },
+        {
+          "en": "challenges",
+          "ar": "تحدّيات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تشالِنجِز",
+          "note": "عقبات تقنية تتطلّب حلولاً هندسية ذكية.",
+          "arMatch": "تحدّيات"
+        }
+      ]
+    },
+    {
+      "start": 32.8,
+      "end": 35.8,
+      "en": "that come with running large AI models.",
+      "ar": "التي ترافق تشغيل نماذج الذكاء الاصطناعي الكبيرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "come with",
+          "ar": "ترافق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كَم وِذ",
+          "note": "فعل مركّب يعني يصاحب أمراً أو ينتج عنه تلقائياً."
+        },
+        {
+          "en": "running",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَنِنگ",
+          "note": ""
+        },
+        {
+          "en": "large",
+          "ar": "الكبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        },
+        {
+          "en": "AI models",
+          "ar": "نماذج الذكاء الاصطناعي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيه آي مودِلز",
+          "note": "أنظمة تعلّم آلي مدرَّبة لمعالجة اللغة أو الصور أو البيانات."
+        }
+      ]
+    },
+    {
+      "start": 35.8,
+      "end": 39.4,
+      "en": "It supports quantization, tool calling, and a whole wide variety",
+      "ar": "وهو يدعم التكميم واستدعاء الأدوات ومجموعة واسعة جداً",
+      "note": "«quantization» تقنية لضغط حجم النموذج لتوفير الذاكرة.",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "supports",
+          "ar": "يدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورتس",
+          "note": ""
+        },
+        {
+          "en": "quantization",
+          "ar": "التكميم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوانتَزيشَن",
+          "note": "تقنية تقليص دقّة أوزان النموذج لتخفيض استهلاك الذاكرة ورفع السرعة.",
+          "arMatch": "التكميم"
+        },
+        {
+          "en": "tool calling",
+          "ar": "استدعاء الأدوات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تول كولِنگ",
+          "note": "قدرة النموذج على طلب وظائف أو واجهات خارجية لإنجاز مهام محدّدة.",
+          "arMatch": "واستدعاء الأدوات"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "كاملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هول",
+          "note": ""
+        },
+        {
+          "en": "wide variety",
+          "ar": "مجموعة واسعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وايد ڤَرايِتي",
+          "note": "تعبير يصف تنوّعاً كبيراً من الخيارات أو الأنماط."
+        }
+      ]
+    },
+    {
+      "start": 39.4,
+      "end": 42.5,
+      "en": "of popular LLM architectures from Llama to Mistral",
+      "ar": "من معماريات النماذج اللغوية الشهيرة من «Llama» إلى «Mistral»",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "popular",
+          "ar": "الشهيرة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بوبيولَر",
+          "note": "واسعة الانتشار والاعتماد في مجتمع المطوّرين.",
+          "arMatch": "الشهيرة"
+        },
+        {
+          "en": "LLM",
+          "ar": "النموذج اللغوي الكبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        },
+        {
+          "en": "architectures",
+          "ar": "معماريات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آركِتِكتشَرز",
+          "note": "التصاميم البنيوية الداخلية لنماذج الذكاء الاصطناعي.",
+          "arMatch": "معماريات"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "Llama",
+          "ar": "لاما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاما",
+          "note": "عائلة نماذج لغوية كبيرة مفتوحة الأوزان طورتها شركة ميتا."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "Mistral",
+          "ar": "ميسترال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسترال",
+          "note": "شركة فرنسية ونماذج ذكاء اصطناعي لغوية مفتوحة المصدر عالية الكفاءة."
+        }
+      ]
+    },
+    {
+      "start": 42.5,
+      "end": 44.4,
+      "en": "to Granite, you name it.",
+      "ar": "إلى «Granite»، وأيّاً ما تريد.",
+      "note": "تعبير «you name it» يعني والقائمة تطول.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "Granite",
+          "ar": "غرانيت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرانِت",
+          "note": "عائلة نماذج ذكاء اصطناعي لغوية طورتها شركة آي بي إم للاستخدامات المؤسسية."
+        },
+        {
+          "en": "you name it",
+          "ar": "وأيّاً ما تريد",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "يو نيم إِت",
+          "note": "تعبير اصطلاحي يعني أنّ أي مثال آخر يخطر ببالك ينطبق أيضاً."
+        }
+      ]
+    },
+    {
+      "start": 44.4,
+      "end": 47.5,
+      "en": "But let's learn why the project is gaining popularity",
+      "ar": "لكن دعنا نتعرّف لماذا يكتسب المشروع شعبية متزايدة",
+      "note": "ينتقل الشرح هنا إلى تحدّيات تشغيل النماذج الكبيرة.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "learn",
+          "ar": "نتعرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِرن",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "project",
+          "ar": "المشروع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروجِكت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "gaining popularity",
+          "ar": "يكتسب شعبية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گينِنگ بوبيولارِتي",
+          "note": "تعبير يصف تزايد الإقبال والانتشار بسرعة بين المستخدمين."
+        }
+      ]
+    },
+    {
+      "start": 47.5,
+      "end": 49.8,
+      "en": "and start off by talking about some of the challenges",
+      "ar": "ونبدأ بالحديث عن بعض التحدّيات",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "start off",
+          "ar": "نبدأ",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ستارت أوف",
+          "note": "فعل مركّب يعني الانطلاق في موضوع أو شرح من خطوته الأولى."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "talking about",
+          "ar": "الحديث عن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توكِنگ أَباوت",
+          "note": "فعل مركّب يعني مناقشة فكرة أو التطرّق إليها."
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "challenges",
+          "ar": "التحدّيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشالِنجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 49.8,
+      "end": 52.9,
+      "en": "of running LLMs today. Because language models,",
+      "ar": "المرتبطة بتشغيل النماذج اللغوية اليوم. لأن النماذج اللغوية،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "running",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَنِنگ",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        },
+        {
+          "en": "today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَدي",
+          "note": ""
+        },
+        {
+          "en": "Because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "language models",
+          "ar": "النماذج اللغوية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لانگويج مودِلز",
+          "note": "أنظمة ذكاء اصطناعي متخصّصة في فهم اللغة وتوليد النصوص."
+        }
+      ]
+    },
+    {
+      "start": 52.9,
+      "end": 56.8,
+      "en": "and for example LLM, are essentially predicting machines",
+      "ar": "وعلى سبيل المثال النموذج اللغوي، هي أساساً آلات تنبّؤ",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "for example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبُل",
+          "note": "تعبير تمهيدي لتقديم نموذج أو حالة توضيحية."
+        },
+        {
+          "en": "LLM",
+          "ar": "النموذج اللغوي الكبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "essentially",
+          "ar": "أساساً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِسِنشَلي",
+          "note": "ظرف يُستخدم لتلخيص الجوهر أو الفكرة الرئيسية.",
+          "arMatch": "أساساً"
+        },
+        {
+          "en": "predicting machines",
+          "ar": "آلات تنبّؤ",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برِدِكتِنگ مَشينز",
+          "note": "وصف لنماذج اللغة التي تتنبّأ بالرمز التالي."
+        }
+      ]
+    },
+    {
+      "start": 56.8,
+      "end": 59.2,
+      "en": "like this crystal ball right here, and serving one",
+      "ar": "مثل هذه الكرة البلّورية هنا، وتقديم خدمة لأحد",
+      "note": "«serving» هنا مصطلح تقني يعني إتاحة النموذج لطلبات المستخدمين.",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "crystal ball",
+          "ar": "الكرة البلّورية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كرِستَل بول",
+          "note": "تشبيه مجازي مألوف للأداة التي تتنبّأ بالكلمة التالية."
+        },
+        {
+          "en": "right here",
+          "ar": "هنا تحديداً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رايت هير",
+          "note": "تعبير توكيد يشير إلى عنصر ظاهر أمام المشاهد."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "serving",
+          "ar": "تقديم خدمة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِرڤِنگ",
+          "note": "إتاحة النموذج عبر خادم للردّ على طلبات المستخدمين مباشرة.",
+          "arMatch": "وتقديم خدمة"
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 59.2,
+      "end": 61.8,
+      "en": "of these LLMs on a virtual machine or in Kubernetes",
+      "ar": "هذه النماذج على آلة افتراضية أو داخل «Kubernetes»",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "virtual machine",
+          "ar": "آلة افتراضية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ڤِرتشوَل مَشين",
+          "note": "بيئة حاسوبية محاكاة تعمل كجهاز مستقل فوق خادم فعلي.",
+          "arMatch": "آلة افتراضية"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "Kubernetes",
+          "ar": "كوبرنيتيس (Kubernetes)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوبِرنيتيز",
+          "note": "منصة مفتوحة المصدر لإدارة وتنسيق حاويات التطبيقات وتوسيع نطاقها تلقائياً على الخوادم."
+        }
+      ]
+    },
+    {
+      "start": 61.8,
+      "end": 65.3,
+      "en": "requires an incredible amount of calculations to be performed",
+      "ar": "يتطلّب قدراً هائلاً من الحسابات التي يجب إجراؤها",
+      "note": "",
+      "words": [
+        {
+          "en": "requires",
+          "ar": "يتطلّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوايَرز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "incredible",
+          "ar": "هائلاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكرِدِبُل",
+          "note": "صفة تعني ضخماً أو استثنائياً يفوق المعتاد.",
+          "arMatch": "هائلاً"
+        },
+        {
+          "en": "amount",
+          "ar": "قدراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَماونت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "calculations",
+          "ar": "الحسابات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كالكيوليشَنز",
+          "note": "العمليات الرياضية المكثّفة اللازمة لتوليد كل كلمة.",
+          "arMatch": "الحسابات"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يتم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "performed",
+          "ar": "إجراؤها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِرفورمد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 65.3,
+      "end": 67.9,
+      "en": "to generate each word of their response.",
+      "ar": "لتوليد كل كلمة من إجابتها.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "generate",
+          "ar": "توليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جِنَريت",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "word",
+          "ar": "كلمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرد",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِير",
+          "note": ""
+        },
+        {
+          "en": "response",
+          "ar": "إجابتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبونس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 67.9,
+      "end": 70.6,
+      "en": "And this is unlike other traditional workloads,",
+      "ar": "وهذا يختلف عن أعباء العمل التقليدية الأخرى،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "unlike",
+          "ar": "يختلف عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنلايك",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آذَر",
+          "note": ""
+        },
+        {
+          "en": "traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترَدِشَنَل",
+          "note": "الأنماط أو الأطر الكلاسيكية المعتادة سابقاً.",
+          "arMatch": "التقليدية"
+        },
+        {
+          "en": "workloads",
+          "ar": "أعباء العمل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "وِرك لودز",
+          "note": "المهام أو العمليات الحاسوبية التي يتحمّلها الخادم أو النظام.",
+          "arMatch": "أعباء العمل"
+        }
+      ]
+    },
+    {
+      "start": 70.6,
+      "end": 74.1,
+      "en": "and can often be expensive, slow, and memory-intensive.",
+      "ar": "ويمكن غالباً أن يكون مكلفاً وبطيئاً وكثيف الاستهلاك للذاكرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفِن",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "expensive",
+          "ar": "مكلفاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبِنسِڤ",
+          "note": "يتطلّب إنفاقاً مالياً كبيراً على العتاد والتشغيل.",
+          "arMatch": "مكلفاً"
+        },
+        {
+          "en": "slow",
+          "ar": "بطيئاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سلو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "memory-intensive",
+          "ar": "كثيف الاستهلاك للذاكرة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِمَري إِنتِنسِڤ",
+          "note": "صفة تصف برامج تتطلّب مساحات ضخمة جداً من الذاكرة أثناء التشغيل.",
+          "arMatch": "وكثيف الاستهلاك للذاكرة"
+        }
+      ]
+    },
+    {
+      "start": 74.1,
+      "end": 76.9,
+      "en": "And for those wanting to run these LLMs in production,",
+      "ar": "وبالنسبة إلى الراغبين في تشغيل هذه النماذج في بيئة الإنتاج،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "بالنسبة إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "those",
+          "ar": "أولئك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "wanting",
+          "ar": "الراغبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وانتِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        },
+        {
+          "en": "in production",
+          "ar": "في بيئة الإنتاج",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن برودَكشَن",
+          "note": "تشغيل النظام فعلياً لخدمة المستخدمين الحقيقيين خارج نطاق التجربة.",
+          "arMatch": "في بيئة الإنتاج"
+        }
+      ]
+    },
+    {
+      "start": 76.9,
+      "end": 81,
+      "en": "you might run into issues such as memory hoarding.",
+      "ar": "قد تواجه مشكلات مثل احتكار الذاكرة.",
+      "note": "«memory hoarding» يعني حجز ذاكرة أكثر من الحاجة الفعلية.",
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "run into",
+          "ar": "تواجه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رَن إِنتو",
+          "note": "فعل مركّب يعني مصادفة مشكلة أو عقبة غير متوقّعة أثناء العمل."
+        },
+        {
+          "en": "issues",
+          "ar": "مشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشوز",
+          "note": ""
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "عبارة تُستخدم لتقديم مثال أو أكثر لتوضيح الفكرة."
+        },
+        {
+          "en": "memory hoarding",
+          "ar": "احتكار الذاكرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِمَري هوردِنگ",
+          "note": "حجز مساحات كبيرة من الذاكرة مسبقاً من دون استغلالها فعلياً.",
+          "arMatch": "احتكار الذاكرة"
+        }
+      ]
+    },
+    {
+      "start": 81,
+      "end": 84.6,
+      "en": "So what happens here is with traditional LLM frameworks",
+      "ar": "لذا ما يحدث هنا هو أنه مع أطر عمل النماذج التقليدية",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابِنز",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترَدِشَنَل",
+          "note": "الأنماط أو الأطر الكلاسيكية المعتادة سابقاً.",
+          "arMatch": "التقليدية"
+        },
+        {
+          "en": "LLM",
+          "ar": "النموذج اللغوي الكبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        },
+        {
+          "en": "frameworks",
+          "ar": "أطر عمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فريم وِركس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 84.6,
+      "end": 89.5,
+      "en": "for serving a model, they sometimes allocate GPU memory inefficiently.",
+      "ar": "لخدمة نموذج ما، فإنها أحياناً تخصّص ذاكرة «GPU» بكفاءة منخفضة.",
+      "note": "«allocate» فعل أساسي عند الحديث عن إدارة موارد الخادم.",
+      "words": [
+        {
+          "en": "for",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "serving",
+          "ar": "خدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "نموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمتايمز",
+          "note": ""
+        },
+        {
+          "en": "allocate",
+          "ar": "تخصّص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آلَكيت",
+          "note": "توزيع مساحة محددة من الذاكرة أو الموارد لعملية معيّنة.",
+          "arMatch": "تخصّص"
+        },
+        {
+          "en": "GPU memory",
+          "ar": "ذاكرة «GPU»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "جي بي يو مِمَري",
+          "note": "الذاكرة السريعة داخل بطاقة الرسوميات المستخدمة لتشغيل النماذج.",
+          "arMatch": "ذاكرة «GPU»"
+        },
+        {
+          "en": "inefficiently",
+          "ar": "بكفاءة منخفضة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنِفِشَنتلي",
+          "note": "بطريقة تهدر الموارد ولا تستغلّها جيداً.",
+          "arMatch": "بكفاءة منخفضة"
+        }
+      ]
+    },
+    {
+      "start": 89.5,
+      "end": 92.5,
+      "en": "So for example, this can waste expensive resources",
+      "ar": "لذا على سبيل المثال، قد يهدر ذلك موارد باهظة التكلفة",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "for example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبُل",
+          "note": "تعبير تمهيدي لتقديم مثال عملي يوضّح النقطة السابقة."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "waste",
+          "ar": "يهدر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويست",
+          "note": ""
+        },
+        {
+          "en": "expensive",
+          "ar": "باهظة التكلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبِنسِڤ",
+          "note": ""
+        },
+        {
+          "en": "resources",
+          "ar": "موارد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسورسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 92.5,
+      "end": 96.3,
+      "en": "and force organizations to purchase more hardware than needed",
+      "ar": "ويُجبر المؤسسات على شراء أجهزة أكثر من اللازم",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "force",
+          "ar": "يُجبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورس",
+          "note": ""
+        },
+        {
+          "en": "organizations",
+          "ar": "المؤسسات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أورگَنَزيشَنز",
+          "note": "الشركات والجهات الكبرى التي تعتمد النماذج في الإنتاج.",
+          "arMatch": "المؤسسات"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "purchase",
+          "ar": "شراء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِرتشَس",
+          "note": "اقتناء عتاد أو موارد جديدة بتكلفة مالية.",
+          "arMatch": "شراء"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "hardware",
+          "ar": "أجهزة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاردوير",
+          "note": "المكوّنات المادية مثل المعالجات وبطاقات الرسوميات.",
+          "arMatch": "أجهزة"
+        },
+        {
+          "en": "than",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "needed",
+          "ar": "هو لازم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 96.3,
+      "end": 98.4,
+      "en": "just to serve one of these models.",
+      "ar": "فقط لتشغيل أحد هذه النماذج.",
+      "note": "",
+      "words": [
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "serve",
+          "ar": "خدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرڤ",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 98.4,
+      "end": 101.7,
+      "en": "At the same time, there's issues with latency from the model",
+      "ar": "وفي الوقت نفسه، توجد مشكلات في زمن الاستجابة من النموذج",
+      "note": "«latency» هو التأخّر الزمني قبل ظهور أوّل ردّ.",
+      "words": [
+        {
+          "en": "At the same time",
+          "ar": "وفي الوقت نفسه",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آت ذَ سيم تايم",
+          "note": "عبارة انتقالية تربط بين مشكلتين أو فكرتين متزامنتين."
+        },
+        {
+          "en": "there's",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِرز",
+          "note": ""
+        },
+        {
+          "en": "issues",
+          "ar": "مشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشوز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "latency",
+          "ar": "زمن الاستجابة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ليتَنسي",
+          "note": "الفترة الزمنية الفاصلة بين إرسال الطلب واستلام الردّ الأول من الخادم.",
+          "arMatch": "زمن الاستجابة"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 101.7,
+      "end": 105,
+      "en": "or the responses and the time it takes to get a response back,",
+      "ar": "أو الردود والوقت الذي يستغرقه الحصول على ردّ،",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "responses",
+          "ar": "الردود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبونسِز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "takes",
+          "ar": "يستغرقه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيكس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "الحصول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "response",
+          "ar": "ردّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبونس",
+          "note": ""
+        },
+        {
+          "en": "back",
+          "ar": "عائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 105,
+      "end": 108.6,
+      "en": "since more users interacting with the LLM means slower responses",
+      "ar": "إذ إن تفاعل مزيد من المستخدمين مع النموذج يعني ردوداً أبطأ",
+      "note": "",
+      "words": [
+        {
+          "en": "since",
+          "ar": "إذ إن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "مزيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "users",
+          "ar": "المستخدمين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزَرز",
+          "note": ""
+        },
+        {
+          "en": "interacting",
+          "ar": "يتفاعلون",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرآكتِنگ",
+          "note": "استخدام النظام وإرسال الطلبات إليه مباشرة.",
+          "arMatch": "تفاعل"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "النموذج اللغوي الكبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "slower",
+          "ar": "أبطأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سلوَر",
+          "note": ""
+        },
+        {
+          "en": "responses",
+          "ar": "ردوداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبونسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 108.6,
+      "end": 113.2,
+      "en": "back from the model. Well, this is because of batch processing bottlenecks",
+      "ar": "من النموذج. حسناً، هذا بسبب اختناقات معالجة الدُّفعات",
+      "note": "«batch processing bottlenecks» سبب رئيسي للبطء عند كثرة الطلبات.",
+      "words": [
+        {
+          "en": "back",
+          "ar": "عائدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باك",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "because of",
+          "ar": "بسبب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِكوز أوڤ",
+          "note": "تعبير سببي يربط النتيجة بعاملها المباشر."
+        },
+        {
+          "en": "batch processing bottlenecks",
+          "ar": "اختناقات معالجة الدُّفعات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "باتش بروسِسِنگ بوتِل نِكس",
+          "note": "تباطؤ يحدث عند تجميع الطلبات معاً وانتظار أبطأ طلب في المجموعة.",
+          "arMatch": "اختناقات معالجة الدُّفعات"
+        }
+      ]
+    },
+    {
+      "start": 113.2,
+      "end": 115.23,
+      "en": "and is also an issue with running these models.",
+      "ar": "وهو أيضاً مشكلة ترافق تشغيل هذه النماذج.",
+      "note": "اختناقات الدُّفعات تبطئ الخدمة كلما زاد عدد المستخدمين.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "issue",
+          "ar": "مشكلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشو",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "running",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَنِنگ",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 115.9,
+      "end": 119,
+      "en": "At the same time, there's issues with scaling.",
+      "ar": "وفي الوقت نفسه، توجد تحدّيات في التوسّع.",
+      "note": "",
+      "words": [
+        {
+          "en": "At the same time",
+          "ar": "وفي الوقت نفسه",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آت ذَ سيم تايم",
+          "note": "عبارة انتقالية تربط بين التحدّيات المتزامنة."
+        },
+        {
+          "en": "there's",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِرز",
+          "note": ""
+        },
+        {
+          "en": "issues",
+          "ar": "مشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشوز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "scaling",
+          "ar": "التوسّع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكيلِنگ",
+          "note": "رفع قدرة النظام لاستيعاب عدد أكبر من المستخدمين أو الطلبات.",
+          "arMatch": "التوسّع"
+        }
+      ]
+    },
+    {
+      "start": 119,
+      "end": 122.29,
+      "en": "So in order to take a model and be able to provide it",
+      "ar": "لذا من أجل أخذ نموذج والقدرة على توفيره",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "in order to",
+          "ar": "من أجل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أوردَر تو",
+          "note": "تعبير غائي رسمي يعني بهدف تحقيق خطوة معيّنة."
+        },
+        {
+          "en": "take",
+          "ar": "أخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "نموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "be able to",
+          "ar": "القدرة على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بي إيبُل تو",
+          "note": "صيغة بديلة ل «can» تُستخدم لبيان الاستطاعة في الأزمنة المركّبة."
+        },
+        {
+          "en": "provide",
+          "ar": "توفير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروڤايد",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 122.29,
+      "end": 126.39,
+      "en": "to a large organization, you're going to exceed single GPU memory",
+      "ar": "لمؤسسة كبيرة، فإنك ستتجاوز ذاكرة بطاقة «GPU» الواحدة",
+      "note": "تحتاج المؤسسات الكبرى إلى أكثر من بطاقة «GPU» واحدة.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "large",
+          "ar": "كبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        },
+        {
+          "en": "organization",
+          "ar": "مؤسسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورگَنَزيشَن",
+          "note": ""
+        },
+        {
+          "en": "you're going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "يور گوِنگ تو",
+          "note": "صيغة مستقبلية شائعة في الكلام المباشر لبيان نتيجة متوقّعة."
+        },
+        {
+          "en": "exceed",
+          "ar": "تتجاوز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسيد",
+          "note": "تخطّي حدّ أقصى أو سعة متاحة للذاكرة أو المعالجة.",
+          "arMatch": "ستتجاوز"
+        },
+        {
+          "en": "single",
+          "ar": "الواحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگُل",
+          "note": ""
+        },
+        {
+          "en": "GPU memory",
+          "ar": "ذاكرة «GPU»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جي بي يو مِمَري",
+          "note": "سعة الذاكرة المدمجة في بطاقة الرسوميات لتخزين النموذج أثناء التشغيل."
+        }
+      ]
+    },
+    {
+      "start": 126.39,
+      "end": 129.99,
+      "en": "and FLOP capability, and it requires complicated setups",
+      "ar": "وقدرة العمليات الحسابية «FLOP»، ويتطلّب ذلك إعدادات معقّدة",
+      "note": "«FLOP» عملية حسابية بفواصل عائمة، و«FLOP/s» في الثانية.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "FLOP capability",
+          "ar": "قدرة العمليات الحسابية «FLOP»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فلوب كيبَبِلِتي",
+          "note": "قدرة المعالج على تنفيذ عمليات الفاصلة العائمة في الثانية الواحدة.",
+          "arMatch": "وقدرة العمليات الحسابية «FLOP»"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "requires",
+          "ar": "يتطلّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوايَرز",
+          "note": ""
+        },
+        {
+          "en": "complicated",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كومبلِكيتِد",
+          "note": "صفة تصف إعدادات صعبة تتطلّب خبرة متقدّمة.",
+          "arMatch": "معقّدة"
+        },
+        {
+          "en": "setups",
+          "ar": "إعدادات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِت آبس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 129.99,
+      "end": 133.29,
+      "en": "and distributed environments that introduce additional overhead",
+      "ar": "وبيئات موزَّعة تضيف أعباء تشغيلية إضافية",
+      "note": "«overhead» تعني تكلفة أو جهد حاسوبي إضافي غير مباشر.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "distributed environments",
+          "ar": "بيئات موزَّعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دِسترِبيوتِد إِنڤايرَنمَنتس",
+          "note": "أنظمة تعمل فيها عدّة خوادم معاً كوحدة واحدة.",
+          "arMatch": "وبيئات موزَّعة"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "introduce",
+          "ar": "تضيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنترَديوس",
+          "note": ""
+        },
+        {
+          "en": "additional",
+          "ar": "إضافية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "overhead",
+          "ar": "أعباء إضافية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوڤَرهِد",
+          "note": "تكلفة حاسوبية أو إدارية إضافية ترافق إدارة النظام الموزّع.",
+          "arMatch": "أعباء تشغيلية إضافية"
+        }
+      ]
+    },
+    {
+      "start": 133.29,
+      "end": 137.49,
+      "en": "and technical complexity. So there's a need for LLM serving",
+      "ar": "وتعقيداً تقنياً. لذا هناك حاجة إلى أن تكون خدمة النماذج اللغوية",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "technical",
+          "ar": "تقني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكنِكَل",
+          "note": ""
+        },
+        {
+          "en": "complexity",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبلِكسِتي",
+          "note": "صعوبة بنيوية في إدارة النظام وتنسيق أجزائه.",
+          "arMatch": "وتعقيداً"
+        },
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "حاجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "النموذج اللغوي الكبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        },
+        {
+          "en": "serving",
+          "ar": "خدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرڤِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 137.49,
+      "end": 139.99,
+      "en": "to be efficient and affordable. And that's exactly",
+      "ar": "فعّالة وبسعر معقول. وهذا تحديداً",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "efficient",
+          "ar": "فعّالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِفِشَنت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "affordable",
+          "ar": "بسعر معقول",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَفوردَبُل",
+          "note": "ذي تكلفة اقتصادية تناسب المؤسسات والمطوّرين.",
+          "arMatch": "وبسعر معقول"
+        },
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "exactly",
+          "ar": "تحديداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزَكتلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 139.99,
+      "end": 142.89,
+      "en": "where a research paper from UC Berkeley came out",
+      "ar": "حيث صدرت ورقة بحثية من جامعة «UC Berkeley»",
+      "note": "",
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "research paper",
+          "ar": "ورقة بحثية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِسِرتش بيبَر",
+          "note": "دراسة علمية تقدّم خوارزمية ونتائج قياس موثّقة.",
+          "arMatch": "ورقة بحثية"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "UC Berkeley",
+          "ar": "«UC Berkeley»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "يو سي بِركلي",
+          "note": "جامعة كاليفورنيا في بيركلي، موطن العديد من مشاريع الذكاء الاصطناعي المفتوحة."
+        },
+        {
+          "en": "came out",
+          "ar": "صدرت",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كيم آوت",
+          "note": "فعل مركّب يعني نُشرت أو أصبحت متاحة للعامة."
+        }
+      ]
+    },
+    {
+      "start": 142.89,
+      "end": 147.87,
+      "en": "to introduce an algorithm and an open-source project called vLLM.",
+      "ar": "لتقديم خوارزمية ومشروع مفتوح المصدر يُسمّى «vLLM».",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "introduce",
+          "ar": "تقديم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنترَديوس",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "algorithm",
+          "ar": "خوارزمية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آلگَرِذَم",
+          "note": "مجموعة خطوات منطقية ورياضية محدّدة لحل مشكلة حاسوبية.",
+          "arMatch": "خوارزمية"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "open-source project",
+          "ar": "مشروع مفتوح المصدر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوبِن سورس بروجِكت",
+          "note": "مشروع برمجي متاح للمراجعة والتعديل والتطوير المجتمعي."
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "vLLM",
+          "ar": "في إل إل إم (vLLM)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي إِل إِل إِم",
+          "note": "مكتبة ومُحرك استدلال مفتوح المصدر عالي الكفاءة والسرعة لخدمة وتشغيل النماذج اللغوية الكبيرة."
+        }
+      ]
+    },
+    {
+      "start": 148.09,
+      "end": 151.29,
+      "en": "And it aims to solve issues from memory fragmentation",
+      "ar": "وهو يهدف إلى حل مشكلات تبدأ من تجزئة الذاكرة",
+      "note": "«memory fragmentation» تعني تبعثر المساحات الحرة في الذاكرة.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "aims to",
+          "ar": "يهدف إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيمز تو",
+          "note": "تركيب يوضّح الهدف الرئيسي الذي يسعى المشروع لتحقيقه."
+        },
+        {
+          "en": "solve",
+          "ar": "حل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولڤ",
+          "note": ""
+        },
+        {
+          "en": "issues",
+          "ar": "مشكلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشوز",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "memory fragmentation",
+          "ar": "تجزئة الذاكرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِمَري فراگمِنتيشَن",
+          "note": "تبعثر المساحات الحرة في الذاكرة إلى قطع صغيرة يصعب الاستفادة منها.",
+          "arMatch": "تجزئة الذاكرة"
+        }
+      ]
+    },
+    {
+      "start": 151.29,
+      "end": 154.49,
+      "en": "to batch execution and distributing inference.",
+      "ar": "إلى تنفيذ الدُّفعات وتوزيع الاستدلال.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "batch execution",
+          "ar": "تنفيذ الدُّفعات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "باتش إِكسِكيوشَن",
+          "note": "معالجة عدّة طلبات متقاربة في وقت واحد لتعزيز الكفاءة.",
+          "arMatch": "تنفيذ الدُّفعات"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "distributing",
+          "ar": "توزيع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسترِبيوتِنگ",
+          "note": "تقسيم المهام أو الاستدلال على عدّة أجهزة متصلة.",
+          "arMatch": "وتوزيع"
+        },
+        {
+          "en": "inference",
+          "ar": "الاستدلال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرَنس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 154.49,
+      "end": 157.89,
+      "en": "And with the initial paper, there were some incredible benchmarks",
+      "ar": "ومع الورقة الأولى، ظهرت معايير أداء مذهلة",
+      "note": "«benchmarks» هي اختبارات قياس موحّدة لمقارنة سرعة الأنظمة.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "initial",
+          "ar": "الأولى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنِشَل",
+          "note": "الإصدار أو النسخة المبدئية من البحث أو المشروع.",
+          "arMatch": "الأولى"
+        },
+        {
+          "en": "paper",
+          "ar": "الورقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبَر",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "were",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِر",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "incredible",
+          "ar": "مذهلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِدِبُل",
+          "note": ""
+        },
+        {
+          "en": "benchmarks",
+          "ar": "معايير أداء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِنتش ماركس",
+          "note": "اختبارات قياسية تُستخدم لقياس سرعة وكفاءة الأنظمة ومقارنتها.",
+          "arMatch": "معايير أداء"
+        }
+      ]
+    },
+    {
+      "start": 157.89,
+      "end": 161.09,
+      "en": "and results including 24 times throughput improvements",
+      "ar": "ونتائج تضمّنت تحسيناً بمقدار 24 ضعفاً في معدّل الإنتاجية",
+      "note": "«throughput» يعني حجم الطلبات المنجزة في وحدة زمنية.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "results",
+          "ar": "نتائج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِزَلتس",
+          "note": ""
+        },
+        {
+          "en": "including",
+          "ar": "تضمّنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكلودِنگ",
+          "note": ""
+        },
+        {
+          "en": "24",
+          "ar": "24",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توِنتي فور",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "ضعفاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "throughput",
+          "ar": "معدّل الإنتاجية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ثروبوت",
+          "note": "كمية البيانات أو الطلبات التي يعالجها النظام في الثانية الواحدة.",
+          "arMatch": "معدّل الإنتاجية"
+        },
+        {
+          "en": "improvements",
+          "ar": "تحسينات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبروڤمَنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 161.09,
+      "end": 164.69,
+      "en": "compared to similar systems like Hugging Face Transformers",
+      "ar": "مقارنة بأنظمة مشابهة مثل «Hugging Face Transformers»",
+      "note": "",
+      "words": [
+        {
+          "en": "compared to",
+          "ar": "مقارنة ب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كَمبِرد تو",
+          "note": "عبارة تُستخدم لبيان التفوّق أو الفارق أمام بدائل أخرى."
+        },
+        {
+          "en": "similar",
+          "ar": "مشابهة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمِلَر",
+          "note": ""
+        },
+        {
+          "en": "systems",
+          "ar": "أنظمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستِمز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Hugging Face Transformers",
+          "ar": "«Hugging Face Transformers»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاگِنگ فيس ترانسفورمَرز",
+          "note": "مكتبة برمجية شهيرة لتشغيل وتدريب النماذج اللغوية المحوِّلة."
+        }
+      ]
+    },
+    {
+      "start": 164.69,
+      "end": 167.29,
+      "en": "and TGI, or text generation inference.",
+      "ar": "و«TGI»، أو خادم استدلال توليد النصوص.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "TGI",
+          "ar": "تي جي آي (TGI)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تي جي آي",
+          "note": "اختصار استدلال توليد النصوص (Text Generation Inference)، وهو خادم طورته Hugging Face لتشغيل النماذج اللغوية بسرعة."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "text generation inference",
+          "ar": "استدلال توليد النصوص",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تِكست جِنَريشَن إِنفَرَنس",
+          "note": "أداة خادم عالية الأداء من «Hugging Face» لنشر النماذج اللغوية.",
+          "arMatch": "استدلال توليد النصوص"
+        }
+      ]
+    },
+    {
+      "start": 167.29,
+      "end": 169.99,
+      "en": "Now the project continues to improve performance",
+      "ar": "والآن يواصل المشروع تحسين الأداء",
+      "note": "المشروع مفتوح المصدر ويواصل تلقّي تحسينات مستمرة.",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "project",
+          "ar": "المشروع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروجِكت",
+          "note": ""
+        },
+        {
+          "en": "continues to",
+          "ar": "يواصل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كَنِتنيوز تو",
+          "note": "تركيب يدل على الاستمرارية في التطوير أو الأداء."
+        },
+        {
+          "en": "improve",
+          "ar": "تحسين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبروڤ",
+          "note": ""
+        },
+        {
+          "en": "performance",
+          "ar": "الأداء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِرفورمَنس",
+          "note": "سرعة الاستجابة وكفاءة تنفيذ المهام في النظام.",
+          "arMatch": "الأداء"
+        }
+      ]
+    },
+    {
+      "start": 169.99,
+      "end": 172.89,
+      "en": "and GPU resource usage while reducing latency.",
+      "ar": "واستخدام موارد «GPU» مع تقليل زمن الاستجابة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "GPU",
+          "ar": "وحدة معالجة الرسوميات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جي بي يو",
+          "note": "شريحة حاسوبية متخصصة في المعالجة المتوازية وتُستخدم بكثرة لتشغيل نماذج الذكاء الاصطناعي."
+        },
+        {
+          "en": "resource usage",
+          "ar": "استخدام الموارد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِسورس يوسِج",
+          "note": "مقدار استهلاك الذاكرة والطاقة أثناء التشغيل.",
+          "arMatch": "واستخدام موارد"
+        },
+        {
+          "en": "while",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "reducing",
+          "ar": "تقليل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِديوسِنگ",
+          "note": "خفض زمن الاستجابة أو استهلاك الموارد.",
+          "arMatch": "تقليل"
+        },
+        {
+          "en": "latency",
+          "ar": "زمن الاستجابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليتَنسي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 172.89,
+      "end": 176.09,
+      "en": "But let's learn exactly how it does so.",
+      "ar": "لكن دعنا نتعرّف تحديداً كيف يفعل ذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "learn",
+          "ar": "نتعرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِرن",
+          "note": ""
+        },
+        {
+          "en": "exactly",
+          "ar": "تحديداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزَكتلي",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "does so",
+          "ar": "يفعل ذلك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دَز سو",
+          "note": "عبارة مختصرة تُغني عن تكرار الفعل السابق في الجملة."
+        }
+      ]
+    },
+    {
+      "start": 176.09,
+      "end": 178.39,
+      "en": "Within the original paper, there is the introduction",
+      "ar": "داخل الورقة البحثية الأصلية، تم تقديم",
+      "note": "",
+      "words": [
+        {
+          "en": "Within",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "original",
+          "ar": "الأصلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورِجِنَل",
+          "note": ""
+        },
+        {
+          "en": "paper",
+          "ar": "الورقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبَر",
+          "note": ""
+        },
+        {
+          "en": "there is",
+          "ar": "يوجد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ذِرز",
+          "note": "تعبير وجودي شائع بمعنى «يوجد»."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "introduction",
+          "ar": "تقديم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنترَدَكشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 178.39,
+      "end": 179.85,
+      "en": "of an algorithm called PagedAttention.",
+      "ar": "خوارزمية تُدعى «PagedAttention».",
+      "note": "«PagedAttention» هي الابتكار الجوهري وراء سرعة «vLLM».",
+      "words": [
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "algorithm",
+          "ar": "خوارزمية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آلگَرِذَم",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "تُدعى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "PagedAttention",
+          "ar": "«PagedAttention»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بيجد أَتِنشَن",
+          "note": "خوارزمية تنظّم ذاكرة الانتباه في صفحات منفصلة مستلهمة من الذاكرة الافتراضية.",
+          "arMatch": "«PagedAttention»"
+        }
+      ]
+    },
+    {
+      "start": 181.79,
+      "end": 185.49,
+      "en": "And what does this algorithm do? Well, essentially it's used",
+      "ar": "وماذا تفعل هذه الخوارزمية؟ حسناً، تُستخدم أساساً",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "does",
+          "ar": "تفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "algorithm",
+          "ar": "الخوارزمية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آلگَرِذَم",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "عمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "essentially",
+          "ar": "أساساً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِسِنشَلي",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 185.49,
+      "end": 189.39,
+      "en": "by vLLM in order to help better manage attention keys and values",
+      "ar": "بواسطة «vLLM» للمساعدة في إدارة مفاتيح الانتباه وقيمه بشكل أفضل",
+      "note": "",
+      "words": [
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "vLLM",
+          "ar": "في إل إل إم (vLLM)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي إِل إِل إِم",
+          "note": "مكتبة ومُحرك استدلال مفتوح المصدر عالي الكفاءة والسرعة لخدمة وتشغيل النماذج اللغوية الكبيرة."
+        },
+        {
+          "en": "in order to",
+          "ar": "من أجل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أوردَر تو",
+          "note": "عبارة غائية تعني بهدف تحسين أو تنفيذ أمر ما."
+        },
+        {
+          "en": "help",
+          "ar": "المساعدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هلب",
+          "note": ""
+        },
+        {
+          "en": "better",
+          "ar": "أفضل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتَر",
+          "note": ""
+        },
+        {
+          "en": "manage",
+          "ar": "إدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِج",
+          "note": ""
+        },
+        {
+          "en": "attention keys",
+          "ar": "مفاتيح الانتباه",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَتِنشَن كيز",
+          "note": "تمثيلات رياضية يستخدمها النموذج لتحديد صلة الكلمات ببعضها.",
+          "arMatch": "مفاتيح الانتباه"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "values",
+          "ar": "وقيمه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤاليوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 189.39,
+      "end": 194.69,
+      "en": "that are used to generate next tokens, often referred to as KV cache.",
+      "ar": "المستخدمة لتوليد الرموز التالية، وتُعرف غالباً باسم ذاكرة «KV» المؤقّتة.",
+      "note": "«KV cache» تخزّن حسابات الانتباه لتجنّب إعادة حسابها.",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "مستخدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "generate",
+          "ar": "توليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جِنَريت",
+          "note": ""
+        },
+        {
+          "en": "next tokens",
+          "ar": "الرموز التالية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نِكست توكِنز",
+          "note": "الوحدات النصّية التالية التي يولّدها النموذج.",
+          "arMatch": "الرموز التالية"
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفِن",
+          "note": ""
+        },
+        {
+          "en": "referred to as",
+          "ar": "يُشار إليها باسم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رِفِرد تو آز",
+          "note": "تعبير أكاديمي وتقني شائع لتعريف مصطلح مختصر."
+        },
+        {
+          "en": "KV cache",
+          "ar": "ذاكرة «KV» المؤقّتة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كيه ڤي كاش",
+          "note": "ذاكرة مؤقّتة تحفظ مفاتيح الانتباه وقيمه لتسريع توليد الكلمات التالية.",
+          "arMatch": "ذاكرة «KV» المؤقّتة"
+        }
+      ]
+    },
+    {
+      "start": 194.69,
+      "end": 197.09,
+      "en": "So instead of keeping everything loaded at once",
+      "ar": "لذا بدلاً من إبقاء كل شيء محمّلاً دفعة واحدة",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِنستِد أوڤ",
+          "note": "عبارة مقارنة توضّح البديل الأفضل لطريقة سابقة."
+        },
+        {
+          "en": "keeping",
+          "ar": "إبقاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيبِنگ",
+          "note": ""
+        },
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري ثِنگ",
+          "note": ""
+        },
+        {
+          "en": "loaded",
+          "ar": "محمّلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لودِد",
+          "note": ""
+        },
+        {
+          "en": "at once",
+          "ar": "دفعة واحدة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آت وَنس",
+          "note": "تعبير يعني في الوقت نفسه ومن دون تقسيم أو تأجيل."
+        }
+      ]
+    },
+    {
+      "start": 197.09,
+      "end": 200.49,
+      "en": "in contiguous memory spaces, it divides the memory",
+      "ar": "في مساحات ذاكرة متّصلة، فإنه يقسّم الذاكرة",
+      "note": "«contiguous» تعني متجاورة ومتّصلة دون فجوات.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "contiguous memory spaces",
+          "ar": "مساحات ذاكرة متّصلة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كُنتِگيوَس مِمَري سبَيسِز",
+          "note": "كتل ذاكرة متجاورة متّصلة في الذاكرة العشوائية.",
+          "arMatch": "مساحات ذاكرة متّصلة"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "divides",
+          "ar": "يقسّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤايدز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 200.49,
+      "end": 203.29,
+      "en": "into manageable chunks like pages in a book,",
+      "ar": "إلى كتل قابلة للإدارة مثل صفحات الكتاب،",
+      "note": "",
+      "words": [
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "manageable",
+          "ar": "قابلة للإدارة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مانِجَبُل",
+          "note": "صفة تصف أجزاء صغيرة يسهل التحكّم فيها وتنظيمها.",
+          "arMatch": "قابلة للإدارة"
+        },
+        {
+          "en": "chunks",
+          "ar": "كتل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَنكس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "pages",
+          "ar": "صفحات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيجِز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "book",
+          "ar": "كتاب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 203.29,
+      "end": 206.39,
+      "en": "and it only accesses what it needs when necessary,",
+      "ar": "ولا يصل إلا إلى ما يحتاجه عند الضرورة فقط،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "accesses",
+          "ar": "يصل إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكسِسِز",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاجه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "necessary",
+          "ar": "الضرورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِسِسَري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 206.39,
+      "end": 210.09,
+      "en": "kind of like how your computer handles virtual memory.",
+      "ar": "تماماً كما يتعامل حاسوبك مع الذاكرة الافتراضية.",
+      "note": "«virtual memory» تشبيه رائع لفكرة «PagedAttention».",
+      "words": [
+        {
+          "en": "kind of",
+          "ar": "تماماً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "كايند أوڤ",
+          "note": "عبارة تقريب شائعة في الشرح غير الرسمي."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "حاسوبك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        },
+        {
+          "en": "handles",
+          "ar": "يتعامل مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندِلز",
+          "note": ""
+        },
+        {
+          "en": "virtual memory",
+          "ar": "الذاكرة الافتراضية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ڤِرتشوَل مِمَري",
+          "note": "آلية في أنظمة التشغيل تسمح بتوسيع الذاكرة وتنظيمها في صفحات منفصلة.",
+          "arMatch": "الذاكرة الافتراضية"
+        }
+      ]
+    },
+    {
+      "start": 210.09,
+      "end": 213.19,
+      "en": "In addition, instead of handling requests like an assembly line",
+      "ar": "وبالإضافة إلى ذلك، بدلاً من معالجة الطلبات مثل خطّ تجميع",
+      "note": "",
+      "words": [
+        {
+          "en": "In addition",
+          "ar": "وبالإضافة إلى ذلك",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أَدِشَن",
+          "note": "عبارة ربط رسمية تضيف نقطة جديدة تدعم الشرح."
+        },
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِنستِد أوڤ",
+          "note": "تعبير مقارنة يقدّم النهج البديل الأفضل."
+        },
+        {
+          "en": "handling",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندلِنگ",
+          "note": ""
+        },
+        {
+          "en": "requests",
+          "ar": "الطلبات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكويستس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "assembly line",
+          "ar": "خطّ تجميع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَسِمبلي لاين",
+          "note": "تشبيه لعملية متسلسلة تنتظر انتهاء كل مرحلة قبل التالية."
+        }
+      ]
+    },
+    {
+      "start": 213.19,
+      "end": 216.69,
+      "en": "going one by one, what vLLM does is bundles together",
+      "ar": "تسير واحدةً تلو الأخرى، ما يفعله «vLLM» هو تجميع",
+      "note": "",
+      "words": [
+        {
+          "en": "going",
+          "ar": "تسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گوِنگ",
+          "note": ""
+        },
+        {
+          "en": "one by one",
+          "ar": "واحداً تلو الآخر",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "وَن باي وَن",
+          "note": "تعبير يدل على التنفيذ التسلسلي البطيء عنصراً بعد عنصر."
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "vLLM",
+          "ar": "في إل إل إم (vLLM)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي إِل إِل إِم",
+          "note": "مكتبة ومُحرك استدلال مفتوح المصدر عالي الكفاءة والسرعة لخدمة وتشغيل النماذج اللغوية الكبيرة."
+        },
+        {
+          "en": "does",
+          "ar": "يفعله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "bundles together",
+          "ar": "تجميع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَندِلز تَگِذَر",
+          "note": "فعل مركّب يعني ضمّ عدة طلبات معاً في حزمة واحدة للمعالجة."
+        }
+      ]
+    },
+    {
+      "start": 216.69,
+      "end": 220.07,
+      "en": "requests with what's known as continuous batching.",
+      "ar": "الطلبات معاً عبر ما يُعرف بالتجميع المستمر للدفعات.",
+      "note": "«continuous batching» يمنع تعطّل البطاقة بانتظار أبطأ طلب.",
+      "words": [
+        {
+          "en": "requests",
+          "ar": "الطلبات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكويستس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "what's known as",
+          "ar": "ما يُعرف ب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "واتس نون آز",
+          "note": "تعبير تقديمي شائع لتعريف مصطلح تقني متخصّص."
+        },
+        {
+          "en": "continuous batching",
+          "ar": "التجميع المستمر للدفعات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كِنتِنيوَس باتشِنگ",
+          "note": "آلية ديناميكية تُدخل طلبات جديدة فوراً عند انتهاء أي طلب سابق.",
+          "arMatch": "بالتجميع المستمر للدفعات"
+        }
+      ]
+    },
+    {
+      "start": 220.09,
+      "end": 222.99,
+      "en": "And what this allows us to do is fill GPU slots",
+      "ar": "وما يتيحه لنا ذلك هو ملء خانات «GPU»",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "allows",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوز",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "fill",
+          "ar": "ملء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِل",
+          "note": ""
+        },
+        {
+          "en": "GPU slots",
+          "ar": "شقوق «GPU»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جي بي يو سلوتس",
+          "note": "المساحات المتاحة على معالج الرسوميات لاستيعاب طلبات جديدة."
+        }
+      ]
+    },
+    {
+      "start": 222.99,
+      "end": 226.09,
+      "en": "immediately as soon as sequences are completed.",
+      "ar": "فوراً بمجرّد اكتمال التسلسلات الجارية.",
+      "note": "",
+      "words": [
+        {
+          "en": "immediately",
+          "ar": "فوراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِميدِيَتلي",
+          "note": ""
+        },
+        {
+          "en": "as soon as",
+          "ar": "بمجرّد أن",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آز سون آز",
+          "note": "عبارة زمنية تربط حدثاً بتنفيذ فوري بعده."
+        },
+        {
+          "en": "sequences",
+          "ar": "التسلسلات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سيكوَنسِز",
+          "note": "سلاسل الكلمات والرموز التي يولّدها النموذج بالتتابع.",
+          "arMatch": "التسلسلات"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "completed",
+          "ar": "مكتملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبليتِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 226.09,
+      "end": 228.69,
+      "en": "It also includes optimizations for serving models",
+      "ar": "كما يتضمّن تحسينات لخدمة النماذج",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "includes",
+          "ar": "يتضمّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكلودز",
+          "note": ""
+        },
+        {
+          "en": "optimizations",
+          "ar": "تحسينات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبتِمَزيشَنز",
+          "note": "تعديلات تقنية ترفع سرعة التنفيذ وتقلّل استهلاك الموارد.",
+          "arMatch": "تحسينات"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "serving",
+          "ar": "خدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 228.69,
+      "end": 231.69,
+      "en": "such as CUDA drivers in order to maximize performance",
+      "ar": "مثل تعريفات «CUDA» من أجل تعظيم الأداء",
+      "note": "",
+      "words": [
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "عبارة تقديم أمثلة تقنية محدّدة."
+        },
+        {
+          "en": "CUDA drivers",
+          "ar": "تعريفات «CUDA»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كودا درايڤَرز",
+          "note": "برمجيات تُمكّن التطبيقات من استغلال قدرات بطاقات «NVIDIA» الحسابية.",
+          "arMatch": "تعريفات «CUDA»"
+        },
+        {
+          "en": "in order to",
+          "ar": "من أجل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أوردَر تو",
+          "note": "عبارة غائية تعني بهدف تحقيق نتيجة قصوى."
+        },
+        {
+          "en": "maximize",
+          "ar": "تعظيم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماكسِمايز",
+          "note": "رفع الأداء إلى أقصى حدّ ممكن على العتاد المتاح.",
+          "arMatch": "تعظيم"
+        },
+        {
+          "en": "performance",
+          "ar": "الأداء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِرفورمَنس",
+          "note": "سرعة الاستجابة وكفاءة تنفيذ المهام في النظام.",
+          "arMatch": "الأداء"
+        }
+      ]
+    },
+    {
+      "start": 231.69,
+      "end": 234.69,
+      "en": "on specific hardware. Now you're likely going to end up",
+      "ar": "على عتاد محدّد. والآن من المرجّح أن ينتهي بك الأمر",
+      "note": "",
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "specific",
+          "ar": "محدّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِسِفِك",
+          "note": ""
+        },
+        {
+          "en": "hardware",
+          "ar": "عتاد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاردوير",
+          "note": ""
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "likely",
+          "ar": "من المرجّح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايكلي",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوِنگ تو",
+          "note": "صيغة مستقبلية شائعة للتوقّع العملي."
+        },
+        {
+          "en": "end up",
+          "ar": "ينتهي بك الأمر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِند آب",
+          "note": "فعل مركّب يعني الوصول في النهاية إلى نتيجة أو خيار معيّن."
+        }
+      ]
+    },
+    {
+      "start": 234.69,
+      "end": 236.39,
+      "en": "deploying a model on a Linux machine,",
+      "ar": "إلى نشر نموذج على جهاز «Linux»،",
+      "note": "",
+      "words": [
+        {
+          "en": "deploying",
+          "ar": "نشر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِبلويِنگ",
+          "note": "رفع النموذج وإعداده ليعمل فعلياً على خادم أو بيئة إنتاج.",
+          "arMatch": "نشر"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "نموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "Linux",
+          "ar": "لينكس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِنُكس",
+          "note": "نواة نظام تشغيل مفتوحة المصدر تُستخدم في الخوادم والحواسيب والأجهزة الذكية."
+        },
+        {
+          "en": "machine",
+          "ar": "جهاز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَشين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 236.39,
+      "end": 239.09,
+      "en": "whether it's a virtual machine or a Kubernetes cluster",
+      "ar": "سواء كان آلة افتراضية أو عنقود «Kubernetes»",
+      "note": "تُدمج «Kubernetes cluster» كوحدة اصطلاحية واحدة.",
+      "words": [
+        {
+          "en": "whether",
+          "ar": "سواء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذَر",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "virtual machine",
+          "ar": "آلة افتراضية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤِرتشوَل مَشين",
+          "note": "بيئة حاسوبية محاكاة تعمل كخادم مستقل."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "Kubernetes cluster",
+          "ar": "عنقود «Kubernetes»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوبِرنيتيز كلَستَر",
+          "note": "مجموعة خوادم مترابطة تدير تشغيل التطبيقات والحاويات تلقائياً.",
+          "arMatch": "عنقود «Kubernetes»"
+        }
+      ]
+    },
+    {
+      "start": 239.09,
+      "end": 244.09,
+      "en": "using vLLM as a runtime or perhaps a CLI tool.",
+      "ar": "باستخدام «vLLM» كبيئة تشغيل أو ربما كأداة سطر أوامر «CLI».",
+      "note": "",
+      "words": [
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "vLLM",
+          "ar": "في إل إل إم (vLLM)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي إِل إِل إِم",
+          "note": "مكتبة ومُحرك استدلال مفتوح المصدر عالي الكفاءة والسرعة لخدمة وتشغيل النماذج اللغوية الكبيرة."
+        },
+        {
+          "en": "as",
+          "ar": "بصفته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "runtime",
+          "ar": "بيئة تشغيل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رَنتايم",
+          "note": "المحرك البرمجي الذي يدير تنفيذ التطبيق أو النموذج أثناء عمله.",
+          "arMatch": "كبيئة تشغيل"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "perhaps",
+          "ar": "ربما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِرهابس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "CLI tool",
+          "ar": "أداة سطر أوامر «CLI»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سي إِل آي تول",
+          "note": "أداة برمجية تُشغَّل عبر الأوامر النصّية في الطرفية.",
+          "arMatch": "كأداة سطر أوامر «CLI»"
+        }
+      ]
+    },
+    {
+      "start": 244.09,
+      "end": 248.57,
+      "en": "So you can actually use the pip command to do a pip install",
+      "ar": "لذا يمكنك فعلياً استخدام أمر «pip» لتنفيذ التثبيت",
+      "note": "أمر «pip install» يسهّل التثبيت خلال ثوانٍ.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتشوَلي",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "pip command",
+          "ar": "أمر «pip»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِب كَماند",
+          "note": "مدير حزم لغة «Python» لتثبيت المكتبات بسهولة."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "pip install",
+          "ar": "تثبيت «pip»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِب إِنستول",
+          "note": "أمر قياسي لتحميل حزمة برمجية وتثبيتها مباشرة عبر الطرفية."
+        }
+      ]
+    },
+    {
+      "start": 248.79,
+      "end": 253.99,
+      "en": "and point to vLLM in order to use it on your terminal interface,",
+      "ar": "وتوجيهه إلى «vLLM» لاستخدامه من واجهة الطرفية لديك،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "point to",
+          "ar": "توجيه إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بوينت تو",
+          "note": "فعل مركّب يعني الإشارة إلى مسار أو حزمة برمجية محدّدة."
+        },
+        {
+          "en": "vLLM",
+          "ar": "في إل إل إم (vLLM)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي إِل إِل إِم",
+          "note": "مكتبة ومُحرك استدلال مفتوح المصدر عالي الكفاءة والسرعة لخدمة وتشغيل النماذج اللغوية الكبيرة."
+        },
+        {
+          "en": "in order to",
+          "ar": "من أجل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أوردَر تو",
+          "note": "عبارة غائية تعني بهدف تنفيذ أو تفعيل ميزة معيّنة."
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "terminal interface",
+          "ar": "واجهة الطرفية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِرمِنَل إِنتَرڤيس",
+          "note": "الشاشة النصّية التي يتواصل عبرها المطوّر مع النظام بأوامر مباشرة."
+        }
+      ]
+    },
+    {
+      "start": 253.99,
+      "end": 258.59,
+      "en": "and be able to download and serve models with an OpenAI API endpoint",
+      "ar": "والقدرة على تنزيل النماذج وخدمتها عبر نقطة نهاية «OpenAI API»",
+      "note": "توافق «OpenAI API endpoint» يسهّل دمجه في التطبيقات القائمة.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "be able to",
+          "ar": "القدرة على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بي إيبُل تو",
+          "note": "صيغة تدل على الإمكانية أو الاستطاعة العملية."
+        },
+        {
+          "en": "download",
+          "ar": "تنزيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "داونلود",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "serve",
+          "ar": "خدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرڤ",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "OpenAI API endpoint",
+          "ar": "نقطة نهاية «OpenAI API»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبِن إيه آي إيه بي آي إِند بوينت",
+          "note": "رابط برمجي متوافق مع معيار «OpenAI» لربط التطبيقات بالنماذج بسلاسة.",
+          "arMatch": "نقطة نهاية «OpenAI API»"
+        }
+      ]
+    },
+    {
+      "start": 258.59,
+      "end": 261.79,
+      "en": "that's compatible with your existing apps and services.",
+      "ar": "المتوافقة مع تطبيقاتك وخدماتك الحالية.",
+      "note": "",
+      "words": [
+        {
+          "en": "that's",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "compatible with",
+          "ar": "متوافقة مع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَمباتِبُل وِذ",
+          "note": "تعمل بسلاسة مع التطبيقات والخدمات القائمة.",
+          "arMatch": "المتوافقة مع"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "existing",
+          "ar": "الحالية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزِستِنگ",
+          "note": ""
+        },
+        {
+          "en": "apps",
+          "ar": "تطبيقاتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "services",
+          "ar": "خدماتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرڤِسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 261.79,
+      "end": 265.09,
+      "en": "But it's optimized for quantized or compressed models,",
+      "ar": "كما أنه محسَّن للنماذج المكمَّمة أو المضغوطة،",
+      "note": "التكميم يقلّل استهلاك الذاكرة مع حفظ الدقّة.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "optimized",
+          "ar": "محسَّن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبتِمايزد",
+          "note": "مضبوط تقنياً ليعمل بأقصى كفاءة وسرعة ممكنة.",
+          "arMatch": "محسَّن"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "quantized",
+          "ar": "المكمَّمة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوانتايزد",
+          "note": "نماذج جرى تقليص حجمها ودقّة أوزانها لتوفير الذاكرة وتسريع الأداء.",
+          "arMatch": "المكمَّمة"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "compressed",
+          "ar": "المضغوطة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبرِست",
+          "note": "نماذج صُغّر حجمها لتسريع التحميل وخفض الكلفة.",
+          "arMatch": "المضغوطة"
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 265.09,
+      "end": 269.22,
+      "en": "and it helps you to save GPU resources while ensuring model accuracy.",
+      "ar": "ويساعدك على توفير موارد «GPU» مع ضمان دقّة النموذج.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "helps",
+          "ar": "يساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هلبس",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "save",
+          "ar": "توفير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيڤ",
+          "note": ""
+        },
+        {
+          "en": "GPU resources",
+          "ar": "موارد «GPU»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جي بي يو رِسورسِز",
+          "note": "طاقة المعالجة والذاكرة المتوفّرة على بطاقات الرسوميات."
+        },
+        {
+          "en": "while",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "ensuring",
+          "ar": "ضمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنشورِنگ",
+          "note": ""
+        },
+        {
+          "en": "model accuracy",
+          "ar": "دقّة النموذج",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مودِل آكيورَسي",
+          "note": "موثوقية وصحّة مخرجات النموذج بعد الضغط.",
+          "arMatch": "دقّة النموذج"
+        }
+      ]
+    },
+    {
+      "start": 270.09,
+      "end": 273.79,
+      "en": "Now vLLM is among many tools for serving LLMs,",
+      "ar": "والآن يُعدّ «vLLM» من بين أدوات كثيرة لخدمة النماذج اللغوية،",
+      "note": "خاتمة موجزة تلخّص مكانة الأداة في سوق الذكاء الاصطناعي.",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "vLLM",
+          "ar": "في إل إل إم (vLLM)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي إِل إِل إِم",
+          "note": "مكتبة ومُحرك استدلال مفتوح المصدر عالي الكفاءة والسرعة لخدمة وتشغيل النماذج اللغوية الكبيرة."
+        },
+        {
+          "en": "is",
+          "ar": "يُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "among",
+          "ar": "من بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَمَنگ",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "كثيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "tools",
+          "ar": "أدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "serving",
+          "ar": "خدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 273.79,
+      "end": 275.92,
+      "en": "but it's quickly been growing in popularity.",
+      "ar": "لكنه يشهد نمواً سريعاً في الشعبية.",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "quickly",
+          "ar": "سريعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِكلي",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "يشهد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "growing in popularity",
+          "ar": "نمواً في الشعبية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گروِنگ إِن بوبيولارِتي",
+          "note": "تعبير ختامي يصف تزايد الاعتماد على الأداة وانتشارها بسرعة."
+        }
+      ]
+    }
+  ]
+}

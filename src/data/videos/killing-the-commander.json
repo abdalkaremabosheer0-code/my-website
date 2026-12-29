@@ -65,17 +65,18 @@
   ],
   "lines": [
     {
-      "start": 1.8,
-      "end": 6.0,
+      "start": 3,
+      "end": 6.06,
       "en": "Commander Buzume! Our forces have been devastated.",
       "ar": "أيها القائد بوزومي! لقد دمرت قواتنا.",
       "note": "",
       "words": [
         {
-          "en": "Commander",
-          "ar": "القائد",
+          "en": "Commander Buzume",
+          "ar": "القائد بوزومي",
+          "kind": "word",
           "hard": false,
-          "kind": "word"
+          "note": "اسم شخصية القائد العسكري في المشهد التمثيلي."
         },
         {
           "en": "forces",
@@ -89,12 +90,25 @@
           "hard": true,
           "kind": "word",
           "arMatch": "دمرت"
+        },
+        {
+          "en": "Our",
+          "ar": "نا (ضمير ملكية للجمع)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have been",
+          "ar": "قد تمّ",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة المضارع التام المبني للمجهول للدلالة على حدث وقع للتو وما زال أثره قائماً."
         }
       ]
     },
     {
-      "start": 6.78,
-      "end": 12.92,
+      "start": 6.06,
+      "end": 13.04,
       "en": "The enemy is at the edge of the village. There are not many of us left. Should we surrender?",
       "ar": "العدو على مشارف القرية. لم يتبق منا الكثير. هل يجب أن نستسلم؟",
       "note": "",
@@ -107,7 +121,7 @@
         },
         {
           "en": "edge",
-          "ar": "حافة / مشارف",
+          "ar": "مشارف",
           "hard": true,
           "kind": "word",
           "arMatch": "مشارف"
@@ -127,24 +141,79 @@
         },
         {
           "en": "many",
-          "ar": "كثير / عديد",
+          "ar": "الكثير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "left",
-          "ar": "أيسر / غادر",
+          "ar": "متبق",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "على / عند",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من / تخص",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "There are",
+          "ar": "يوجد / هناك",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى وجود جمع، ويُنفى بكلمة 'not' ليصبح بمعنى لا يوجد."
+        },
+        {
+          "en": "not",
+          "ar": "لا / لم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "us",
+          "ar": "نا (ضمير مفعول به للجمع)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Should",
+          "ar": "هل يجب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 16.73,
-      "end": 22.61,
+      "start": 16.19,
+      "end": 22.85,
       "en": "You may surrender, Jango. But I'm afraid that is a luxury I cannot afford.",
       "ar": "يمكنك الاستسلام يا جانغو. لكنني أخشى أن هذه رفاهية لا أستطيع تحملها.",
-      "note": "كلمة cannot تُنطق غالباً مثل can't في الكلام السريع.",
+      "note": "في الكلام السريع تُستبدل cannot غالباً بالاختصار can't.",
       "words": [
         {
           "en": "surrender",
@@ -154,7 +223,7 @@
         },
         {
           "en": "afraid",
-          "ar": "أخشى / للأسف",
+          "ar": "أخشى",
           "hard": false,
           "kind": "word"
         },
@@ -167,7 +236,7 @@
         },
         {
           "en": "afford",
-          "ar": "يتحمّل (مالياً)",
+          "ar": "يتحمّل",
           "hard": true,
           "kind": "word",
           "arMatch": "تحملها"
@@ -177,12 +246,67 @@
           "ar": "لا يستطيع",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "may",
+          "ar": "يمكنك / قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Jango",
+          "ar": "جانغو (اسم الجندي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I'm afraid",
+          "ar": "أخشى أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مهذب شائع لتمهيد خبر غير سار أو رفض لطيف، ولا يعني الخوف الحرفي."
+        },
+        {
+          "en": "that",
+          "ar": "هذه / تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون / هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة (للمفرد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 23.43,
-      "end": 25.65,
+      "start": 22.85,
+      "end": 25.56,
       "en": "You have no idea what they do to warlords.",
       "ar": "ليس لديك فكرة عما يفعلونه بأمراء الحرب.",
       "note": "",
@@ -199,19 +323,56 @@
           "hard": true,
           "kind": "word",
           "arMatch": "أمراء الحرب"
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have no idea",
+          "ar": "ليس لديك أي فكرة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يؤكد الجهل التام بالأمر، وهو أقوى من مجرد 'don't know'."
+        },
+        {
+          "en": "what",
+          "ar": "ما / عما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "يفعلون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى / نحو",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 26.37,
-      "end": 31.55,
+      "start": 25.56,
+      "end": 31.5,
       "en": "If they capture me, they will torture me for weeks. That is no way to go.",
       "ar": "إذا أمسكوا بي، فسوف يعذبونني لأسابيع. هذه ليست طريقة جيدة للموت.",
       "note": "",
       "words": [
         {
           "en": "capture",
-          "ar": "يقبض على / يأسر",
+          "ar": "يأسر",
           "hard": true,
           "kind": "word",
           "arMatch": "أمسكوا بي"
@@ -234,13 +395,56 @@
           "ar": "ليست طريقة جيدة للموت",
           "hard": true,
           "kind": "slang",
-          "arMatch": "طريقة جيدة للموت"
+          "arMatch": "ليست طريقة جيدة للموت",
+          "note": "تعبير مجازي يعني أن هذه طريقة سيئة أو مهينة للموت، وكلمة 'go' هنا تعني الموت."
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لمدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "That",
+          "ar": "هذه / تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون / هي",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 32.55,
-      "end": 42.71,
+      "start": 31.5,
+      "end": 43.41,
       "en": "I want you, my most trusted soldier over the age of eight, to take my life. That is my final order.",
       "ar": "أريدك، جنديي الأكثر ثقة الذي يتجاوز عمره الثامنة، أن تنهي حياتي. هذا هو أمري الأخير.",
       "note": "",
@@ -260,10 +464,11 @@
         },
         {
           "en": "take my life",
-          "ar": "ينهي حياتي (يقتلني)",
+          "ar": "ينهي حياتي",
           "hard": true,
           "kind": "slang",
-          "arMatch": "تنهي حياتي"
+          "arMatch": "تنهي حياتي",
+          "note": "تعبير مجازي مهذب يعني 'يقتلني'، ويُستخدم في المواقف الجادة أو الدرامية."
         },
         {
           "en": "final",
@@ -285,13 +490,13 @@
         },
         {
           "en": "most",
-          "ar": "معظم / الأكثر",
+          "ar": "الأكثر",
           "kind": "word",
           "hard": false
         },
         {
           "en": "age",
-          "ar": "عمر / يتقدّم في السن",
+          "ar": "عمر",
           "kind": "word",
           "hard": false
         },
@@ -300,12 +505,55 @@
           "ar": "ثمانية",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "ك (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "my",
+          "ar": "ي (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "over the age of",
+          "ar": "يتجاوز عمره",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم لتحديد الحد الأدنى للعمر بمعنى أكبر من سن كذا."
+        },
+        {
+          "en": "to",
+          "ar": "أن (حرف مصدري)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "That",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 52.85,
-      "end": 55.19,
+      "start": 43.41,
+      "end": 45.09,
       "en": "What the hell are you doing?",
       "ar": "ماذا تفعل بحق الجحيم؟",
       "note": "",
@@ -315,19 +563,32 @@
           "ar": "ماذا بحق الجحيم (تعجب غاضب)",
           "hard": true,
           "kind": "slang",
-          "arMatch": "بحق الجحيم"
+          "arMatch": "بحق الجحيم",
+          "note": "تعبير عامي غاضب أو مصدوم يُضاف للسؤال لإظهار الدهشة الشديدة أو الانزعاج."
         },
         {
           "en": "doing",
-          "ar": "يفعل / الفعل",
+          "ar": "تفعل",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 57.01,
-      "end": 61.21,
+      "start": 45.09,
+      "end": 61.24,
       "en": "I was trying to kill you, sir. Not with this. There's a gun in the drawer.",
       "ar": "كنت أحاول قتلك يا سيدي. ليس بهذا. هناك مسدس في الدرج.",
       "note": "",
@@ -362,12 +623,78 @@
           "ar": "يحاول",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (حرف مصدري)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "ك (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Not",
+          "ar": "ليس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة / مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "There's",
+          "ar": "هناك / يوجد (اختصار There is)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة (للمفرد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 64.19,
-      "end": 69.17,
+      "start": 63.78,
+      "end": 68.69,
       "en": "So sorry. I'm listening. You missed every vital organ, Jango.",
       "ar": "أنا آسف جدا. أنا أستمع. لقد أخطأت كل عضو حيوي يا جانغو.",
       "note": "",
@@ -402,12 +729,36 @@
           "ar": "كل",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "So",
+          "ar": "جداً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا (اختصار I am)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Jango",
+          "ar": "جانغو (اسم الجندي)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 70.27,
-      "end": 73.51,
+      "start": 68.69,
+      "end": 80.08,
       "en": "Found it. Alright, now kill me, Jango. Hurry! Please!",
       "ar": "وجدته. حسنا، الآن اقتلني يا جانغو. أسرع! أرجوك!",
       "note": "",
@@ -438,15 +789,39 @@
         },
         {
           "en": "please",
-          "ar": "من فضلك / أرجوك",
+          "ar": "أرجوك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ه (ضمير مفعول به لغير العاقل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Jango",
+          "ar": "جانغو (اسم الجندي)",
           "hard": false,
           "kind": "word"
         }
       ]
     },
     {
-      "start": 78.53,
-      "end": 81.79,
+      "start": 80.08,
+      "end": 81.52,
       "en": "Not in the knee! I thought you might want an open casket.",
       "ar": "ليس في الركبة! اعتقدت أنك قد ترغب في نعش مفتوح.",
       "note": "",
@@ -468,19 +843,62 @@
           "ar": "نعش مفتوح (لعرض الجثة)",
           "hard": true,
           "kind": "word",
-          "arMatch": "نعش مفتوح"
+          "arMatch": "نعش مفتوح",
+          "note": "تقليد جنائزي يُترك فيه التابوت مفتوحاً لإلقاء نظرة الوداع على وجه المتوفى."
         },
         {
           "en": "want",
           "ar": "يريد",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "Not",
+          "ar": "ليس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "might",
+          "ar": "قد / ربما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة نكرة (للمفرد)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 82.01,
-      "end": 89.03,
+      "start": 81.52,
+      "end": 88.83,
       "en": "You are an idiot. Don't say that. I did try my best. Shoot me in the head, you imbecile.",
       "ar": "أنت غبي. لا تقل ذلك. لقد بذلت قصارى جهدي. أطلق النار على رأسي، أيها المعتوه.",
       "note": "",
@@ -502,7 +920,8 @@
           "ar": "يبذل قصارى جهده",
           "hard": true,
           "kind": "slang",
-          "arMatch": "بذلت قصارى جهدي"
+          "arMatch": "بذلت قصارى جهدي",
+          "note": "تعبير شائع يعني بذل أقصى ما في الوسع من جهد، و'did' قبله جاءت للتأكيد."
         },
         {
           "en": "shoot",
@@ -518,16 +937,76 @@
         },
         {
           "en": "imbecile",
-          "ar": "معتوه / أحمق",
+          "ar": "معتوه",
           "hard": true,
           "kind": "word",
           "arMatch": "المعتوه"
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة نكرة (للمفرد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Don't",
+          "ar": "لا (اختصار Do not)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "did",
+          "ar": "لقد (فعل مساعد للتأكيد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في / على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 92.75,
-      "end": 98.17,
+      "start": 92.86,
+      "end": 97.53,
       "en": "Goodbye, Commander. You sorry-ass piece of sh...",
       "ar": "وداعا أيها القائد. يا لك من حثالة بائسة...",
       "note": "",
@@ -549,20 +1028,28 @@
           "ar": "بائس (شتيمة)",
           "hard": true,
           "kind": "slang",
-          "arMatch": "بائسة"
+          "arMatch": "بائسة",
+          "note": "صفة عامية قاسية تُستخدم للتحقير بمعنى بائس أو مثير للشفقة."
         },
         {
           "en": "piece of sh...",
           "ar": "حثالة (شتيمة)",
           "hard": true,
           "kind": "slang",
-          "arMatch": "حثالة"
+          "arMatch": "حثالة",
+          "note": "شتيمة عامية مبتورة في هذا المشهد للسباب الشديد بمعنى شخص عديم القيمة."
+        },
+        {
+          "en": "You",
+          "ar": "أنت / يا لك من",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 101.25,
-      "end": 108.21,
+      "start": 100.68,
+      "end": 108.16,
       "en": "Did you just insult me as you were about to fire? Oh, well, you had insulted me earlier.",
       "ar": "هل أهنتني للتو بينما كنت على وشك إطلاق النار؟ حسنا، لقد أهنتني في وقت سابق.",
       "note": "",
@@ -578,7 +1065,8 @@
           "ar": "على وشك",
           "hard": true,
           "kind": "slang",
-          "arMatch": "على وشك"
+          "arMatch": "على وشك",
+          "note": "تعبير شائع يأتي قبل الفعل للدلالة على أن شيئاً ما كان سيحدث في اللحظة التالية مباشرة."
         },
         {
           "en": "fire",
@@ -598,12 +1086,61 @@
           "ar": "سابقاً",
           "hard": false,
           "kind": "word"
+        },
+        {
+          "en": "Did",
+          "ar": "هل (فعل مساعد للماضي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "للتو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "were",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Oh, well",
+          "ar": "حسناً، لا بأس",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير محادثة يُقال عند تقبل موقف محبط أو تبرير أمر وقع بالفعل."
+        },
+        {
+          "en": "had",
+          "ar": "قد (فعل مساعد للماضي التام)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 108.77,
-      "end": 113.33,
+      "start": 108.16,
+      "end": 112.81,
       "en": "I thought you would be dead. Oh, so sorry.",
       "ar": "ظننت أنك ستكون ميتا. أوه، أنا آسف جدا.",
       "note": "",
@@ -625,12 +1162,48 @@
           "ar": "آسف",
           "hard": false,
           "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "would",
+          "ar": "سوف (للمستقبل في الماضي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Oh",
+          "ar": "أوه (تعبير تعجب)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "so",
+          "ar": "جداً",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 116.67,
-      "end": 121.87,
+      "start": 116.22,
+      "end": 121.63,
       "en": "Stop stomping! What the hell are you doing? Gun is empty. Would you like I stab you again?",
       "ar": "توقف عن الدوس! ماذا تفعل بحق الجحيم؟ المسدس فارغ. هل تريدني أن أطعنك مرة أخرى؟",
       "note": "",
@@ -647,7 +1220,8 @@
           "ar": "ماذا بحق الجحيم (تعجب غاضب)",
           "hard": true,
           "kind": "slang",
-          "arMatch": "بحق الجحيم"
+          "arMatch": "بحق الجحيم",
+          "note": "تعبير عامي غاضب يُضاف للسؤال لإظهار الدهشة الشديدة أو الانزعاج."
         },
         {
           "en": "gun",
@@ -682,21 +1256,52 @@
         },
         {
           "en": "doing",
-          "ar": "يفعل / الفعل",
+          "ar": "تفعل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "like",
-          "ar": "مثل / يحب",
+          "ar": "تريد",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Would you like",
+          "ar": "هل تود / هل تريد",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة مهذبة للعرض أو السؤال عمّا يريده الشخص، وتُتبع عادةً بعبارة 'me to' في الإنجليزية الفصيحة."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 121.87,
-      "end": 126.39,
+      "start": 121.63,
+      "end": 126.25,
       "en": "No, no, no, please! Jango, there are bullets. They are over there.",
       "ar": "لا، لا، لا، أرجوك! جانغو، هناك رصاصات. إنها هناك.",
       "note": "",
@@ -713,12 +1318,50 @@
           "hard": true,
           "kind": "word",
           "arMatch": "رصاصات"
+        },
+        {
+          "en": "No",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Jango",
+          "ar": "جانغو (اسم الجندي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there are",
+          "ar": "هناك / يوجد",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى وجود أشياء جمع في مكان ما."
+        },
+        {
+          "en": "They",
+          "ar": "إنها / هم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "over there",
+          "ar": "هناك (في ذلك المكان)",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مكاني شائع للإشارة إلى موضع بعيد نسبياً عن المتحدث."
         }
       ]
     },
     {
-      "start": 128.13,
-      "end": 130.91,
+      "start": 126.25,
+      "end": 130.67,
       "en": "Jango, please, hurry. I am in agony.",
       "ar": "جانغو، أرجوك، أسرع. أنا أتألم بشدة.",
       "note": "",
@@ -738,15 +1381,39 @@
         },
         {
           "en": "please",
-          "ar": "من فضلك / أرجوك",
+          "ar": "أرجوك",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "Jango",
+          "ar": "جانغو (اسم الجندي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "am",
+          "ar": "أكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في (حالة)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 134.41,
-      "end": 139.29,
+      "start": 133.68,
+      "end": 139.09,
       "en": "What the blazes, man? I thought I could kill you very quick by hitting you with that big cooking pot.",
       "ar": "ما هذا بحق الجحيم يا رجل؟ اعتقدت أنه يمكنني قتلك بسرعة كبيرة بضربك بوعاء الطبخ الكبير هذا.",
       "note": "",
@@ -756,7 +1423,8 @@
           "ar": "ما هذا بحق الجحيم (تعجب)",
           "hard": true,
           "kind": "slang",
-          "arMatch": "ما هذا بحق الجحيم"
+          "arMatch": "ما هذا بحق الجحيم",
+          "note": "تعبير عامي قديم أو لطيف نسبياً بديل عن 'What the hell' لإظهار الصدمة أو الحيرة."
         },
         {
           "en": "thought",
@@ -800,12 +1468,54 @@
           "ar": "كبير",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "could",
+          "ar": "يمكنني / استطعت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "ك (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة / عن طريق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام / مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "هذا / ذلك",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 139.45,
-      "end": 141.91,
+      "start": 139.09,
+      "end": 141.64,
       "en": "Oh, my God, would you please, I mean, please get it over with.",
       "ar": "يا إلهي، هل يمكنك أرجوك، أعني، أرجوك أن تنهي الأمر.",
       "note": "",
@@ -818,34 +1528,54 @@
         },
         {
           "en": "mean",
-          "ar": "يقصد / أعني",
+          "ar": "أعني",
           "hard": false,
           "kind": "word"
         },
         {
           "en": "get it over with",
-          "ar": "ينهي الأمر (ليخلص منه)",
+          "ar": "ينهي الأمر",
           "hard": true,
           "kind": "slang",
-          "arMatch": "تنهي الأمر"
+          "arMatch": "تنهي الأمر",
+          "note": "فعل اصطلاحي شائع يعني إنجاز أمر مزعج أو شاق بسرعة للانتهاء منه والراحة."
         },
         {
           "en": "God",
-          "ar": "يا إلهي / الله",
+          "ar": "يا إلهي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "please",
-          "ar": "من فضلك / أرجوك",
+          "ar": "أرجوك",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "هل يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I mean",
+          "ar": "أعني",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط شائعة في الحديث لتصحيح الكلام أو توضيح المقصود بدقة أكثر."
         }
       ]
     },
     {
-      "start": 142.35,
-      "end": 147.77,
+      "start": 141.64,
+      "end": 149.87,
       "en": "I did not find the bullets. But better, boiling hot water. What are you going to do with it?",
       "ar": "لم أجد الرصاصات. لكن الأفضل، ماء مغلي. ماذا ستفعل به؟",
       "note": "عبارة going to تُنطق غالباً gonna في الكلام غير الرسمي.",
@@ -889,15 +1619,88 @@
         },
         {
           "en": "going",
-          "ar": "ذاهب / سوف",
+          "ar": "سوف",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "did",
+          "ar": "لم (فعل مساعد للماضي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "not",
+          "ar": "لا / لم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "What",
+          "ar": "ماذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم للتعبير عن النية أو المستقبل القريب، وتُنطق غالباً 'gonna' في الكلام السريع."
+        },
+        {
+          "en": "do",
+          "ar": "تفعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع / باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ه (ضمير لغير العاقل)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 149.69,
-      "end": 157.03,
+      "start": 149.87,
+      "end": 157.2,
       "en": "I surrender! I am the General Dominic Buccine! Commander, don't go! They'll torture you!",
       "ar": "أنا أستسلم! أنا الجنرال دومينيك بوتشيني! أيها القائد، لا تذهب! سوف يعذبونك!",
       "note": "",
@@ -927,6 +1730,55 @@
           "ar": "القائد",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "am",
+          "ar": "أكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Dominic Buccine",
+          "ar": "دومينيك بوتشيني",
+          "kind": "word",
+          "hard": false,
+          "note": "اسم شخصية الجنرال في المشهد التمثيلي."
+        },
+        {
+          "en": "don't",
+          "ar": "لا (اختصار Do not)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "go",
+          "ar": "تذهب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "They'll",
+          "ar": "سوف (اختصار They will)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "ك (ضمير مفعول به)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     }

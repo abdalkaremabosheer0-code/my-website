@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { CURATED } from '../data/videos.js'
-import { MUSIC_TRACKS } from '../data/music.js'
+import { CURATED, getCachedVideo, loadVideoById } from '../data/videos.js'
+import { MUSIC_INDEX } from 'virtual:sayit-music-index'
 import { categoryOf } from '../data/categories.js'
 import { englishSegments, arabicSegments } from '../lib/highlight.js'
 import './VideoShadowing.css'
@@ -27,7 +27,9 @@ function loadJson(key, fallback) {
 
 function saveJson(key, value) {
   try {
-    localStorage.setItem(key, JSON.stringify(value))
+    const next = JSON.stringify(value)
+    if (localStorage.getItem(key) === next) return
+    localStorage.setItem(key, next)
   } catch {
     /* ignore */
   }
@@ -50,7 +52,7 @@ let ytPromise = null
 function loadYT() {
   if (window.YT && window.YT.Player) return Promise.resolve(window.YT)
   if (ytPromise) return ytPromise
-  ytPromise = new Promise((resolve) => {
+  ytPromise = new Promise((resolve, reject) => {
     const prev = window.onYouTubeIframeAPIReady
     window.onYouTubeIframeAPIReady = () => {
       if (prev) prev()
@@ -58,6 +60,10 @@ function loadYT() {
     }
     const s = document.createElement('script')
     s.src = 'https://www.youtube.com/iframe_api'
+    s.onerror = () => {
+      ytPromise = null
+      reject(new Error('YouTube API failed to load'))
+    }
     document.head.appendChild(s)
   })
   return ytPromise
@@ -95,10 +101,6 @@ function hear(text) {
 
 function noticeText(code) {
   switch (code) {
-    case 'mic-blocked':
-      return 'المايك مغلق. اضغط على رمز القفل بجانب الرابط وفعّل الميكروفون، ثم جرّب.'
-    case 'rec-unsupported':
-      return 'متصفحك لا يدعم التسجيل. جرّب Chrome أو Edge.'
     case 'embed-blocked':
       return 'صاحب هذا الفيديو لا يسمح بتشغيله خارج يوتيوب. اضغط «Watch on YouTube» أو اختر فيديو آخر.'
     case 'video-missing':
@@ -107,8 +109,6 @@ function noticeText(code) {
       return 'تعذر تشغيل الفيديو. تأكد من الإنترنت وجرّب مرة ثانية.'
     case 'player-slow':
       return 'الفيديو تأخر بالتحميل. اضغط هنا لإعادة المحاولة أو تأكد من الإنترنت.'
-    case 'auto-pause-on':
-      return 'التوقف التلقائي مفعّل — سيتوقف الفيديو بعد كل جملة لتعيدها بصوتك.'
     case 'link-copied':
       return 'تم نسخ رابط هذا الفيديو للمشاركة ✓'
     default:
@@ -126,8 +126,6 @@ function Icon({ name }) {
       return <svg {...c}><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>
     case 'eye-off':
       return <svg {...c}><path d="M3 3l18 18" /><path d="M10.6 6.1A10 10 0 0 1 12 6c6.4 0 10 6 10 6a17 17 0 0 1-3.2 3.9" /><path d="M6.6 6.6A17 17 0 0 0 2 12s3.6 7 10 7a9.7 9.7 0 0 0 4-.9" /></svg>
-    case 'mic':
-      return <svg {...c}><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0" /><path d="M12 18v3" /></svg>
     case 'loop':
       return <svg {...c}><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 0 1 3-3h15" /><path d="M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 0 1-3 3H3" /></svg>
     case 'prev':
@@ -146,8 +144,6 @@ function Icon({ name }) {
       return <svg {...c} width="18" height="18"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
     case 'play-fill':
       return <svg {...c} width="22" height="22"><path d="M7 5v14l12-7z" fill="currentColor" stroke="none" /></svg>
-    case 'pause-line':
-      return <svg {...c}><rect x="5" y="4" width="4" height="16" rx="1" /><rect x="15" y="4" width="4" height="16" rx="1" /></svg>
     case 'list':
       return <svg {...c}><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg>
     case 'heart':
@@ -160,6 +156,54 @@ function Icon({ name }) {
       return null
   }
 }
+
+const VideoCardsGrid = memo(function VideoCardsGrid({ items, currentId, progress, favs, onSelect, onToggleFav }) {
+  return (
+    <div className="vs-cards">
+      {items.map((v) => {
+        const st = videoStatus(v, progress)
+        const isActiveCard = v.id === currentId
+        return (
+          <button key={v.id} className={`vs-card ${isActiveCard ? 'on' : ''}`} onClick={() => onSelect(v.id)}>
+            <span className="vs-thumb">
+              <img src={`https://i.ytimg.com/vi/${v.ytId}/mqdefault.jpg`} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none' }} />
+              <span className="vs-thumb-scrim" />
+              <span className="vs-play-hover" aria-hidden="true"><Icon name="play-fill" /></span>
+              {isActiveCard && <span className="vs-now">Playing</span>}
+              {st.label && <span className={`vs-card-state ${st.state}`}>{st.label}</span>}
+              <span
+                role="button"
+                tabIndex={0}
+                className={`vs-fav-badge ${favs.has(v.id) ? 'on' : ''}`}
+                aria-label="Toggle favorite"
+                onClick={(e) => { e.stopPropagation(); onToggleFav(v.id) }}
+                onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); onToggleFav(v.id) } }}
+              >
+                {favs.has(v.id) ? '♥' : '♡'}
+              </span>
+              <img className="vs-badge" src={`/images/${categoryOf(v.category).icon}`} alt="" loading="lazy" decoding="async" />
+              <em className="vs-dur">{Math.floor(v.stats.durationSec / 60)}:{String(v.stats.durationSec % 60).padStart(2, '0')}</em>
+              {st.pct > 0 && (
+                <span className="vs-prog"><i style={{ width: `${st.pct}%` }} /></span>
+              )}
+            </span>
+            <span className="vs-card-body">
+              <span className="vs-card-title">{v.title}</span>
+              {v.titleAr && <span className="vs-card-ar" dir="rtl">{v.titleAr}</span>}
+              <span className="vs-card-meta">
+                <span>{v.stats.sentences} sentences</span>
+                <i>·</i>
+                <span>{v.stats.difficulty}</span>
+                <i>·</i>
+                <span>{v.credit}</span>
+              </span>
+            </span>
+          </button>
+        )
+      })}
+    </div>
+  )
+})
 
 export default function VideoShadowing() {
   const navigate = useNavigate()
@@ -177,8 +221,24 @@ export default function VideoShadowing() {
   const [statusFilter, setStatusFilter] = useState('all')
   const [sortBy, setSortBy] = useState('default')
   const [limit, setLimit] = useState(12)
-  const current = videos.find((v) => v.id === currentId) || videos[0] || null
+  const currentMeta = videos.find((v) => v.id === currentId) || videos[0] || null
+  const [, setLessonTick] = useState(0)
+  const fullLesson = currentMeta ? getCachedVideo(currentMeta.id) : null
+  const lessonLoading = Boolean(currentMeta && !fullLesson)
+  useEffect(() => {
+    if (!currentMeta || getCachedVideo(currentMeta.id)) return undefined
+    let cancelled = false
+    loadVideoById(currentMeta.id)
+      .catch(() => null)
+      .then(() => { if (!cancelled) setLessonTick((n) => n + 1) })
+    return () => { cancelled = true }
+  }, [currentMeta])
+  const current = useMemo(
+    () => (currentMeta ? fullLesson || { ...currentMeta, lines: [] } : null),
+    [currentMeta, fullLesson],
+  )
   const lines = current ? current.lines : []
+  const currentKey = current ? current.id : ''
 
   const [ready, setReady] = useState(false)
   const [active, setActive] = useState(-1) // الجملة المنطوقة الآن فقط (-1 أثناء الصمت)
@@ -207,11 +267,16 @@ export default function VideoShadowing() {
   const liveRef = useRef({})
   const segRef = useRef(null)
   const seekLockRef = useRef(null)
+  const seekTimerRef = useRef(null)
   const activeRef = useRef(-1)
   const cursorRef = useRef(-1)
   const activeVidRef = useRef(current ? current.id : '')
+  const switchingRef = useRef(false)
+  const lastRetryKeyRef = useRef(0)
   const jumpRef = useRef((() => {
-    const at = Number(new URLSearchParams(window.location.search).get('at'))
+    const raw = new URLSearchParams(window.location.search).get('at')
+    if (raw === null || raw.trim() === '') return null
+    const at = Number(raw)
     return Number.isFinite(at) && at >= 0 ? { start: at } : null
   })())
   const actionsRef = useRef({})
@@ -224,18 +289,21 @@ export default function VideoShadowing() {
   const isSilent = started && displayIdx === -1
 
   // تعيين لون مميز لكل متحدث في حال وجود حقل speaker
-  const speakerOrder = []
-  lines.forEach((l) => {
-    if (l.speaker && !speakerOrder.includes(l.speaker)) speakerOrder.push(l.speaker)
-  })
+  const speakerOrder = useMemo(() => {
+    const order = []
+    lines.forEach((l) => {
+      if (l.speaker && !order.includes(l.speaker)) order.push(l.speaker)
+    })
+    return order
+  }, [lines])
   const speakerSlot = line && line.speaker ? speakerOrder.indexOf(line.speaker) % 2 : -1
 
   const hiddenEn = !showEn && !peekEn
   const hiddenAr = !showAr && !peekAr
-  const cats = Array.from(new Set(videos.map((v) => v.category)))
+  const cats = useMemo(() => Array.from(new Set(videos.map((v) => v.category))), [videos])
   const plain = (t) => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
   const needle = plain(q)
-  const filtered = videos.filter((v) => {
+  const filtered = useMemo(() => videos.filter((v) => {
     if (cat !== 'all' && v.category !== cat) return false
     if (diff !== 'all' && v.stats.difficulty !== diff) return false
     if (len !== 'all' && v.stats.length !== len) return false
@@ -243,14 +311,15 @@ export default function VideoShadowing() {
     if (statusFilter !== 'all' && statusFilter !== 'fav' && videoStatus(v, progress).state !== statusFilter) return false
     if (!needle) return true
     return plain(`${v.title} ${v.titleAr || ''} ${(v.tags || []).join(' ')} ${categoryOf(v.category).label} ${v.credit || ''}`).includes(needle)
-  })
-  const shown = [...filtered].sort((a, b) => {
+  }), [videos, cat, diff, len, statusFilter, favs, progress, needle])
+  const shown = useMemo(() => [...filtered].sort((a, b) => {
     if (sortBy === 'newest') return (b.order || 0) - (a.order || 0)
     if (sortBy === 'shortest') return a.stats.durationSec - b.stats.durationSec
     if (sortBy === 'easiest') return DIFF_RANK[a.stats.difficulty] - DIFF_RANK[b.stats.difficulty] || a.stats.wpm - b.stats.wpm
     if (sortBy === 'hardest') return DIFF_RANK[b.stats.difficulty] - DIFF_RANK[a.stats.difficulty] || b.stats.wpm - a.stats.wpm
     return 0
-  })
+  }), [filtered, sortBy])
+  const visibleCards = useMemo(() => shown.slice(0, limit), [shown, limit])
   const hasActiveFilter = cat !== 'all' || diff !== 'all' || len !== 'all' || statusFilter !== 'all' || Boolean(needle) || sortBy !== 'default'
 
   liveRef.current = { lines, loopIdx, ytId, speed, videoId: current ? current.id : '' }
@@ -266,16 +335,19 @@ export default function VideoShadowing() {
     return () => window.removeEventListener('sayit:synced', refresh)
   }, [])
 
-  useEffect(() => saveJson(WORDS_KEY, myWords), [myWords])
-  useEffect(() => saveJson(KNOWN_KEY, Array.from(known)), [known])
-  useEffect(() => saveJson(LAST_KEY, currentId), [currentId])
-  useEffect(() => saveJson(PROG_KEY, progress), [progress])
-  useEffect(() => saveJson(FAVS_KEY, Array.from(favs)), [favs])
+  const didMountRef = useRef(false)
+  useEffect(() => { if (didMountRef.current) saveJson(WORDS_KEY, myWords) }, [myWords])
+  useEffect(() => { if (didMountRef.current) saveJson(KNOWN_KEY, Array.from(known)) }, [known])
+  useEffect(() => { saveJson(LAST_KEY, currentId) }, [currentId])
+  useEffect(() => { if (didMountRef.current) saveJson(PROG_KEY, progress) }, [progress])
+  useEffect(() => { if (didMountRef.current) saveJson(FAVS_KEY, Array.from(favs)) }, [favs])
+  useEffect(() => { didMountRef.current = true }, [])
   useEffect(() => {
     if (!currentId) return
     const url = new URL(window.location.href)
     if (url.searchParams.get('v') !== currentId) {
       url.searchParams.set('v', currentId)
+      url.searchParams.delete('at')
       window.history.replaceState(null, '', url.pathname + url.search)
     }
   }, [currentId])
@@ -296,9 +368,11 @@ export default function VideoShadowing() {
   useEffect(() => {
     if (!ytId) return undefined
     let cancelled = false
+    const forceRebuild = retryKey !== lastRetryKeyRef.current
+    lastRetryKeyRef.current = retryKey
     loadYT().then((YT) => {
       if (cancelled) return
-      if (playerRef.current && retryKey === 0) {
+      if (playerRef.current && !forceRebuild) {
         if (readyRef.current) playerRef.current.cueVideoById(ytId)
         return
       }
@@ -308,6 +382,7 @@ export default function VideoShadowing() {
         readyRef.current = false
         setReady(false)
       }
+      if (!wrapRef.current) return
       const holder = document.createElement('div')
       wrapRef.current.innerHTML = ''
       wrapRef.current.appendChild(holder)
@@ -321,6 +396,7 @@ export default function VideoShadowing() {
         },
         events: {
           onReady: (e) => {
+            if (cancelled) return
             readyRef.current = true
             setReady(true)
             const want = liveRef.current.ytId
@@ -334,6 +410,7 @@ export default function VideoShadowing() {
             }
           },
           onError: (e) => {
+            if (cancelled) return
             const c = e.data
             if (c === 101 || c === 150) setNotice('embed-blocked')
             else if (c === 100 || c === 2) setNotice('video-missing')
@@ -341,6 +418,8 @@ export default function VideoShadowing() {
           },
         },
       })
+    }).catch(() => {
+      if (!cancelled) setNotice('player-error')
     })
     return () => {
       cancelled = true
@@ -351,13 +430,15 @@ export default function VideoShadowing() {
   useEffect(() => {
     if (ready || !ytId) return undefined
     const t = setTimeout(() => {
-      if (!readyRef.current) setNotice('player-slow')
+      if (!readyRef.current) setNotice((cur) => cur || 'player-slow')
     }, 15000)
     return () => clearTimeout(t)
   }, [ready, ytId, retryKey])
 
   // إعادة ضبط عند تغيير الفيديو
   useEffect(() => {
+    if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
+    seekLockRef.current = null
     segRef.current = null
     activeRef.current = -1
     cursorRef.current = -1
@@ -367,7 +448,7 @@ export default function VideoShadowing() {
     setStarted(false)
     setLoopIdx(null)
     setPop(null)
-  }, [ytId, current])
+  }, [ytId, currentKey])
 
   // سرعة التشغيل
   useEffect(() => {
@@ -377,7 +458,7 @@ export default function VideoShadowing() {
 
   // الانتقال إلى كلمة محفوظة (قد يتطلب تبديل الفيديو أولاً)
   useEffect(() => {
-    if (!ready || !jumpRef.current) return undefined
+    if (!ready || !jumpRef.current || !lines.length) return undefined
     const t = setTimeout(() => {
       const w = jumpRef.current
       jumpRef.current = null
@@ -403,7 +484,7 @@ export default function VideoShadowing() {
       }
     }, 350)
     return () => clearTimeout(t)
-  }, [ready, ytId])
+  }, [ready, ytId, lines.length])
 
   // المؤقت: تحديد الجملة المنطوقة بدقة (تبقى فارغة تماماً أثناء الهدوء/الصمت)
   useEffect(() => {
@@ -413,21 +494,50 @@ export default function VideoShadowing() {
       if (!readyRef.current || !p || !p.getCurrentTime || !L.lines.length) return
       const t = p.getCurrentTime()
       const state = p.getPlayerState ? p.getPlayerState() : -1
+      if (switchingRef.current) {
+        const loadedId = p.getVideoData ? p.getVideoData()?.video_id : ''
+        if ((loadedId && loadedId === L.ytId) || state === 5 || t < 0.25) {
+          switchingRef.current = false
+        } else {
+          return
+        }
+      }
       const playingNow = state === 1
       if (playingNow || t > 0.05) setStarted(true)
 
       const lock = seekLockRef.current
       if (lock) {
-        if (Math.abs(t - lock.target) <= 0.65 || Date.now() > lock.until) {
+        const nowMs = Date.now()
+        if (lock.pending) return
+        const st = p.getPlayerState ? p.getPlayerState() : 1
+        const inTarget = t >= lock.start - 0.15 && t <= lock.end + 0.15
+        if ((nowMs >= lock.minUntil && st !== 3 && inTarget) || nowMs > lock.until) {
           seekLockRef.current = null
         } else {
+          return
+        }
+      }
+      if (state === 3) return
+
+      const seg = segRef.current
+      if (seg && playingNow && t >= seg.end + TAIL) {
+        p.pauseVideo()
+        segRef.current = null
+        return
+      }
+      if (!seg && L.loopIdx != null && playingNow) {
+        const ln = L.lines[L.loopIdx]
+        if (ln && t >= ln.end + TAIL) {
+          const target = Math.max(0, ln.start)
+          seekLockRef.current = { idx: L.loopIdx, target, start: ln.start, end: ln.end, pending: false, minUntil: Date.now() + 300, until: Date.now() + 2400 }
+          p.seekTo(target, true)
           return
         }
       }
 
       let idx = -1
       for (let i = 0; i < L.lines.length; i++) {
-        if (t >= L.lines[i].start && t <= L.lines[i].end) {
+        if (t >= L.lines[i].start && (i === L.lines.length - 1 ? t <= L.lines[i].end : t < L.lines[i].end)) {
           idx = i
           break
         }
@@ -461,17 +571,6 @@ export default function VideoShadowing() {
         setActive(idx)
         setPeekEn(false)
         setPeekAr(false)
-      }
-
-      const seg = segRef.current
-      if (seg && playingNow && t >= seg.end + TAIL) {
-        p.pauseVideo()
-        segRef.current = null
-        return
-      }
-      if (!seg && L.loopIdx != null && playingNow) {
-        const ln = L.lines[L.loopIdx]
-        if (ln && t >= ln.end + TAIL) p.seekTo(Math.max(0, ln.start - LEAD), true)
       }
     }, 100)
     return () => clearInterval(id)
@@ -531,6 +630,8 @@ export default function VideoShadowing() {
   // تنظيف عند مغادرة الصفحة
   useEffect(() => {
     return () => {
+      if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
+      seekLockRef.current = null
       if ('speechSynthesis' in window) window.speechSynthesis.cancel()
       if (playerRef.current && playerRef.current.destroy) {
         try {
@@ -548,10 +649,12 @@ export default function VideoShadowing() {
   const lineStartTarget = (list, i) => {
     const ln = list[i]
     const prevEnd = i > 0 ? list[i - 1].end : 0
-    return Math.max(0, Math.max(prevEnd + 0.02, ln.start - 0.05))
+    const safe = Math.max(0, Math.max(prevEnd + 0.02, ln.start + 0.02))
+    return Math.min(safe, ln.end)
   }
 
   const playLine = (i) => {
+    if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
     const p = playerRef.current
     const list = liveRef.current.lines
     const ln = list[i]
@@ -559,7 +662,7 @@ export default function VideoShadowing() {
     const target = lineStartTarget(list, i)
     setPop(null)
     segRef.current = { idx: i, end: ln.end }
-    seekLockRef.current = { idx: i, target, until: Date.now() + 900 }
+    seekLockRef.current = { idx: i, target, start: ln.start, end: ln.end, pending: false, minUntil: Date.now() + 300, until: Date.now() + 2400 }
     activeRef.current = i
     cursorRef.current = i
     activeVidRef.current = liveRef.current.videoId
@@ -575,9 +678,12 @@ export default function VideoShadowing() {
     if (i < 0 || i >= L.length) return
     const p = playerRef.current
     if (!p || !readyRef.current) return
+    const ln = L[i]
     const target = lineStartTarget(L, i)
     segRef.current = null
-    seekLockRef.current = { idx: i, target, until: Date.now() + 900 }
+    setLoopIdx(null)
+    if (seekTimerRef.current) clearTimeout(seekTimerRef.current)
+    seekLockRef.current = { idx: i, target, start: ln.start, end: ln.end, pending: true, minUntil: Date.now() + 500, until: Date.now() + 2600 }
     setPop(null)
     activeRef.current = i
     cursorRef.current = i
@@ -585,8 +691,15 @@ export default function VideoShadowing() {
     setActive(i)
     setCursor(i)
     setStarted(true)
-    p.seekTo(target, true)
-    p.playVideo()
+    seekTimerRef.current = setTimeout(() => {
+      seekTimerRef.current = null
+      const pl = playerRef.current
+      if (!pl || !readyRef.current) return
+      const nowMs = Date.now()
+      seekLockRef.current = { idx: i, target, start: ln.start, end: ln.end, pending: false, minUntil: nowMs + 320, until: nowMs + 2400 }
+      pl.seekTo(target, true)
+      pl.playVideo()
+    }, 180)
   }
 
   const replay = () => {
@@ -614,7 +727,7 @@ export default function VideoShadowing() {
   actionsRef.current = {
     togglePlay,
     next: () => goTo(cursorRef.current + 1),
-    prev: () => goTo(Math.max(0, cursorRef.current - 1)),
+    prev: () => goTo(activeRef.current >= 0 ? Math.max(0, activeRef.current - 1) : Math.max(0, cursorRef.current)),
     replay,
     loop: toggleLoop,
     close: () => {
@@ -678,13 +791,13 @@ export default function VideoShadowing() {
     setMyWords((list) => list.filter((w) => (target.id ? w.id !== target.id : w !== target)))
 
   const canJumpToWord = (w) =>
-    Boolean(w && w.videoId && (videos.some((v) => v.id === w.videoId) || MUSIC_TRACKS.some((m) => m.id === w.videoId)))
+    Boolean(w && w.videoId && (videos.some((v) => v.id === w.videoId) || MUSIC_INDEX.some((m) => m.id === w.videoId)))
 
   const jumpTo = (w) => {
     setDrawer(false)
     const inVideos = videos.some((v) => v.id === w.videoId)
     if (!inVideos) {
-      if (MUSIC_TRACKS.some((m) => m.id === w.videoId)) {
+      if (MUSIC_INDEX.some((m) => m.id === w.videoId)) {
         navigate(`/music?t=${encodeURIComponent(w.videoId)}&at=${w.start}`)
       }
       return
@@ -705,6 +818,11 @@ export default function VideoShadowing() {
   }
 
   const selectVideo = (id, scrollTop = false) => {
+    switchingRef.current = true
+    if (playerRef.current && playerRef.current.pauseVideo) {
+      try { playerRef.current.pauseVideo() } catch { /* ignore */ }
+    }
+    if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
     seekLockRef.current = null
     segRef.current = null
     activeRef.current = -1
@@ -735,19 +853,22 @@ export default function VideoShadowing() {
     setLimit(12)
   }
 
-  const enSegs = line ? englishSegments(line, known) : []
-  const arSegs = line ? arabicSegments(line, known) : []
+  const enSegs = useMemo(() => (line ? englishSegments(line, known) : []), [line, known])
+  const arSegs = useMemo(() => (line ? arabicSegments(line, known) : []), [line, known])
   const navBase = active >= 0 ? active : cursor
 
   const popClass = (kind) => (kind === 'slang' ? 'hl-slang' : 'hl-word')
-  const toggleFav = (id) => {
+  const toggleFav = useCallback((id) => {
     setFavs((prev) => {
       const next = new Set(prev)
       if (next.has(id)) next.delete(id)
       else next.add(id)
       return next
     })
-  }
+  }, [])
+  const selectVideoRef = useRef(null)
+  selectVideoRef.current = selectVideo
+  const onSelectCard = useCallback((id) => selectVideoRef.current(id, true), [])
   const shareCurrent = async () => {
     try {
       await navigator.clipboard.writeText(window.location.href)
@@ -805,7 +926,7 @@ export default function VideoShadowing() {
           <div className="vs-left">
             <div className="vs-player-card">
               <div className="vs-player" ref={wrapRef} />
-              {!ready && (
+              {!ready && !['embed-blocked', 'video-missing', 'player-error'].includes(notice) && (
                 <div className="vs-loading">
                   <img src="/images/prop-filmstrip.png" alt="" />
                   <span>Loading player…</span>
@@ -822,7 +943,7 @@ export default function VideoShadowing() {
               {displayIdx >= 0 && (
                 <span className="vs-line-idx">{displayIdx + 1} / {lines.length}</span>
               )}
-              <button className="vs-arrow" onClick={() => goTo(Math.max(0, navBase - 1))} disabled={navBase <= 0} aria-label="Previous sentence" title="Previous (←)"><Icon name="prev" /></button>
+              <button className="vs-arrow" onClick={() => goTo(activeRef.current >= 0 ? Math.max(0, activeRef.current - 1) : Math.max(0, cursorRef.current >= 0 ? cursorRef.current : cursor))} disabled={active >= 0 ? active <= 0 : cursor < 0} aria-label="Previous sentence" title="Previous (←)"><Icon name="prev" /></button>
 
               <div className={`vs-en ${hiddenEn ? 'blur' : ''}`} onClick={() => hiddenEn && setPeekEn(true)}>
                 {line ? (
@@ -847,11 +968,11 @@ export default function VideoShadowing() {
                     )}
                   </div>
                 ) : isSilent ? null : (
-                  <span className="vs-idle">Press play, or tap the video.</span>
+                  <span className="vs-idle">{lessonLoading ? 'Loading transcript…' : 'Press play, or tap the video.'}</span>
                 )}
               </div>
 
-              <button className="vs-arrow" onClick={() => goTo(navBase + 1)} disabled={navBase >= lines.length - 1} aria-label="Next sentence" title="Next (→)"><Icon name="next" /></button>
+              <button className="vs-arrow" onClick={() => goTo((cursorRef.current >= 0 ? cursorRef.current : navBase) + 1)} disabled={navBase >= lines.length - 1} aria-label="Next sentence" title="Next (→)"><Icon name="next" /></button>
 
               {pop && (
                 <div className="vs-pop" style={{ left: pop.left, top: pop.top }} role="dialog">
@@ -859,12 +980,12 @@ export default function VideoShadowing() {
                   <button className="vs-pop-x" onClick={() => setPop(null)} aria-label="Close"><Icon name="close" /></button>
                   <div className={`vs-pop-word ${pop.hard ? popClass(pop.kind) : ''}`}>{pop.text}</div>
                   {pop.entry ? (
-                    <div className="vs-pop-ar" dir="rtl">{pop.entry.ar}</div>
+                    <>
+                      <div className="vs-pop-ar" dir="rtl">{pop.entry.ar}</div>
+                      {pop.entry.note && <div className="vs-pop-note" dir="rtl">{pop.entry.note}</div>}
+                    </>
                   ) : (
-                    <div className="vs-pop-none" dir="rtl">
-                      لا يوجد معنى محفوظ لهذه الكلمة.{' '}
-                      <a href={`https://translate.google.com/?sl=en&tl=ar&text=${encodeURIComponent(pop.text)}&op=translate`} target="_blank" rel="noreferrer">ابحث عنها</a>
-                    </div>
+                    <div className="vs-pop-none" dir="rtl">لا يوجد معنى محفوظ لهذه الكلمة.</div>
                   )}
                   <div className="vs-pop-actions">
                     <button className="vs-pill" onClick={() => hear(pop.entry ? pop.entry.en : pop.text)}><Icon name="speaker" /> Hear</button>
@@ -897,17 +1018,16 @@ export default function VideoShadowing() {
 
             {/* سطر الحالة: المصدر أو الاستئناف */}
             <div className="vs-status">
-              {canResume ? (
+              {canResume && (
                 <button className="vs-pill pink" onClick={() => playLine(savedLastIdx)} dir="rtl">
                   أكمل من السطر #{savedLastIdx + 1} ↵
                 </button>
-              ) : (
-                <p className="vs-credit">
-                  {current.credit}
-                  {' · '}
-                  <a href={`https://www.youtube.com/watch?v=${current.ytId}`} target="_blank" rel="noreferrer">Watch on YouTube ↗</a>
-                </p>
               )}
+              <p className="vs-credit">
+                {current.credit}
+                {' · '}
+                <a href={`https://www.youtube.com/watch?v=${current.ytId}`} target="_blank" rel="noreferrer">Watch on YouTube ↗</a>
+              </p>
             </div>
           </div>
 
@@ -984,9 +1104,9 @@ export default function VideoShadowing() {
               </div>
 
               <div className="vs-cats">
-                <button className={`vs-cat ${cat === 'all' ? 'on' : ''}`} onClick={() => { setCat('all'); setStatusFilter('all'); setLimit(12) }}>All</button>
+                <button className={`vs-cat ${cat === 'all' ? 'on' : ''}`} onClick={() => { setCat('all'); setLimit(12) }}>All</button>
                 {cats.map((c) => (
-                  <button key={c} className={`vs-cat ${cat === c ? 'on' : ''}`} onClick={() => { setCat(c); setStatusFilter('all'); setLimit(12) }}>
+                  <button key={c} className={`vs-cat ${cat === c ? 'on' : ''}`} onClick={() => { setCat(c); setLimit(12) }}>
                     <img src={`/images/${categoryOf(c).icon}`} alt="" />
                     {categoryOf(c).label}
                   </button>
@@ -998,7 +1118,7 @@ export default function VideoShadowing() {
                   <span className="vs-fl">Level</span>
                   <div className="vs-fchips">
                     {['all', 'easy', 'medium', 'hard'].map((d) => (
-                      <button key={d} className={`vs-chip ${diff === d ? 'on' : ''}`} onClick={() => { setDiff(d); setStatusFilter('all'); setLimit(12) }}>{d === 'all' ? 'Any' : d}</button>
+                      <button key={d} className={`vs-chip ${diff === d ? 'on' : ''}`} onClick={() => { setDiff(d); setLimit(12) }}>{d === 'all' ? 'Any' : d}</button>
                     ))}
                   </div>
                 </div>
@@ -1006,13 +1126,11 @@ export default function VideoShadowing() {
                 <div className="vs-fgroup">
                   <span className="vs-fl">Length</span>
                   <div className="vs-fchips">
-                    {['all', 'short', 'medium', 'long'].map((d) => (
-                      <button key={d} className={`vs-chip ${len === d ? 'on' : ''}`} onClick={() => { setLen(d); setStatusFilter('all'); setLimit(12) }}>{d === 'all' ? 'Any' : d}</button>
+                    {['all', 'short', 'medium', 'long', 'too-long'].map((d) => (
+                      <button key={d} className={`vs-chip ${len === d ? 'on' : ''}`} onClick={() => { setLen(d); setLimit(12) }}>{d === 'all' ? 'Any' : d === 'too-long' ? 'Too long' : d}</button>
                     ))}
                   </div>
                 </div>
-
-
               </div>
             </div>
 
@@ -1023,49 +1141,7 @@ export default function VideoShadowing() {
               )}
             </div>
 
-            <div className="vs-cards">
-              {shown.slice(0, limit).map((v) => {
-                const st = videoStatus(v, progress)
-                const isActiveCard = current && v.id === current.id
-                return (
-                  <button key={v.id} className={`vs-card ${isActiveCard ? 'on' : ''}`} onClick={() => selectVideo(v.id, true)}>
-                    <span className="vs-thumb">
-                      <img src={`https://i.ytimg.com/vi/${v.ytId}/mqdefault.jpg`} alt="" onError={(e) => { e.currentTarget.style.display = 'none' }} />
-                      <span className="vs-thumb-scrim" />
-                      <span className="vs-play-hover" aria-hidden="true"><Icon name="play-fill" /></span>
-                      {isActiveCard && <span className="vs-now">Playing</span>}
-                      {st.label && <span className={`vs-card-state ${st.state}`}>{st.label}</span>}
-                      <span
-                        role="button"
-                        tabIndex={0}
-                        className={`vs-fav-badge ${favs.has(v.id) ? 'on' : ''}`}
-                        aria-label="Toggle favorite"
-                        onClick={(e) => { e.stopPropagation(); toggleFav(v.id) }}
-                        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); toggleFav(v.id) } }}
-                      >
-                        {favs.has(v.id) ? '♥' : '♡'}
-                      </span>
-                      <img className="vs-badge" src={`/images/${categoryOf(v.category).icon}`} alt="" />
-                      <em className="vs-dur">{Math.floor(v.stats.durationSec / 60)}:{String(v.stats.durationSec % 60).padStart(2, '0')}</em>
-                      {st.pct > 0 && (
-                        <span className="vs-prog"><i style={{ width: `${st.pct}%` }} /></span>
-                      )}
-                    </span>
-                    <span className="vs-card-body">
-                      <span className="vs-card-title">{v.title}</span>
-                      {v.titleAr && <span className="vs-card-ar" dir="rtl">{v.titleAr}</span>}
-                      <span className="vs-card-meta">
-                        <span>{v.stats.sentences} sentences</span>
-                        <i>·</i>
-                        <span>{v.stats.difficulty}</span>
-                        <i>·</i>
-                        <span>{v.credit}</span>
-                      </span>
-                    </span>
-                  </button>
-                )
-              })}
-            </div>
+            <VideoCardsGrid items={visibleCards} currentId={current ? current.id : ''} progress={progress} favs={favs} onSelect={onSelectCard} onToggleFav={toggleFav} />
             {shown.length === 0 && <p className="vs-none" dir="rtl">لا توجد فيديوهات تطابق هذا الفلتر.</p>}
             {shown.length > limit && (
               <button className="vs-more" onClick={() => setLimit((n) => n + 12)}>Show more ({shown.length - limit} left)</button>
@@ -1125,7 +1201,7 @@ export default function VideoShadowing() {
           <button className="vs-pop-x" onClick={() => setLinesDrawer(false)} aria-label="Close"><Icon name="close" /></button>
         </div>
         <div className="vs-script-list">
-          {lines.map((ln, idx) => (
+          {linesDrawer && lines.map((ln, idx) => (
             <button
               key={idx}
               type="button"
@@ -1155,7 +1231,7 @@ export default function VideoShadowing() {
           </div>
           <button className="vs-pop-x" onClick={() => setDrawer(false)} aria-label="Close"><Icon name="close" /></button>
         </div>
-        {myWords.length === 0 ? (
+        {!drawer ? null : myWords.length === 0 ? (
           <p className="vs-drawer-empty" dir="rtl">قائمتك فارغة. اضغط على أي كلمة في الترجمة ثم «Add to my words».</p>
         ) : (
           <div className="vs-drawer-list">

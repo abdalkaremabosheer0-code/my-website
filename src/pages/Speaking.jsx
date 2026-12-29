@@ -618,7 +618,7 @@ export default function Speaking() {
         <img className="sp-mascot-head" src="/images/mascot-pointing.png" alt="" draggable="false" />
         <img className="sp-sticker-star" src="/images/star-yellow-1.png" alt="" draggable="false" />
         <div className="label">think less. speak more.</div>
-        <h1 className="title-xl">Speaking Studio</h1>
+        <h1 className="title-xl">Speaking <em>Studio</em></h1>
         <p className="ar-sub" dir="rtl">اختر موضوعاً وتكلم. لا أحد يحكم عليك. الهدف أن تستمر في الكلام.</p>
       </header>
 

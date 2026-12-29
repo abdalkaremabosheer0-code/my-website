@@ -1,0 +1,4797 @@
+{
+  "id": "how-do-airplanes-actually-fly",
+  "order": 65,
+  "ytId": "p4VHMsIuPmk",
+  "title": "How Do Airplanes Actually Fly? — Raymond Adkins",
+  "titleAr": "كيف تطير الطائرات فعلياً؟ — رايموند أدكنز",
+  "category": "physics",
+  "credit": "TED-Ed / Raymond Adkins",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "يكشف هذا الفيديو الخطأ الشائع وراء تفسير طيران الطائرات، بدءاً من محاولة أينشتاين الفاشلة لتصميم جناح طائرة. ثم يشرح بالفيزياء البسيطة كيف يولّد فرق الضغط وحركة الهواء حول الجناح قوة الرفع.",
+  "learnAr": [
+    "مصطلحات فيزياء الطيران والديناميكا الهوائية مثل الرفع والضغط والدوامات",
+    "الأفعال المركّبة والتعابير العلمية الشائعة مثل go wrong وcoupled with وtakes off",
+    "الفرق بين التفسير الخاطئ الشائع والتفسير العلمي الدقيق لقوة الرفع",
+    "مهارات الربط الصوتي والنطق الأمريكي السريع في الكلام العلمي المتصل"
+  ],
+  "keyPhrases": [
+    {
+      "en": "go wrong",
+      "ar": "يخطئ / يسوء الأمر"
+    },
+    {
+      "en": "stay aloft",
+      "ar": "يبقى محلّقاً"
+    },
+    {
+      "en": "get a sense of",
+      "ar": "يأخذ فكرة عن"
+    },
+    {
+      "en": "makes its way",
+      "ar": "يشقّ طريقه"
+    },
+    {
+      "en": "coupled with",
+      "ar": "يقترن مع"
+    },
+    {
+      "en": "results in",
+      "ar": "ينتج عنه"
+    },
+    {
+      "en": "when it comes to",
+      "ar": "عندما يتعلق الأمر"
+    },
+    {
+      "en": "come crashing down",
+      "ar": "ينهار تماماً"
+    }
+  ],
+  "connected": [
+    {
+      "en": "don't",
+      "ar": "لا (do not)"
+    },
+    {
+      "en": "it's",
+      "ar": "إنه (it is)"
+    },
+    {
+      "en": "let's",
+      "ar": "دعنا (let us)"
+    },
+    {
+      "en": "that's",
+      "ar": "الذي هو (that is)"
+    },
+    {
+      "en": "there's",
+      "ar": "يوجد (there is)"
+    }
+  ],
+  "tags": [
+    "physics",
+    "airplanes",
+    "aerodynamics",
+    "lift",
+    "einstein",
+    "navier-stokes",
+    "fluid dynamics",
+    "ted-ed"
+  ],
+  "lines": [
+    {
+      "start": 7.29,
+      "end": 13.67,
+      "en": "By 1917, Albert Einstein had explained the relationship between space and time,",
+      "ar": "بحلول عام 1917، كان ألبرت أينشتاين قد شرح العلاقة بين المكان والزمان،",
+      "note": "تنطق 1917 هكذا: nineteen seventeen مع نبر على teen.",
+      "words": [
+        {
+          "en": "relationship",
+          "ar": "العلاقة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "العلاقة",
+          "phonetic": "ri-LAY-shun-ship",
+          "note": "تُستخدم هنا لوصف الترابط الفيزيائي بين المكان والزمان."
+        },
+        {
+          "en": "By",
+          "ar": "بحلول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1917",
+          "ar": "1917",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Albert Einstein",
+          "ar": "ألبرت أينشتاين",
+          "kind": "word",
+          "hard": false,
+          "note": "عالم فيزياء نظري شهير ومؤسس نظرية النسبية."
+        },
+        {
+          "en": "had",
+          "ar": "قد (ماضي تام)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "explained",
+          "ar": "شرح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 13.8,
+      "end": 17.55,
+      "en": "but that year, he designed a flawed airplane wing.",
+      "ar": "لكن في ذلك العام، صمّم جناح طائرة به عيب.",
+      "note": "",
+      "words": [
+        {
+          "en": "flawed",
+          "ar": "به عيب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "به عيب",
+          "phonetic": "flawd",
+          "note": "صفة تعني معيب أو فيه خلل في التصميم أو الفكرة."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "year",
+          "ar": "العام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "designed",
+          "ar": "صمّم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "airplane",
+          "ar": "طائرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 17.55,
+      "end": 20.68,
+      "en": "His attempt was based on an incomplete theory of flight.",
+      "ar": "كانت محاولته مبنية على نظرية غير مكتملة للطيران.",
+      "note": "اربط based on لتبدو bay-ston بسلاسة.",
+      "words": [
+        {
+          "en": "incomplete",
+          "ar": "غير مكتملة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "غير مكتملة",
+          "phonetic": "in-kum-PLEET",
+          "note": "تعني ناقص أو غير مكتمل، وعكسها complete."
+        },
+        {
+          "en": "based on",
+          "ar": "مبنية على",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني قائم على أو مستند إلى."
+        },
+        {
+          "en": "His",
+          "ar": "خاصته",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "attempt",
+          "ar": "محاولة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "theory",
+          "ar": "نظرية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flight",
+          "ar": "الطيران",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 20.98,
+      "end": 25.93,
+      "en": "Indeed, insufficient and inaccurate explanations still circulate today.",
+      "ar": "في الواقع، لا تزال التفسيرات غير الكافية وغير الدقيقة متداولة اليوم.",
+      "note": "",
+      "words": [
+        {
+          "en": "insufficient",
+          "ar": "غير كافية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "غير الكافية",
+          "phonetic": "in-suh-FISH-unt",
+          "note": "تعني غير كافٍ لتفسير الأمر بالكامل."
+        },
+        {
+          "en": "circulate",
+          "ar": "تتداول وتنتشر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متداولة",
+          "phonetic": "SUR-kyoo-layt",
+          "note": "تعني ينتشر أو يُتداول بين الناس كالأفكار والأخبار."
+        },
+        {
+          "en": "Indeed",
+          "ar": "في الواقع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "inaccurate",
+          "ar": "غير دقيقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "explanations",
+          "ar": "تفسيرات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "still",
+          "ar": "لا تزال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "today",
+          "ar": "اليوم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 26.23,
+      "end": 31.48,
+      "en": "So where did Einstein go wrong, and how do planes fly?",
+      "ar": "إذاً أين أخطأ أينشتاين، وكيف تطير الطائرات؟",
+      "note": "في الكلام السريع تنطق did Einstein بنبرة متصلة.",
+      "words": [
+        {
+          "en": "go wrong",
+          "ar": "يخطئ / يسوء الأمر",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني يخطئ أو تسير الأمور على نحو خاطئ."
+        },
+        {
+          "en": "So",
+          "ar": "إذاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "where",
+          "ar": "أين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "did",
+          "ar": "فعل مساعد للماضي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "planes",
+          "ar": "الطائرات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fly",
+          "ar": "تطير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 32.03,
+      "end": 34.84,
+      "en": "Though we don't always think of it this way,",
+      "ar": "رغم أننا لا نفكر في الأمر بهذه الطريقة دائماً،",
+      "note": "تُختصر don't هنا بخطف حرف t في النهاية.",
+      "words": [
+        {
+          "en": "think of",
+          "ar": "يفكّر في",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب يعني يتصور أو ينظر إلى شيء بطريقة معينة."
+        },
+        {
+          "en": "Though",
+          "ar": "رغم أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "way",
+          "ar": "الطريقة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 34.84,
+      "end": 36.41,
+      "en": "air is a fluid medium.",
+      "ar": "الهواء وسط مائع.",
+      "note": "",
+      "words": [
+        {
+          "en": "fluid medium",
+          "ar": "وسط مائع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وسط مائع",
+          "phonetic": "FLOO-id MEE-dee-um",
+          "note": "مصطلح فيزيائي يصف مادة تتدفق كالغازات والسوائل."
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 36.41,
+      "end": 39.36,
+      "en": "It's just less dense than liquids like water.",
+      "ar": "هو فقط أقل كثافة من السوائل مثل الماء.",
+      "note": "",
+      "words": [
+        {
+          "en": "dense",
+          "ar": "كثيف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كثافة",
+          "phonetic": "dens",
+          "note": "صفة تعني كثيف، أي جزيئاته متقاربة ومضغوطة."
+        },
+        {
+          "en": "It's",
+          "ar": "إنه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "less",
+          "ar": "أقل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "liquids",
+          "ar": "السوائل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "water",
+          "ar": "الماء",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 39.53,
+      "end": 42.49,
+      "en": "Things that are lighter than air are buoyant within it,",
+      "ar": "الأشياء الأخف من الهواء تطفو بداخله،",
+      "note": "تنطق lighter بالأمريكية بحرف t مخفف يشبه d خفيفة.",
+      "words": [
+        {
+          "en": "buoyant",
+          "ar": "طافية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تطفو",
+          "phonetic": "BOY-unt",
+          "note": "صفة تعني قادر على الطفو في سائل أو غاز."
+        },
+        {
+          "en": "Things",
+          "ar": "الأشياء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون / هم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lighter",
+          "ar": "أخف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "within",
+          "ar": "بداخل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 42.54,
+      "end": 48.17,
+      "en": "while heavier objects require an upward force called lift to stay aloft.",
+      "ar": "بينما تتطلب الأجسام الأثقل قوة لأعلى تُسمى الرفع لتبقى محلّقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "stay aloft",
+          "ar": "تبقى محلّقة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تبقى محلّقة",
+          "phonetic": "stay uh-LAWFT",
+          "note": "تعبير طيران يعني البقاء محلّقاً في الجو دون السقوط."
+        },
+        {
+          "en": "while",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "heavier",
+          "ar": "الأثقل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "objects",
+          "ar": "الأجسام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "require",
+          "ar": "تتطلب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "upward",
+          "ar": "نحو الأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "force",
+          "ar": "قوة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "called",
+          "ar": "تُسمى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 48.34,
+      "end": 52,
+      "en": "For planes, this force is mostly generated by the wings.",
+      "ar": "بالنسبة للطائرات، تتولّد هذه القوة في الغالب بواسطة الأجنحة.",
+      "note": "",
+      "words": [
+        {
+          "en": "generated",
+          "ar": "تتولّد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تتولّد",
+          "phonetic": "JEN-uh-ray-tid",
+          "note": "تعني يُنتَج أو يتولّد، وتكثر في سياقات الطاقة والفيزياء."
+        },
+        {
+          "en": "For",
+          "ar": "بالنسبة إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "planes",
+          "ar": "الطائرات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا / هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "force",
+          "ar": "قوة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "mostly",
+          "ar": "في الغالب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wings",
+          "ar": "الأجنحة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 52.13,
+      "end": 55.59,
+      "en": "One especially pervasive false description of lift",
+      "ar": "أحد الأوصاف الخاطئة المنتشرة بشكل خاص لقوة الرفع",
+      "note": "",
+      "words": [
+        {
+          "en": "pervasive",
+          "ar": "منتشر على نطاق واسع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المنتشرة",
+          "phonetic": "per-VAY-siv",
+          "note": "صفة تصف فكرة أو ظاهرة متفشية ومنتشرة بكثرة."
+        },
+        {
+          "en": "One",
+          "ar": "أحد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "especially",
+          "ar": "بشكل خاص",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "false",
+          "ar": "خاطئ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "description",
+          "ar": "وصف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 55.59,
+      "end": 59.55,
+      "en": "is the longer path, or equal transit time, explanation.",
+      "ar": "هو تفسير المسار الأطول، أو تساوي زمن العبور.",
+      "note": "اربط transit time بنطق t واحدة مشدّدة بين الكلمتين.",
+      "words": [
+        {
+          "en": "transit",
+          "ar": "العبور",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "العبور",
+          "phonetic": "TRAN-zit",
+          "note": "تعني العبور أو الانتقال من نقطة إلى أخرى."
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "longer",
+          "ar": "الأطول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "path",
+          "ar": "المسار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "equal",
+          "ar": "تساوي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "زمن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "explanation",
+          "ar": "تفسير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 59.6,
+      "end": 63.94,
+      "en": "It states that air molecules traveling over the top of a curved wing",
+      "ar": "ينصّ على أن جزيئات الهواء التي تتحرك فوق سطح جناح منحنٍ",
+      "note": "",
+      "words": [
+        {
+          "en": "molecules",
+          "ar": "جزيئات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جزيئات",
+          "phonetic": "MAH-lih-kyoolz",
+          "note": "أصغر وحدة كيميائية تحتفظ بخصائص المادة."
+        },
+        {
+          "en": "It",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "states",
+          "ar": "ينصّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن / ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "traveling",
+          "ar": "التي تتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "over",
+          "ar": "فوق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "top",
+          "ar": "أعلى / سطح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "curved",
+          "ar": "منحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 63.94,
+      "end": 67.35,
+      "en": "cover a longer distance than those traveling underneath.",
+      "ar": "تقطع مسافة أطول من تلك التي تتحرك أسفله.",
+      "note": "",
+      "words": [
+        {
+          "en": "underneath",
+          "ar": "أسفله",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أسفله",
+          "phonetic": "un-der-NEETH",
+          "note": "تعني في الأسفل أو تحت الشيء مباشرة."
+        },
+        {
+          "en": "cover",
+          "ar": "تقطع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "longer",
+          "ar": "أطول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "distance",
+          "ar": "مسافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "traveling",
+          "ar": "التي تتحرك",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 67.4,
+      "end": 71.19,
+      "en": "For the air molecules above to reach the wing's trailing edge",
+      "ar": "ولكي تصل جزيئات الهواء بالأعلى إلى الحافة الخلفية للجناح",
+      "note": "",
+      "words": [
+        {
+          "en": "trailing edge",
+          "ar": "الحافة الخلفية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الحافة الخلفية",
+          "phonetic": "TRAY-ling ej",
+          "note": "مصطلح طيران يعني الطرف الخلفي الحاد لجناح الطائرة."
+        },
+        {
+          "en": "For",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "molecules",
+          "ar": "جزيئات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "بالأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reach",
+          "ar": "تصل إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "للجناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 71.19,
+      "end": 74.69,
+      "en": "at the same instant as those that split off and went below,",
+      "ar": "في اللحظة نفسها مع تلك التي انفصلت واتجهت للأسفل،",
+      "note": "اربط split off لتُسمع spli-toff بوضوح.",
+      "words": [
+        {
+          "en": "at the same instant",
+          "ar": "في اللحظة نفسها",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "في اللحظة نفسها",
+          "phonetic": "at thuh saym IN-stunt",
+          "note": "تعبير دقيق يعني في ذات اللحظة الزمنية تماماً."
+        },
+        {
+          "en": "split off",
+          "ar": "انفصلت وتفرّعت",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب يعني ينفصل عن المجموعة أو المسار الرئيسي."
+        },
+        {
+          "en": "at",
+          "ar": "عند / في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "went",
+          "ar": "اتجهت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "below",
+          "ar": "للأسفل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 74.69,
+      "end": 79.11,
+      "en": "air must travel faster above, creating a pocket of lower pressure",
+      "ar": "يجب أن يتحرك الهواء أسرع بالأعلى، مُشكّلاً جيباً من الضغط المنخفض",
+      "note": "",
+      "words": [
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الضغط",
+          "phonetic": "PRESH-er",
+          "note": "القوة المؤثرة على وحدة المساحة؛ أساسية في فيزياء الطيران."
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "must",
+          "ar": "يجب أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "travel",
+          "ar": "يتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "بالأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "creating",
+          "ar": "مُشكّلاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pocket",
+          "ar": "جيباً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lower",
+          "ar": "المنخفض",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 79.11,
+      "end": 84.24,
+      "en": "that lifts the plane. This explanation has been thoroughly debunked.",
+      "ar": "يرفع الطائرة. لقد تم دحض هذا التفسير تماماً.",
+      "note": "ركز على نطق th المهموسة (مثل «ث») في thoroughly دون تشديد r.",
+      "words": [
+        {
+          "en": "thoroughly",
+          "ar": "تماماً / كلياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تماماً",
+          "phonetic": "THUR-oh-lee",
+          "note": "ظرف يعني بشكل كامل وشامل ودقيق."
+        },
+        {
+          "en": "debunked",
+          "ar": "دُحض / أُثبت بطلانه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دحض",
+          "phonetic": "dee-BUNKT",
+          "note": "فعل يعني كشف زيف فكرة أو إثبات بطلانها علمياً."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lifts",
+          "ar": "يرفع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "plane",
+          "ar": "الطائرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "This",
+          "ar": "هذا / هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "explanation",
+          "ar": "التفسير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "been",
+          "ar": "تم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 84.54,
+      "end": 87.3,
+      "en": "Air molecules flowing above and below the wing",
+      "ar": "جزيئات الهواء المتدفقة فوق الجناح وتحته",
+      "note": "",
+      "words": [
+        {
+          "en": "Air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "molecules",
+          "ar": "جزيئات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flowing",
+          "ar": "المتدفقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "فوق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "below",
+          "ar": "تحت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 87.3,
+      "end": 89.46,
+      "en": "don't need to meet back up.",
+      "ar": "لا تحتاج إلى أن تلتقي مجدداً.",
+      "note": "اربط back up لتُسمع ba-kup مع خفض t في don't.",
+      "words": [
+        {
+          "en": "meet back up",
+          "ar": "تلتقي مجدداً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مركّب يعني يجتمع أو يلتقي من جديد بعد التفرّق."
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 89.96,
+      "end": 94.59,
+      "en": "In reality, the air traveling above reaches the wing's trailing edge",
+      "ar": "في الواقع، يصل الهواء المتحرك بالأعلى إلى الحافة الخلفية للجناح",
+      "note": "",
+      "words": [
+        {
+          "en": "In reality",
+          "ar": "في الواقع",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة استدراكية تُستخدم لمقارنة الحقيقة بالاعتقاد الشائع."
+        },
+        {
+          "en": "trailing edge",
+          "ar": "الحافة الخلفية",
+          "hard": false,
+          "kind": "word",
+          "note": "الطرف الخلفي لجناح الطائرة حيث يغادر الهواء."
+        },
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "traveling",
+          "ar": "المتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "بالأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reaches",
+          "ar": "يصل إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "للجناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 94.59,
+      "end": 97.01,
+      "en": "much faster than the air beneath.",
+      "ar": "أسرع بكثير من الهواء بالأسفل.",
+      "note": "",
+      "words": [
+        {
+          "en": "beneath",
+          "ar": "بالأسفل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بالأسفل",
+          "phonetic": "bih-NEETH",
+          "note": "حرف جر وظرف أكثر رسمية من under أو below."
+        },
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 97.84,
+      "end": 100.89,
+      "en": "To get a sense of how lift is actually generated,",
+      "ar": "ولأخذ فكرة عن كيفية تولّد الرفع فعلياً،",
+      "note": "تُدمج get a لتُسمع ge-da بحرف t أمريكي مخفف.",
+      "words": [
+        {
+          "en": "get a sense of",
+          "ar": "تأخذ فكرة عن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني يكوّن فهماً أولياً أو إحساساً بشيء ما."
+        },
+        {
+          "en": "To",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "generated",
+          "ar": "يتولّد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 100.89,
+      "end": 103.51,
+      "en": "let's simulate an airplane wing in motion.",
+      "ar": "دعنا نحاكي جناح طائرة أثناء الحركة.",
+      "note": "",
+      "words": [
+        {
+          "en": "simulate",
+          "ar": "نحاكي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نحاكي",
+          "phonetic": "SIM-yoo-layt",
+          "note": "فعل يعني إنشاء نموذج يحاكي سلوك شيء في الواقع."
+        },
+        {
+          "en": "in motion",
+          "ar": "أثناء الحركة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني في حالة حركة مستمرة وليس ساكناً."
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "airplane",
+          "ar": "طائرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 103.72,
+      "end": 104.87,
+      "en": "As it moves forward,",
+      "ar": "أثناء تحركه للأمام،",
+      "note": "",
+      "words": [
+        {
+          "en": "As",
+          "ar": "أثناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو / الأمر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "moves",
+          "ar": "يتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "forward",
+          "ar": "للأمام",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 104.87,
+      "end": 107.81,
+      "en": "the wing affects the movement of the air around it.",
+      "ar": "يؤثر الجناح في حركة الهواء من حوله.",
+      "note": "انتبه لربط around it لتُسمع a-roun-dit.",
+      "words": [
+        {
+          "en": "affects",
+          "ar": "يؤثر في",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يؤثر",
+          "phonetic": "uh-FEKTS",
+          "note": "فعل يعني يُحدث تغييراً في شيء، بعكس effect الاسم."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "movement",
+          "ar": "حركة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو / الأمر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 107.89,
+      "end": 110.38,
+      "en": "As air meets the wing's solid surface,",
+      "ar": "وعندما يلتقي الهواء بالسطح الصلب للجناح،",
+      "note": "",
+      "words": [
+        {
+          "en": "solid surface",
+          "ar": "السطح الصلب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "السطح الصلب",
+          "phonetic": "SAH-lid SUR-fis",
+          "note": "السطح المادي المتماسك للجناح الذي يصطدم به الهواء."
+        },
+        {
+          "en": "As",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "meets",
+          "ar": "يلتقي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "للجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 110.38,
+      "end": 112.94,
+      "en": "a thin layer sticks to the wing.",
+      "ar": "تلتصق طبقة رقيقة بالجناح.",
+      "note": "",
+      "words": [
+        {
+          "en": "layer",
+          "ar": "طبقة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "طبقة",
+          "phonetic": "LAY-er",
+          "note": "تعني طبقة رقيقة تغطي سطحاً ما."
+        },
+        {
+          "en": "sticks to",
+          "ar": "تلتصق",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب يعني يلتصق بسطح أو يلازمه."
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thin",
+          "ar": "رقيقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "الجناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 113.11,
+      "end": 115.73,
+      "en": "This layer pulls the surrounding air with it.",
+      "ar": "تسحب هذه الطبقة الهواء المحيط معها.",
+      "note": "",
+      "words": [
+        {
+          "en": "surrounding",
+          "ar": "المحيط",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المحيط",
+          "phonetic": "suh-ROWN-ding",
+          "note": "صفة تصف ما يحيط بالشيء من كل جانب."
+        },
+        {
+          "en": "This",
+          "ar": "هذا / هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "layer",
+          "ar": "طبقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pulls",
+          "ar": "تسحب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 116.07,
+      "end": 119.87,
+      "en": "The air splits into pathways above and below the wing,",
+      "ar": "ينقسم الهواء إلى مسارات فوق الجناح وتحته،",
+      "note": "اربط splits into بنبرة متصلة: split-sinto.",
+      "words": [
+        {
+          "en": "pathways",
+          "ar": "مسارات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مسارات",
+          "phonetic": "PATH-wayz",
+          "note": "جمع pathway، وتعني المسارات التي يتبعها التدفق."
+        },
+        {
+          "en": "splits into",
+          "ar": "ينقسم إلى",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب يعني يتفرّع أو ينقسم إلى أجزاء أو مسارات."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "فوق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "below",
+          "ar": "تحت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 119.87,
+      "end": 121.87,
+      "en": "following the wing's contour.",
+      "ar": "متّبعاً انحناء شكل الجناح.",
+      "note": "",
+      "words": [
+        {
+          "en": "contour",
+          "ar": "انحناء الشكل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "انحناء شكل",
+          "phonetic": "KAHN-toor",
+          "note": "الخط الخارجي أو الشكل المنحني لسطح جسم ما."
+        },
+        {
+          "en": "following",
+          "ar": "متّبعاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "الجناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 121.87,
+      "end": 123.54,
+      "en": "As the air that's routed above",
+      "ar": "وبينما الهواء الموجّه للأعلى",
+      "note": "تنطق routed هنا ROW-tid أو ROO-tid وكلاهما شائع أمريكياً.",
+      "words": [
+        {
+          "en": "routed",
+          "ar": "الموجّه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الموجّه",
+          "phonetic": "ROW-tid",
+          "note": "فعل يعني توجيه مسار شيء عبر طريق محدد."
+        },
+        {
+          "en": "As",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "للأعلى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 123.54,
+      "end": 126.04,
+      "en": "makes its way around the nose of the wing,",
+      "ar": "يشقّ طريقه حول مقدمة الجناح،",
+      "note": "",
+      "words": [
+        {
+          "en": "makes its way",
+          "ar": "يشقّ طريقه",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني يتحرك أو يتقدم تدريجياً نحو وجهة."
+        },
+        {
+          "en": "its",
+          "ar": "خاصته",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "nose",
+          "ar": "مقدمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 126.04,
+      "end": 129.08,
+      "en": "it experiences centripetal acceleration,",
+      "ar": "يتعرض لتسارع مركزي،",
+      "note": "",
+      "words": [
+        {
+          "en": "centripetal acceleration",
+          "ar": "تسارع مركزي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تسارع مركزي",
+          "phonetic": "sen-TRIP-ih-tul ak-sel-uh-RAY-shun",
+          "note": "تسارع يتجه نحو مركز المسار المنحني عند الدوران."
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "experiences",
+          "ar": "يتعرض",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 129.08,
+      "end": 132.29,
+      "en": "the force you also feel in a sharply turning car.",
+      "ar": "وهي القوة التي تشعر بها أيضاً في سيارة تنعطف بحدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "sharply",
+          "ar": "بحدة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بحدة",
+          "phonetic": "SHARP-lee",
+          "note": "ظرف يعني بزاوية حادة أو بشكل مفاجئ وقوي."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "force",
+          "ar": "القوة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "feel",
+          "ar": "تشعر بها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "turning",
+          "ar": "تنعطف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "car",
+          "ar": "سيارة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 132.88,
+      "end": 137.3,
+      "en": "The air above therefore gathers more speed than the air traveling below.",
+      "ar": "لذلك يكتسب الهواء بالأعلى سرعة أكبر من الهواء المتحرك بالأسفل.",
+      "note": "",
+      "words": [
+        {
+          "en": "therefore",
+          "ar": "لذلك",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لذلك",
+          "phonetic": "THAIR-for",
+          "note": "رابط منطقي رسمي يعني «وبناءً على ذلك»."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "بالأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "gathers",
+          "ar": "يكتسب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أكبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "speed",
+          "ar": "سرعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "traveling",
+          "ar": "المتحرك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "below",
+          "ar": "بالأسفل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 137.55,
+      "end": 142.35,
+      "en": "This increased speed is coupled with a decrease in pressure above the wing,",
+      "ar": "تقترن هذه السرعة المتزايدة بانخفاض في الضغط فوق الجناح،",
+      "note": "اربط coupled with بسلاسة مع تخفيف حرف d.",
+      "words": [
+        {
+          "en": "decrease",
+          "ar": "انخفاض",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "انخفاض",
+          "phonetic": "DEE-krees",
+          "note": "اسم يعني نقصان أو هبوط؛ يقع النبر على المقطع الأول."
+        },
+        {
+          "en": "coupled with",
+          "ar": "تقترن مع",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير علمي شائع يعني مصحوب أو مرتبط ارتباطاً مباشراً."
+        },
+        {
+          "en": "This",
+          "ar": "هذا / هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "increased",
+          "ar": "المتزايدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "فوق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 142.35,
+      "end": 146.18,
+      "en": "which pulls even more air across the wing's upper surface.",
+      "ar": "ما يسحب مزيداً من الهواء عبر السطح العلوي للجناح.",
+      "note": "",
+      "words": [
+        {
+          "en": "even more",
+          "ar": "مزيداً من / أكثر بكثير",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير للتأكيد يعني كمية أكبر مما سبق."
+        },
+        {
+          "en": "which",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pulls",
+          "ar": "يسحب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "across",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "للجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "upper",
+          "ar": "العلوي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "السطح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 147.27,
+      "end": 150.31,
+      "en": "The air flowing across the lower surface, meanwhile,",
+      "ar": "في غضون ذلك، فإن الهواء المتدفق عبر السطح السفلي",
+      "note": "",
+      "words": [
+        {
+          "en": "meanwhile",
+          "ar": "في غضون ذلك",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "في غضون ذلك",
+          "phonetic": "MEEN-wyl",
+          "note": "رابط زمني يُستخدم للمقارنة بين ما يحدث في الوقت نفسه."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flowing",
+          "ar": "المتدفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "across",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lower",
+          "ar": "السفلي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "السطح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 150.31,
+      "end": 154.11,
+      "en": "experiences less of a change in direction and speed.",
+      "ar": "يشهد تغيراً أقل في الاتجاه والسرعة.",
+      "note": "تُخفف of a في الكلام السريع لتُسمع uh-vuh.",
+      "words": [
+        {
+          "en": "experiences",
+          "ar": "يشهد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "less",
+          "ar": "أقل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "change",
+          "ar": "تغيراً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "direction",
+          "ar": "الاتجاه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 154.36,
+      "end": 157.65,
+      "en": "The pressure across the wing's lower surface is thus higher",
+      "ar": "وهكذا يكون الضغط عبر السطح السفلي للجناح أعلى",
+      "note": "",
+      "words": [
+        {
+          "en": "thus",
+          "ar": "وهكذا / بالتالي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وهكذا",
+          "phonetic": "THUS",
+          "note": "رابط رسمي يعني «وبالتالي» أو «من ثمّ»."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "across",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "للجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lower",
+          "ar": "السفلي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "السطح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "higher",
+          "ar": "أعلى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 157.65,
+      "end": 160.11,
+      "en": "than that above the upper surface.",
+      "ar": "من ذلك الموجود فوق السطح العلوي.",
+      "note": "",
+      "words": [
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "فوق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "upper",
+          "ar": "العلوي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "السطح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 160.11,
+      "end": 164.66,
+      "en": "This pressure difference results in the upwards force of lift.",
+      "ar": "ينتج عن فرق الضغط هذا قوة الرفع المتجهة للأعلى.",
+      "note": "اربط results in لتُسمع ri-ZULT-sin.",
+      "words": [
+        {
+          "en": "results in",
+          "ar": "ينتج عنه",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب رسمي يعني يؤدي إلى نتيجة معينة."
+        },
+        {
+          "en": "This",
+          "ar": "هذا / هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "difference",
+          "ar": "فرق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "upwards",
+          "ar": "المتجهة للأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "force",
+          "ar": "قوة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 164.74,
+      "end": 168.02,
+      "en": "The faster the plane travels, the greater the pressure difference,",
+      "ar": "كلما تحركت الطائرة أسرع، زاد فرق الضغط،",
+      "note": "تُستخدم صيغة The + صفة مقارنة للتعبير عن «كلما... كلما».",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "plane",
+          "ar": "الطائرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "travels",
+          "ar": "تحركت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "greater",
+          "ar": "زاد / أكبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "difference",
+          "ar": "فرق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 168.02,
+      "end": 169.71,
+      "en": "and the greater that force.",
+      "ar": "وزادت تلك القوة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "greater",
+          "ar": "زادت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "force",
+          "ar": "القوة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 169.71,
+      "end": 174.58,
+      "en": "Once it overcomes the downward force of gravity, the plane takes off.",
+      "ar": "وبمجرد أن تتغلب على قوة الجاذبية لأسفل، تقلع الطائرة.",
+      "note": "اربط takes off لتُسمع tayk-sawf كنغمة واحدة.",
+      "words": [
+        {
+          "en": "overcomes",
+          "ar": "تتغلب على",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تتغلب على",
+          "phonetic": "oh-ver-KUMZ",
+          "note": "فعل يعني يتجاوز عائقاً أو يتفوق على قوة مضادة."
+        },
+        {
+          "en": "takes off",
+          "ar": "تقلع",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب أساسي في الطيران يعني ترتفع الطائرة عن الأرض."
+        },
+        {
+          "en": "Once",
+          "ar": "بمجرد أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو / الأمر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "downward",
+          "ar": "لأسفل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "force",
+          "ar": "قوة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "gravity",
+          "ar": "الجاذبية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "plane",
+          "ar": "الطائرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 174.92,
+      "end": 177.84,
+      "en": "Air flows smoothly around curved wings,",
+      "ar": "يتدفق الهواء بسلاسة حول الأجنحة المنحنية،",
+      "note": "",
+      "words": [
+        {
+          "en": "smoothly",
+          "ar": "بسلاسة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بسلاسة",
+          "phonetic": "SMOOTH-lee",
+          "note": "ظرف يعني بانسيابية ودون اضطراب أو عوائق."
+        },
+        {
+          "en": "Air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flows",
+          "ar": "يتدفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "curved",
+          "ar": "المنحنية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wings",
+          "ar": "الأجنحة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 177.84,
+      "end": 181.05,
+      "en": "but a wing's curvature is not the cause of lift.",
+      "ar": "لكن انحناء الجناح ليس هو سبب الرفع.",
+      "note": "",
+      "words": [
+        {
+          "en": "curvature",
+          "ar": "انحناء",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "انحناء",
+          "phonetic": "KUR-vuh-cher",
+          "note": "اسم يعني درجة تقوّس أو انحناء سطح ما."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "الجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cause",
+          "ar": "سبب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 181.18,
+      "end": 185.85,
+      "en": "In fact, a flat wing that's tilted upwards can also create lift,",
+      "ar": "في الحقيقة، يمكن لجناح مسطح مائل للأعلى أن يولّد رفعاً أيضاً،",
+      "note": "تنطق tilted بالأمريكية بحرف t ثانٍ خفيف جداً.",
+      "words": [
+        {
+          "en": "tilted",
+          "ar": "مائل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مائل",
+          "phonetic": "TIL-tid",
+          "note": "صفة تعني مائل بزاوية وليس أفقياً تماماً."
+        },
+        {
+          "en": "In fact",
+          "ar": "في الحقيقة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم لإضافة حقيقة مؤكدة أو تصحيح فكرة."
+        },
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flat",
+          "ar": "مسطح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "الذي هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "upwards",
+          "ar": "للأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "create",
+          "ar": "يولّد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 185.85,
+      "end": 188.31,
+      "en": "as long as the air bends around it,",
+      "ar": "طالما أن الهواء ينحني من حوله،",
+      "note": "اربط around it لتُسمع a-roun-dit.",
+      "words": [
+        {
+          "en": "as long as",
+          "ar": "طالما أن",
+          "hard": false,
+          "kind": "word",
+          "note": "أداة شرط تعني بشرط أن يستمر هذا الوضع."
+        },
+        {
+          "en": "as",
+          "ar": "كما / بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "bends",
+          "ar": "ينحني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو / الأمر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 188.39,
+      "end": 192.06,
+      "en": "contributing to and reinforcing the pressure difference.",
+      "ar": "مساهماً في فرق الضغط ومعزّزاً له.",
+      "note": "",
+      "words": [
+        {
+          "en": "reinforcing",
+          "ar": "معزّزاً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "معزّزاً",
+          "phonetic": "ree-in-FOR-sing",
+          "note": "فعل يعني يقوّي أو يدعم أثراً قائماً بالفعل."
+        },
+        {
+          "en": "contributing to",
+          "ar": "مساهماً في",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر يعني يشارك في إحداث نتيجة ما."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "difference",
+          "ar": "فرق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 192.44,
+      "end": 196.32,
+      "en": "Meanwhile, having a wing that's too curved or steeply angled",
+      "ar": "من ناحية أخرى، فإن وجود جناح شديد الانحناء أو مائل بزاوية حادة",
+      "note": "",
+      "words": [
+        {
+          "en": "steeply angled",
+          "ar": "مائل بزاوية حادة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مائل بزاوية حادة",
+          "phonetic": "STEEP-lee ANG-guld",
+          "note": "تعبير يصف ميلاً شديداً أو انحداراً حاداً."
+        },
+        {
+          "en": "Meanwhile",
+          "ar": "من ناحية أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "having",
+          "ar": "وجود",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "too",
+          "ar": "أكثر من اللازم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "curved",
+          "ar": "منحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 196.32,
+      "end": 200.68,
+      "en": "can be disastrous. The airflow above may detach from the wing",
+      "ar": "قد يكون كارثياً. فقد ينفصل تدفق الهواء بالأعلى عن الجناح",
+      "note": "",
+      "words": [
+        {
+          "en": "disastrous",
+          "ar": "كارثياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كارثياً",
+          "phonetic": "dih-ZAS-trus",
+          "note": "صفة قوية تعني مدمّر أو يؤدي إلى كارثة."
+        },
+        {
+          "en": "detach from",
+          "ar": "ينفصل عن",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ينفصل",
+          "phonetic": "dih-TACH frum",
+          "note": "فعل مركّب يعني ينفصل أو يبتعد عن سطح كان ملاصقاً له."
+        },
+        {
+          "en": "can",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "airflow",
+          "ar": "تدفق الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "above",
+          "ar": "بالأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 200.68,
+      "end": 204.32,
+      "en": "and become turbulent. This is probably what happened",
+      "ar": "ويصبح مضطرباً. هذا على الأرجح ما حدث",
+      "note": "في الكلام السريع تُختصر probably إلى prob-lee.",
+      "words": [
+        {
+          "en": "turbulent",
+          "ar": "مضطرباً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مضطرباً",
+          "phonetic": "TUR-byoo-lunt",
+          "note": "صفة تصف تدفق هواء غير منتظم ومليء بالدوامات."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "become",
+          "ar": "يصبح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "This",
+          "ar": "هذا / هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "probably",
+          "ar": "على الأرجح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happened",
+          "ar": "حدث",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 204.32,
+      "end": 208.12,
+      "en": "with Einstein's wing design, nicknamed the cat's back.",
+      "ar": "مع تصميم جناح أينشتاين، المُلقّب «ظهر القطة».",
+      "note": "",
+      "words": [
+        {
+          "en": "nicknamed",
+          "ar": "المُلقّب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المُلقّب",
+          "phonetic": "NIK-naymd",
+          "note": "فعل يعني منح شخص أو شيء لقباً غير رسمي."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Einstein's",
+          "ar": "أينشتاين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "design",
+          "ar": "تصميم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cat's",
+          "ar": "القطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "back",
+          "ar": "ظهر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 208.12,
+      "end": 212.96,
+      "en": "By increasing the wing's curvature, Einstein thought it would generate more lift,",
+      "ar": "بزيادة انحناء الجناح، ظنّ أينشتاين أنه سيولّد رفعاً أكبر،",
+      "note": "تنطق thought بمدّ الصوت aw دون نطق gh.",
+      "words": [
+        {
+          "en": "By",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "increasing",
+          "ar": "زيادة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "الجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "curvature",
+          "ar": "انحناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thought",
+          "ar": "ظنّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو / الأمر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "generate",
+          "ar": "يولّد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أكبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 212.96,
+      "end": 216.13,
+      "en": "but one test pilot reported that the plane wobbled",
+      "ar": "لكن أحد طيّاري الاختبار أفاد بأن الطائرة ترنّحت",
+      "note": "",
+      "words": [
+        {
+          "en": "wobbled",
+          "ar": "ترنّحت",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ترنّحت",
+          "phonetic": "WAH-buld",
+          "note": "فعل يعني اهتزّ أو تمايل بعدم استقرار يميناً ويساراً."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "أحد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "test",
+          "ar": "الاختبار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pilot",
+          "ar": "طيّار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reported",
+          "ar": "أفاد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن / ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "plane",
+          "ar": "الطائرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 216.13,
+      "end": 218.63,
+      "en": "like a pregnant duck in flight.",
+      "ar": "مثل بطة حامل أثناء الطيران.",
+      "note": "",
+      "words": [
+        {
+          "en": "pregnant",
+          "ar": "حامل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "حامل",
+          "phonetic": "PREG-nunt",
+          "note": "استخدمها الطيّار هنا تشبيهاً ساخراً لثقل الطائرة وعدم توازنها."
+        },
+        {
+          "en": "in flight",
+          "ar": "أثناء الطيران",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني خلال التحليق في الجو."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "duck",
+          "ar": "بطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flight",
+          "ar": "الطيران",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 219.22,
+      "end": 222.13,
+      "en": "Our explanation is still a simplified description",
+      "ar": "لا يزال تفسيرنا وصفاً مبسّطاً",
+      "note": "",
+      "words": [
+        {
+          "en": "simplified",
+          "ar": "مبسّطاً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مبسّطاً",
+          "phonetic": "SIM-plih-fyd",
+          "note": "صفة تعني جرى تبسيطه لتسهيل الفهم دون كل التفاصيل."
+        },
+        {
+          "en": "Our",
+          "ar": "خاصتنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "explanation",
+          "ar": "تفسيرنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "still",
+          "ar": "لا يزال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "description",
+          "ar": "وصفاً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 222.13,
+      "end": 224.51,
+      "en": "of this nuanced, complex process.",
+      "ar": "لهذه العملية الدقيقة والمعقدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "nuanced",
+          "ar": "دقيقة ومتشعبة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الدقيقة",
+          "phonetic": "NOO-ahnst",
+          "note": "صفة تصف أمراً غنياً بالتفاصيل الدقيقة والفروق الخفية."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا / هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "complex",
+          "ar": "المعقدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 224.51,
+      "end": 228.72,
+      "en": "Other factors, like the air that's flowing meters beyond the wing's surface",
+      "ar": "عوامل أخرى، مثل الهواء المتدفق على بعد أمتار خارج سطح الجناح",
+      "note": "",
+      "words": [
+        {
+          "en": "beyond",
+          "ar": "خارج / أبعد من",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "خارج",
+          "phonetic": "bee-YAHND",
+          "note": "حرف جر يعني أبعد من حدّ أو مسافة معينة."
+        },
+        {
+          "en": "Other",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "factors",
+          "ar": "عوامل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flowing",
+          "ar": "المتدفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "meters",
+          "ar": "أمتار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "الجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 228.72,
+      "end": 230.85,
+      "en": "being swept up then down,",
+      "ar": "والذي يُجرف للأعلى ثم للأسفل،",
+      "note": "اربط swept up لتُسمع swep-tup بنطق سريع.",
+      "words": [
+        {
+          "en": "swept up",
+          "ar": "يُجرف للأعلى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني يُسحب أو يُجرف بقوة نحو الأعلى."
+        },
+        {
+          "en": "being",
+          "ar": "يجري",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "down",
+          "ar": "للأسفل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 230.98,
+      "end": 235.9,
+      "en": "as well as air vortices formed at the wing's tips, all influence lift.",
+      "ar": "وكذلك دوامات الهواء المتشكلة عند أطراف الجناح، كلها تؤثر في الرفع.",
+      "note": "",
+      "words": [
+        {
+          "en": "vortices",
+          "ar": "دوامات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دوامات",
+          "phonetic": "VOR-tih-seez",
+          "note": "جمع vortex، وتعني تيارات هوائية أو مائية دائرية سريعة."
+        },
+        {
+          "en": "as well as",
+          "ar": "وكذلك",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط رسمية تعني «بالإضافة إلى»."
+        },
+        {
+          "en": "as",
+          "ar": "كما / بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "formed",
+          "ar": "المتشكلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "الجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tips",
+          "ar": "أطراف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "كلها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "influence",
+          "ar": "تؤثر في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 236.06,
+      "end": 239.73,
+      "en": "And while experts agree that the pressure difference generates lift,",
+      "ar": "وبينما يتفق الخبراء على أن فرق الضغط يولّد الرفع،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "while",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "experts",
+          "ar": "الخبراء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "agree",
+          "ar": "يتفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن / ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "difference",
+          "ar": "فرق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "generates",
+          "ar": "يولّد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 239.82,
+      "end": 242.28,
+      "en": "their explanations for how can vary.",
+      "ar": "فإن تفسيراتهم لكيفية حدوث ذلك قد تتفاوت.",
+      "note": "",
+      "words": [
+        {
+          "en": "vary",
+          "ar": "تتفاوت / تختلف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تتفاوت",
+          "phonetic": "VAIR-ee",
+          "note": "فعل يعني يتنوع أو يختلف من شخص أو حالة لأخرى."
+        },
+        {
+          "en": "their",
+          "ar": "هم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "explanations",
+          "ar": "تفسيراتهم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 242.49,
+      "end": 246.32,
+      "en": "Some might emphasize the air's behavior at the wing's surface,",
+      "ar": "قد يركّز البعض على سلوك الهواء عند سطح الجناح،",
+      "note": "",
+      "words": [
+        {
+          "en": "emphasize",
+          "ar": "يركّز على / يؤكد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يركّز",
+          "phonetic": "EM-fuh-syz",
+          "note": "فعل يعني يبرز أهمية جانب معين أو يشدّد عليه."
+        },
+        {
+          "en": "Some",
+          "ar": "البعض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air's",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "behavior",
+          "ar": "سلوك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing's",
+          "ar": "الجناح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 246.32,
+      "end": 250.7,
+      "en": "others the upward force created as the air is deflected downwards.",
+      "ar": "وآخرون على القوة الصاعدة الناشئة عند انحراف الهواء للأسفل.",
+      "note": "",
+      "words": [
+        {
+          "en": "deflected",
+          "ar": "ينحرف / يُحوَّل مساره",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "انحراف",
+          "phonetic": "dih-FLEK-tid",
+          "note": "فعل يعني تغيير اتجاه حركة شيء بعد اصطدامه بسطح."
+        },
+        {
+          "en": "others",
+          "ar": "آخرون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "upward",
+          "ar": "الصاعدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "force",
+          "ar": "القوة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "created",
+          "ar": "الناشئة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "عند",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "downwards",
+          "ar": "للأسفل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 250.83,
+      "end": 254.29,
+      "en": "However, there's no controversy when it comes to the math.",
+      "ar": "مع ذلك، لا يوجد أي جدل عندما يتعلق الأمر بالرياضيات.",
+      "note": "تُقال when it comes to بسرعة ككتلة واحدة: we-nit-kumz-tuh.",
+      "words": [
+        {
+          "en": "controversy",
+          "ar": "جدل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جدل",
+          "phonetic": "KAHN-truh-vur-see",
+          "note": "اسم يعني خلاف أو نقاش حاد بين الآراء."
+        },
+        {
+          "en": "when it comes to",
+          "ar": "عندما يتعلق الأمر",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع جداً لتقديم موضوع محدد في الكلام."
+        },
+        {
+          "en": "However",
+          "ar": "مع ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there's",
+          "ar": "يوجد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو / الأمر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "math",
+          "ar": "الرياضيات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 254.54,
+      "end": 258.55,
+      "en": "Engineers use a set of formulas called the Navier-Stokes equations",
+      "ar": "يستخدم المهندسون مجموعة من الصيغ تُسمى معادلات نافييه-ستوكس",
+      "note": "تنطق Navier-Stokes هكذا: NAH-vyay stohks.",
+      "words": [
+        {
+          "en": "equations",
+          "ar": "معادلات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "معادلات",
+          "phonetic": "ih-KWAY-zhunz",
+          "note": "علاقات رياضية متساوية الطرفين لوصف القوانين العلمية."
+        },
+        {
+          "en": "a set of",
+          "ar": "مجموعة من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني حزمة أو مجموعة مترابطة من العناصر."
+        },
+        {
+          "en": "Engineers",
+          "ar": "المهندسون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "use",
+          "ar": "يستخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "formulas",
+          "ar": "الصيغ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "called",
+          "ar": "تُسمى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Navier-Stokes",
+          "ar": "نافييه-ستوكس",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 258.55,
+      "end": 261.92,
+      "en": "to precisely model air's flow around a wing",
+      "ar": "لنمذجة تدفق الهواء حول الجناح بدقة",
+      "note": "",
+      "words": [
+        {
+          "en": "precisely",
+          "ar": "بدقة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بدقة",
+          "phonetic": "prih-SYS-lee",
+          "note": "ظرف يعني بدقة متناهية ودون تقريب."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "model",
+          "ar": "نمذجة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "air's",
+          "ar": "الهواء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "flow",
+          "ar": "تدفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wing",
+          "ar": "جناح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 261.92,
+      "end": 264.51,
+      "en": "and detail how lift is generated.",
+      "ar": "وتفصيل كيفية تولّد قوة الرفع.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "detail",
+          "ar": "تفصيل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "generated",
+          "ar": "يتولّد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 264.72,
+      "end": 268.93,
+      "en": "More than a century after Einstein's foray into aeronautics,",
+      "ar": "بعد أكثر من قرن على خوض أينشتاين غمار علم الطيران،",
+      "note": "",
+      "words": [
+        {
+          "en": "foray into",
+          "ar": "خوض غمار",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "خوض",
+          "phonetic": "FOR-ay IN-too",
+          "note": "تعبير فصيح يعني الدخول لأول مرة في مجال جديد أو تجربة غير مألوفة."
+        },
+        {
+          "en": "aeronautics",
+          "ar": "علم الطيران",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "علم الطيران",
+          "phonetic": "air-uh-NAW-tiks",
+          "note": "علم وتقنية تصميم الطائرات والطيران في الغلاف الجوي."
+        },
+        {
+          "en": "More",
+          "ar": "أكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "century",
+          "ar": "قرن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Einstein's",
+          "ar": "أينشتاين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 268.93,
+      "end": 272.85,
+      "en": "lift retains its reputation as a confounding concept.",
+      "ar": "تحتفظ قوة الرفع بسمعتها كمفهوم محيّر.",
+      "note": "",
+      "words": [
+        {
+          "en": "retains",
+          "ar": "تحتفظ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تحتفظ",
+          "phonetic": "rih-TAYNZ",
+          "note": "فعل رسمي يعني يبقي على شيء أو يحتفظ به."
+        },
+        {
+          "en": "confounding",
+          "ar": "محيّر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "محيّر",
+          "phonetic": "kun-FOWN-ding",
+          "note": "صفة تعني مربك أو يصعب تفسيره بسهولة."
+        },
+        {
+          "en": "lift",
+          "ar": "الرفع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "ها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reputation",
+          "ar": "سمعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "بصفته",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "concept",
+          "ar": "مفهوم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 273.19,
+      "end": 276.65,
+      "en": "But when it feels like it's all going to come crashing down,",
+      "ar": "لكن عندما تشعر وكأن كل شيء على وشك أن ينهار تماماً،",
+      "note": "تُختصر going to عادة إلى gonna في النطق الأمريكي السريع.",
+      "words": [
+        {
+          "en": "feels like",
+          "ar": "يبدو وكأن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يومي يعني يعطي إحساساً أو انطباعاً بأن شيئاً سيحدث."
+        },
+        {
+          "en": "going to",
+          "ar": "على وشك أن / سوف",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة مستقبلية شائعة تعني على وشك الحدوث."
+        },
+        {
+          "en": "come crashing down",
+          "ar": "ينهار تماماً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مجازي يعني يسقط أو يفشل فجأة وبشكل مدوٍّ."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "كل شيء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "down",
+          "ar": "للأسفل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 276.65,
+      "end": 280.36,
+      "en": "remember it's just the physics of fluid in motion.",
+      "ar": "تذكّر أنها مجرد فيزياء الموائع أثناء الحركة.",
+      "note": "",
+      "words": [
+        {
+          "en": "physics",
+          "ar": "فيزياء",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "فيزياء",
+          "phonetic": "FIZ-iks",
+          "note": "علم الطبيعة الذي يدرس المادة والطاقة والحركة والقوى."
+        },
+        {
+          "en": "in motion",
+          "ar": "أثناء الحركة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني في حالة حركة مستمرة."
+        },
+        {
+          "en": "remember",
+          "ar": "تذكّر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fluid",
+          "ar": "الموائع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    }
+  ]
+}

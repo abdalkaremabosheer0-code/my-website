@@ -34,3 +34,18 @@ recent-changes.txt
 *.njsproj
 *.sln
 *.sw?
+
+# Local video sync cache & backups
+.cache_json3/
+.cache_asr_audit/
+.cache_whisper_full/
+src/data/videos_backup_*/
+src/data/music_backup_*/
+*.bak
+_backups/
+sync_report.json
+audit_*_report.csv
+audit_*_report.csv.tmp
+audit_*_report.json
+audit_*_report.json.tmp
+srt_outputs/

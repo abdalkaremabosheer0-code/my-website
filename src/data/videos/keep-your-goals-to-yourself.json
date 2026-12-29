@@ -42,7 +42,7 @@
     },
     {
       "en": "because → cuz",
-      "ar": "نطق because السريع كـ cuz في الحديث العفوي"
+      "ar": "نطق because السريع مثل cuz في الحديث العفوي"
     },
     {
       "en": "kind of tricked → kinda tricked",
@@ -57,13 +57,12 @@
     "psychology",
     "goals",
     "TED",
-    "mindset",
-    "B2"
+    "mindset"
   ],
   "lines": [
     {
-      "start": 16.0,
-      "end": 19.92,
+      "start": 16.52,
+      "end": 20.24,
       "en": "Everyone, please think of your biggest personal goal.",
       "ar": "الجميع، من فضلكم فكّروا في أكبر هدف شخصي لديكم.",
       "words": [
@@ -72,7 +71,15 @@
           "ar": "هدف شخصي",
           "kind": "word",
           "hard": true,
-          "arMatch": "هدف شخصي"
+          "arMatch": "هدف شخصي",
+          "note": "عبارة شائعة تعني الهدف الذي يخص حياتك وتطورك الذاتي."
+        },
+        {
+          "en": "think of",
+          "ar": "فكّروا في",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني استحضار فكرة أو هدف في الذهن."
         },
         {
           "en": "Everyone",
@@ -82,19 +89,19 @@
         },
         {
           "en": "please",
-          "ar": "من فضلك / أرجوك",
+          "ar": "من فضلكم",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "think",
-          "ar": "يفكّر",
+          "en": "your",
+          "ar": "الخاص بكم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "biggest",
-          "ar": "الأكبر",
+          "ar": "أكبر",
           "kind": "word",
           "hard": false
         }
@@ -102,45 +109,66 @@
       "note": ""
     },
     {
-      "start": 20.0,
-      "end": 23.37,
+      "start": 20.24,
+      "end": 23.0,
       "en": "Okay, for real, take a second — you've got to feel this to learn it.",
       "ar": "حسناً، بجدّية، خذوا ثانية — عليكم أن تشعروا بهذا لتتعلّموه.",
       "words": [
         {
           "en": "for real",
-          "ar": "بجدّية / حقاً",
+          "ar": "بجدّية",
           "kind": "slang",
           "hard": true,
-          "arMatch": "بجدّية"
+          "arMatch": "بجدّية",
+          "note": "تعبير محكي يعني «حقاً وبكل جدية» للفت الانتباه."
         },
         {
-          "en": "take",
-          "ar": "يأخذ / يتخذ",
+          "en": "take a second",
+          "ar": "خذوا ثانية",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "عبارة يومية تعني التوقف لحظة قصيرة للتفكير أو الاستيعاب."
         },
         {
-          "en": "second",
-          "ar": "ثانٍ / ثانية",
+          "en": "you've got to",
+          "ar": "عليكم أن",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير إلزامي شائع في الإنجليزية الأمريكية وغالباً يُختصر في النطق إلى you gotta."
         },
         {
-          "en": "got",
-          "ar": "حصل على / فهم",
+          "en": "Okay",
+          "ar": "حسناً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "feel",
-          "ar": "يشعر",
+          "ar": "تشعروا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "بهذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "learn",
-          "ar": "يتعلّم",
+          "ar": "تتعلّموا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
           "kind": "word",
           "hard": false
         }
@@ -148,8 +176,8 @@
       "note": "you got to تُنطق بسرعة you gotta."
     },
     {
-      "start": 23.43,
-      "end": 26.69,
+      "start": 23.0,
+      "end": 26.6,
       "en": "Take a few seconds and think of your personal biggest goal.",
       "ar": "خذوا بضع ثوانٍ وفكّروا في أكبر هدف شخصي لكم.",
       "words": [
@@ -157,29 +185,31 @@
           "en": "a few seconds",
           "ar": "بضع ثوانٍ",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "عبارة زمنية تشير إلى وقت قصير جداً."
+        },
+        {
+          "en": "think of",
+          "ar": "فكّروا في",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني استحضار فكرة أو هدف في الذهن."
         },
         {
           "en": "Take",
-          "ar": "يأخذ / يتخذ",
+          "ar": "خذوا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "few",
-          "ar": "قليل / بضع",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "seconds",
-          "ar": "ثوانٍ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "think",
-          "ar": "يفكّر",
+          "en": "your",
+          "ar": "الخاص بكم",
           "kind": "word",
           "hard": false
         },
@@ -191,7 +221,7 @@
         },
         {
           "en": "biggest",
-          "ar": "الأكبر",
+          "ar": "أكبر",
           "kind": "word",
           "hard": false
         },
@@ -205,8 +235,8 @@
       "note": ""
     },
     {
-      "start": 26.74,
-      "end": 29.94,
+      "start": 26.6,
+      "end": 30.24,
       "en": "Okay, imagine deciding right now that you're going to do it.",
       "ar": "حسناً، تخيّلوا أنكم تقرّرون الآن أنكم ستفعلونه.",
       "words": [
@@ -215,23 +245,56 @@
           "ar": "تخيّل",
           "kind": "word",
           "hard": true,
-          "arMatch": "تخيّلوا"
+          "arMatch": "تخيّلوا",
+          "note": "فعل يُستخدم لدعوة المستمع لتصوّر موقف في ذهنه."
+        },
+        {
+          "en": "right now",
+          "ar": "الآن فوراً",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يؤكد حدوث الشيء في هذه اللحظة بالذات."
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "note": "صيغة مستقبلية شائعة للتعبير عن نية أو خطة مؤكدة."
+        },
+        {
+          "en": "Okay",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "deciding",
-          "ar": "يقرّر",
+          "ar": "أنكم تقرّرون",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "right",
-          "ar": "أيمن / صحيح",
+          "en": "that",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "going",
-          "ar": "ذاهب / سوف",
+          "en": "you're",
+          "ar": "أنكم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "تفعلون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
           "kind": "word",
           "hard": false
         }
@@ -239,20 +302,21 @@
       "note": ""
     },
     {
-      "start": 30.0,
-      "end": 33.91,
+      "start": 30.24,
+      "end": 33.48,
       "en": "Imagine telling someone that you meet today what you're going to do.",
       "ar": "تخيّلوا أنكم تخبرون شخصاً تقابلونه اليوم بما ستفعلونه.",
       "words": [
         {
-          "en": "telling someone",
-          "ar": "تخبرون شخصاً",
+          "en": "going to",
+          "ar": "سوف",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "صيغة مستقبلية شائعة للتعبير عن نية أو خطة مؤكدة."
         },
         {
           "en": "Imagine",
-          "ar": "تخيّل",
+          "ar": "تخيّلوا",
           "kind": "word",
           "hard": false
         },
@@ -264,13 +328,25 @@
         },
         {
           "en": "someone",
-          "ar": "شخص ما",
+          "ar": "شخصٍ ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنتم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "meet",
-          "ar": "يقابل / يلتقي",
+          "ar": "تقابلونه",
           "kind": "word",
           "hard": false
         },
@@ -281,8 +357,20 @@
           "hard": false
         },
         {
-          "en": "going",
-          "ar": "ذاهب / سوف",
+          "en": "what",
+          "ar": "بما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you're",
+          "ar": "أنكم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "ستفعلونه",
           "kind": "word",
           "hard": false
         }
@@ -290,33 +378,58 @@
       "note": ""
     },
     {
-      "start": 33.96,
-      "end": 37.34,
+      "start": 33.48,
+      "end": 37.24,
       "en": "Imagine their congratulations and their high image of you.",
       "ar": "تخيّلوا تهنئتهم وصورتهم العالية عنكم.",
       "words": [
         {
           "en": "congratulations",
-          "ar": "تهنئة / مباركة",
+          "ar": "تهنئة",
           "kind": "word",
           "hard": true,
-          "arMatch": "تهنئتهم"
+          "arMatch": "تهنئتهم",
+          "note": "اسم يُستخدم دائماً بصيغة الجمع للتعبير عن التهنئة بالإنجاز."
         },
         {
           "en": "Imagine",
-          "ar": "تخيّل",
+          "ar": "تخيّلوا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "high",
-          "ar": "عالٍ / مرتفع",
+          "ar": "العالية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "image",
-          "ar": "صورة / انطباع",
+          "ar": "صورة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "عنكم",
           "kind": "word",
           "hard": false
         }
@@ -324,33 +437,47 @@
       "note": ""
     },
     {
-      "start": 37.4,
-      "end": 39.64,
+      "start": 37.24,
+      "end": 39.72,
       "en": "Doesn't it feel good to say it out loud?",
       "ar": "ألا يبعث قول ذلك بصوت عالٍ شعوراً جميلاً؟",
       "words": [
         {
           "en": "out loud",
-          "ar": "بصوت عالٍ / جهراً",
+          "ar": "بصوت عالٍ",
           "kind": "word",
           "hard": true,
-          "arMatch": "بصوت عالٍ"
+          "arMatch": "بصوت عالٍ",
+          "note": "تعبير يعني الجهر بالكلام بصوت مسموع بدل إبقائه في الذهن."
         },
         {
-          "en": "feel",
-          "ar": "يشعر",
+          "en": "feel good",
+          "ar": "يبعث شعوراً جميلاً",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شائعة تصف الإحساس بالراحة أو الرضا النفسي."
+        },
+        {
+          "en": "Doesn't",
+          "ar": "ألا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "good",
-          "ar": "جيد",
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "say",
-          "ar": "لنفترض",
+          "ar": "تقول",
           "kind": "word",
           "hard": false
         }
@@ -358,8 +485,8 @@
       "note": ""
     },
     {
-      "start": 39.7,
-      "end": 45.19,
+      "start": 39.72,
+      "end": 45.04,
       "en": "Don't you feel one step closer already, like it's already becoming part of your identity?",
       "ar": "ألا تشعر أنك أقرب بخطوة بالفعل، وكأنه يصبح جزءاً من هويتك؟",
       "words": [
@@ -368,29 +495,38 @@
           "ar": "هوية",
           "kind": "word",
           "hard": true,
-          "arMatch": "هويتك"
+          "arMatch": "هويتك",
+          "note": "تعني هوية الشخص وصورته الذاتية أمام نفسه والآخرين."
+        },
+        {
+          "en": "one step closer",
+          "ar": "أقرب بخطوة",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير مجازي يعني الاقتراب الفعلي من تحقيق الهدف."
+        },
+        {
+          "en": "part of",
+          "ar": "جزءاً من",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ثابتة تعني أن شيئاً ما ينتمي إلى كلٍّ أكبر."
+        },
+        {
+          "en": "Don't",
+          "ar": "ألا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "feel",
-          "ar": "يشعر",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "one",
-          "ar": "واحد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "step",
-          "ar": "خطوة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "closer",
-          "ar": "أقرب",
+          "ar": "تشعر",
           "kind": "word",
           "hard": false
         },
@@ -402,7 +538,13 @@
         },
         {
           "en": "like",
-          "ar": "مثل / يحب",
+          "ar": "وكأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "أنه",
           "kind": "word",
           "hard": false
         },
@@ -413,8 +555,8 @@
           "hard": false
         },
         {
-          "en": "part",
-          "ar": "جزء",
+          "en": "your",
+          "ar": "الخاصة بك",
           "kind": "word",
           "hard": false
         }
@@ -422,8 +564,8 @@
       "note": "تُشدّد identity على المقطع الثاني: eye-DEN-tuh-tee."
     },
     {
-      "start": 45.25,
-      "end": 48.56,
+      "start": 45.28,
+      "end": 48.76,
       "en": "Well, bad news: you should have kept your mouth shut,",
       "ar": "حسناً، أخبار سيئة: كان ينبغي أن تُبقي فمك مغلقاً،",
       "words": [
@@ -432,17 +574,32 @@
           "ar": "أبقيت فمك مغلقاً",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تُبقي فمك مغلقاً"
+          "arMatch": "تُبقي فمك مغلقاً",
+          "note": "تعبير عامي شائع يعني كتمان الأمر وعدم البوح به."
         },
         {
-          "en": "bad",
-          "ar": "سيئ",
+          "en": "bad news",
+          "ar": "أخبار سيئة",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ثابتة تُستخدم لتمهيد خبر غير سار أو مفاجئ."
+        },
+        {
+          "en": "should have",
+          "ar": "كان ينبغي أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يُستخدم للتعبير عن أمر كان الأفضل فعله في الماضي."
+        },
+        {
+          "en": "Well",
+          "ar": "حسناً",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "news",
-          "ar": "أخبار",
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         }
@@ -450,8 +607,8 @@
       "note": "should have + تصريف ثالث تعني «كان ينبغي أن تفعل» للندم أو اللوم الخفيف."
     },
     {
-      "start": 48.62,
-      "end": 52.45,
+      "start": 48.76,
+      "end": 52.8,
       "en": "because that good feeling now will make you less likely to do it.",
       "ar": "لأن هذا الشعور الجيد الآن سيجعلك أقل احتمالاً لتنفيذه.",
       "words": [
@@ -460,7 +617,8 @@
           "ar": "أقل احتمالاً",
           "kind": "word",
           "hard": true,
-          "arMatch": "أقل احتمالاً"
+          "arMatch": "أقل احتمالاً",
+          "note": "تعبير يُستخدم لبيان تراجع فرص حدوث أمر ما."
         },
         {
           "en": "because",
@@ -469,29 +627,71 @@
           "hard": false
         },
         {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "good",
-          "ar": "جيد",
+          "ar": "الجيد",
           "kind": "word",
           "hard": false
         },
         {
           "en": "feeling",
-          "ar": "شعور",
+          "ar": "الشعور",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "make",
-          "ar": "يجعل / يصنع",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "إياك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "تنفّذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
           "kind": "word",
           "hard": false
         }
       ],
-      "note": "نطق المتحدث because بشكل سريع كـ cuz."
+      "note": "نطق المتحدث because بشكل سريع مثل cuz."
     },
     {
-      "start": 52.52,
-      "end": 59.16,
+      "start": 52.8,
+      "end": 59.44,
       "en": "The repeated psychology tests have proven that telling someone your goal makes it less likely to happen.",
       "ar": "أثبتت اختبارات علم النفس المتكررة أن إخبار أحد بهدفك يجعله أقل احتمالاً للتحقّق.",
       "words": [
@@ -500,24 +700,51 @@
           "ar": "علم النفس",
           "kind": "word",
           "hard": true,
-          "arMatch": "علم النفس"
+          "arMatch": "علم النفس",
+          "note": "العلم الذي يدرس السلوك البشري والعمليات الذهنية."
         },
         {
           "en": "proven",
           "ar": "أثبتت",
           "kind": "word",
           "hard": true,
-          "arMatch": "أثبتت"
+          "arMatch": "أثبتت",
+          "note": "التصريف الثالث من prove ويعني البرهنة بالدليل القاطع."
+        },
+        {
+          "en": "less likely",
+          "ar": "أقل احتمالاً",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم لبيان تراجع فرص حدوث أمر ما."
+        },
+        {
+          "en": "The",
+          "ar": "ال (أداة تعريف)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "repeated",
-          "ar": "متكرر",
+          "ar": "المتكررة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "tests",
           "ar": "اختبارات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
@@ -529,7 +756,13 @@
         },
         {
           "en": "someone",
-          "ar": "شخص ما",
+          "ar": "أحدٍ ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
@@ -546,20 +779,20 @@
           "hard": false
         },
         {
-          "en": "less",
-          "ar": "أقل",
+          "en": "it",
+          "ar": "الأمر",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "likely",
-          "ar": "محتمل / مُرجّح",
+          "en": "to",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "happen",
-          "ar": "يحدث",
+          "ar": "يتحقّق",
           "kind": "word",
           "hard": false
         }
@@ -567,16 +800,24 @@
       "note": "حرف p في بداية psychology صامت: sy-KOL-uh-jee."
     },
     {
-      "start": 59.23,
-      "end": 62.43,
+      "start": 59.44,
+      "end": 62.28,
       "en": "Anytime you have a goal, there are some steps that need to be done —",
       "ar": "في أي وقت يكون لديك هدف، هناك خطوات لا بد من إنجازها —",
       "words": [
         {
-          "en": "steps",
-          "ar": "خطوات",
+          "en": "there are",
+          "ar": "هناك",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير وجودي يُستخدم للإشارة إلى وجود أكثر من شيء."
+        },
+        {
+          "en": "need to",
+          "ar": "لا بد أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يُعبّر عن الضرورة أو الحاجة إلى فعل شيء."
         },
         {
           "en": "Anytime",
@@ -585,6 +826,24 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "يكون لديك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "goal",
           "ar": "هدف",
           "kind": "word",
@@ -597,14 +856,26 @@
           "hard": false
         },
         {
-          "en": "need",
-          "ar": "يحتاج",
+          "en": "steps",
+          "ar": "خطوات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "done",
-          "ar": "مُنجَز / منتهٍ",
+          "ar": "مُنجَزة",
           "kind": "word",
           "hard": false
         }
@@ -612,24 +883,33 @@
       "note": ""
     },
     {
-      "start": 62.48,
-      "end": 65.1,
+      "start": 62.28,
+      "end": 64.8,
       "en": "some work that needs to be done in order to achieve it.",
       "ar": "وعمل لا بد من القيام به من أجل تحقيقه.",
       "words": [
         {
           "en": "in order to",
-          "ar": "من أجل / لكي",
+          "ar": "من أجل",
           "kind": "word",
           "hard": true,
-          "arMatch": "من أجل"
+          "arMatch": "من أجل",
+          "note": "أداة ربط رسمية واضحة لبيان الغاية أو الهدف من الفعل."
         },
         {
           "en": "achieve",
           "ar": "يحقق",
           "kind": "word",
           "hard": true,
-          "arMatch": "تحقيقه"
+          "arMatch": "تحقيقه",
+          "note": "فعل يعني الوصول إلى هدف مطلوب بعد جهد."
+        },
+        {
+          "en": "needs to",
+          "ar": "لا بد أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يُعبّر عن الضرورة أو الحاجة إلى فعل شيء."
         },
         {
           "en": "some",
@@ -639,19 +919,31 @@
         },
         {
           "en": "work",
-          "ar": "ينجح",
+          "ar": "عمل",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "needs",
-          "ar": "يحتاج",
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "done",
-          "ar": "مُنجَز / منتهٍ",
+          "ar": "مُنجَزاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
           "kind": "word",
           "hard": false
         }
@@ -659,8 +951,8 @@
       "note": ""
     },
     {
-      "start": 65.15,
-      "end": 68.45,
+      "start": 64.8,
+      "end": 68.16,
       "en": "Ideally, you would not be satisfied until you'd actually done the work.",
       "ar": "في الوضع المثالي، لن تشعر بالرضا حتى تُنجز العمل فعلياً.",
       "words": [
@@ -669,14 +961,40 @@
           "ar": "في الوضع المثالي",
           "kind": "word",
           "hard": true,
-          "arMatch": "في الوضع المثالي"
+          "arMatch": "في الوضع المثالي",
+          "note": "ظرف يُستخدم لوصف ما ينبغي أن يحدث في أفضل الأحوال."
         },
         {
           "en": "satisfied",
           "ar": "راضٍ",
           "kind": "word",
           "hard": true,
-          "arMatch": "بالرضا"
+          "arMatch": "بالرضا",
+          "note": "صفة تعني الشعور بالاكتفاء والارتياح بعد إنجاز أمر ما."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "until",
@@ -685,20 +1003,32 @@
           "hard": false
         },
         {
+          "en": "you'd",
+          "ar": "تكون قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "actually",
-          "ar": "فعلًا",
+          "ar": "فعلياً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "done",
-          "ar": "مُنجَز / منتهٍ",
+          "ar": "أنجزت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "work",
-          "ar": "ينجح",
+          "ar": "العمل",
           "kind": "word",
           "hard": false
         }
@@ -706,27 +1036,52 @@
       "note": ""
     },
     {
-      "start": 68.5,
-      "end": 71.35,
+      "start": 68.16,
+      "end": 71.6,
       "en": "But when you tell someone your goal and they acknowledge it,",
       "ar": "لكن عندما تخبر شخصاً بهدفك ويعترف به ويُقرّه،",
       "words": [
         {
           "en": "acknowledge",
-          "ar": "يعترف بـ / يُقرّ",
+          "ar": "يعترف به",
           "kind": "word",
           "hard": true,
-          "arMatch": "ويعترف به"
+          "arMatch": "يعترف به",
+          "note": "فعل يعني الإقرار بوجود شيء أو تأكيده والانتباه له."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "tell",
-          "ar": "يخبر",
+          "ar": "تخبر",
           "kind": "word",
           "hard": false
         },
         {
           "en": "someone",
-          "ar": "شخص ما",
+          "ar": "شخصاً ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
@@ -735,13 +1090,31 @@
           "ar": "هدف",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "به",
+          "kind": "word",
+          "hard": false
         }
       ],
-      "note": "تُلفظ ak-NOL-ij وحرف k قبل n صامت."
+      "note": "تُلفظ كلمة acknowledge «أك-نولِج» (ak-NOL-ij) بتشديد المقطع الثاني."
     },
     {
-      "start": 71.4,
-      "end": 74.15,
+      "start": 71.6,
+      "end": 74.0,
       "en": "psychologists have found that it's called a 'social reality.'",
       "ar": "وجد علماء النفس أن هذا يُسمى «واقعاً اجتماعياً».",
       "words": [
@@ -750,7 +1123,8 @@
           "ar": "واقع اجتماعي",
           "kind": "word",
           "hard": true,
-          "arMatch": "واقعاً اجتماعياً"
+          "arMatch": "واقعاً اجتماعياً",
+          "note": "مصطلح نفسي يصف شعور الدماغ بأن الهدف تحقق بمجرد اعتراف الناس به."
         },
         {
           "en": "psychologists",
@@ -759,14 +1133,38 @@
           "hard": false
         },
         {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "found",
-          "ar": "وجد",
+          "ar": "وجدوا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "هذا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "called",
-          "ar": "يُسمى / يُدعى",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -774,33 +1172,59 @@
       "note": ""
     },
     {
-      "start": 74.2,
-      "end": 77.2,
+      "start": 74.0,
+      "end": 77.0,
       "en": "The mind is kind of tricked into feeling that it's already done.",
       "ar": "يُخدع العقل نوعاً ما فيشعر بأن الأمر قد أُنجز بالفعل.",
       "words": [
         {
           "en": "tricked into",
-          "ar": "يُخدع فيـ",
+          "ar": "يُخدع فيشعر",
           "kind": "word",
           "hard": true,
-          "arMatch": "يُخدع"
+          "arMatch": "يُخدع",
+          "note": "تركيب فعلي يعني إيقاع شخص أو ذهن في وهم أو تصرف غير مقصود."
         },
         {
-          "en": "mind",
-          "ar": "عقل / ذهن",
+          "en": "kind of",
+          "ar": "نوعاً ما",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة تخفيف شائعة في الكلام اليومي تعني «إلى حد ما»."
+        },
+        {
+          "en": "The",
+          "ar": "ال (أداة تعريف)",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "kind",
-          "ar": "نوع",
+          "en": "mind",
+          "ar": "العقل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "feeling",
-          "ar": "شعور",
+          "ar": "بالشعور",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "بأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "الأمر",
           "kind": "word",
           "hard": false
         },
@@ -812,7 +1236,7 @@
         },
         {
           "en": "done",
-          "ar": "مُنجَز / منتهٍ",
+          "ar": "قد أُنجز",
           "kind": "word",
           "hard": false
         }
@@ -820,24 +1244,40 @@
       "note": "kind of تُنطق kinda في الكلام المحكي."
     },
     {
-      "start": 77.25,
-      "end": 82.75,
+      "start": 77.0,
+      "end": 84.12,
       "en": "And then because you've felt that satisfaction, you're less motivated to do the actual hard work necessary.",
       "ar": "وعندها لأنك شعرت بذلك الرضا، تصبح أقل حماساً للقيام بالعمل الشاق الفعلي اللازم.",
       "words": [
         {
           "en": "satisfaction",
-          "ar": "الرضا / الإشباع",
+          "ar": "الرضا",
           "kind": "word",
           "hard": true,
-          "arMatch": "الرضا"
+          "arMatch": "الرضا",
+          "note": "اسم يعني الإحساس بالاكتفاء والارتياح."
         },
         {
           "en": "motivated",
-          "ar": "متحمّس / لديه دافع",
+          "ar": "متحمّس",
           "kind": "word",
           "hard": true,
-          "arMatch": "حماساً"
+          "arMatch": "حماساً",
+          "note": "صفة تعني وجود دافع قوي للاستمرار والعمل."
+        },
+        {
+          "en": "And then",
+          "ar": "وعندها",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ربط زمنية تُبيّن النتيجة أو الخطوة التالية مباشرة."
+        },
+        {
+          "en": "hard work",
+          "ar": "العمل الشاق",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يشير إلى الجهد الفعلي المتعب المطلوب للإنجاز."
         },
         {
           "en": "because",
@@ -846,8 +1286,26 @@
           "hard": false
         },
         {
+          "en": "you've",
+          "ar": "أنت قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "felt",
-          "ar": "شعر",
+          "ar": "شعرت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "بذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you're",
+          "ar": "تصبح",
           "kind": "word",
           "hard": false
         },
@@ -858,26 +1316,32 @@
           "hard": false
         },
         {
+          "en": "to",
+          "ar": "إلى / لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "تؤدّي / تقوم به",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "actual",
-          "ar": "فعلي / حقيقي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "hard",
-          "ar": "صعب / شاق",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "work",
-          "ar": "ينجح",
+          "ar": "الفعلي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "necessary",
-          "ar": "ضروري / لازم",
+          "ar": "اللازم",
           "kind": "word",
           "hard": false
         }
@@ -885,8 +1349,8 @@
       "note": ""
     },
     {
-      "start": 82.81,
-      "end": 88.32,
+      "start": 84.12,
+      "end": 88.28,
       "en": "So this goes against the conventional wisdom that we should tell our friends our goals, right?",
       "ar": "إذن هذا يتعارض مع الرأي السائد بأن علينا إخبار أصدقائنا بأهدافنا، أليس كذلك؟",
       "words": [
@@ -895,36 +1359,80 @@
           "ar": "يتعارض مع",
           "kind": "word",
           "hard": true,
-          "arMatch": "يتعارض مع"
+          "arMatch": "يتعارض مع",
+          "note": "فعل مركّب يعني مخالفة فكرة سائدة أو قاعدة معروفة."
         },
         {
           "en": "conventional wisdom",
           "ar": "الرأي السائد",
           "kind": "word",
           "hard": true,
-          "arMatch": "الرأي السائد"
+          "arMatch": "الرأي السائد",
+          "note": "مصطلح يعني الاعتقاد المتعارف عليه الذي يقبله معظم الناس دون تمحيص."
+        },
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "بأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "should",
+          "ar": "علينا أن",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "tell",
-          "ar": "يخبر",
+          "ar": "نخبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "friends",
-          "ar": "أصدقاء",
+          "ar": "أصدقائنا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "goals",
-          "ar": "أهداف",
+          "ar": "أهدافنا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "right",
-          "ar": "أيمن / صحيح",
+          "ar": "أليس كذلك؟",
           "kind": "word",
           "hard": false
         }
@@ -932,28 +1440,61 @@
       "note": "conventional wisdom تعبير أكاديمي وإعلامي مهم جداً."
     },
     {
-      "start": 88.38,
-      "end": 92.83,
+      "start": 88.28,
+      "end": 93.28,
       "en": "So they hold us to it. Yeah. So, let's look at the proof.",
-      "ar": "حتى يُلزموننا بها. نعم. حسناً، لننظر إلى الدليل.",
+      "ar": "حتى يُلزمونا بها. نعم. حسناً، لننظر إلى الدليل.",
       "words": [
         {
           "en": "hold us to it",
           "ar": "يُلزموننا به",
           "kind": "slang",
           "hard": true,
-          "arMatch": "يُلزموننا بها"
+          "arMatch": "يُلزمونا بها",
+          "note": "تعبير اصطلاحي يعني مطالبة الشخص بالوفاء بوعده ومحاسبته عليه."
         },
         {
           "en": "proof",
-          "ar": "الدليل / البرهان",
+          "ar": "الدليل",
           "kind": "word",
           "hard": true,
-          "arMatch": "الدليل"
+          "arMatch": "الدليل",
+          "note": "اسم يعني البرهان العملي أو العلمي الذي يثبت صحة فكرة."
         },
         {
-          "en": "look",
-          "ar": "ينظر / يبدو",
+          "en": "look at",
+          "ar": "ننظر إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني فحص شيء أو تأمّله بانتباه."
+        },
+        {
+          "en": "So",
+          "ar": "حتى / حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Yeah",
+          "ar": "نعم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا / هيا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "kind": "word",
           "hard": false
         }
@@ -961,40 +1502,62 @@
       "note": "hold someone to something تعني «يُلزمه بوعده أو يحاسبه عليه»."
     },
     {
-      "start": 92.9,
-      "end": 97.83,
+      "start": 93.28,
+      "end": 97.96,
       "en": "1926, Kurt Lewin, founder of social psychology, called this 'substitution.'",
-      "ar": "عام 1926، سمّى كيرت ليفين، مؤسس علم النفس الاجتماعي، هذا بـ «الاستبدال».",
+      "ar": "عام 1926، سمّى كيرت ليفين، مؤسس علم النفس الاجتماعي، هذا «الاستبدال».",
       "words": [
         {
           "en": "founder",
           "ar": "مؤسس",
           "kind": "word",
           "hard": true,
-          "arMatch": "مؤسس"
+          "arMatch": "مؤسس",
+          "note": "اسم يعني الشخص الذي أنشأ علماً أو مؤسسة أو مجالاً جديداً."
         },
         {
           "en": "substitution",
           "ar": "الاستبدال",
           "kind": "word",
           "hard": true,
-          "arMatch": "الاستبدال"
+          "arMatch": "الاستبدال",
+          "note": "مصطلح نفسي يعني إحلال شعور زائف بالإنجاز محل العمل الحقيقي."
         },
         {
-          "en": "social",
-          "ar": "اجتماعي",
+          "en": "Kurt Lewin",
+          "ar": "كيرت ليفين",
+          "kind": "word",
+          "hard": false,
+          "note": "عالم نفس ألماني أمريكي بارز يُعدّ رائد علم النفس الاجتماعي."
+        },
+        {
+          "en": "social psychology",
+          "ar": "علم النفس الاجتماعي",
+          "kind": "word",
+          "hard": false,
+          "note": "فرع من علم النفس يدرس تأثير الناس والمجتمع في تفكير الفرد وسلوكه."
+        },
+        {
+          "en": "1926",
+          "ar": "عام 1926",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "psychology",
-          "ar": "علم النفس",
+          "en": "of",
+          "ar": "في / أداة إضافة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "called",
-          "ar": "يُسمى / يُدعى",
+          "ar": "سمّى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
           "kind": "word",
           "hard": false
         }
@@ -1002,8 +1565,8 @@
       "note": ""
     },
     {
-      "start": 97.9,
-      "end": 103.07,
+      "start": 97.96,
+      "end": 102.84,
       "en": "1933, Vera Mahler found when it was acknowledged by others, it felt real in the mind.",
       "ar": "عام 1933، وجدت فيرا ماهلر أنه حين يعترف به الآخرون، يبدو حقيقياً في الذهن.",
       "words": [
@@ -1012,35 +1575,85 @@
           "ar": "يُعترف به",
           "kind": "word",
           "hard": true,
-          "arMatch": "يعترف به"
+          "arMatch": "يعترف به",
+          "note": "تصريف فعل يعني تلقّي الإقرار والاعتراف من الآخرين."
+        },
+        {
+          "en": "Vera Mahler",
+          "ar": "فيرا ماهلر",
+          "kind": "word",
+          "hard": false,
+          "note": "باحثة في علم النفس عملت مع كيرت ليفين على دراسة الأهداف."
+        },
+        {
+          "en": "1933",
+          "ar": "عام 1933",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "found",
-          "ar": "وجد",
+          "ar": "وجدت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "من قِبل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "others",
-          "ar": "الآخرون",
+          "ar": "الآخرين",
           "kind": "word",
           "hard": false
         },
         {
           "en": "felt",
-          "ar": "شعر",
+          "ar": "بدا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "real",
-          "ar": "حقيقي",
+          "ar": "حقيقياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "mind",
-          "ar": "عقل / ذهن",
+          "ar": "الذهن",
           "kind": "word",
           "hard": false
         }
@@ -1048,32 +1661,57 @@
       "note": ""
     },
     {
-      "start": 103.13,
-      "end": 105.9,
+      "start": 102.84,
+      "end": 105.52,
       "en": "1982, Peter Gollwitzer wrote a whole book about this,",
       "ar": "عام 1982، ألّف بيتر غولفيتزر كتاباً كاملاً عن هذا،",
       "words": [
         {
-          "en": "whole",
-          "ar": "كامل",
+          "en": "Peter Gollwitzer",
+          "ar": "بيتر غولفيتزر",
+          "kind": "word",
+          "hard": false,
+          "note": "أستاذ وعالم نفس معروف بأبحاثه حول الأهداف وتنفيذ النوايا."
+        },
+        {
+          "en": "1982",
+          "ar": "عام 1982",
           "kind": "word",
           "hard": false
         },
         {
           "en": "wrote",
-          "ar": "كتب",
+          "ar": "ألّف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "whole",
+          "ar": "كاملاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "book",
-          "ar": "كتاب",
+          "ar": "كتاباً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "about",
-          "ar": "حول / عن",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
           "kind": "word",
           "hard": false
         }
@@ -1081,8 +1719,8 @@
       "note": ""
     },
     {
-      "start": 105.96,
-      "end": 110.28,
+      "start": 105.52,
+      "end": 111.32,
       "en": "and in 2009, he did some new tests that were published. It goes like this:",
       "ar": "وفي عام 2009 أجرى اختبارات جديدة نُشرت. إليك كيف جرت:",
       "words": [
@@ -1091,7 +1729,45 @@
           "ar": "نُشرت",
           "kind": "word",
           "hard": true,
-          "arMatch": "نُشرت"
+          "arMatch": "نُشرت",
+          "note": "صفة أو فعل مبني للمجهول يعني صدور الدراسة في مجلة أو كتاب."
+        },
+        {
+          "en": "It goes like this",
+          "ar": "إليك كيف جرت",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة تمهيدية شائعة لبدء شرح تجربة أو سرد قصة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2009",
+          "ar": "عام 2009",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "did",
+          "ar": "أجرى",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "some",
@@ -1101,7 +1777,7 @@
         },
         {
           "en": "new",
-          "ar": "جديد",
+          "ar": "الجديدة",
           "kind": "word",
           "hard": false
         },
@@ -1112,14 +1788,14 @@
           "hard": false
         },
         {
-          "en": "goes",
-          "ar": "يذهب / يسير",
+          "en": "that",
+          "ar": "التي",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "like",
-          "ar": "مثل / يحب",
+          "en": "were",
+          "ar": "كانت قد",
           "kind": "word",
           "hard": false
         }
@@ -1127,8 +1803,8 @@
       "note": "It goes like this تُستخدم لبدء سرد قصة أو تفاصيل تجربة."
     },
     {
-      "start": 110.35,
-      "end": 115.69,
+      "start": 111.32,
+      "end": 116.88,
       "en": "163 people across four separate tests. Everyone wrote down their personal goal.",
       "ar": "163 شخصاً عبر أربعة اختبارات منفصلة. كتب الجميع هدفهم الشخصي.",
       "words": [
@@ -1137,17 +1813,38 @@
           "ar": "منفصلة",
           "kind": "word",
           "hard": true,
-          "arMatch": "منفصلة"
+          "arMatch": "منفصلة",
+          "note": "صفة تعني أن كل اختبار كان مستقلاً عن الآخر."
+        },
+        {
+          "en": "wrote down",
+          "ar": "كتب",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب يعني تدوين المعلومة على الورق لحفظها."
+        },
+        {
+          "en": "personal goal",
+          "ar": "هدف شخصي",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شائعة تعني الهدف الذي يخص حياة الشخص نفسه."
+        },
+        {
+          "en": "163",
+          "ar": "163",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "people",
-          "ar": "ناس / أشخاص",
+          "ar": "شخصاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "across",
-          "ar": "عبر / في أنحاء",
+          "ar": "عبر",
           "kind": "word",
           "hard": false
         },
@@ -1170,26 +1867,8 @@
           "hard": false
         },
         {
-          "en": "wrote",
-          "ar": "كتب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "down",
-          "ar": "للأسفل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "personal",
-          "ar": "شخصي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "goal",
-          "ar": "هدف",
+          "en": "their",
+          "ar": "الخاص بهم",
           "kind": "word",
           "hard": false
         }
@@ -1197,8 +1876,8 @@
       "note": ""
     },
     {
-      "start": 115.76,
-      "end": 121.26,
+      "start": 116.88,
+      "end": 122.88,
       "en": "Then half of them announced their commitment to this goal to the room, and half didn't.",
       "ar": "ثم أعلن نصفهم التزامه بهذا الهدف أمام القاعة، والنصف الآخر لم يفعل.",
       "words": [
@@ -1207,30 +1886,87 @@
           "ar": "أعلن",
           "kind": "word",
           "hard": true,
-          "arMatch": "أعلن"
+          "arMatch": "أعلن",
+          "note": "فعل يعني التصريح بأمر ما علناً أمام الآخرين."
         },
         {
           "en": "commitment",
           "ar": "التزام",
           "kind": "word",
           "hard": true,
-          "arMatch": "التزامه"
+          "arMatch": "التزامه",
+          "note": "اسم يعني التعهّد الجاد بالعمل على هدف معيّن."
         },
         {
-          "en": "half",
+          "en": "half of",
           "ar": "نصف",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة كمّية تُستخدم لتقسيم مجموعة إلى قسمين متساويين."
+        },
+        {
+          "en": "Then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "them",
+          "ar": "مِنهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "الخاص بهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "تجاه / أمام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "goal",
-          "ar": "هدف",
+          "ar": "الهدف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "room",
-          "ar": "قاعة",
+          "ar": "القاعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "half",
+          "ar": "النصف الآخر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "didn't",
+          "ar": "لم يفعل",
           "kind": "word",
           "hard": false
         }
@@ -1238,16 +1974,17 @@
       "note": ""
     },
     {
-      "start": 121.32,
-      "end": 126.54,
+      "start": 122.88,
+      "end": 127.0,
       "en": "And then everyone was given 45 minutes of work that would directly lead them towards their goal,",
       "ar": "وبعدها أُعطي الجميع 45 دقيقة من العمل الذي يقودهم مباشرةً نحو هدفهم،",
       "words": [
         {
-          "en": "directly",
-          "ar": "مباشرةً",
+          "en": "And then",
+          "ar": "وبعدها",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "عبارة ربط زمنية تنتقل إلى الخطوة التالية في التجربة."
         },
         {
           "en": "everyone",
@@ -1256,38 +1993,86 @@
           "hard": false
         },
         {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "given",
-          "ar": "مُعطى / مُنح",
+          "ar": "أُعطي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "45",
+          "ar": "45",
           "kind": "word",
           "hard": false
         },
         {
           "en": "minutes",
-          "ar": "دقائق",
+          "ar": "دقيقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
         {
           "en": "work",
-          "ar": "ينجح",
+          "ar": "العمل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "من شأنه أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "directly",
+          "ar": "مباشرةً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "lead",
-          "ar": "يقود / يؤدي إلى",
+          "ar": "يقود",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "them",
+          "ar": "إياهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "towards",
-          "ar": "نحو / تجاه",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "الخاص بهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "goal",
-          "ar": "هدف",
+          "ar": "هدفهم",
           "kind": "word",
           "hard": false
         }
@@ -1295,8 +2080,8 @@
       "note": ""
     },
     {
-      "start": 126.59,
-      "end": 129.4,
+      "start": 127.0,
+      "end": 129.68,
       "en": "but they were told that they could stop at any time.",
       "ar": "لكن قيل لهم إن بإمكانهم التوقف في أي وقت.",
       "words": [
@@ -1304,29 +2089,48 @@
           "en": "at any time",
           "ar": "في أي وقت",
           "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يمنح حرية التصرف دون تقييد بوقت محدد."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "were",
+          "ar": "كانوا قد",
+          "kind": "word",
           "hard": false
         },
         {
           "en": "told",
-          "ar": "أخبر",
+          "ar": "قيل لهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "بإمكانهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "stop",
-          "ar": "يتوقف",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "any",
-          "ar": "أي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "time",
-          "ar": "وقت",
+          "ar": "التوقف",
           "kind": "word",
           "hard": false
         }
@@ -1334,52 +2138,73 @@
       "note": ""
     },
     {
-      "start": 129.45,
-      "end": 133.71,
+      "start": 129.68,
+      "end": 134.32,
       "en": "Now, those who kept their mouth shut worked the entire 45 minutes on average,",
-      "ar": "أما الذين التزموا الصمت فعملوا الـ 45 دقيقة كاملة في المتوسط،",
+      "ar": "أما الذين التزموا الصمت فعملوا 45 دقيقة كاملة في المتوسط،",
       "words": [
         {
           "en": "entire",
           "ar": "كاملة",
           "kind": "word",
           "hard": true,
-          "arMatch": "كاملة"
+          "arMatch": "كاملة",
+          "note": "صفة تؤكد شمول المدة كلها دون نقصان."
         },
         {
           "en": "on average",
           "ar": "في المتوسط",
           "kind": "word",
           "hard": true,
-          "arMatch": "في المتوسط"
+          "arMatch": "في المتوسط",
+          "note": "تعبير إحصائي شائع يبيّن المعدّل العام لمجموعة نتائج."
         },
         {
-          "en": "kept",
-          "ar": "حافظ على / أبقى",
+          "en": "kept their mouth shut",
+          "ar": "التزموا الصمت",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير عامي شائع يعني كتمان الهدف وعدم إخبار الآخرين به."
+        },
+        {
+          "en": "Now",
+          "ar": "أما الآن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "mouth",
-          "ar": "فم",
+          "en": "those",
+          "ar": "أولئك",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "shut",
-          "ar": "مغلق / يُغلق",
+          "en": "who",
+          "ar": "الذين",
           "kind": "word",
           "hard": false
         },
         {
           "en": "worked",
-          "ar": "عمل",
+          "ar": "عملوا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "45",
+          "ar": "45",
           "kind": "word",
           "hard": false
         },
         {
           "en": "minutes",
-          "ar": "دقائق",
+          "ar": "دقيقة",
           "kind": "word",
           "hard": false
         }
@@ -1387,58 +2212,102 @@
       "note": ""
     },
     {
-      "start": 133.77,
-      "end": 139.71,
+      "start": 134.32,
+      "end": 139.8,
       "en": "and when asked afterwards, said that they felt they had a long way to go still to achieve their goal.",
       "ar": "وعندما سُئلوا لاحقاً، قالوا إنهم يشعرون أن أمامهم طريقاً طويلاً لتحقيق هدفهم.",
       "words": [
         {
           "en": "afterwards",
-          "ar": "لاحقاً / بعد ذلك",
+          "ar": "لاحقاً",
           "kind": "word",
           "hard": true,
-          "arMatch": "لاحقاً"
+          "arMatch": "لاحقاً",
+          "note": "ظرف زمان يعني «بعد انتهاء الحدث أو التجربة»."
         },
         {
           "en": "a long way to go",
           "ar": "طريق طويل أمامهم",
           "kind": "slang",
           "hard": true,
-          "arMatch": "طريقاً طويلاً"
+          "arMatch": "طريقاً طويلاً",
+          "note": "تعبير شائع يعني أن هناك الكثير من الجهد المتبقي قبل الوصول للهدف."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "asked",
-          "ar": "سألت",
+          "ar": "سُئلوا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "said",
-          "ar": "قال",
+          "ar": "قالوا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "إنهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "felt",
-          "ar": "شعر",
+          "ar": "يشعرون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "had",
+          "ar": "أمامهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "still",
-          "ar": "لا يزال",
+          "ar": "ما زال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى / لكي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "achieve",
-          "ar": "يحقق",
+          "ar": "تحقيق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "الخاص بهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "goal",
-          "ar": "هدف",
+          "ar": "هدفهم",
           "kind": "word",
           "hard": false
         }
@@ -1446,21 +2315,59 @@
       "note": ""
     },
     {
-      "start": 139.77,
-      "end": 143.86,
+      "start": 139.8,
+      "end": 144.32,
       "en": "But those who had announced it quit after only 33 minutes on average,",
       "ar": "أما الذين أعلنوه فتوقفوا بعد 33 دقيقة فقط في المتوسط،",
       "words": [
         {
           "en": "quit",
-          "ar": "توقفوا / انسحبوا",
+          "ar": "توقفوا",
           "kind": "word",
           "hard": true,
-          "arMatch": "فتوقفوا"
+          "arMatch": "توقفوا",
+          "note": "فعل يعني التوقف عن العمل أو الانسحاب قبل إتمام المهمة."
+        },
+        {
+          "en": "on average",
+          "ar": "في المتوسط",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير إحصائي شائع يبيّن المعدّل العام لمجموعة نتائج."
+        },
+        {
+          "en": "But",
+          "ar": "أما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "those",
+          "ar": "أولئك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "who",
+          "ar": "الذين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "had",
+          "ar": "كانوا قد",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "announced",
-          "ar": "أعلن",
+          "ar": "أعلنوا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "عنه",
           "kind": "word",
           "hard": false
         },
@@ -1477,14 +2384,14 @@
           "hard": false
         },
         {
-          "en": "minutes",
-          "ar": "دقائق",
+          "en": "33",
+          "ar": "33",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "average",
-          "ar": "متوسط",
+          "en": "minutes",
+          "ar": "دقيقة",
           "kind": "word",
           "hard": false
         }
@@ -1492,7 +2399,7 @@
       "note": ""
     },
     {
-      "start": 143.92,
+      "start": 144.32,
       "end": 148.8,
       "en": "and when asked afterwards, said that they felt much closer to achieving their goal.",
       "ar": "وعندما سُئلوا لاحقاً، قالوا إنهم يشعرون أنهم أقرب بكثير لتحقيق هدفهم.",
@@ -1501,41 +2408,60 @@
           "en": "much closer",
           "ar": "أقرب بكثير",
           "kind": "word",
+          "hard": false,
+          "note": "تعبير تفضيل يؤكد شدة القرب من النتيجة مقارنة بغيره."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
           "hard": false
         },
         {
           "en": "asked",
-          "ar": "سألت",
+          "ar": "سُئلوا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "afterwards",
-          "ar": "لاحقاً / بعد ذلك",
+          "ar": "لاحقاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "said",
-          "ar": "قال",
+          "ar": "قالوا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "إنهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "felt",
-          "ar": "شعر",
+          "ar": "يشعرون",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "much",
-          "ar": "كثيراً",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "closer",
-          "ar": "أقرب",
+          "en": "to",
+          "ar": "إلى / لكي",
           "kind": "word",
           "hard": false
         },
@@ -1546,8 +2472,14 @@
           "hard": false
         },
         {
+          "en": "their",
+          "ar": "الخاص بهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "goal",
-          "ar": "هدف",
+          "ar": "هدفهم",
           "kind": "word",
           "hard": false
         }
@@ -1555,14 +2487,62 @@
       "note": ""
     },
     {
-      "start": 148.86,
-      "end": 150.97,
+      "start": 148.8,
+      "end": 152.04,
       "en": "So if this is true, what can we do?",
       "ar": "إذن، إن كان هذا صحيحاً، فماذا يمكننا أن نفعل؟",
       "words": [
         {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "true",
-          "ar": "صحيح",
+          "ar": "صحيحاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "أن نفعل",
           "kind": "word",
           "hard": false
         }
@@ -1570,8 +2550,8 @@
       "note": ""
     },
     {
-      "start": 151.03,
-      "end": 155.03,
+      "start": 152.04,
+      "end": 156.32,
       "en": "Well, you could resist the temptation to announce your goal.",
       "ar": "حسناً، يمكنك مقاومة إغراء إعلان هدفك.",
       "words": [
@@ -1580,24 +2560,62 @@
           "ar": "تقاوم",
           "kind": "word",
           "hard": true,
-          "arMatch": "مقاومة"
+          "arMatch": "مقاومة",
+          "note": "فعل يعني الامتناع عن الاستسلام لرغبة أو ضغط معيّن."
         },
         {
           "en": "temptation",
           "ar": "إغراء",
           "kind": "word",
           "hard": true,
-          "arMatch": "إغراء"
+          "arMatch": "إغراء",
+          "note": "اسم يعني الرغبة القوية في فعل شيء قد لا يكون في مصلحتك."
+        },
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "announce",
-          "ar": "يُعلن",
+          "ar": "تُعلن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "goal",
-          "ar": "هدف",
+          "ar": "هدفك",
           "kind": "word",
           "hard": false
         }
@@ -1605,8 +2623,8 @@
       "note": ""
     },
     {
-      "start": 155.1,
-      "end": 159.93,
+      "start": 156.32,
+      "end": 160.8,
       "en": "You can delay the gratification that the social acknowledgement brings,",
       "ar": "ويمكنك تأجيل الإشباع الفوري الذي يجلبه الاعتراف الاجتماعي،",
       "words": [
@@ -1615,30 +2633,56 @@
           "ar": "تؤجّل",
           "kind": "word",
           "hard": true,
-          "arMatch": "تأجيل"
+          "arMatch": "تأجيل",
+          "note": "فعل يعني إرجاء الحصول على شيء إلى وقت لاحق."
         },
         {
           "en": "gratification",
-          "ar": "الإشباع / المتعة الفورية",
+          "ar": "الإشباع الفوري",
           "kind": "word",
           "hard": true,
-          "arMatch": "الإشباع الفوري"
+          "arMatch": "الإشباع الفوري",
+          "note": "اسم يشير إلى المتعة والرضا النفسي الناتج عن تحقيق رغبة."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "social",
-          "ar": "اجتماعي",
+          "ar": "الاجتماعي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "acknowledgement",
-          "ar": "اعتراف / إقرار",
+          "ar": "الاعتراف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brings",
-          "ar": "يجلب",
+          "ar": "يجلبه",
           "kind": "word",
           "hard": false
         }
@@ -1646,39 +2690,82 @@
       "note": "delay gratification مصطلح نفسي شهير جداً يعني تأجيل المكافأة الفورية."
     },
     {
-      "start": 160.0,
-      "end": 164.44,
+      "start": 160.8,
+      "end": 165.12,
       "en": "and you can understand that your mind mistakes the talking for the doing.",
       "ar": "ويمكنك أن تدرك أن عقلك يخلط بين الكلام والفعل.",
       "words": [
         {
           "en": "mistakes",
-          "ar": "يخلط بين / يُخطئ في",
+          "ar": "يخلط بين",
           "kind": "word",
           "hard": true,
-          "arMatch": "يخلط بين"
+          "arMatch": "يخلط بين",
+          "note": "فعل يأتي في تركيب mistake A for B بمعنى الخلط بين شيئين."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "understand",
-          "ar": "نفهم",
+          "ar": "أن تدرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "mind",
-          "ar": "عقل / ذهن",
+          "ar": "عقلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "talking",
-          "ar": "التحدث / الكلام",
+          "ar": "الكلام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "على أنه / بدل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "doing",
-          "ar": "يفعل / الفعل",
+          "ar": "الفعل",
           "kind": "word",
           "hard": false
         }
@@ -1686,57 +2773,97 @@
       "note": "mistake A for B تعني «يخلط بين أ و ب ويحسب أ هو ب»."
     },
     {
-      "start": 164.51,
-      "end": 170.74,
+      "start": 165.12,
+      "end": 171.96,
       "en": "But if you do need to talk about something, you could state it in a way that gives you no satisfaction,",
       "ar": "لكن إن احتجت فعلاً للحديث عن شيء، يمكنك صياغته بطريقة لا تمنحك أي رضا،",
       "words": [
         {
           "en": "state it",
-          "ar": "تصيغه / تقوله",
+          "ar": "تصيغه",
           "kind": "word",
           "hard": true,
-          "arMatch": "صياغته"
+          "arMatch": "صياغته",
+          "note": "فعل رسمي يعني التعبير عن فكرة أو صياغتها بوضوح."
         },
         {
-          "en": "need",
-          "ar": "يحتاج",
+          "en": "talk about",
+          "ar": "تتحدث عن",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني مناقشة موضوع معيّن أو التطرق إليه."
+        },
+        {
+          "en": "in a way",
+          "ar": "بطريقة",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ثابتة تمهّد لوصف الأسلوب الذي يُفعل به الشيء."
+        },
+        {
+          "en": "need to",
+          "ar": "تحتاج إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يُعبّر عن الحاجة أو الضرورة لفعل أمر ما."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "talk",
-          "ar": "نتحدث",
+          "en": "if",
+          "ar": "إن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "about",
-          "ar": "حول / عن",
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعلاً (للتأكيد)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "something",
-          "ar": "شيء ما",
+          "ar": "شيءٍ ما",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "way",
-          "ar": "طريقة / طريق",
+          "en": "could",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "التي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "gives",
-          "ar": "يعطي / يمنح",
+          "ar": "تمنح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "no",
+          "ar": "لا / أي",
           "kind": "word",
           "hard": false
         },
         {
           "en": "satisfaction",
-          "ar": "الرضا / الإشباع",
+          "ar": "رضا",
           "kind": "word",
           "hard": false
         }
@@ -1744,8 +2871,8 @@
       "note": "do قبل الفعل need تُستخدم للتأكيد: «إن احتجت فعلاً»."
     },
     {
-      "start": 170.8,
-      "end": 177.24,
+      "start": 171.96,
+      "end": 177.0,
       "en": "such as, 'I really want to run this marathon, so I need to train five times a week and kick my ass if I don't.'",
       "ar": "مثل: «أريد حقاً خوض هذا الماراثون، لذا عليّ التدرّب خمس مرات أسبوعياً وعاقبني بقسوة إن لم أفعل».",
       "words": [
@@ -1754,66 +2881,113 @@
           "ar": "ماراثون",
           "kind": "word",
           "hard": true,
-          "arMatch": "الماراثون"
+          "arMatch": "الماراثون",
+          "note": "سباق جري طويل المسافة يتطلب تدريباً مستمراً."
         },
         {
           "en": "kick my ass",
           "ar": "يعاقبني بقسوة (عامية)",
           "kind": "slang",
           "hard": true,
-          "arMatch": "وعاقبني بقسوة"
+          "arMatch": "عاقبني بقسوة",
+          "note": "تعبير عامي غير رسمي يُقال بين الأصدقاء لطلب الحزم الشديد عند التقصير."
         },
         {
-          "en": "such",
+          "en": "such as",
           "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ثابتة تُستخدم لتقديم مثال يوضح الفكرة."
+        },
+        {
+          "en": "need to",
+          "ar": "عليّ أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يُعبّر عن الالتزام أو الضرورة لفعل شيء."
+        },
+        {
+          "en": "a week",
+          "ar": "أسبوعياً",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير تكرار زمني يعني «في كل أسبوع»."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "really",
-          "ar": "فعلًا",
+          "ar": "حقاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "want",
-          "ar": "يريد",
+          "ar": "أريد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "run",
-          "ar": "يركض / يدير",
+          "ar": "أخوض / أركض",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "need",
-          "ar": "يحتاج",
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "train",
-          "ar": "يتدرّب / يدرّب",
+          "ar": "أتدرّب",
           "kind": "word",
           "hard": false
         },
         {
           "en": "five",
-          "ar": "خمسة",
+          "ar": "خمس",
           "kind": "word",
           "hard": false
         },
         {
           "en": "times",
-          "ar": "مرات / أوقات",
+          "ar": "مرات",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "week",
-          "ar": "أسبوع",
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لم أفعل",
           "kind": "word",
           "hard": false
         }
@@ -1821,57 +2995,101 @@
       "note": "kick my ass تعبير عامي غير رسمي يُقال بين الأصدقاء بمعنى الحزم الشديد."
     },
     {
-      "start": 177.3,
-      "end": 200.0,
+      "start": 177.0,
+      "end": 183.08,
       "en": "Okay, so audience, next time you're tempted to tell someone your goal, what will you say?",
       "ar": "حسناً أيها الجمهور، في المرة القادمة التي يُغريك فيها إخبار أحد بهدفك، ماذا ستقول؟",
       "words": [
         {
           "en": "tempted",
-          "ar": "يُغريك / تميل إلى",
+          "ar": "يُغريك",
           "kind": "word",
           "hard": true,
-          "arMatch": "يُغريك"
+          "arMatch": "يُغريك",
+          "note": "صفة تعني الشعور برغبة ملحّة في فعل شيء ما."
+        },
+        {
+          "en": "next time",
+          "ar": "في المرة القادمة",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية تشير إلى الموقف التالي الذي يتكرر فيه الأمر."
+        },
+        {
+          "en": "Okay",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "audience",
-          "ar": "الجمهور",
+          "ar": "أيها الجمهور",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "next",
-          "ar": "التالي / القادم",
+          "en": "you're",
+          "ar": "تكون",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "time",
-          "ar": "وقت",
+          "en": "to",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "tell",
-          "ar": "يخبر",
+          "ar": "تخبر",
           "kind": "word",
           "hard": false
         },
         {
           "en": "someone",
-          "ar": "شخص ما",
+          "ar": "أحداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "goal",
-          "ar": "هدف",
+          "ar": "بهدفك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
         {
           "en": "say",
-          "ar": "لنفترض",
+          "ar": "تقول",
           "kind": "word",
           "hard": false
         }
@@ -1879,8 +3097,8 @@
       "note": ""
     },
     {
-      "start": 200.5,
-      "end": 209.5,
+      "start": 183.08,
+      "end": 209.0,
       "en": "Exactly. Well done.",
       "ar": "بالضبط. أحسنتم.",
       "words": [
@@ -1888,17 +3106,12 @@
           "en": "Well done",
           "ar": "أحسنتم",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير تشجيعي شائع يُقال للثناء على أداء أو إجابة موفقة."
         },
         {
           "en": "Exactly",
           "ar": "بالضبط",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "done",
-          "ar": "مُنجَز / منتهٍ",
           "kind": "word",
           "hard": false
         }

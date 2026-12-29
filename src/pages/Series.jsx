@@ -702,7 +702,10 @@ export default function Series() {
                       <button className="sr-pop-x" onClick={() => setPop(null)} aria-label="Close"><Icon name="close" /></button>
                       <div className={`sr-pop-word ${pop.hard ? popClass(pop.kind) : ''}`}>{pop.text}</div>
                       {pop.entry ? (
-                        <div className="sr-pop-ar" dir="rtl">{pop.entry.ar}</div>
+                        <>
+                          <div className="sr-pop-ar" dir="rtl">{pop.entry.ar}</div>
+                          {pop.entry.note && <div className="sr-pop-note" dir="rtl">{pop.entry.note}</div>}
+                        </>
                       ) : (
                         <div className="sr-pop-none" dir="rtl">
                           لا يوجد معنى محفوظ لهذه الكلمة.{' '}

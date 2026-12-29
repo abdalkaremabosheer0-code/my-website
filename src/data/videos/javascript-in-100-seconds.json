@@ -1,0 +1,3432 @@
+{
+  "id": "javascript-in-100-seconds",
+  "order": 31,
+  "ytId": "DHjqpvDnNGE",
+  "title": "JavaScript in 100 Seconds — Fireship",
+  "titleAr": "جافاسكريبت في 100 ثانية — فايرشيب",
+  "category": "technology",
+  "credit": "Fireship",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "مقدمة سريعة ومكثّفة من قناة Fireship تشرح لغة جافاسكريبت في دقيقتين ونصف: نشأتها عام 1995 وتطورها عبر معيار ECMAScript، وطريقة عملها في المتصفح والخادم عبر Node.js، وحلقة الأحداث غير الحاجبة، والمتغيرات والدوال والبرمجة غير المتزامنة.",
+  "learnAr": [
+    "مصطلحات هندسة الويب والبرمجة الأساسية بالإنجليزية (مثل event loop وDOM وruntime وasynchronously)",
+    "تعابير تقنية وعامية دارجة في مجتمع المطورين الأمريكي (مثل OG way وpull up the terminal وall kinds of crazy stuff)",
+    "مواكبة السرد التقني السريع والربط الصوتي المكثّف في شروحات التكنولوجيا",
+    "فهم الفروق العملية بين تشغيل جافاسكريبت في الواجهة الأمامية وعلى الخادم بلغة إنجليزية سلسة"
+  ],
+  "keyPhrases": [
+    {
+      "en": "non-blocking event loop",
+      "ar": "حلقة أحداث غير حاجبة"
+    },
+    {
+      "en": "just-in-time compiler",
+      "ar": "مُصرّف لحظي"
+    },
+    {
+      "en": "single-threaded language",
+      "ar": "لغة أحادية الخيط"
+    },
+    {
+      "en": "global context",
+      "ar": "السياق العام"
+    },
+    {
+      "en": "event listener",
+      "ar": "مستمع أحداث"
+    },
+    {
+      "en": "first-class objects",
+      "ar": "كائنات من الدرجة الأولى"
+    },
+    {
+      "en": "pulling up the terminal",
+      "ar": "فتح الطرفية"
+    }
+  ],
+  "connected": [
+    {
+      "en": "want to → wanna",
+      "ar": "اختصار want to إلى wanna في الكلام الأمريكي السريع"
+    },
+    {
+      "en": "get started → geh-star-did",
+      "ar": "حبس t في get ثم نطق t في started بصوت خفيف يشبه الدال"
+    },
+    {
+      "en": "instead of → in-ste-duv",
+      "ar": "ربط حرف d في instead مباشرةً مع of المخفّفة"
+    },
+    {
+      "en": "other than → uh-ther-thun",
+      "ar": "تخفيف than وربطها مباشرةً بعد other دون توقّف"
+    },
+    {
+      "en": "queue up → kyoo-wup",
+      "ar": "إضافة صوت واو خفيف بين queue وup لربط الكلمتين بسلاسة"
+    },
+    {
+      "en": "all kinds of → awl kine-zuv",
+      "ar": "تخفيف d في kinds وربطها مباشرةً مع of في السرد السريع"
+    }
+  ],
+  "tags": [
+    "JavaScript",
+    "programming",
+    "web development",
+    "Node.js",
+    "technology",
+    "Fireship"
+  ],
+  "lines": [
+    {
+      "start": 2.08,
+      "end": 5.76,
+      "en": "JavaScript, a high-level, single-threaded, garbage-collected, interpreted,",
+      "ar": "جافاسكريبت، لغة عالية المستوى، أحادية الخيط، تُنظّف ذاكرتها تلقائياً، ومفسَّرة،",
+      "note": "garbage-collected تعني إدارة الذاكرة وتنظيفها تلقائياً.",
+      "words": [
+        {
+          "en": "single-threaded",
+          "ar": "أحادية الخيط",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أحادية الخيط"
+        },
+        {
+          "en": "garbage-collected",
+          "ar": "تُنظّف ذاكرتها تلقائياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تُنظّف ذاكرتها تلقائياً"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "high-level",
+          "ar": "عالية المستوى",
+          "hard": false,
+          "kind": "word",
+          "note": "تصف لغة برمجة قريبة من لغة البشر وتُخفي تفاصيل العتاد."
+        },
+        {
+          "en": "interpreted",
+          "ar": "مفسَّرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 5.76,
+      "end": 9.36,
+      "en": "or just-in-time compiled, prototype-based, multi-paradigm, dynamic language",
+      "ar": "أو مُترجمة لحظياً، قائمة على النماذج الأولية، متعددة الأنماط، وديناميكية",
+      "note": "multi-paradigm تعني تدعم أكثر من أسلوب برمجي.",
+      "words": [
+        {
+          "en": "prototype-based",
+          "ar": "قائمة على النماذج الأولية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "قائمة على النماذج الأولية"
+        },
+        {
+          "en": "multi-paradigm",
+          "ar": "متعددة الأنماط",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متعددة الأنماط"
+        },
+        {
+          "en": "just-in-time compiled",
+          "ar": "مُترجمة لحظياً",
+          "hard": false,
+          "kind": "word",
+          "note": "تُحوَّل الشيفرة إلى لغة الآلة أثناء التشغيل نفسه لزيادة السرعة."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dynamic",
+          "ar": "ديناميكية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 9.36,
+      "end": 12.8,
+      "en": "with a non-blocking event loop made famous for building websites.",
+      "ar": "مع حلقة أحداث غير حاجبة، اشتهرت ببناء مواقع الويب.",
+      "note": "",
+      "words": [
+        {
+          "en": "non-blocking",
+          "ar": "غير حاجبة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "غير حاجبة"
+        },
+        {
+          "en": "event loop",
+          "ar": "حلقة أحداث",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "حلقة أحداث"
+        },
+        {
+          "en": "made famous",
+          "ar": "اشتهرت",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تعني «أصبحت معروفة على نطاق واسع بفضل أمر معيّن»."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "websites",
+          "ar": "مواقع الويب",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 12.8,
+      "end": 15.52,
+      "en": "It was created in 1995 in just one week",
+      "ar": "ابتُكرت عام 1995 في أسبوع واحد فقط",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "created",
+          "ar": "ابتُكرت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1995",
+          "ar": "عام 1995",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "week",
+          "ar": "أسبوع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 15.52,
+      "end": 17.44,
+      "en": "by Brendan Eich with the goal of adding",
+      "ar": "على يد بريندان آيك بهدف إضافة",
+      "note": "اسم Brendan Eich يُنطق «بريندان آيك» لا «آيش».",
+      "words": [
+        {
+          "en": "Brendan Eich",
+          "ar": "بريندان آيك",
+          "hard": false,
+          "kind": "word",
+          "note": "مبرمج أمريكي ومبتكر لغة جافاسكريبت، ويُنطق لقبه «آيك»."
+        },
+        {
+          "en": "with the goal of",
+          "ar": "بهدف",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة رابطة تعني «بغرض أو بهدف تحقيق أمر معيّن»."
+        },
+        {
+          "en": "by",
+          "ar": "على يد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "adding",
+          "ar": "إضافة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 17.44,
+      "end": 20.4,
+      "en": "an easy-to-learn scripting language to the Netscape browser.",
+      "ar": "لغة برمجة نصية سهلة التعلّم إلى متصفح نتسكيب.",
+      "note": "",
+      "words": [
+        {
+          "en": "scripting language",
+          "ar": "لغة برمجة نصية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لغة برمجة نصية"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "easy-to-learn",
+          "ar": "سهلة التعلّم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Netscape",
+          "ar": "نتسكيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "browser",
+          "ar": "متصفح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 20.4,
+      "end": 22.56,
+      "en": "It was originally named Mocha, but the genius",
+      "ar": "سُمّيت في الأصل «موكا»، لكن عباقرة",
+      "note": "originally تعني «في الأصل أو في البداية».",
+      "words": [
+        {
+          "en": "originally",
+          "ar": "في الأصل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "في الأصل"
+        },
+        {
+          "en": "It",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "named",
+          "ar": "سُمّيت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Mocha",
+          "ar": "موكا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "genius",
+          "ar": "عباقرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 22.56,
+      "end": 24.64,
+      "en": "marketing people of the time wanted it to sound",
+      "ar": "التسويق في ذلك الوقت أرادوها أن تبدو",
+      "note": "",
+      "words": [
+        {
+          "en": "marketing people",
+          "ar": "فريق التسويق",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يشير إلى المختصين بالتسويق وترويج المنتجات."
+        },
+        {
+          "en": "of the time",
+          "ar": "في ذلك الوقت",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تعني «في تلك الحقبة الزمنية»."
+        },
+        {
+          "en": "wanted",
+          "ar": "أرادوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "لها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sound",
+          "ar": "تبدو",
+          "hard": false,
+          "kind": "word",
+          "note": "تأتي هنا بمعنى «تبدو أو تُعطي انطباعاً» لا بمعنى الصوت الحرفي."
+        }
+      ]
+    },
+    {
+      "start": 24.64,
+      "end": 26.4,
+      "en": "like that sexy new Java language.",
+      "ar": "شبيهة بلغة جافا الجديدة الجذّابة.",
+      "note": "sexy هنا تعبير مجازي يعني «جذّابة ولافتة للأنظار».",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sexy",
+          "ar": "الجذّابة",
+          "hard": false,
+          "kind": "slang",
+          "note": "تُستخدم هنا مجازياً لوصف تقنية حديثة لافتة ومرغوبة."
+        },
+        {
+          "en": "new",
+          "ar": "الجديدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Java",
+          "ar": "جافا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 26.4,
+      "end": 28.72,
+      "en": "Today it's a fully featured language that continues",
+      "ar": "واليوم أصبحت لغة متكاملة المزايا تواصل",
+      "note": "",
+      "words": [
+        {
+          "en": "fully featured",
+          "ar": "متكاملة المزايا",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متكاملة المزايا"
+        },
+        {
+          "en": "Today",
+          "ar": "اليوم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "continues",
+          "ar": "تواصل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 28.72,
+      "end": 30.72,
+      "en": "to evolve through the ECMAScript standard.",
+      "ar": "التطور عبر معيار إيكما سكريبت.",
+      "note": "ECMAScript هو المعيار الرسمي الذي يحدّد مواصفات جافاسكريبت.",
+      "words": [
+        {
+          "en": "evolve",
+          "ar": "التطور",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التطور"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ECMAScript",
+          "ar": "إيكما سكريبت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "standard",
+          "ar": "معيار",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 30.72,
+      "end": 33.6,
+      "en": "It's most well known for building front-end web applications",
+      "ar": "وهي الأشهر في بناء تطبيقات الويب للواجهة الأمامية",
+      "note": "",
+      "words": [
+        {
+          "en": "front-end",
+          "ar": "الواجهة الأمامية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "للواجهة الأمامية"
+        },
+        {
+          "en": "well known",
+          "ar": "معروفة جيداً",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة وصفية تعني «مشهورة ومعروفة على نطاق واسع»."
+        },
+        {
+          "en": "web applications",
+          "ar": "تطبيقات الويب",
+          "hard": false,
+          "kind": "word",
+          "note": "برامج وتطبيقات تعمل مباشرة داخل متصفح الإنترنت."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 33.6,
+      "end": 35.56,
+      "en": "because it's the only language other than WebAssembly",
+      "ar": "لأنها اللغة الوحيدة إلى جانب ويب أسمبلي",
+      "note": "",
+      "words": [
+        {
+          "en": "other than",
+          "ar": "إلى جانب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إلى جانب",
+          "note": "عبارة استثناء تعني هنا «باستثناء أو إلى جانب»."
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "only",
+          "ar": "الوحيدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "اللغة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "WebAssembly",
+          "ar": "ويب أسمبلي",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 36.0,
+      "end": 38.0,
+      "en": "that is natively supported in browsers.",
+      "ar": "المدعومة أصلياً داخل المتصفحات.",
+      "note": "natively تعني «بشكل أصلي مدمج دون إضافات خارجية».",
+      "words": [
+        {
+          "en": "natively",
+          "ar": "أصلياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أصلياً"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "supported",
+          "ar": "المدعومة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "browsers",
+          "ar": "المتصفحات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 38.0,
+      "end": 40.48,
+      "en": "However, anything that can be built with JavaScript",
+      "ar": "ومع ذلك، فأي شيء يمكن بناؤه بجافاسكريبت",
+      "note": "",
+      "words": [
+        {
+          "en": "However",
+          "ar": "ومع ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "anything",
+          "ar": "أي شيء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "built",
+          "ar": "بناؤه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 40.48,
+      "end": 44.0,
+      "en": "will be built with JavaScript, like server-side applications with Node.js,",
+      "ar": "سيُبنى فعلاً بجافاسكريبت، مثل تطبيقات الخادم باستخدام نود جي إس،",
+      "note": "إشارة طريفة إلى «قانون أتوود» الشهير في عالم البرمجة.",
+      "words": [
+        {
+          "en": "server-side",
+          "ar": "الخادم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الخادم"
+        },
+        {
+          "en": "Node.js",
+          "ar": "نود جي إس",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نود جي إس"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "built",
+          "ar": "يُبنى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 44.0,
+      "end": 48.48,
+      "en": "mobile applications with React Native or Ionic, and desktop apps with Electron.",
+      "ar": "وتطبيقات الهاتف برياكت نيتف أو أيونيك، وتطبيقات سطح المكتب بإلكترون.",
+      "note": "",
+      "words": [
+        {
+          "en": "desktop apps",
+          "ar": "تطبيقات سطح المكتب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تطبيقات سطح المكتب"
+        },
+        {
+          "en": "mobile applications",
+          "ar": "تطبيقات الهاتف",
+          "hard": false,
+          "kind": "word",
+          "note": "تطبيقات مخصّصة للهواتف الذكية والأجهزة المحمولة."
+        },
+        {
+          "en": "React Native",
+          "ar": "رياكت نيتف",
+          "hard": false,
+          "kind": "word",
+          "note": "إطار عمل لبناء تطبيقات الهاتف باستخدام جافاسكريبت."
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Ionic",
+          "ar": "أيونيك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Electron",
+          "ar": "إلكترون",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 48.48,
+      "end": 50.96,
+      "en": "It's an interpreted scripting language, but tools like",
+      "ar": "إنها لغة برمجة نصية مفسَّرة، لكن أدوات مثل",
+      "note": "",
+      "words": [
+        {
+          "en": "interpreted",
+          "ar": "مفسَّرة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مفسَّرة"
+        },
+        {
+          "en": "scripting language",
+          "ar": "لغة برمجة نصية",
+          "hard": false,
+          "kind": "word",
+          "note": "لغة تُنفَّذ شيفرتها مباشرة عبر مفسّر دون خطوة تصريف مسبقة."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tools",
+          "ar": "أدوات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 50.96,
+      "end": 53.92,
+      "en": "the V8 engine in Chromium use a just-in-time compiler",
+      "ar": "محرك V8 في كروميوم تستخدم مُصرّفاً لحظياً",
+      "note": "compiler تعني «مُصرّف» يحوّل الشيفرة إلى لغة الآلة.",
+      "words": [
+        {
+          "en": "just-in-time compiler",
+          "ar": "مُصرّفاً لحظياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مُصرّفاً لحظياً"
+        },
+        {
+          "en": "V8 engine",
+          "ar": "محرك V8",
+          "hard": false,
+          "kind": "word",
+          "note": "محرك جافاسكريبت فائق السرعة طوّرته جوجل لمتصفح كروم وNode.js."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Chromium",
+          "ar": "كروميوم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 53.92,
+      "end": 56.24,
+      "en": "to convert it to machine code at runtime.",
+      "ar": "لتحويلها إلى شيفرة آلة وقت التشغيل.",
+      "note": "",
+      "words": [
+        {
+          "en": "machine code",
+          "ar": "شيفرة آلة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "شيفرة آلة"
+        },
+        {
+          "en": "runtime",
+          "ar": "وقت التشغيل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وقت التشغيل"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "convert",
+          "ar": "تحويل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 56.24,
+      "end": 60.08,
+      "en": "It's also excellent at handling I/O-intensive jobs despite the fact",
+      "ar": "وهي ممتازة أيضاً في معالجة المهام كثيفة الإدخال والإخراج رغم حقيقة",
+      "note": "I/O اختصار لمدخلات ومخرجات النظام مثل الملفات والشبكة.",
+      "words": [
+        {
+          "en": "I/O-intensive",
+          "ar": "كثيفة الإدخال والإخراج",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كثيفة الإدخال والإخراج"
+        },
+        {
+          "en": "despite",
+          "ar": "رغم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "رغم"
+        },
+        {
+          "en": "the fact",
+          "ar": "حقيقة أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تأتي مع despite لتكوين عبارة «رغم حقيقة أن»."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "excellent",
+          "ar": "ممتازة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "handling",
+          "ar": "معالجة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "jobs",
+          "ar": "المهام",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 60.08,
+      "end": 62.4,
+      "en": "that it's a single-threaded language, made possible",
+      "ar": "أنها لغة أحادية الخيط، ويصبح ذلك ممكناً",
+      "note": "",
+      "words": [
+        {
+          "en": "made possible",
+          "ar": "أصبح ممكناً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني «أصبح قابلاً للتحقّق بفضل سبب معيّن»."
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "single-threaded",
+          "ar": "أحادية الخيط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 62.4,
+      "end": 65.04,
+      "en": "by a non-blocking event loop that can queue up work",
+      "ar": "بفضل حلقة أحداث غير حاجبة تستطيع جدولة المهام",
+      "note": "queue up تعني «تضع المهام في طابور انتظار للتنفيذ».",
+      "words": [
+        {
+          "en": "queue up",
+          "ar": "جدولة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "جدولة",
+          "note": "فعل مركّب يعني «وضع المهام في طابور انتظار لتنفيذها بالترتيب»."
+        },
+        {
+          "en": "event loop",
+          "ar": "حلقة أحداث",
+          "hard": false,
+          "kind": "word",
+          "note": "آلية في جافاسكريبت تنظّم تنفيذ المهام غير المتزامنة دون تعطيل البرنامج."
+        },
+        {
+          "en": "by",
+          "ar": "بفضل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "non-blocking",
+          "ar": "غير حاجبة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "work",
+          "ar": "المهام",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 65.04,
+      "end": 67.28,
+      "en": "in the background without blocking the main thread.",
+      "ar": "في الخلفية دون تعطيل الخيط الرئيسي.",
+      "note": "",
+      "words": [
+        {
+          "en": "main thread",
+          "ar": "الخيط الرئيسي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الخيط الرئيسي"
+        },
+        {
+          "en": "in the background",
+          "ar": "في الخلفية",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تقنية تعني تنفيذ المهام بصمت دون إيقاف واجهة المستخدم أو الخيط الرئيسي."
+        },
+        {
+          "en": "without",
+          "ar": "دون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "blocking",
+          "ar": "تعطيل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 67.28,
+      "end": 70.16,
+      "en": "To get started, create a file ending in .js.",
+      "ar": "للبدء، أنشئ ملفاً ينتهي بامتداد .js.",
+      "note": "",
+      "words": [
+        {
+          "en": "get started",
+          "ar": "للبدء",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "للبدء",
+          "note": "عبارة شائعة تعني «تبدأ الخطوة الأولى في مشروع أو مهمة»."
+        },
+        {
+          "en": "ending in",
+          "ar": "ينتهي بامتداد",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تُستخدم لوصف امتداد الملف أو نهايته."
+        },
+        {
+          "en": "To",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "create",
+          "ar": "أنشئ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "file",
+          "ar": "ملفاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "js",
+          "ar": "امتداد جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 70.16,
+      "end": 73.28,
+      "en": "Your code will start executing from the global context.",
+      "ar": "سيبدأ تنفيذ شيفرتك من السياق العام.",
+      "note": "global تُنطق «گْلوبال» وتُشير للنطاق العام للبرنامج.",
+      "words": [
+        {
+          "en": "executing",
+          "ar": "تنفيذ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تنفيذ"
+        },
+        {
+          "en": "global context",
+          "ar": "السياق العام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "السياق العام"
+        },
+        {
+          "en": "Your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "start",
+          "ar": "يبدأ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 73.28,
+      "end": 76.24,
+      "en": "Use the console to log a value with the built-in debugger.",
+      "ar": "استخدم وحدة التحكم لطباعة قيمة عبر المصحّح المدمج.",
+      "note": "debugger تُنطق «دِيباگَر» وتعني أداة تتبّع الأخطاء.",
+      "words": [
+        {
+          "en": "console",
+          "ar": "وحدة التحكم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وحدة التحكم"
+        },
+        {
+          "en": "built-in debugger",
+          "ar": "المصحّح المدمج",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المصحّح المدمج"
+        },
+        {
+          "en": "Use",
+          "ar": "استخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "log",
+          "ar": "طباعة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعني برمجياً طباعة قيمة في وحدة التحكم لتتبّع عمل الشيفرة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 76.24,
+      "end": 78.24,
+      "en": "Now think about where you want to run this file:",
+      "ar": "فكّر الآن في المكان الذي تريد تشغيل هذا الملف فيه:",
+      "note": "",
+      "words": [
+        {
+          "en": "think about",
+          "ar": "فكّر في",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب يعني «تأمّل وفكّر في خيار أو مسألة معيّنة»."
+        },
+        {
+          "en": "want to",
+          "ar": "تريد أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تُخفَّف في الكلام الأمريكي السريع إلى wanna."
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "where",
+          "ar": "أين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعني برمجياً تشغيل ملف أو برنامج وتنفيذه."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "file",
+          "ar": "الملف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 78.24,
+      "end": 81.36,
+      "en": "is it a front-end browser or a back-end Node.js server?",
+      "ar": "هل هو متصفح للواجهة الأمامية أم خادم نود جي إس خلفي؟",
+      "note": "",
+      "words": [
+        {
+          "en": "back-end",
+          "ar": "خلفي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "خلفي"
+        },
+        {
+          "en": "Node.js server",
+          "ar": "خادم نود جي إس",
+          "hard": false,
+          "kind": "word",
+          "note": "خادم يعمل ببيئة Node.js لتنفيذ شيفرة جافاسكريبت خارج المتصفح."
+        },
+        {
+          "en": "is",
+          "ar": "هل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "front-end",
+          "ar": "الواجهة الأمامية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "browser",
+          "ar": "متصفح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 81.36,
+      "end": 83.68,
+      "en": "In the browser, you can reference it with a script tag,",
+      "ar": "في المتصفح، يمكنك الإشارة إليه عبر وسم سكريبت،",
+      "note": "",
+      "words": [
+        {
+          "en": "reference",
+          "ar": "الإشارة إليه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الإشارة إليه"
+        },
+        {
+          "en": "script tag",
+          "ar": "وسم سكريبت",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وسم سكريبت"
+        },
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إليه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 83.68,
+      "end": 86.8,
+      "en": "then the browser will execute it when you open that HTML file.",
+      "ar": "ثم سينفّذه المتصفح عندما تفتح ملف HTML ذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "HTML file",
+          "ar": "ملف HTML",
+          "hard": false,
+          "kind": "word",
+          "note": "ملف صفحة الويب المكتوب بلغة توصيف النص التشعبي HTML."
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "execute",
+          "ar": "ينفّذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "open",
+          "ar": "تفتح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 86.8,
+      "end": 88.88,
+      "en": "On a website, JavaScript is often used",
+      "ar": "في مواقع الويب، غالباً ما تُستخدم جافاسكريبت",
+      "note": "",
+      "words": [
+        {
+          "en": "On",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "website",
+          "ar": "موقع ويب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 88.88,
+      "end": 90.56,
+      "en": "to grab an element from the DOM.",
+      "ar": "لالتقاط عنصر من شجرة عناصر الصفحة.",
+      "note": "DOM اختصار لنموذج كائن المستند الذي يمثّل عناصر الصفحة.",
+      "words": [
+        {
+          "en": "grab",
+          "ar": "لالتقاط",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لالتقاط",
+          "note": "تُستخدم هنا بأسلوب غير رسمي شائع بين المطورين بمعنى «جلب أو التقاط عنصر من الصفحة»."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "element",
+          "ar": "عنصر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DOM",
+          "ar": "شجرة عناصر الصفحة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 90.56,
+      "end": 92.88,
+      "en": "document.querySelector will grab the first button.",
+      "ar": "ستلتقط دالة document.querySelector الزر الأول.",
+      "note": "",
+      "words": [
+        {
+          "en": "document",
+          "ar": "كائن المستند",
+          "hard": false,
+          "kind": "word",
+          "note": "يمثّل صفحة الويب الحالية كاملةً داخل جافاسكريبت."
+        },
+        {
+          "en": "querySelector",
+          "ar": "دالة تحديد العنصر",
+          "hard": false,
+          "kind": "word",
+          "note": "دالة مدمجة تجلب أول عنصر في الصفحة يطابق محدّد CSS معيّناً."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "grab",
+          "ar": "تلتقط",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم هنا بمعنى «تجلب أو تلتقط» عنصراً من الصفحة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "first",
+          "ar": "الأول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 92.88,
+      "end": 94.56,
+      "en": "Then we can assign it to a variable",
+      "ar": "ثم يمكننا إسناده إلى متغيّر",
+      "note": "",
+      "words": [
+        {
+          "en": "assign",
+          "ar": "إسناده",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إسناده"
+        },
+        {
+          "en": "variable",
+          "ar": "متغيّر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متغيّر"
+        },
+        {
+          "en": "Then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 94.56,
+      "end": 96.64,
+      "en": "with either var, let, or const.",
+      "ar": "باستخدام var أو let أو const.",
+      "note": "",
+      "words": [
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "either",
+          "ar": "إمّا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "var",
+          "ar": "كلمة تعريف متغيّر قديمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "let",
+          "ar": "كلمة تعريف متغيّر قابل للتعديل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "const",
+          "ar": "كلمة تعريف متغيّر ثابت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 96.64,
+      "end": 99.12,
+      "en": "var is the OG way to do it, but is typically avoided.",
+      "ar": "وتُعدّ var الطريقة الأصلية القديمة، لكنها تُتجنّب عادةً.",
+      "note": "OG تعبير عامي يعني «الأصلي القديم» (أصلها Original Gangster).",
+      "words": [
+        {
+          "en": "OG",
+          "ar": "الأصلية القديمة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الأصلية القديمة",
+          "note": "اختصار عامي شائع يعني «الأصلي القديم» منذ البدايات."
+        },
+        {
+          "en": "avoided",
+          "ar": "تُتجنّب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تُتجنّب"
+        },
+        {
+          "en": "var",
+          "ar": "كلمة تعريف متغيّر قديمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "way",
+          "ar": "الطريقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "typically",
+          "ar": "عادةً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 99.12,
+      "end": 101.28,
+      "en": "let is for variables that can be reassigned,",
+      "ar": "أما let فللمتغيّرات التي يمكن إعادة تعيين قيمتها،",
+      "note": "",
+      "words": [
+        {
+          "en": "reassigned",
+          "ar": "إعادة تعيين قيمتها",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إعادة تعيين قيمتها"
+        },
+        {
+          "en": "let",
+          "ar": "كلمة تعريف متغيّر قابل للتعديل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تُستخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "variables",
+          "ar": "للمتغيّرات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "أن تُعاد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 101.28,
+      "end": 104.0,
+      "en": "while const is for variables that cannot be reassigned.",
+      "ar": "بينما const للمتغيّرات التي لا يمكن إعادة تعيينها.",
+      "note": "",
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "const",
+          "ar": "كلمة تعريف متغيّر ثابت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تُستخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "variables",
+          "ar": "للمتغيّرات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cannot",
+          "ar": "لا يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "أن تُعاد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reassigned",
+          "ar": "إعادة تعيينها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 104.0,
+      "end": 105.52,
+      "en": "Now, to make the button interactive,",
+      "ar": "والآن، لجعل الزر تفاعلياً،",
+      "note": "",
+      "words": [
+        {
+          "en": "interactive",
+          "ar": "تفاعلياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تفاعلياً"
+        },
+        {
+          "en": "Now",
+          "ar": "والآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "make",
+          "ar": "جعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 105.52,
+      "end": 107.2,
+      "en": "we can add an event listener to it",
+      "ar": "يمكننا إضافة مستمع أحداث إليه",
+      "note": "",
+      "words": [
+        {
+          "en": "event listener",
+          "ar": "مستمع أحداث",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مستمع أحداث"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "add",
+          "ar": "إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ه",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 107.2,
+      "end": 109.92,
+      "en": "by defining a function for the click event.",
+      "ar": "عن طريق تعريف دالة لحدث النقر.",
+      "note": "",
+      "words": [
+        {
+          "en": "defining",
+          "ar": "تعريف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تعريف"
+        },
+        {
+          "en": "click event",
+          "ar": "حدث النقر",
+          "hard": false,
+          "kind": "word",
+          "note": "الحدث الذي يُطلق فور ضغط المستخدم على زر أو عنصر في الصفحة."
+        },
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "function",
+          "ar": "دالة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 109.92,
+      "end": 111.6,
+      "en": "We can use the function keyword here",
+      "ar": "يمكننا استخدام الكلمة المفتاحية function هنا",
+      "note": "",
+      "words": [
+        {
+          "en": "keyword",
+          "ar": "الكلمة المفتاحية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الكلمة المفتاحية"
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "function",
+          "ar": "دالة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 111.6,
+      "end": 113.52,
+      "en": "or the more concise arrow syntax.",
+      "ar": "أو صيغة الدالة السهمية الأكثر إيجازاً.",
+      "note": "concise تعني «موجز ومختصر بوضوح».",
+      "words": [
+        {
+          "en": "concise",
+          "ar": "إيجازاً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إيجازاً"
+        },
+        {
+          "en": "arrow syntax",
+          "ar": "صيغة الدالة السهمية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صيغة الدالة السهمية"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "الأكثر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 113.52,
+      "end": 115.52,
+      "en": "Now the event loop will execute this function",
+      "ar": "الآن ستنفّذ حلقة الأحداث هذه الدالة",
+      "note": "",
+      "words": [
+        {
+          "en": "event loop",
+          "ar": "حلقة الأحداث",
+          "hard": false,
+          "kind": "word",
+          "note": "الآلية المسؤولة عن مراقبة الأحداث وتنفيذ الدوال المرتبطة بها في جافاسكريبت."
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "execute",
+          "ar": "تنفّذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "function",
+          "ar": "الدالة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 115.52,
+      "end": 117.04,
+      "en": "whenever a new click occurs.",
+      "ar": "كلما حدثت نقرة جديدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "occurs",
+          "ar": "حدثت",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "حدثت"
+        },
+        {
+          "en": "whenever",
+          "ar": "كلما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "click",
+          "ar": "نقرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 117.04,
+      "end": 120.56,
+      "en": "Functions are first-class objects to support functional programming patterns,",
+      "ar": "الدوال كائنات من الدرجة الأولى لدعم أنماط البرمجة الوظيفية،",
+      "note": "first-class تعني أن الدالة تُعامل كأي قيمة أو متغيّر.",
+      "words": [
+        {
+          "en": "first-class objects",
+          "ar": "كائنات من الدرجة الأولى",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كائنات من الدرجة الأولى"
+        },
+        {
+          "en": "functional programming",
+          "ar": "البرمجة الوظيفية",
+          "hard": false,
+          "kind": "word",
+          "note": "نمط برمجي يعتمد على الدوال النقية وتمرير الدوال كقيم."
+        },
+        {
+          "en": "Functions",
+          "ar": "الدوال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "support",
+          "ar": "دعم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patterns",
+          "ar": "أنماط",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 120.56,
+      "end": 124.88,
+      "en": "but JavaScript also supports classes and inheritance for object-oriented patterns.",
+      "ar": "لكن جافاسكريبت تدعم أيضاً الأصناف والوراثة للأنماط كائنية التوجّه.",
+      "note": "",
+      "words": [
+        {
+          "en": "inheritance",
+          "ar": "الوراثة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "والوراثة"
+        },
+        {
+          "en": "object-oriented",
+          "ar": "كائنية التوجّه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كائنية التوجّه"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "supports",
+          "ar": "تدعم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "classes",
+          "ar": "الأصناف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patterns",
+          "ar": "الأنماط",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 124.88,
+      "end": 127.6,
+      "en": "Even though it's single-threaded, it can do work asynchronously",
+      "ar": "ورغم أنها أحادية الخيط، يمكنها إنجاز العمل بشكل غير متزامن",
+      "note": "asynchronously تعني «بشكل غير متزامن دون انتظار».",
+      "words": [
+        {
+          "en": "asynchronously",
+          "ar": "بشكل غير متزامن",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بشكل غير متزامن"
+        },
+        {
+          "en": "Even though",
+          "ar": "ورغم أن",
+          "hard": false,
+          "kind": "word",
+          "note": "أداة ربط للاستدراك تعني «على الرغم من أن»."
+        },
+        {
+          "en": "do work",
+          "ar": "إنجاز العمل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير بسيط يعني هنا «تنفيذ المهام البرمجية»."
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "single-threaded",
+          "ar": "أحادية الخيط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 127.6,
+      "end": 131.68,
+      "en": "with the Promise API, which also supports the async/await syntax.",
+      "ar": "عبر واجهة Promise البرمجية، التي تدعم أيضاً صيغة async/await.",
+      "note": "",
+      "words": [
+        {
+          "en": "Promise API",
+          "ar": "واجهة Promise البرمجية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "واجهة Promise البرمجية"
+        },
+        {
+          "en": "async/await syntax",
+          "ar": "صيغة async/await",
+          "hard": false,
+          "kind": "word",
+          "note": "أسلوب كتابة حديث يجعل الشيفرة غير المتزامنة أسهل قراءة وكأنها متسلسلة."
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "supports",
+          "ar": "تدعم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 131.68,
+      "end": 133.6,
+      "en": "JS code can also run on the server",
+      "ar": "يمكن تشغيل شيفرة جافاسكريبت على الخادم أيضاً",
+      "note": "",
+      "words": [
+        {
+          "en": "run on",
+          "ar": "تعمل على",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب تقني يعني تشغيل البرنامج أو الشيفرة فوق جهاز أو بيئة معيّنة."
+        },
+        {
+          "en": "JS",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "code",
+          "ar": "شيفرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "server",
+          "ar": "الخادم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 133.6,
+      "end": 135.36,
+      "en": "thanks to the Node.js runtime.",
+      "ar": "بفضل بيئة تشغيل نود جي إس.",
+      "note": "",
+      "words": [
+        {
+          "en": "runtime",
+          "ar": "بيئة تشغيل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بيئة تشغيل"
+        },
+        {
+          "en": "thanks to",
+          "ar": "بفضل",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تُستخدم لإسناد الفضل إلى سبب أو أداة جعلت الأمر ممكناً."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Node",
+          "ar": "نود",
+          "hard": false,
+          "kind": "word",
+          "note": "الجزء الأول من اسم بيئة التشغيل Node.js."
+        },
+        {
+          "en": "js",
+          "ar": "جي إس",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 135.36,
+      "end": 136.8,
+      "en": "Instead of buttons on a web page,",
+      "ar": "وبدلاً من الأزرار في صفحة ويب،",
+      "note": "",
+      "words": [
+        {
+          "en": "Instead of",
+          "ar": "وبدلاً من",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط تعني «عوضاً عن»."
+        },
+        {
+          "en": "web page",
+          "ar": "صفحة ويب",
+          "hard": false,
+          "kind": "word",
+          "note": "مستند يُعرض للمستخدم داخل متصفح الإنترنت."
+        },
+        {
+          "en": "buttons",
+          "ar": "الأزرار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 136.8,
+      "end": 139.2,
+      "en": "it interacts with things like the file system API.",
+      "ar": "فإنها تتفاعل مع أشياء مثل واجهة نظام الملفات البرمجية.",
+      "note": "",
+      "words": [
+        {
+          "en": "interacts",
+          "ar": "تتفاعل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تتفاعل"
+        },
+        {
+          "en": "file system",
+          "ar": "نظام الملفات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نظام الملفات"
+        },
+        {
+          "en": "it",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "things",
+          "ar": "أشياء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "API",
+          "ar": "واجهة برمجية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 139.2,
+      "end": 140.56,
+      "en": "Execute your code on the server",
+      "ar": "نفّذ شيفرتك على الخادم",
+      "note": "",
+      "words": [
+        {
+          "en": "Execute",
+          "ar": "نفّذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "server",
+          "ar": "الخادم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 140.56,
+      "end": 143.12,
+      "en": "by pulling up the terminal and entering the node command.",
+      "ar": "بفتح الطرفية وإدخال أمر node.",
+      "note": "pull up تعبير يومي يعني «تفتح نافذة أو برنامجاً بسرعة».",
+      "words": [
+        {
+          "en": "pulling up",
+          "ar": "بفتح",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "بفتح",
+          "note": "فعل مركّب يومي يعني «فتح نافذة أو برنامج على الشاشة بسرعة»."
+        },
+        {
+          "en": "terminal",
+          "ar": "الطرفية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الطرفية"
+        },
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "entering",
+          "ar": "إدخال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "node",
+          "ar": "نود",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "command",
+          "ar": "أمر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 143.12,
+      "end": 145.28,
+      "en": "This has been JavaScript in 100 Seconds.",
+      "ar": "كانت هذه جافاسكريبت في مئة ثانية.",
+      "note": "",
+      "words": [
+        {
+          "en": "has been",
+          "ar": "كانت هذه",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة ختامية شائعة في المقاطع والبرامج تعني «كان هذا عرضنا لشيء معيّن»."
+        },
+        {
+          "en": "This",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "100",
+          "ar": "مئة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Seconds",
+          "ar": "ثانية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 145.28,
+      "end": 147.28,
+      "en": "Hit the like button and subscribe if you want to see",
+      "ar": "اضغط زر الإعجاب واشترك إذا كنت تريد مشاهدة",
+      "note": "want to تُخفّف في الكلام الأمريكي السريع إلى wanna.",
+      "words": [
+        {
+          "en": "like button",
+          "ar": "زر الإعجاب",
+          "hard": false,
+          "kind": "word",
+          "note": "زر التفاعل للإعجاب بالمقطع على يوتيوب."
+        },
+        {
+          "en": "want to",
+          "ar": "تريد أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تُخفَّف في النطق الأمريكي السريع إلى wanna."
+        },
+        {
+          "en": "Hit",
+          "ar": "اضغط",
+          "hard": false,
+          "kind": "word",
+          "note": "تأتي هنا بأسلوب يومي بمعنى «اضغط أو انقر» لا الضرب الحرفي."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "subscribe",
+          "ar": "اشترك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "see",
+          "ar": "مشاهدة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 147.28,
+      "end": 150.0,
+      "en": "more short videos like this, and become a Fireship PRO member",
+      "ar": "المزيد من المقاطع القصيرة كهذا، وانضم لعضوية فايرشيب برو",
+      "note": "",
+      "words": [
+        {
+          "en": "like this",
+          "ar": "كهذا",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تعني «مشابه لهذا الأسلوب أو المحتوى»."
+        },
+        {
+          "en": "Fireship PRO",
+          "ar": "فايرشيب برو",
+          "hard": false,
+          "kind": "word",
+          "note": "الاشتراك المدفوع لقناة Fireship الذي يتيح دورات برمجية كاملة."
+        },
+        {
+          "en": "more",
+          "ar": "المزيد من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "short",
+          "ar": "القصيرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "videos",
+          "ar": "المقاطع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "become",
+          "ar": "انضم لتصبح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "member",
+          "ar": "عضواً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 150.0,
+      "end": 150.96,
+      "en": "if you want to learn how to do",
+      "ar": "إذا كنت تريد تعلّم كيفية تنفيذ",
+      "note": "",
+      "words": [
+        {
+          "en": "want to",
+          "ar": "تريد أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تُخفَّف في الكلام السريع إلى wanna."
+        },
+        {
+          "en": "how to",
+          "ar": "كيفية",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تعني «الطريقة التي يتم بها فعل شيء ما»."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "learn",
+          "ar": "تعلّم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "تنفيذ",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 150.96,
+      "end": 152.88,
+      "en": "all kinds of crazy stuff with JavaScript.",
+      "ar": "شتى أنواع المشاريع المذهلة باستخدام جافاسكريبت.",
+      "note": "crazy stuff تعبير عامي يعني «أشياء مذهلة ومبتكرة».",
+      "words": [
+        {
+          "en": "all kinds of",
+          "ar": "شتى أنواع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "شتى أنواع",
+          "note": "عبارة عامية شائعة تعني «شتى أنواع أو تشكيلة واسعة من»."
+        },
+        {
+          "en": "crazy stuff",
+          "ar": "المشاريع المذهلة",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير عامي إيجابي يعني هنا «أشياء ومشاريع مذهلة ومبتكرة»."
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "JavaScript",
+          "ar": "جافاسكريبت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 152.88,
+      "end": 156.64,
+      "en": "Thanks for watching, and I will see you in the next one.",
+      "ar": "شكراً للمشاهدة، وسأراكم في المقطع القادم.",
+      "note": "",
+      "words": [
+        {
+          "en": "Thanks for",
+          "ar": "شكراً على",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شكر شائعة تُستخدم مع الفعل المنتهي بلاحقة ing."
+        },
+        {
+          "en": "see you",
+          "ar": "أراكم",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة وداع ودّية تعني «إلى اللقاء»."
+        },
+        {
+          "en": "next one",
+          "ar": "المقطع القادم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يومي يشير هنا إلى الفيديو التالي على القناة."
+        },
+        {
+          "en": "watching",
+          "ar": "المشاهدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    }
+  ]
+}

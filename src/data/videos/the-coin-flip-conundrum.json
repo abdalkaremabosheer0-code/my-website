@@ -1,0 +1,4523 @@
+{
+  "id": "the-coin-flip-conundrum",
+  "order": 245,
+  "ytId": "IAiNqQi30-Y",
+  "title": "The coin flip conundrum - Po-Shen Loh",
+  "titleAr": "معضلة رمي العملة المعدنية",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "education",
+  "level": "medium",
+  "difficulty": "متوسط",
+  "duration": "4:23",
+  "durationSec": 263,
+  "description": "يكشف هذا الدرس المرئي من TED-Ed مفارقةً رياضيةً مدهشة في رمي العملة المعدنية؛ إذ يبدو للوهلة الأولى أن ظهور «وجه ثم وجه» له الفرصة نفسها مثل «وجه ثم كتابة»، لكن الاحتمالات والجبر يثبتان أن التوليفة الثانية تظهر أسرع في المتوسط خلال أربع رميات مقابل ست.",
+  "summaryAr": "يكشف هذا الدرس المرئي من TED-Ed مفارقةً رياضيةً مدهشة في رمي العملة المعدنية؛ إذ يبدو للوهلة الأولى أن ظهور «وجه ثم وجه» له الفرصة نفسها مثل «وجه ثم كتابة»، لكن الاحتمالات والجبر يثبتان أن التوليفة الثانية تظهر أسرع في المتوسط خلال أربع رميات مقابل ست.",
+  "thumbnail": "https://i.ytimg.com/vi/IAiNqQi30-Y/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان التعبيرات الاصطلاحية والأفعال المركّبة مثل showed up وin a row وall the way back وon average وstaying in place وarrive at وTough luck",
+    "اكتساب مصطلحات الاحتمالات والرياضيات مثل combinations وconsecutive وintuition وprobability وalgebra وequally likely وequation",
+    "فهم أسلوب بناء المعادلات والشرح المنطقي المتسلسل باستخدام الجمل الشرطية والافتراضية",
+    "التدرّب على نبرة الشرح العلمي الواضح والمتدرج في دروس TED-Ed"
+  ],
+  "keyPhrases": [
+    {
+      "en": "Wright brothers",
+      "ar": "الأخوان رايت"
+    },
+    {
+      "en": "sand dune",
+      "ar": "كثيب رملي"
+    },
+    {
+      "en": "showed up",
+      "ar": "ظهر"
+    },
+    {
+      "en": "in a row",
+      "ar": "على التوالي"
+    },
+    {
+      "en": "board game",
+      "ar": "لعبة لوح"
+    },
+    {
+      "en": "all the way back",
+      "ar": "طوال الطريق للخلف"
+    },
+    {
+      "en": "on average",
+      "ar": "في المتوسط"
+    },
+    {
+      "en": "staying in place",
+      "ar": "البقاء في المكان"
+    },
+    {
+      "en": "moving forward",
+      "ar": "التقدم للأمام"
+    },
+    {
+      "en": "arrive at",
+      "ar": "يتوصل إلى"
+    },
+    {
+      "en": "equally likely",
+      "ar": "متساوي الاحتمال"
+    },
+    {
+      "en": "Tough luck",
+      "ar": "حظاً أوفر"
+    }
+  ],
+  "connected": [
+    {
+      "en": "showed up → show-dup",
+      "ar": "وصل نهاية showed ببداية up في نطق متصل سريع"
+    },
+    {
+      "en": "in a row → in-uh-row",
+      "ar": "تخفيف أداة التنكير a وربط الكلمات الثلاث بإيقاع واحد"
+    },
+    {
+      "en": "all the way back → awl-tha way bak",
+      "ar": "دمج all the بسلاسة مع تشديد way وback"
+    },
+    {
+      "en": "on average → on-av-rij",
+      "ar": "وصل n في on ببداية average مع اختصار المقطع الأوسط"
+    },
+    {
+      "en": "arrive at → uh-rye-vat",
+      "ar": "ربط صوت v في arrive ببداية at دون وقفة"
+    },
+    {
+      "en": "for yourself → fer yer-self",
+      "ar": "تخفيف for وyour في الكلام الطبيعي المتصل"
+    }
+  ],
+  "tags": [
+    "probability",
+    "math",
+    "algebra",
+    "logic",
+    "paradox",
+    "TED-Ed"
+  ],
+  "lines": [
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "en": "When the Wright brothers had to decide",
+      "ar": "عندما اضطر الأخوان رايت إلى حسم القرار",
+      "note": "حرف «W» في «Wright» صامت تماماً فتُنطق «رايت».",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Wright brothers",
+          "ar": "الأخوان رايت",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الأخوان رايت",
+          "phonetic": "رايت براذرز",
+          "note": "أورفيل وويلبر رايت، رائدا الطيران الأمريكيان ومخترعا أول طائرة ناجحة."
+        },
+        {
+          "en": "had to",
+          "ar": "اضطر إلى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "صيغة الماضي من «have to» للتعبير عن وجوب أو ضرورة فعل شيء."
+        },
+        {
+          "en": "decide",
+          "ar": "حسم القرار",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حسم القرار",
+          "phonetic": "ديسايد",
+          "note": "اتخاذ قرار نهائي بعد التفكير بين خيارين."
+        }
+      ]
+    },
+    {
+      "start": 8.7,
+      "end": 11.84,
+      "en": "who would be the first to fly their new airplane",
+      "ar": "بشأن من سيكون أول من يحلّق بطائرتهما الجديدة",
+      "note": "",
+      "words": [
+        {
+          "en": "who",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "first",
+          "ar": "أول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fly",
+          "ar": "يحلّق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "new",
+          "ar": "الجديدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "airplane",
+          "ar": "طائرتهما",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 11.84,
+      "end": 14.64,
+      "en": "off a sand dune, they flipped a coin.",
+      "ar": "من فوق كثيب رملي، رميا عملةً معدنية.",
+      "note": "«sand dune» تعني «كثيب رملي» وتُنطق «ساند ديون».",
+      "words": [
+        {
+          "en": "off",
+          "ar": "من فوق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sand dune",
+          "ar": "كثيب رملي",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "كثيب رملي",
+          "phonetic": "ساند ديون",
+          "note": "تلّ من الرمال تشكّله الرياح في الصحاري أو السواحل."
+        },
+        {
+          "en": "they",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flipped",
+          "ar": "رميا",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "رميا",
+          "phonetic": "فليبد",
+          "note": "قذف العملة في الهواء لتدور وتسقط على أحد وجهيها."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coin",
+          "ar": "عملة معدنية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 14.64,
+      "end": 16.39,
+      "en": "That was fair: we all know",
+      "ar": "كان ذلك عادلاً: فنحن نعلم جميعاً",
+      "note": "",
+      "words": [
+        {
+          "en": "That",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fair",
+          "ar": "عادلاً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "عادلاً",
+          "phonetic": "فير",
+          "note": "منصف ومتكافئ الفرص بين جميع الأطراف دون تحيّز."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all",
+          "ar": "جميعاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "know",
+          "ar": "نعلم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 16.39,
+      "end": 19.19,
+      "en": "there's an equal chance of getting heads and tails.",
+      "ar": "أن هناك فرصةً متساوية للحصول على وجه أو كتابة.",
+      "note": "«heads and tails» هما وجها العملة: الصورة والكتابة.",
+      "words": [
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equal",
+          "ar": "متساوية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متساوية",
+          "phonetic": "إيكوال",
+          "note": "متكافئة تماماً في القيمة أو الاحتمال."
+        },
+        {
+          "en": "chance",
+          "ar": "فرصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "getting",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads",
+          "ar": "وجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tails",
+          "ar": "كتابة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 19.19,
+      "end": 22.08,
+      "en": "But what if they had a more complicated contest?",
+      "ar": "لكن ماذا لو خاضا مسابقةً أكثر تعقيداً؟",
+      "note": "«what if» أسلوب افتراضي شائع لطرح سيناريو تخيلي.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what if",
+          "ar": "ماذا لو",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير استفهامي لطرح فرضية أو احتمال تخيلي للنقاش."
+        },
+        {
+          "en": "they",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "had",
+          "ar": "خاضا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "complicated",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تعقيداً",
+          "phonetic": "كومبليكايتد",
+          "note": "مركّب ويصعب فهمه أو حله بسهولة."
+        },
+        {
+          "en": "contest",
+          "ar": "مسابقة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مسابقةً",
+          "phonetic": "كونتيست",
+          "note": "منافسة بين طرفين أو أكثر للفوز بنتيجة محددة."
+        }
+      ]
+    },
+    {
+      "start": 22.08,
+      "end": 25.86,
+      "en": "What if they flipped coins repeatedly, so that Orville would win",
+      "ar": "ماذا لو رميا العملات تكراراً، بحيث يفوز أورفيل",
+      "note": "",
+      "words": [
+        {
+          "en": "What if",
+          "ar": "ماذا لو",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير استفهامي لطرح سيناريو افتراضي."
+        },
+        {
+          "en": "they",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flipped",
+          "ar": "رميا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coins",
+          "ar": "العملات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "repeatedly",
+          "ar": "تكراراً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تكراراً",
+          "phonetic": "ريبيتيدلي",
+          "note": "مراراً وتكراراً بشكل متتابع دون انقطاع."
+        },
+        {
+          "en": "so that",
+          "ar": "بحيث",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة ربط توضح الغاية أو النتيجة المترتبة على الشرط."
+        },
+        {
+          "en": "Orville",
+          "ar": "أورفيل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "win",
+          "ar": "يفوز",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 25.86,
+      "end": 29.38,
+      "en": "as soon as two heads showed up in a row on his coin,",
+      "ar": "بمجرد أن يظهر وجهان متتاليان على عملته،",
+      "note": "«in a row» تعبير شائع يعني «على التوالي دون انقطاع».",
+      "words": [
+        {
+          "en": "as soon as",
+          "ar": "بمجرد أن",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة زمنية تشير إلى حدوث فعل مباشرة بعد تحقق شرط ما."
+        },
+        {
+          "en": "two",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads",
+          "ar": "وجهان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "showed up",
+          "ar": "يظهر",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "يظهر",
+          "phonetic": "شود أب",
+          "note": "فعل مركّب يعني ظهر أو برز للعيان."
+        },
+        {
+          "en": "in a row",
+          "ar": "متتاليان",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "متتاليان",
+          "phonetic": "إن أ رو",
+          "note": "تعبير يعني «على التوالي» دون فاصل بين المرات."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "his",
+          "ar": "الخاصة به",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coin",
+          "ar": "عملته",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 29.38,
+      "end": 32.52,
+      "en": "and Wilbur would win as soon as heads",
+      "ar": "ويفوز ويلبر بمجرد أن يظهر الوجه",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Wilbur",
+          "ar": "ويلبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "win",
+          "ar": "يفوز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as soon as",
+          "ar": "بمجرد أن",
+          "kind": "phrase",
+          "hard": true,
+          "note": "عبارة زمنية تفيد تحقق النتيجة فور وقوع الشرط.",
+          "arMatch": "بمجرد أن",
+          "phonetic": "آز سون آز"
+        },
+        {
+          "en": "heads",
+          "ar": "الوجه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 32.52,
+      "end": 35.26,
+      "en": "was immediately followed by tails on his?",
+      "ar": "متبوعاً مباشرةً بالكتابة على عملته؟",
+      "note": "",
+      "words": [
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "immediately",
+          "ar": "مباشرة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مباشرةً",
+          "phonetic": "إيميديتلي",
+          "note": "على الفور دون أي فاصل زمني بين الحدثين."
+        },
+        {
+          "en": "followed",
+          "ar": "متبوعاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "من قبل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tails",
+          "ar": "الكتابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "his",
+          "ar": "عملته",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 35.26,
+      "end": 38.52,
+      "en": "Would each brother still have had an equal chance",
+      "ar": "هل كان سيظل لكل أخ فرصة متساوية",
+      "note": "",
+      "words": [
+        {
+          "en": "Would",
+          "ar": "هل كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "brother",
+          "ar": "أخ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "still",
+          "ar": "سيظل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "had",
+          "ar": "قد حظي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equal",
+          "ar": "متساوية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "chance",
+          "ar": "فرصة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 38.52,
+      "end": 40.69,
+      "en": "to be the first in flight?",
+      "ar": "ليكون الأول في الطيران؟",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "first",
+          "ar": "الأول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flight",
+          "ar": "الطيران",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 40.69,
+      "end": 44.58,
+      "en": "At first, it may seem they'd still have the same chance of winning.",
+      "ar": "للوهلة الأولى، قد يبدو أنهما لا يزالان يملكان فرصة الفوز نفسها.",
+      "note": "«they'd» هنا اختصار لعبارة «they would» في الجملة الافتراضية.",
+      "words": [
+        {
+          "en": "At first",
+          "ar": "للوهلة الأولى",
+          "kind": "expression",
+          "hard": true,
+          "note": "تعبير يشير إلى الانطباع الأولي قبل التدقيق.",
+          "arMatch": "للوهلة الأولى",
+          "phonetic": "آت فيرست"
+        },
+        {
+          "en": "it",
+          "ar": "ضمير غير شخصي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "seem",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they'd",
+          "ar": "أنهما سيملكان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "still",
+          "ar": "لا يزالان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "يملكان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "chance",
+          "ar": "فرصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "winning",
+          "ar": "الفوز",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 44.58,
+      "end": 48.14,
+      "en": "There are four combinations for two consecutive flips.",
+      "ar": "هناك أربع توليفات ممكنة لرميتين متتاليتين.",
+      "note": "«consecutive» تعني «متتالٍ» دون أي فاصل بين المرات.",
+      "words": [
+        {
+          "en": "There",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "four",
+          "ar": "أربع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "combinations",
+          "ar": "توليفات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "توليفات",
+          "phonetic": "كومبينايشنز",
+          "note": "التركيبات أو النتائج الممكنة عند جمع عدة خيارات معاً."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "رميتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "consecutive",
+          "ar": "متتاليتين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متتاليتين",
+          "phonetic": "كونسيكيوتيڤ",
+          "note": "متعاقبتين الواحدة تلو الأخرى دون فاصل بينهما."
+        },
+        {
+          "en": "flips",
+          "ar": "رميات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 48.14,
+      "end": 50.28,
+      "en": "And if you do flip a coin just twice,",
+      "ar": "وإذا رميت العملة مرتين فقط بالفعل،",
+      "note": "وجود «do» قبل «flip» يفيد التوكيد في جملة الشرط.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "بالفعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flip",
+          "ar": "رميت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coin",
+          "ar": "العملة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "twice",
+          "ar": "مرتين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مرتين",
+          "phonetic": "توايس",
+          "note": "مرتين اثنتين فقط دون زيادة."
+        }
+      ]
+    },
+    {
+      "start": 50.28,
+      "end": 54.35,
+      "en": "there's an equal chance of each one -- 25%.",
+      "ar": "فهناك فرصة متساوية لكل نتيجة منها، أي 25%.",
+      "note": "",
+      "words": [
+        {
+          "en": "there's",
+          "ar": "فهناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equal",
+          "ar": "متساوية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "chance",
+          "ar": "فرصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "نتيجة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "25",
+          "ar": "25%",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 54.35,
+      "end": 58.46,
+      "en": "So your intuition might tell you that in any string of coin flips,",
+      "ar": "لذا قد يخبرك حدسك بأنه في أي سلسلة من رميات العملة،",
+      "note": "كلمة «string» هنا تعني «سلسلة متتابعة» وليس «خيطاً».",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "intuition",
+          "ar": "حدسك",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حدسك",
+          "phonetic": "إنتويشن",
+          "note": "الإحساس الفطري أو الاستنتاج السريع دون حساب رياضي دقيق."
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tell",
+          "ar": "يخبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "إياك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "بأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "string",
+          "ar": "سلسلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "سلسلة",
+          "phonetic": "سترينگ",
+          "note": "تتابع متصل من الأحداث أو الرموز أو النتائج المتتالية."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coin flips",
+          "ar": "رميات العملة",
+          "kind": "phrase",
+          "hard": true,
+          "note": "مجموعة محاولات رمي العملة المعدنية المتتابعة.",
+          "arMatch": "رميات العملة",
+          "phonetic": "كوين فليبس"
+        }
+      ]
+    },
+    {
+      "start": 58.46,
+      "end": 62.37,
+      "en": "each combination would have the same shot at appearing first.",
+      "ar": "سيكون لكل توليفة الفرصة نفسها للظهور أولاً.",
+      "note": "كلمة «shot» في العامية الراقية تعني «فرصة» أو «حظ».",
+      "words": [
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "combination",
+          "ar": "توليفة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سيكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "لها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "shot",
+          "ar": "الفرصة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفرصة",
+          "phonetic": "شوت",
+          "note": "استخدام شائع بمعنى فرصة أو احتمال لتحقيق نتيجة معينة."
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "appearing",
+          "ar": "الظهور",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "للظهور",
+          "phonetic": "أبيرينگ",
+          "note": "البروز أو التحقق أولاً ضمن سلسلة نتائج."
+        },
+        {
+          "en": "first",
+          "ar": "أولاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 62.37,
+      "end": 64.96,
+      "en": "Unfortunately, you'd be wrong.",
+      "ar": "لسوء الحظ، ستكون مخطئاً في ذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "Unfortunately",
+          "ar": "لسوء الحظ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "لسوء الحظ",
+          "phonetic": "أنفورتشونيتلي",
+          "note": "ظرف يُستخدم للتعبير عن الأسف أو تقديم نتيجة مخالفة للتوقع."
+        },
+        {
+          "en": "you'd",
+          "ar": "ستكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wrong",
+          "ar": "مخطئاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 64.96,
+      "end": 68.99,
+      "en": "Wilbur actually has a big advantage in this contest.",
+      "ar": "في الواقع يتمتع ويلبر بأفضلية كبيرة في هذه المسابقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "Wilbur",
+          "ar": "ويلبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actually",
+          "ar": "في الواقع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "يتمتع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "big",
+          "ar": "كبيرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advantage",
+          "ar": "أفضلية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بأفضلية",
+          "phonetic": "أدڤانتيج",
+          "note": "ميزة أو تفوّق يمنح أحد الطرفين فرصة أكبر للفوز."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "contest",
+          "ar": "المسابقة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 68.99,
+      "end": 72.43,
+      "en": "Imagine our sequence of coin flips as a sort of board game,",
+      "ar": "تخيّل تسلسل رميات العملة لدينا كنوع من ألعاب اللوح،",
+      "note": "«a sort of» عبارة شائعة لتقريب المعنى بمعنى «نوع من».",
+      "words": [
+        {
+          "en": "Imagine",
+          "ar": "تخيّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sequence",
+          "ar": "تسلسل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تسلسل",
+          "phonetic": "سيكوينس",
+          "note": "ترتيب متتابع للأحداث أو العناصر وفق نسق محدد."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coin flips",
+          "ar": "رميات العملة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "سلسلة محاولات رمي العملة المعدنية."
+        },
+        {
+          "en": "as",
+          "ar": "بوصفه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a sort of",
+          "ar": "كنوع من",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تقريبية لتشبيه فكرة معقدة بشيء مألوف."
+        },
+        {
+          "en": "board game",
+          "ar": "ألعاب اللوح",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "ألعاب اللوح",
+          "phonetic": "بورد گايم",
+          "note": "لعبة تُلعب بتحريك قطع على لوح مرسوم وفق قواعد محددة."
+        }
+      ]
+    },
+    {
+      "start": 72.43,
+      "end": 75.68,
+      "en": "where every flip determines which path we take.",
+      "ar": "حيث تحدد كل رمية المسار الذي نسلكه.",
+      "note": "",
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flip",
+          "ar": "رمية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "determines",
+          "ar": "تحدد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تحدد",
+          "phonetic": "ديتيرمينز",
+          "note": "تحسم أو تقرر النتيجة أو الاتجاه التالي بدقة."
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "path",
+          "ar": "المسار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "take",
+          "ar": "نسلكه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 75.68,
+      "end": 78.66,
+      "en": "The goal is to get from start to finish.",
+      "ar": "الهدف هو الوصول من البداية إلى النهاية.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goal",
+          "ar": "الهدف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "الوصول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from start to finish",
+          "ar": "من البداية إلى النهاية",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يعني قطع المسار كاملاً من نقطة الانطلاق حتى خط الوصول."
+        }
+      ]
+    },
+    {
+      "start": 78.66,
+      "end": 81.7,
+      "en": "The heads-tails board looks like this.",
+      "ar": "لوح «وجه ثم كتابة» يبدو على هذا النحو.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads-tails",
+          "ar": "وجه ثم كتابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "board",
+          "ar": "لوح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "looks like",
+          "ar": "يبدو مثل",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة لوصف المظهر الخارجي أو الشكل المرئي لشيء ما."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 81.7,
+      "end": 84.41,
+      "en": "And this is the head-head board.",
+      "ar": "وهذا هو لوح «وجه ثم وجه».",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "head-head",
+          "ar": "وجه ثم وجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "board",
+          "ar": "لوح",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 84.41,
+      "end": 86.39,
+      "en": "There's one critical difference.",
+      "ar": "هناك فرق جوهري واحد بينهما.",
+      "note": "كلمة «critical» هنا تعني «حاسم وجوهري» وليس «انتقادي».",
+      "words": [
+        {
+          "en": "There's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "critical",
+          "ar": "جوهري",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "جوهري",
+          "phonetic": "كريتيكال",
+          "note": "حاسم وبالغ الأهمية بحيث يغيّر النتيجة النهائية."
+        },
+        {
+          "en": "difference",
+          "ar": "فرق",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 86.39,
+      "end": 88.69,
+      "en": "Heads-heads has a move that sends you",
+      "ar": "لوح «وجه ثم وجه» فيه حركة تعيدك",
+      "note": "",
+      "words": [
+        {
+          "en": "Heads-heads",
+          "ar": "وجه ثم وجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "فيه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "حركة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sends",
+          "ar": "تعيد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "إياك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 88.69,
+      "end": 90.71,
+      "en": "all the way back to the start",
+      "ar": "طوال الطريق إلى نقطة البداية",
+      "note": "«all the way back» تؤكد الرجوع الكامل إلى أول نقطة.",
+      "words": [
+        {
+          "en": "all the way back",
+          "ar": "طوال الطريق",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "طوال الطريق",
+          "phonetic": "أول ذا واي باك",
+          "note": "تعبير يؤكد الرجوع التام حتى نقطة الانطلاق الأولى."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "start",
+          "ar": "البداية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 90.71,
+      "end": 93.5,
+      "en": "that heads-tails doesn't have.",
+      "ar": "وهي حركة لا يملكها لوح «وجه ثم كتابة».",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads-tails",
+          "ar": "وجه ثم كتابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "يملكها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 93.5,
+      "end": 96.9,
+      "en": "That's why heads-heads takes longer on average.",
+      "ar": "ولهذا السبب يستغرق «وجه ثم وجه» وقتاً أطول في المتوسط.",
+      "note": "«on average» تعبير إحصائي أساسي يعني «في المتوسط».",
+      "words": [
+        {
+          "en": "That's why",
+          "ar": "ولهذا السبب",
+          "kind": "phrase",
+          "hard": true,
+          "note": "عبارة ربط تقدم النتيجة المباشرة للتفسير السابق.",
+          "arMatch": "ولهذا السبب",
+          "phonetic": "ذاتس واي"
+        },
+        {
+          "en": "heads-heads",
+          "ar": "وجه ثم وجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "takes",
+          "ar": "يستغرق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "longer",
+          "ar": "وقتاً أطول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on average",
+          "ar": "في المتوسط",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "في المتوسط",
+          "phonetic": "أون آڤريج",
+          "note": "تعبير إحصائي يشير إلى القيمة المتوسطة عند تكرار التجربة كثيراً."
+        }
+      ]
+    },
+    {
+      "start": 96.9,
+      "end": 101.48,
+      "en": "So we can demonstrate that this is true using probability and algebra",
+      "ar": "لذا يمكننا إثبات صحة ذلك باستخدام الاحتمالات والجبر",
+      "note": "كلمة «algebra» مأخوذة أصلاً من كلمة «الجبر» العربية.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "demonstrate",
+          "ar": "إثبات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "إثبات",
+          "phonetic": "ديمونسترايت",
+          "note": "البرهنة على صحة فكرة أو حقيقة بخطوات واضحة ومنطقية."
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "true",
+          "ar": "صحيحاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "probability",
+          "ar": "الاحتمالات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الاحتمالات",
+          "phonetic": "بروبابيليتي",
+          "note": "فرع الرياضيات الذي يدرس مدى إمكانية وقوع الأحداث العشوائية."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "algebra",
+          "ar": "الجبر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "والجبر",
+          "phonetic": "آلجبرا",
+          "note": "فرع الرياضيات الذي يستخدم الرموز والمعادلات لتمثيل العلاقات العددية."
+        }
+      ]
+    },
+    {
+      "start": 101.48,
+      "end": 104.16,
+      "en": "to calculate the average number of flips",
+      "ar": "لحساب متوسط عدد الرميات",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "calculate",
+          "ar": "حساب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "لحساب",
+          "phonetic": "كالكيولايت",
+          "note": "إيجاد قيمة عددية دقيقة عبر العمليات الرياضية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متوسط",
+          "phonetic": "آڤريج",
+          "note": "المعدل الحسابي الناتج عن قسمة مجموع القيم على عددها."
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "الرميات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 104.16,
+      "end": 106.83,
+      "en": "it would take to get each combination.",
+      "ar": "اللازم للحصول على كل توليفة.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "ضمير غير شخصي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "take",
+          "ar": "يستغرق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "combination",
+          "ar": "توليفة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 106.83,
+      "end": 110,
+      "en": "Let's start with the heads-tails board, and define x",
+      "ar": "لنبدأ بلوح «وجه ثم كتابة»، ولنعرّف المتغير x",
+      "note": "«define x» صيغة رياضية معتادة لتسمية المتغير المجهول.",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "لنبدأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "start",
+          "ar": "البدء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads-tails",
+          "ar": "وجه ثم كتابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "board",
+          "ar": "لوح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "define",
+          "ar": "نعرّف",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ولنعرّف",
+          "phonetic": "ديفاين",
+          "note": "تحديد معنى أو قيمة رمز رياضي بوضوح قبل استخدامه."
+        },
+        {
+          "en": "x",
+          "ar": "المتغير x",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 110,
+      "end": 113.4,
+      "en": "to be the average number of flips to advance one step.",
+      "ar": "ليكون متوسط عدد الرميات اللازمة للتقدم خطوةً واحدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "الرميات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advance",
+          "ar": "للتقدم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "للتقدم",
+          "phonetic": "أدڤانس",
+          "note": "الانتقال إلى الأمام نحو مرحلة أو خطوة تالية."
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "step",
+          "ar": "خطوة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 113.4,
+      "end": 116.14,
+      "en": "Focus only on the arrows.",
+      "ar": "ركّز على الأسهم فقط.",
+      "note": "",
+      "words": [
+        {
+          "en": "Focus",
+          "ar": "ركّز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "arrows",
+          "ar": "الأسهم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الأسهم",
+          "phonetic": "آروز",
+          "note": "رموز توجيهية توضح المسار الممكن للانتقال في الرسم."
+        }
+      ]
+    },
+    {
+      "start": 116.14,
+      "end": 118.32,
+      "en": "It has two identical steps,",
+      "ar": "فهو يحتوي على خطوتين متطابقتين،",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "يحتوي على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "identical",
+          "ar": "متطابقتين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متطابقتين",
+          "phonetic": "آيدنتيكال",
+          "note": "متماثلتين تماماً في الشكل والخصائص دون أي فرق."
+        },
+        {
+          "en": "steps",
+          "ar": "خطوتين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 118.32,
+      "end": 122.69,
+      "en": "each with a 50-50 chance of staying in place or moving forward.",
+      "ar": "لكل منهما فرصة متساوية تماماً للبقاء في المكان أو التقدم للأمام.",
+      "note": "«50-50» تُقرأ «فيفتي فيفتي» وتعني احتمالاً متساوياً تماماً.",
+      "words": [
+        {
+          "en": "each",
+          "ar": "لكل منهما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "50-50",
+          "ar": "متساوية تماماً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متساوية تماماً",
+          "phonetic": "فيفتي فيفتي",
+          "note": "تعبير يصف تساوي الاحتمالين بنسبة النصف لكل منهما."
+        },
+        {
+          "en": "chance",
+          "ar": "فرصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "staying in place",
+          "ar": "للبقاء في المكان",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "للبقاء في المكان",
+          "phonetic": "ستايينگ إن بلايس",
+          "note": "عبارة تعني الثبات في الموضع نفسه دون تقدم أو تراجع."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving forward",
+          "ar": "التقدم للأمام",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "التقدم للأمام",
+          "phonetic": "موڤينگ فوروارد",
+          "note": "فعل مركّب يعني المضي قدماً نحو الخطوة التالية."
+        }
+      ]
+    },
+    {
+      "start": 122.69,
+      "end": 127.28,
+      "en": "Option 1: If we stay in place by getting tails,",
+      "ar": "الخيار 1: إذا بقينا في مكاننا بحصولنا على الكتابة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Option",
+          "ar": "الخيار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stay in place",
+          "ar": "بقينا في مكاننا",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تعني البقاء في النقطة نفسها دون انتقال."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "getting",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tails",
+          "ar": "الكتابة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 127.28,
+      "end": 129.11,
+      "en": "we waste one flip.",
+      "ar": "فإننا نهدر رميةً واحدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "waste",
+          "ar": "نهدر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نهدر",
+          "phonetic": "وايست",
+          "note": "نضيّع محاولة أو وقتاً دون تحقيق تقدم فعلي."
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flip",
+          "ar": "رمية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 129.11,
+      "end": 130.85,
+      "en": "Since we're back in the same place,",
+      "ar": "وبما أننا عدنا إلى المكان نفسه،",
+      "note": "كلمة «Since» هنا سببية بمعنى «بما أن» وليس «منذ».",
+      "words": [
+        {
+          "en": "Since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "back",
+          "ar": "عدنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "place",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 130.85,
+      "end": 135.37,
+      "en": "on average we must flip x more times to advance one step.",
+      "ar": "ففي المتوسط يجب أن نرمي x مرةً إضافية للتقدم خطوةً واحدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "on average",
+          "ar": "ففي المتوسط",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير إحصائي يشير إلى المعدل المتوقع في التكرار الطويل."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "must",
+          "ar": "يجب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flip",
+          "ar": "أن نرمي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "x",
+          "ar": "المتغير x",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "إضافية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "times",
+          "ar": "مرات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advance",
+          "ar": "للتقدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "step",
+          "ar": "خطوة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 135.37,
+      "end": 139.11,
+      "en": "Together with that first flip, this gives an average",
+      "ar": "وبإضافة تلك الرمية الأولى، يمنحنا هذا متوسطاً",
+      "note": "",
+      "words": [
+        {
+          "en": "Together with",
+          "ar": "وبإضافة",
+          "kind": "phrase",
+          "hard": true,
+          "note": "عبارة ربط تعني «جنباً إلى جنب مع» أو «مضافاً إليه».",
+          "arMatch": "وبإضافة",
+          "phonetic": "توگيذر ويذ"
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "first",
+          "ar": "الأولى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flip",
+          "ar": "الرمية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "gives",
+          "ar": "يمنحنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسطاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 139.11,
+      "end": 142.31,
+      "en": "of x + 1 total flips to advance.",
+      "ar": "قدره x + 1 من إجمالي الرميات للتقدم.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "قدره",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "x + 1",
+          "ar": "x + 1",
+          "kind": "phrase",
+          "hard": false,
+          "note": "تعبير جبري يجمع الرمية المهدرة مع متوسط الرميات المتبقية."
+        },
+        {
+          "en": "total",
+          "ar": "إجمالي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "الرميات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advance",
+          "ar": "التقدم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 142.31,
+      "end": 146.25,
+      "en": "Option 2: If we get heads and move forward,",
+      "ar": "الخيار 2: إذا حصلنا على الوجه وتقدمنا للأمام،",
+      "note": "",
+      "words": [
+        {
+          "en": "Option",
+          "ar": "الخيار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "حصلنا على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads",
+          "ar": "الوجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move forward",
+          "ar": "تقدمنا للأمام",
+          "kind": "phrase",
+          "hard": true,
+          "note": "فعل مركّب يعني المضي نحو الخطوة التالية.",
+          "arMatch": "تقدمنا للأمام",
+          "phonetic": "موڤ فوروارد"
+        }
+      ]
+    },
+    {
+      "start": 146.25,
+      "end": 150.73,
+      "en": "then we have taken exactly one total flip to advance one step.",
+      "ar": "فعندئذٍ نكون قد استغرقنا رميةً واحدةً بالضبط للتقدم خطوةً واحدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "then",
+          "ar": "فعندئذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "taken",
+          "ar": "استغرقنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exactly",
+          "ar": "بالضبط",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بالضبط",
+          "phonetic": "إگزاكتلي",
+          "note": "بدقة تامة دون زيادة أو نقصان."
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "total",
+          "ar": "إجمالي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flip",
+          "ar": "رمية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advance",
+          "ar": "للتقدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "step",
+          "ar": "خطوة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 150.73,
+      "end": 155.12,
+      "en": "We can now combine option 1 and option 2 with their probabilities",
+      "ar": "يمكننا الآن دمج الخيار 1 والخيار 2 مع احتمالَيهما",
+      "note": "«combine» هنا تعني دمج المعادلتين وفق احتمالاتهما.",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "combine",
+          "ar": "دمج",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "دمج",
+          "phonetic": "كومباين",
+          "note": "الجمع بين عنصرين أو حالتين رياضياً في صيغة واحدة."
+        },
+        {
+          "en": "option",
+          "ar": "الخيار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "option",
+          "ar": "الخيار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "probabilities",
+          "ar": "احتمالَيهما",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "احتمالَيهما",
+          "phonetic": "بروبابيليتيز",
+          "note": "جمع «probability» وتشير إلى نسب تحقق كل خيار ممكن."
+        }
+      ]
+    },
+    {
+      "start": 155.12,
+      "end": 157.16,
+      "en": "to get this expression.",
+      "ar": "للحصول على هذا التعبير الرياضي.",
+      "note": "كلمة «expression» في الرياضيات تعني «تعبير جبري».",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "expression",
+          "ar": "التعبير الرياضي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "التعبير الرياضي",
+          "phonetic": "إكسبريشن",
+          "note": "صيغة رياضية تجمع أرقاماً ومتغيرات وعمليات حسابية."
+        }
+      ]
+    },
+    {
+      "start": 157.16,
+      "end": 159.94,
+      "en": "Solving that for x gives us an average",
+      "ar": "وحلّ ذلك لإيجاد x يمنحنا متوسطاً",
+      "note": "",
+      "words": [
+        {
+          "en": "Solving",
+          "ar": "حلّ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "وحلّ",
+          "phonetic": "سولڤينگ",
+          "note": "إيجاد قيمة المتغير المجهول عبر خطوات رياضية."
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لإيجاد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "x",
+          "ar": "المتغير x",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "gives",
+          "ar": "يمنح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسطاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 159.94,
+      "end": 162.37,
+      "en": "of two moves to advance one step.",
+      "ar": "قدره حركتان للتقدم خطوةً واحدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "قدره",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "حركتان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moves",
+          "ar": "حركات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حركتان",
+          "phonetic": "موڤز",
+          "note": "الخطوات أو النقلات التي تُنفّذ على اللوح."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advance",
+          "ar": "للتقدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "step",
+          "ar": "خطوة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 162.37,
+      "end": 166.7,
+      "en": "Since each step is identical, we can multiply by two",
+      "ar": "وبما أن كل خطوة متطابقة، يمكننا الضرب في اثنين",
+      "note": "",
+      "words": [
+        {
+          "en": "Since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "step",
+          "ar": "خطوة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "identical",
+          "ar": "متطابقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "multiply",
+          "ar": "الضرب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الضرب",
+          "phonetic": "مالتيبلاي",
+          "note": "إجراء عملية الضرب الحسابية لمضاعفة قيمة عددية."
+        },
+        {
+          "en": "by",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 166.7,
+      "end": 170.35,
+      "en": "and arrive at four flips to advance two steps.",
+      "ar": "لنصل إلى أربع رميات للتقدم خطوتين.",
+      "note": "«arrive at» هنا مجازية بمعنى «التوصل إلى نتيجة أو رقم».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "arrive at",
+          "ar": "لنصل إلى",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "لنصل إلى",
+          "phonetic": "أرايڤ آت",
+          "note": "فعل مركّب يعني التوصل إلى استنتاج أو قيمة حسابية نهائية."
+        },
+        {
+          "en": "four",
+          "ar": "أربع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "رميات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advance",
+          "ar": "للتقدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "خطوتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "steps",
+          "ar": "خطوات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 170.35,
+      "end": 173.67,
+      "en": "For heads-heads, the picture isn't as simple.",
+      "ar": "أما في حالة «وجه ثم وجه»، فالصورة ليست بهذه البساطة.",
+      "note": "",
+      "words": [
+        {
+          "en": "For",
+          "ar": "أما في حالة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads-heads",
+          "ar": "وجه ثم وجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "picture",
+          "ar": "فالصورة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "isn't",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "بهذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "simple",
+          "ar": "البساطة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "البساطة",
+          "phonetic": "سيمبل",
+          "note": "سهل وواضح ولا ينطوي على خطوات معقدة."
+        }
+      ]
+    },
+    {
+      "start": 173.67,
+      "end": 177.12,
+      "en": "This time, let y be the average number of flips",
+      "ar": "هذه المرة، لنجعل y متوسط عدد الرميات",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "المرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "let",
+          "ar": "لنجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "y",
+          "ar": "المتغير y",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "الرميات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 177.12,
+      "end": 179.2,
+      "en": "to move from start to finish.",
+      "ar": "للانتقال من البداية إلى النهاية.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "للانتقال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from start to finish",
+          "ar": "من البداية إلى النهاية",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يشير إلى إتمام المسار كاملاً من أوله إلى آخره."
+        }
+      ]
+    },
+    {
+      "start": 179.2,
+      "end": 183.32,
+      "en": "There are two options for the first move, each with 50-50 odds.",
+      "ar": "هناك خياران للحركة الأولى، لكل منهما احتمالات متساوية تماماً.",
+      "note": "كلمة «odds» تشير إلى نسب الاحتمال أو الحظوظ في تجربة ما.",
+      "words": [
+        {
+          "en": "There",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "خياران",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "options",
+          "ar": "خيارات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "خياران",
+          "phonetic": "أوبشنز",
+          "note": "البدائل الممكنة المتاحة في مرحلة معينة."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "first",
+          "ar": "الأولى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "الحركة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "لكل منهما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "50-50",
+          "ar": "متساوية تماماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "odds",
+          "ar": "احتمالات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "احتمالات",
+          "phonetic": "أودز",
+          "note": "الفرص أو النسب المرجّحة لوقوع حدث معيّن مقابل عدم وقوعه."
+        }
+      ]
+    },
+    {
+      "start": 183.32,
+      "end": 185.72,
+      "en": "Option 1 is the same as before,",
+      "ar": "الخيار 1 مماثل لما سبق،",
+      "note": "",
+      "words": [
+        {
+          "en": "Option",
+          "ar": "الخيار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "مماثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "لما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "before",
+          "ar": "سبق",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 185.72,
+      "end": 188.07,
+      "en": "getting tails sends us back to the start,",
+      "ar": "فالحصول على الكتابة يعيدنا إلى البداية،",
+      "note": "",
+      "words": [
+        {
+          "en": "getting",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tails",
+          "ar": "الكتابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sends",
+          "ar": "يعيد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "back",
+          "ar": "رجوعاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "start",
+          "ar": "البداية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 188.07,
+      "end": 192.5,
+      "en": "giving an average of y + 1 total flips to finish.",
+      "ar": "مما يعطي متوسط y + 1 من إجمالي الرميات لإتمام اللعبة.",
+      "note": "",
+      "words": [
+        {
+          "en": "giving",
+          "ar": "مما يعطي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "y + 1",
+          "ar": "y + 1",
+          "kind": "phrase",
+          "hard": false,
+          "note": "تعبير جبري يمثل الرمية الأولى مضافاً إليها متوسط الرميات للوصول للنهاية."
+        },
+        {
+          "en": "total",
+          "ar": "إجمالي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "الرميات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "finish",
+          "ar": "إتمام اللعبة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 192.5,
+      "end": 197.26,
+      "en": "In Option 2, there are two equally likely cases for the next flip.",
+      "ar": "في الخيار 2، هناك حالتان متساويتا الاحتمال للرمية التالية.",
+      "note": "عبارة «equally likely» مصطلح شائع في علم الاحتمالات.",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Option",
+          "ar": "الخيار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "حالتان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equally likely",
+          "ar": "متساويتا الاحتمال",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "متساويتا الاحتمال",
+          "phonetic": "إيكوالي لايكلي",
+          "note": "مصطلح إحصائي يعني أن لكل حالة فرصة الوقوع نفسها تماماً."
+        },
+        {
+          "en": "cases",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حالتان",
+          "phonetic": "كايسز",
+          "note": "الاحتمالات أو السيناريوهات المختلفة التي قد تقع."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "next",
+          "ar": "التالية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flip",
+          "ar": "الرمية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 197.26,
+      "end": 200.55,
+      "en": "With heads we'd be done after two flips.",
+      "ar": "مع ظهور الوجه نكون قد انتهينا بعد رميتين.",
+      "note": "",
+      "words": [
+        {
+          "en": "With",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads",
+          "ar": "ظهور الوجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we'd",
+          "ar": "نكون قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أصبحنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "done",
+          "ar": "انتهينا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "رميتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "رميات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 200.55,
+      "end": 203.61,
+      "en": "But tails would return us to the start.",
+      "ar": "لكن الكتابة ستعيدنا مجدداً إلى البداية.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tails",
+          "ar": "الكتابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "return",
+          "ar": "تعيد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ستعيدنا",
+          "phonetic": "ريتيرن",
+          "note": "ترجع الشيء أو الشخص إلى موضعه السابق."
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "start",
+          "ar": "البداية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 203.61,
+      "end": 205.99,
+      "en": "Since we'd return after two flips,",
+      "ar": "وبما أننا سنعود بعد رميتين،",
+      "note": "",
+      "words": [
+        {
+          "en": "Since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we'd",
+          "ar": "سنقوم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "return",
+          "ar": "بالعودة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "رميتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "رميات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 205.99,
+      "end": 211.2,
+      "en": "we'd then need an average of y+2 flips in total to finish.",
+      "ar": "فسنحتاج حينئذٍ إلى متوسط y+2 رمية في المجموع لإتمام اللعبة.",
+      "note": "",
+      "words": [
+        {
+          "en": "we'd",
+          "ar": "فسنكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "then",
+          "ar": "حينئذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "y",
+          "ar": "المتغير y",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "رمية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in total",
+          "ar": "في المجموع",
+          "kind": "expression",
+          "hard": true,
+          "note": "تعبير يعني «إجمالاً» عند جمع كل القيم معاً.",
+          "arMatch": "في المجموع",
+          "phonetic": "إن توتال"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "finish",
+          "ar": "إتمام اللعبة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 211.2,
+      "end": 215.01,
+      "en": "So our full expression will be this.",
+      "ar": "لذا سيكون تعبيرنا الرياضي الكامل على هذا النحو.",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "full",
+          "ar": "الكامل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "expression",
+          "ar": "تعبيرنا الرياضي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سيكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 215.01,
+      "end": 218.02,
+      "en": "And solving this equation gives us six flips.",
+      "ar": "وحلّ هذه المعادلة يمنحنا ست رميات.",
+      "note": "كلمة «equation» تُنطق «إيكوايجن» وتعني «معادلة رياضية».",
+      "words": [
+        {
+          "en": "And",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "solving",
+          "ar": "حلّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المعادلة",
+          "phonetic": "إيكوايجن",
+          "note": "علاقة رياضية تساوي بين طرفين وتُحل لإيجاد قيمة المجهول."
+        },
+        {
+          "en": "gives",
+          "ar": "يمنح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "six",
+          "ar": "ست",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "رميات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 218.02,
+      "end": 220.36,
+      "en": "So the math calculates that it takes",
+      "ar": "إذن تحسب الرياضيات أن الأمر يستغرق",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "math",
+          "ar": "الرياضيات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "calculates",
+          "ar": "تحسب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تحسب",
+          "phonetic": "كالكيولايتس",
+          "note": "تستخرج النتيجة بدقة باستخدام القواعد الرياضية."
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "takes",
+          "ar": "يستغرق",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 220.36,
+      "end": 223.36,
+      "en": "an average of six flips to get heads-heads,",
+      "ar": "متوسط ست رميات للحصول على «وجه ثم وجه»،",
+      "note": "",
+      "words": [
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "six",
+          "ar": "ست",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flips",
+          "ar": "رميات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads-heads",
+          "ar": "وجه ثم وجه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 223.36,
+      "end": 226.96,
+      "en": "and an average of four to get heads-tails.",
+      "ar": "ومتوسط أربع رميات للحصول على «وجه ثم كتابة».",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "four",
+          "ar": "أربع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "heads-tails",
+          "ar": "وجه ثم كتابة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 226.96,
+      "end": 229.57,
+      "en": "And, in fact, that's what you'd see",
+      "ar": "وفي الواقع، هذا ما ستراه",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in fact",
+          "ar": "في الواقع",
+          "kind": "expression",
+          "hard": true,
+          "note": "تعبير للتأكيد على أن الفكرة صحيحة عملياً.",
+          "arMatch": "في الواقع",
+          "phonetic": "إن فاكت"
+        },
+        {
+          "en": "that's",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you'd",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "تراه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 229.57,
+      "end": 232.56,
+      "en": "if you tested it for yourself enough times.",
+      "ar": "إذا جرّبت ذلك بنفسك مرات كافية.",
+      "note": "عبارة «for yourself» تعني «بنفسك وتجربتك الشخصية».",
+      "words": [
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tested",
+          "ar": "جرّبت",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "جرّبت",
+          "phonetic": "تيستيد",
+          "note": "اختبرت الفكرة عملياً للتأكد من صحتها."
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for yourself",
+          "ar": "بنفسك",
+          "kind": "phrase",
+          "hard": true,
+          "note": "عبارة تعني التحقق بالتجربة الشخصية المباشرة.",
+          "arMatch": "بنفسك",
+          "phonetic": "فور يورسيلف"
+        },
+        {
+          "en": "enough",
+          "ar": "كافية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "times",
+          "ar": "مرات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 232.56,
+      "end": 235.77,
+      "en": "Of course, the Wright brothers didn't need to work all this out;",
+      "ar": "بالطبع، لم يكن الأخوان رايت بحاجة إلى استنتاج كل هذا؛",
+      "note": "الفعل المركّب «work out» هنا يعني «يحلّ مسألة» أو «يستنتج».",
+      "words": [
+        {
+          "en": "Of course",
+          "ar": "بالطبع",
+          "kind": "expression",
+          "hard": true,
+          "note": "تعبير شائع للدلالة على أمر بديهي أو متوقع.",
+          "arMatch": "بالطبع",
+          "phonetic": "أوڤ كورس"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Wright brothers",
+          "ar": "الأخوان رايت",
+          "kind": "phrase",
+          "hard": false,
+          "note": "أورفيل وويلبر رايت، رائدا الطيران الحديث."
+        },
+        {
+          "en": "didn't",
+          "ar": "لم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "يكن بحاجة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "work",
+          "ar": "استنتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "out",
+          "ar": "تتمّة الفعل work out",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 235.77,
+      "end": 239.46,
+      "en": "they only flipped the coin once, and Wilbur won.",
+      "ar": "فقد رميا العملة مرةً واحدة فقط، وفاز ويلبر.",
+      "note": "",
+      "words": [
+        {
+          "en": "they",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flipped",
+          "ar": "رميا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coin",
+          "ar": "العملة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "once",
+          "ar": "مرة واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Wilbur",
+          "ar": "ويلبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "won",
+          "ar": "فاز",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 239.46,
+      "end": 242.83,
+      "en": "But it didn't matter: Wilbur's flight failed,",
+      "ar": "لكن ذلك لم يهمّ: فقد فشلت رحلة ويلبر،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "didn't",
+          "ar": "لم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "matter",
+          "ar": "يهمّ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يهمّ",
+          "phonetic": "ماتر",
+          "note": "يكون ذا أثر أو أهمية في النتيجة النهائية."
+        },
+        {
+          "en": "Wilbur's",
+          "ar": "ويلبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flight",
+          "ar": "رحلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "failed",
+          "ar": "فشلت",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "فشلت",
+          "phonetic": "فايلد",
+          "note": "لم تنجح في تحقيق الهدف المرجو منها."
+        }
+      ]
+    },
+    {
+      "start": 242.83,
+      "end": 245.96,
+      "en": "and Orville made aviation history, instead.",
+      "ar": "وصنع أورفيل تاريخ الطيران بدلاً منه.",
+      "note": "كلمة «aviation» تعني «الطيران» و«الملاحة الجوية».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Orville",
+          "ar": "أورفيل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "made",
+          "ar": "صنع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "aviation history",
+          "ar": "تاريخ الطيران",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تاريخ الطيران",
+          "phonetic": "آيڤيايشن هيستوري",
+          "note": "إنجاز تاريخي فارق في مجال الطيران والملاحة الجوية."
+        },
+        {
+          "en": "instead",
+          "ar": "بدلاً منه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بدلاً منه",
+          "phonetic": "إنستيد",
+          "note": "عوضاً عن الخيار أو الشخص الآخر."
+        }
+      ]
+    },
+    {
+      "start": 245.96,
+      "end": 247.51,
+      "en": "Tough luck, Wilbur.",
+      "ar": "حظاً أوفر يا ويلبر.",
+      "note": "«Tough luck» تعبير اصطلاحي خفيف يُقال عند سوء الحظ.",
+      "words": [
+        {
+          "en": "Tough luck",
+          "ar": "حظاً أوفر",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "حظاً أوفر",
+          "phonetic": "تاف لاك",
+          "note": "تعبير اصطلاحي شائع يُقال بتعاطف خفيف أو مزاح عند التعرض لسوء حظ."
+        },
+        {
+          "en": "Wilbur",
+          "ar": "ويلبر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    }
+  ]
+}

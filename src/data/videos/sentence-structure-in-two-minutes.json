@@ -38,7 +38,7 @@
   "connected": [
     {
       "en": "Let's get started",
-      "ar": "تتصل الكلمات معاً فتُسمع تقريباً «لِتْسْغِت ستارتد»"
+      "ar": "تتصل الكلمات معاً فتُسمع تقريباً «لِتْسْگِت ستارتد»"
     },
     {
       "en": "going to talk",
@@ -46,11 +46,11 @@
     },
     {
       "en": "Don't forget",
-      "ar": "اختصار do not؛ تُنطق «دونْت فورغِت»"
+      "ar": "اختصار do not؛ تُنطق «دونْت فورگِت»"
     },
     {
       "en": "cannot",
-      "ar": "تُنطق can't مع تشديد على المقطع الثاني"
+      "ar": "تُنطق بتشديد على المقطع الثاني: can-NOT"
     },
     {
       "en": "made up of",
@@ -67,101 +67,179 @@
   ],
   "lines": [
     {
-      "start": 12.78,
-      "end": 14.14,
+      "start": 12.19,
+      "end": 13.88,
       "en": "This is Gimme Two Minutes.",
       "ar": "هذا برنامج «أعطني دقيقتين».",
-      "note": "كلمة Gimme هي اختصار منطوق لـ give me وتُنطق «غيمي».",
+      "note": "كلمة Gimme هي اختصار منطوق لعبارة give me وتُنطق «گيمي».",
       "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو / يكون",
+          "hard": false,
+          "kind": "word"
+        },
         {
           "en": "Gimme",
           "ar": "أعطني",
           "hard": false,
-          "kind": "slang"
+          "kind": "slang",
+          "note": "اختصار عامي شائع لعبارة give me يُستخدم كثيراً في الكلام السريع."
         },
         {
           "en": "Two",
-          "ar": "اثنان",
-          "kind": "word",
-          "hard": false
+          "ar": "اثنتين",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "Minutes",
           "ar": "دقائق",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 14.32,
-      "end": 17.34,
+      "start": 13.88,
+      "end": 17.21,
       "en": "My name is Loretta, and today we are going to talk about sentence structure.",
       "ar": "اسمي لوريتا، واليوم سنتحدث عن بنية الجملة.",
       "note": "going to تُنطق غالباً gonna في الكلام السريع.",
       "words": [
         {
-          "en": "talk",
-          "ar": "نتحدث",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "sentence structure",
           "ar": "بنية الجملة",
           "hard": true,
           "kind": "word",
-          "arMatch": "بنية الجملة"
+          "arMatch": "بنية الجملة",
+          "note": "الطريقة التي تُرتَّب بها الكلمات والعبارات لتكوين جملة صحيحة."
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مستقبلي بمعنى «سوف»، وغالباً ما يُنطق gonna في الكلام السريع."
+        },
+        {
+          "en": "talk about",
+          "ar": "نتحدث عن",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مع حرف جر يعني التحدث حول موضوع معيّن."
+        },
+        {
+          "en": "My",
+          "ar": "الخاص بي (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "name",
           "ar": "اسم",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو / يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Loretta",
+          "ar": "لوريتا (اسم علم)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "today",
           "ar": "اليوم",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "going",
-          "ar": "ذاهب / سوف",
-          "kind": "word",
-          "hard": false
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "about",
-          "ar": "حول / عن",
-          "kind": "word",
-          "hard": false
+          "en": "are",
+          "ar": "نكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 18,
-      "end": 23.02,
+      "start": 17.21,
+      "end": 23.5,
       "en": "Most of our writing is made up of sentences, so it is useful to understand the different ways that they can be structured.",
       "ar": "معظم كتاباتنا تتكوّن من جمل، لذا من المفيد أن نفهم الطرق المختلفة التي يمكن بها بناؤها.",
       "note": "",
       "words": [
         {
-          "en": "writing",
-          "ar": "كتابة",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "made up of",
           "ar": "تتكوّن من",
           "hard": true,
           "kind": "word",
-          "arMatch": "تتكوّن من"
+          "arMatch": "تتكوّن من",
+          "note": "عبارة فعلية شائعة تعني يتكوّن من أو يتألّف من أجزاء."
+        },
+        {
+          "en": "Most of",
+          "ar": "معظم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم للإشارة إلى الغالبية العظمى من شيء معيّن."
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "writing",
+          "ar": "كتاباتنا / الكتابة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "sentences",
           "ar": "جمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إنه (ضمير تمهيدي)",
           "hard": false,
           "kind": "word"
         },
@@ -172,14 +250,26 @@
           "kind": "word"
         },
         {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "understand",
           "ar": "نفهم",
           "hard": false,
           "kind": "word"
         },
         {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "different",
-          "ar": "مختلفة",
+          "ar": "المختلفة",
           "hard": false,
           "kind": "word"
         },
@@ -190,29 +280,66 @@
           "kind": "word"
         },
         {
-          "en": "structured",
-          "ar": "مبنية",
+          "en": "that",
+          "ar": "التي",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "Most",
-          "ar": "معظم / الأكثر",
-          "kind": "word",
-          "hard": false
+          "en": "they",
+          "ar": "هي (تعود على الجمل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "structured",
+          "ar": "مبنية / تُبنى",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 24.24,
-      "end": 25.62,
+      "start": 23.5,
+      "end": 25.61,
       "en": "Let's get started with the basics.",
       "ar": "لنبدأ بالأساسيات.",
-      "note": "Let's get تتصل معاً فتُسمع تقريباً «لِتْسْغِت».",
+      "note": "Let's get تتصل معاً فتُسمع تقريباً «لِتْسْگِت».",
       "words": [
         {
           "en": "get started",
           "ar": "نبدأ",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني البدء في فعل شيء أو الشروع فيه."
+        },
+        {
+          "en": "Let's",
+          "ar": "هيا بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع (هنا: ب)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "hard": false,
           "kind": "word"
         },
@@ -221,40 +348,73 @@
           "ar": "الأساسيات",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "get",
-          "ar": "يحصل على / يصبح",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "started",
-          "ar": "بدأ",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 26.06,
-      "end": 29.8,
+      "start": 25.61,
+      "end": 29.63,
       "en": "The first thing we need to understand when discussing sentences is what they are made up of.",
       "ar": "أول ما يجب أن نفهمه عند مناقشة الجمل هو مما تتكوّن.",
       "note": "",
       "words": [
         {
-          "en": "understand",
-          "ar": "نفهم",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "discussing",
           "ar": "مناقشة",
           "hard": true,
           "kind": "word",
-          "arMatch": "مناقشة"
+          "arMatch": "مناقشة",
+          "note": "مناقشة موضوع أو تناوله بالشرح والتحليل."
+        },
+        {
+          "en": "need to",
+          "ar": "نحتاج أن / يجب أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للدلالة على الضرورة أو الحاجة للقيام بفعل."
+        },
+        {
+          "en": "made up of",
+          "ar": "تتكوّن من",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني يتكوّن من أو يتألّف من."
+        },
+        {
+          "en": "The",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "first",
+          "ar": "أول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thing",
+          "ar": "شيء / ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "understand",
+          "ar": "نفهمه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "when",
+          "ar": "عندما / عند",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "sentences",
@@ -263,110 +423,130 @@
           "kind": "word"
         },
         {
-          "en": "made up of",
-          "ar": "تتكوّن من",
+          "en": "is",
+          "ar": "هو",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "first",
-          "ar": "الأول",
-          "kind": "word",
-          "hard": false
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "thing",
-          "ar": "شيء",
-          "kind": "word",
-          "hard": false
+          "en": "they",
+          "ar": "هي (الجمل)",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "need",
-          "ar": "يحتاج",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "made",
-          "ar": "صنع / أجرى",
-          "kind": "word",
-          "hard": false
+          "en": "are",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 30.28,
-      "end": 34.92,
+      "start": 29.63,
+      "end": 34.91,
       "en": "All sentences need to contain both a subject, the person, place, or thing the sentence is",
       "ar": "يجب أن تحتوي كل جملة على فاعل، وهو الشخص أو المكان أو الشيء الذي تتحدث عنه الجملة",
       "note": "",
       "words": [
         {
-          "en": "contain",
-          "ar": "تحتوي",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "subject",
           "ar": "فاعل",
           "hard": true,
           "kind": "word",
-          "arMatch": "فاعل"
+          "arMatch": "فاعل",
+          "note": "الفاعل في الجملة، أي الشخص أو الشيء الذي يقوم بالفعل أو يُتحدَّث عنه."
+        },
+        {
+          "en": "need to",
+          "ar": "يجب أن / تحتاج أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم هنا لبيان الشرط الضروري لاكتمال الجملة."
+        },
+        {
+          "en": "All",
+          "ar": "كل / جميع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentences",
+          "ar": "الجمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "contain",
+          "ar": "تحتوي على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "both",
+          "ar": "كلا (كل من)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "person",
-          "ar": "شخص",
+          "ar": "الشخص",
           "hard": false,
           "kind": "word"
         },
         {
           "en": "place",
-          "ar": "مكان",
+          "ar": "المكان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
           "hard": false,
           "kind": "word"
         },
         {
           "en": "thing",
-          "ar": "شيء",
+          "ar": "الشيء",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "All",
-          "ar": "كل / جميع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "need",
-          "ar": "يحتاج",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "both",
-          "ar": "كلا / كلتا",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "sentence",
-          "ar": "جملة",
-          "kind": "word",
-          "hard": false
+          "ar": "الجملة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون (تتحدث عنه مع about)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 34.92,
-      "end": 39.64,
+      "start": 34.91,
+      "end": 39.74,
       "en": "about, and a predicate that will express the action or state of being of the subject.",
       "ar": "ومسند يعبّر عن فعل الفاعل أو حالته.",
       "note": "",
@@ -376,51 +556,162 @@
           "ar": "مسند",
           "hard": true,
           "kind": "word",
-          "arMatch": "مسند"
-        },
-        {
-          "en": "express",
-          "ar": "يعبّر",
-          "hard": false,
-          "kind": "word"
-        },
-        {
-          "en": "action",
-          "ar": "فعل",
-          "hard": false,
-          "kind": "word"
+          "arMatch": "مسند",
+          "note": "المسند أو الخبر في الجملة، وهو الجزء الذي يوضح فعل الفاعل أو حالته."
         },
         {
           "en": "state of being",
           "ar": "حالته",
           "hard": true,
           "kind": "word",
-          "arMatch": "حالته"
+          "arMatch": "حالته",
+          "note": "تعبير نحوي يعني حالة الكينونة أو الوضع الذي يكون عليه الفاعل."
         },
         {
           "en": "about",
-          "ar": "حول / عن",
-          "kind": "word",
-          "hard": false
+          "ar": "عن (تتمة للجملة السابقة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "express",
+          "ar": "يعبّر عن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "action",
+          "ar": "الفعل / الحدث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من (حرف إضافة)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "subject",
-          "ar": "فاعل",
-          "kind": "word",
-          "hard": false
+          "ar": "الفاعل",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 39.64,
-      "end": 44.32,
+      "start": 39.74,
+      "end": 44.33,
       "en": "If either the subject or the predicate is missing from a sentence, then it is considered",
       "ar": "إذا غاب الفاعل أو المسند عن الجملة، فإنها تُعتبر",
       "note": "",
       "words": [
         {
-          "en": "missing",
-          "ar": "غائب",
+          "en": "missing from",
+          "ar": "غائب عن / مفقود من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم عندما ينقص عنصر أساسي من الجملة أو الشيء."
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "either",
+          "ar": "إما / أي من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "subject",
+          "ar": "الفاعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "predicate",
+          "ar": "المسند",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentence",
+          "ar": "جملة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "فعندئذٍ / فإنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هي (تعود على الجملة)",
           "hard": false,
           "kind": "word"
         },
@@ -429,111 +720,134 @@
           "ar": "تُعتبر",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "either",
-          "ar": "إما / أيضاً",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "subject",
-          "ar": "فاعل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "predicate",
-          "ar": "مسند",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sentence",
-          "ar": "جملة",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 44.32,
-      "end": 47.58,
+      "start": 44.33,
+      "end": 48.43,
       "en": "incomplete or a sentence fragment, and will need to be corrected.",
       "ar": "ناقصة أو جملة مجتزأة، وتحتاج إلى تصحيح.",
       "note": "",
       "words": [
         {
-          "en": "incomplete",
-          "ar": "ناقصة",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "sentence fragment",
           "ar": "جملة مجتزأة",
           "hard": true,
           "kind": "word",
-          "arMatch": "جملة مجتزأة"
+          "arMatch": "جملة مجتزأة",
+          "note": "مصطلح نحوي يُطلق على الجملة الناقصة التي تفتقر إلى فاعل أو مسند أو فكرة مكتملة."
         },
         {
-          "en": "corrected",
-          "ar": "تصحيح",
+          "en": "need to",
+          "ar": "تحتاج إلى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يدل على الحاجة أو الضرورة لتصحيح الجملة."
+        },
+        {
+          "en": "incomplete",
+          "ar": "ناقصة / غير مكتملة",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "need",
-          "ar": "يحتاج",
-          "kind": "word",
-          "hard": false
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون (للمبني للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "corrected",
+          "ar": "مصحّحة / تُصحَّح",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 49.6,
-      "end": 52.38,
+      "start": 49.09,
+      "end": 52.49,
       "en": "We can also think of sentences in terms of clauses.",
       "ar": "ويمكننا أيضاً النظر إلى الجمل من حيث العبارات.",
       "note": "",
       "words": [
         {
-          "en": "think of",
-          "ar": "النظر إلى",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "in terms of",
           "ar": "من حيث",
           "hard": true,
           "kind": "word",
-          "arMatch": "من حيث"
+          "arMatch": "من حيث",
+          "note": "تعبير شائع جداً يعني «من حيث» أو «من ناحية»."
         },
         {
           "en": "clauses",
           "ar": "العبارات",
           "hard": true,
           "kind": "word",
-          "arMatch": "العبارات"
+          "arMatch": "العبارات",
+          "note": "العبارات أو الجمل الفرعية، وهي وحدات لغوية تحتوي على فاعل وفعل."
         },
         {
-          "en": "think",
-          "ar": "يفكّر",
+          "en": "think of",
+          "ar": "النظر إلى / نفكّر في",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "فعل مركّب يعني التفكير في شيء أو النظر إليه من زاوية معيّنة."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
+          "ar": "الجمل",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 53.12,
-      "end": 59.44,
+      "start": 52.49,
+      "end": 59.27,
       "en": "A sentence with one subject and predicate that can stand on its own as a complete thought is also known as an independent clause,",
       "ar": "الجملة التي فيها فاعل ومسند واحد وتستقل بنفسها كفكرة كاملة تُعرف أيضاً بالجملة المستقلة،",
       "note": "",
@@ -543,128 +857,221 @@
           "ar": "تستقل بنفسها",
           "hard": true,
           "kind": "word",
-          "arMatch": "تستقل بنفسها"
-        },
-        {
-          "en": "complete thought",
-          "ar": "فكرة كاملة",
-          "hard": false,
-          "kind": "word"
-        },
-        {
-          "en": "known as",
-          "ar": "تُعرف",
-          "hard": false,
-          "kind": "word"
+          "arMatch": "تستقل بنفسها",
+          "note": "تعبير اصطلاحي يعني أن تكون الجملة قائمة بذاتها ومفهومة دون حاجة لجملة أخرى."
         },
         {
           "en": "independent clause",
           "ar": "الجملة المستقلة",
           "hard": true,
           "kind": "word",
-          "arMatch": "الجملة المستقلة"
+          "arMatch": "الجملة المستقلة",
+          "note": "جملة مكتملة المعنى تحتوي على فاعل وفعل ويمكن أن تقف كجملة كاملة وحدها."
+        },
+        {
+          "en": "complete thought",
+          "ar": "فكرة كاملة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير نحوي يشير إلى معنى تام لا يترك القارئ ينتظر تكملة."
+        },
+        {
+          "en": "known as",
+          "ar": "تُعرف باسم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم لتقديم اسم آخر أو مصطلح مرادف لشيء ما."
+        },
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "sentence",
           "ar": "جملة",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "ذات / تحتوي على",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "one",
           "ar": "واحد",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "subject",
           "ar": "فاعل",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "predicate",
           "ar": "مسند",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "complete",
-          "ar": "كاملة",
-          "kind": "word",
-          "hard": false
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "thought",
-          "ar": "اعتقد",
-          "kind": "word",
-          "hard": false
+          "en": "can",
+          "ar": "يمكنها",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "known",
-          "ar": "معروف",
-          "kind": "word",
-          "hard": false
+          "en": "as",
+          "ar": "باعتبارها / مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل حرف علة)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 59.68,
-      "end": 64.62,
+      "start": 59.27,
+      "end": 64.93,
       "en": "and a sentence fragment that cannot stand on its own can also be a dependent clause.",
       "ar": "وجزء الجملة الذي لا يستقل بنفسه قد يكون أيضاً جملة تابعة.",
       "note": "cannot تُنطق بتشديد على المقطع الثاني: can-NOT.",
       "words": [
         {
-          "en": "sentence fragment",
-          "ar": "جزء الجملة",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "stand on its own",
           "ar": "يستقل بنفسه",
           "hard": true,
           "kind": "word",
-          "arMatch": "يستقل بنفسه"
+          "arMatch": "يستقل بنفسه",
+          "note": "تعبير اصطلاحي يعني الاستقلال بالمعنى دون الاعتماد على جملة أخرى."
         },
         {
           "en": "dependent clause",
           "ar": "جملة تابعة",
           "hard": true,
           "kind": "word",
-          "arMatch": "جملة تابعة"
+          "arMatch": "جملة تابعة",
+          "note": "جملة فرعية لا يكتمل معناها وحدها بل تعتمد على جملة مستقلة."
         },
         {
-          "en": "sentence",
-          "ar": "جملة",
+          "en": "sentence fragment",
+          "ar": "جزء الجملة",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "عبارة تشير إلى جزء من جملة لا يشكّل فكرة مكتملة بمفرده."
         },
         {
-          "en": "fragment",
-          "ar": "جزء ناقص (شبه جملة)",
-          "kind": "word",
-          "hard": false
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "cannot",
           "ar": "لا يستطيع",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "قد / يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 64.62,
-      "end": 69.76,
+      "start": 64.93,
+      "end": 69.86,
       "en": "Sentences of various lengths and structures can be created by combining these clauses.",
       "ar": "يمكن إنشاء جمل بأطوال وتراكيب مختلفة بدمج هذه العبارات.",
       "note": "",
       "words": [
         {
+          "en": "combining",
+          "ar": "دمج",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دمج",
+          "note": "الجمع والدمج بين جملتين أو أكثر لتكوين بنية جديدة."
+        },
+        {
+          "en": "Sentences",
+          "ar": "جمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "ذات / من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "various",
-          "ar": "مختلفة",
+          "ar": "مختلفة / متنوعة",
           "hard": false,
           "kind": "word"
         },
@@ -675,93 +1082,101 @@
           "kind": "word"
         },
         {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "structures",
           "ar": "تراكيب",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "created",
-          "ar": "إنشاء",
+          "en": "can",
+          "ar": "يمكن",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "combining",
-          "ar": "دمج",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "دمج"
+          "en": "be",
+          "ar": "أن تُنشأ (للمبني للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "created",
+          "ar": "إنشاء / تُنشأ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "عن طريق / بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "clauses",
           "ar": "العبارات",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "Sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 70.32,
-      "end": 73.16,
+      "start": 69.86,
+      "end": 72.89,
       "en": "A simple sentence consists of one independent clause.",
       "ar": "الجملة البسيطة تتكون من جملة مستقلة واحدة.",
       "note": "",
       "words": [
         {
-          "en": "simple",
-          "ar": "بسيطة",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "consists of",
           "ar": "تتكون من",
           "hard": true,
           "kind": "word",
-          "arMatch": "تتكون من"
+          "arMatch": "تتكون من",
+          "note": "فعل مركّب رسمي شائع يعني تتكوّن من أو تشتمل على."
+        },
+        {
+          "en": "simple sentence",
+          "ar": "الجملة البسيطة",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح نحوي لجملة تتكوّن من عبارة مستقلة واحدة فقط."
         },
         {
           "en": "independent clause",
           "ar": "جملة مستقلة",
           "hard": false,
+          "kind": "word",
+          "note": "عبارة مكتملة المعنى تستقل بنفسها ولها فاعل وفعل."
+        },
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "hard": false,
           "kind": "word"
         },
         {
-          "en": "sentence",
-          "ar": "جملة",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "one",
-          "ar": "واحد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "independent",
-          "ar": "مستقلة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "clause",
-          "ar": "جملة فرعية / عبارة",
-          "kind": "word",
-          "hard": false
+          "ar": "واحدة",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 73.52,
-      "end": 77.7,
+      "start": 72.89,
+      "end": 77.48,
       "en": "A compound sentence is made up of two independent clauses that are joined together.",
       "ar": "الجملة المركّبة بالعطف تتكوّن من جملتين مستقلتين مرتبطتين معاً.",
       "note": "",
@@ -771,129 +1186,178 @@
           "ar": "المركّبة",
           "hard": true,
           "kind": "word",
-          "arMatch": "المركّبة"
+          "arMatch": "المركّبة",
+          "note": "صفة نحوية تشير إلى الجملة المركّبة من جملتين مستقلتين."
         },
         {
           "en": "made up of",
           "ar": "تتكوّن من",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "عبارة فعلية تعني يتكوّن من أو يتألّف من."
         },
         {
           "en": "independent clauses",
           "ar": "جملتين مستقلتين",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "جملتان كاملتا المعنى يمكن لكل منهما أن تقف وحدها."
         },
         {
           "en": "joined together",
           "ar": "مرتبطتين معاً",
           "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني الربط بين عبارتين بأداة عطف أو علامة ترقيم."
+        },
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "hard": false,
           "kind": "word"
         },
         {
           "en": "sentence",
           "ar": "جملة",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "made",
-          "ar": "صنع / أجرى",
-          "kind": "word",
-          "hard": false
+          "en": "is",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "two",
-          "ar": "اثنان",
-          "kind": "word",
-          "hard": false
+          "ar": "اثنتين",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "independent",
-          "ar": "مستقلة",
-          "kind": "word",
-          "hard": false
+          "en": "that",
+          "ar": "اللتين",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "clauses",
-          "ar": "العبارات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "joined",
-          "ar": "ترتبطان",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "together",
-          "ar": "معاً",
-          "kind": "word",
-          "hard": false
+          "en": "are",
+          "ar": "تكونان (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 78.68,
-      "end": 84.06,
+      "start": 77.48,
+      "end": 83.84,
       "en": "A complex sentence is made when a dependent clause is added to an independent clause.",
       "ar": "تتكوّن الجملة المعقّدة عندما تُضاف جملة تابعة إلى جملة مستقلة.",
       "note": "",
       "words": [
         {
-          "en": "complex",
-          "ar": "المعقّدة",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "dependent clause",
           "ar": "جملة تابعة",
           "hard": true,
           "kind": "word",
-          "arMatch": "جملة تابعة"
+          "arMatch": "جملة تابعة",
+          "note": "عبارة فرعية لا يكتمل معناها إلا بارتباطها بجملة مستقلة."
         },
         {
-          "en": "added",
-          "ar": "تُضاف",
+          "en": "complex sentence",
+          "ar": "الجملة المعقّدة",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "مصطلح نحوي لجملة تجمع بين عبارة مستقلة وأخرى تابعة."
+        },
+        {
+          "en": "added to",
+          "ar": "تُضاف إلى",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مع حرف جر يعني الإضافة إلى شيء آخر."
         },
         {
           "en": "independent clause",
           "ar": "جملة مستقلة",
           "hard": false,
+          "kind": "word",
+          "note": "عبارة مكتملة المعنى تستطيع أن تقف وحدها كجملة."
+        },
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "hard": false,
           "kind": "word"
         },
         {
-          "en": "sentence",
-          "ar": "جملة",
-          "kind": "word",
-          "hard": false
+          "en": "is",
+          "ar": "تكون (للمبني للمجهول)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "made",
-          "ar": "صنع / أجرى",
-          "kind": "word",
-          "hard": false
+          "ar": "تتكوّن / تُصنع",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "independent",
-          "ar": "مستقلة",
-          "kind": "word",
-          "hard": false
+          "en": "when",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل حرف علة)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 84.64,
-      "end": 88.58,
+      "start": 83.84,
+      "end": 88.55,
       "en": "And finally, the most complicated type of sentence is a compound complex.",
       "ar": "وأخيراً، أكثر أنواع الجمل تعقيداً هو الجملة المركّبة المعقّدة.",
       "note": "",
       "words": [
+        {
+          "en": "complicated",
+          "ar": "تعقيداً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تعقيداً",
+          "note": "معقّد أو متشابك البنية ويحتاج إلى انتباه أكبر."
+        },
+        {
+          "en": "compound complex",
+          "ar": "المركّبة المعقّدة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المركّبة المعقّدة",
+          "note": "نوع من الجمل يجمع بين الجملة المركّبة والجملة المعقّدة في آنٍ واحد."
+        },
+        {
+          "en": "type of",
+          "ar": "نوع من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم لتحديد فئة أو صنف معيّن."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
         {
           "en": "finally",
           "ar": "أخيراً",
@@ -901,106 +1365,121 @@
           "kind": "word"
         },
         {
-          "en": "complicated",
-          "ar": "تعقيداً",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "تعقيداً"
-        },
-        {
-          "en": "type",
-          "ar": "نوع",
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "compound complex",
-          "ar": "المركّبة المعقّدة",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "المركّبة المعقّدة"
-        },
-        {
           "en": "most",
-          "ar": "معظم / الأكثر",
-          "kind": "word",
-          "hard": false
+          "ar": "أكثر (للتفضيل)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "sentence",
           "ar": "جملة",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 89.04,
-      "end": 94.16,
+      "start": 88.55,
+      "end": 94.04,
       "en": "This is made up of two independent clauses that are also joined by one or more dependent clauses.",
       "ar": "وهي تتكوّن من جملتين مستقلتين ترتبطان أيضاً بجملة تابعة أو أكثر.",
       "note": "",
       "words": [
         {
+          "en": "dependent clauses",
+          "ar": "جملة تابعة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جملة تابعة",
+          "note": "عبارات تابعة لا تستقل بمعناها وتُضاف إلى الجمل المستقلة."
+        },
+        {
           "en": "made up of",
           "ar": "تتكوّن من",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "عبارة فعلية تعني يتكوّن من أو يتألّف من."
         },
         {
           "en": "independent clauses",
           "ar": "جملتين مستقلتين",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "جملتان مكتملتا المعنى يمكن لكل منهما الاستقلال بنفسها."
         },
         {
-          "en": "joined",
-          "ar": "ترتبطان",
+          "en": "joined by",
+          "ar": "ترتبطان ب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني الربط بين العبارات باستخدام جمل أو أدوات أخرى."
+        },
+        {
+          "en": "one or more",
+          "ar": "واحدة أو أكثر",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني على الأقل واحدة وربما أكثر."
+        },
+        {
+          "en": "This",
+          "ar": "هذا / وهي",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "dependent clauses",
-          "ar": "جملة تابعة",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "جملة تابعة"
-        },
-        {
-          "en": "made",
-          "ar": "صنع / أجرى",
-          "kind": "word",
-          "hard": false
+          "en": "is",
+          "ar": "تكون (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "two",
-          "ar": "اثنان",
-          "kind": "word",
-          "hard": false
+          "ar": "اثنتين",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "independent",
-          "ar": "مستقلة",
-          "kind": "word",
-          "hard": false
+          "en": "that",
+          "ar": "اللتين",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "one",
-          "ar": "واحد",
-          "kind": "word",
-          "hard": false
+          "en": "are",
+          "ar": "تكونان (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "more",
-          "ar": "أكثر",
-          "kind": "word",
-          "hard": false
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 94.72,
-      "end": 98.2,
+      "start": 94.04,
+      "end": 97.88,
       "en": "As you can tell, these different types of sentences will vary in length.",
       "ar": "كما ترون، ستختلف هذه الأنواع المختلفة من الجمل في الطول.",
       "note": "",
@@ -1010,7 +1489,29 @@
           "ar": "كما ترون",
           "hard": true,
           "kind": "slang",
-          "arMatch": "كما ترون"
+          "arMatch": "كما ترون",
+          "note": "تعبير محادثة شائع يعني «كما تلاحظون» أو «كما هو واضح لكم»."
+        },
+        {
+          "en": "vary",
+          "ar": "تختلف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تختلف",
+          "note": "تختلف أو تتفاوت من حيث الطول أو الشكل."
+        },
+        {
+          "en": "types of",
+          "ar": "أنواع من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى أصناف أو فئات متعددة."
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "different",
@@ -1019,39 +1520,65 @@
           "kind": "word"
         },
         {
-          "en": "types",
-          "ar": "الأنواع",
+          "en": "sentences",
+          "ar": "الجمل",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "vary",
-          "ar": "تختلف",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "تختلف"
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "length",
           "ar": "الطول",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 98.94,
-      "end": 102.46,
+      "start": 97.88,
+      "end": 102.26,
       "en": "As you write essays, it is good to vary the types of sentences you are using,",
       "ar": "عندما تكتب مقالات، من الجيد أن تنوّع أنواع الجمل التي تستخدمها،",
       "note": "",
       "words": [
+        {
+          "en": "vary",
+          "ar": "تنوّع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تنوّع",
+          "note": "التنويع بين أشكال مختلفة لإبعاد الملل عن النص."
+        },
+        {
+          "en": "types of",
+          "ar": "أنواع من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى أصناف أو أشكال مختلفة."
+        },
+        {
+          "en": "As",
+          "ar": "عندما / بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
         {
           "en": "write",
           "ar": "تكتب",
@@ -1065,15 +1592,44 @@
           "kind": "word"
         },
         {
-          "en": "vary",
-          "ar": "تنوّع",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "تنوّع"
+          "en": "it",
+          "ar": "إنه (ضمير تمهيدي)",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "types",
-          "ar": "أنواع",
+          "en": "is",
+          "ar": "يكون / من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "good",
+          "ar": "الجيد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentences",
+          "ar": "الجمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون (فعل مساعد)",
           "hard": false,
           "kind": "word"
         },
@@ -1082,31 +1638,46 @@
           "ar": "تستخدمها",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "good",
-          "ar": "جيد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 102.58,
-      "end": 105.9,
+      "start": 102.26,
+      "end": 105.56,
       "en": "and their lengths, in order to avoid your writing becoming too monotonous.",
       "ar": "وأطوالها، لتتجنب أن تصبح كتابتك رتيبة جداً.",
       "note": "",
       "words": [
         {
+          "en": "monotonous",
+          "ar": "رتيبة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "رتيبة",
+          "note": "رتيبة ومملة بسبب التكرار على وتيرة واحدة دون تنويع."
+        },
+        {
+          "en": "in order to",
+          "ar": "لكي / من أجل أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير رسمي شائع يُستخدم لبيان الغرض أو الهدف من الفعل."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "lengths",
-          "ar": "أطوال",
+          "ar": "أطوالها",
           "hard": false,
           "kind": "word"
         },
@@ -1117,103 +1688,160 @@
           "kind": "word"
         },
         {
+          "en": "your",
+          "ar": "الخاصة بك (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "writing",
           "ar": "كتابتك",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "monotonous",
-          "ar": "رتيبة",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "رتيبة"
-        },
-        {
-          "en": "order",
-          "ar": "أمر",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "becoming",
-          "ar": "يصبح",
-          "kind": "word",
-          "hard": false
+          "ar": "أن تصبح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "too",
+          "ar": "جداً / أكثر من اللازم",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 106.42,
-      "end": 111.04,
+      "start": 105.56,
+      "end": 110.96,
       "en": "As you use these sentences, though, it is very important that you make sure that they are grammatically correct.",
       "ar": "ولكن عند استخدام هذه الجمل، من المهم جداً أن تتأكد من أنها صحيحة نحوياً.",
       "note": "",
       "words": [
         {
-          "en": "important",
-          "ar": "مهم",
-          "hard": false,
-          "kind": "word"
+          "en": "grammatically",
+          "ar": "نحوياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نحوياً",
+          "note": "من الناحية النحوية ووفق قواعد اللغة الصحيحة."
         },
         {
           "en": "make sure",
           "ar": "تتأكد",
           "hard": false,
+          "kind": "word",
+          "note": "تعبير فعلي شائع جداً يعني التأكد أو التحقق من أمر ما."
+        },
+        {
+          "en": "As",
+          "ar": "عندما / أثناء",
+          "hard": false,
           "kind": "word"
         },
         {
-          "en": "grammatically",
-          "ar": "نحوياً",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "نحوياً"
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentences",
+          "ar": "الجمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "though",
+          "ar": "مع ذلك / ولكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إنه (ضمير تمهيدي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون / من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "important",
+          "ar": "المهم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هي (الجمل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "correct",
           "ar": "صحيحة",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "use",
-          "ar": "يستخدم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "though",
-          "ar": "رغم أن",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "make",
-          "ar": "يجعل / يصنع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sure",
-          "ar": "متأكد",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 111.58,
-      "end": 114.16,
+      "start": 110.96,
+      "end": 113.75,
       "en": "Always check that you have subject-verb agreement,",
       "ar": "تحقق دائماً من وجود تطابق بين الفاعل والفعل،",
       "note": "",
       "words": [
+        {
+          "en": "subject-verb agreement",
+          "ar": "تطابق بين الفاعل والفعل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تطابق بين الفاعل والفعل",
+          "note": "قاعدة نحوية تقضي بأن يوافق الفعلُ الفاعلَ في الإفراد والجمع."
+        },
+        {
+          "en": "Always",
+          "ar": "دائماً",
+          "hard": false,
+          "kind": "word"
+        },
         {
           "en": "check",
           "ar": "تحقق",
@@ -1221,23 +1849,28 @@
           "kind": "word"
         },
         {
-          "en": "subject-verb agreement",
-          "ar": "تطابق بين الفاعل والفعل",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "تطابق بين الفاعل والفعل"
+          "en": "that",
+          "ar": "من أن",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "Always",
-          "ar": "دائمًا",
-          "kind": "word",
-          "hard": false
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "لديك / يوجد",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 114.5,
-      "end": 118.84,
+      "start": 113.75,
+      "end": 118.79,
       "en": "so that both are either singular or plural, and that you are joining the clauses with",
       "ar": "بحيث يكون كلاهما مفرداً أو جمعاً، وأنك تربط العبارات",
       "note": "",
@@ -1247,18 +1880,75 @@
           "ar": "مفرداً",
           "hard": true,
           "kind": "word",
-          "arMatch": "مفرداً"
+          "arMatch": "مفرداً",
+          "note": "صيغة المفرد في النحو، للدلالة على واحد فقط."
         },
         {
           "en": "plural",
           "ar": "جمعاً",
           "hard": true,
           "kind": "word",
-          "arMatch": "جمعاً"
+          "arMatch": "جمعاً",
+          "note": "صيغة الجمع في النحو، للدلالة على أكثر من واحد."
+        },
+        {
+          "en": "so that",
+          "ar": "بحيث / لكي",
+          "hard": false,
+          "kind": "word",
+          "note": "أداة ربط تُستخدم لبيان الغرض أو النتيجة المرجوّة."
+        },
+        {
+          "en": "both",
+          "ar": "كلاهما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "يكونان / تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "either",
+          "ar": "إما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "joining",
           "ar": "تربط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
           "hard": false,
           "kind": "word"
         },
@@ -1269,75 +1959,85 @@
           "kind": "word"
         },
         {
-          "en": "both",
-          "ar": "كلا / كلتا",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "either",
-          "ar": "إما / أيضاً",
-          "kind": "word",
-          "hard": false
+          "en": "with",
+          "ar": "باستخدام / مع",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 118.84,
+      "start": 118.79,
       "end": 124.82,
       "en": "proper punctuation and coordinating conjunctions, words such as and, or, but, as needed.",
       "ar": "بعلامات الترقيم المناسبة وأدوات العطف، وهي كلمات مثل: و، أو، لكن، حسب الحاجة.",
       "note": "",
       "words": [
         {
-          "en": "proper",
-          "ar": "المناسبة",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "punctuation",
           "ar": "علامات الترقيم",
           "hard": true,
           "kind": "word",
-          "arMatch": "علامات الترقيم"
+          "arMatch": "علامات الترقيم",
+          "note": "علامات مثل النقطة والفاصلة لتنظيم الجمل وتوضيح معناها."
         },
         {
           "en": "coordinating conjunctions",
           "ar": "أدوات العطف",
           "hard": true,
           "kind": "word",
-          "arMatch": "أدوات العطف"
+          "arMatch": "أدوات العطف",
+          "note": "أدوات ربط مثل and وor وbut تصل بين عبارتين متكافئتين."
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم لتقديم أمثلة توضيحية."
         },
         {
           "en": "as needed",
           "ar": "حسب الحاجة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني عند اللزوم أو وفق ما يقتضيه السياق."
+        },
+        {
+          "en": "proper",
+          "ar": "المناسبة / الصحيحة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "hard": false,
           "kind": "word"
         },
         {
           "en": "words",
           "ar": "كلمات",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "such",
-          "ar": "مثل",
-          "kind": "word",
-          "hard": false
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "needed",
-          "ar": "لازم / مطلوب",
-          "kind": "word",
-          "hard": false
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 125.46,
-      "end": 128.64,
+      "start": 124.82,
+      "end": 128.63,
       "en": "Most importantly, always make sure that all of your sentences are complete.",
       "ar": "والأهم من ذلك، تأكد دائماً من أن جميع جملك كاملة.",
       "note": "",
@@ -1346,11 +2046,50 @@
           "en": "Most importantly",
           "ar": "والأهم من ذلك",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "تعبير انتقالي يُستخدم لإبراز النقطة الأهم في الحديث."
         },
         {
           "en": "make sure",
           "ar": "تأكد",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير فعلي شائع يعني التأكد والتحقق التام."
+        },
+        {
+          "en": "all of",
+          "ar": "جميع",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للشمول بمعنى كل أو جميع."
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "من أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentences",
+          "ar": "جملك / الجمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
           "hard": false,
           "kind": "word"
         },
@@ -1359,54 +2098,12 @@
           "ar": "كاملة",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "Most",
-          "ar": "معظم / الأكثر",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "importantly",
-          "ar": "والأهم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "always",
-          "ar": "دائمًا",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "make",
-          "ar": "يجعل / يصنع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sure",
-          "ar": "متأكد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "all",
-          "ar": "كل / جميع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 129.08,
-      "end": 132.76,
+      "start": 128.63,
+      "end": 132.65,
       "en": "So, to recap, there are various types of sentence structures that you can use.",
       "ar": "إذن، للتلخيص، هناك أنواع مختلفة من بنى الجمل التي يمكنك استخدامها.",
       "note": "",
@@ -1416,53 +2113,89 @@
           "ar": "للتلخيص",
           "hard": true,
           "kind": "word",
-          "arMatch": "للتلخيص"
+          "arMatch": "للتلخيص",
+          "note": "اختصار لكلمة recapitulate، ويعني تلخيص أهم النقاط باختصار."
         },
         {
-          "en": "various",
-          "ar": "مختلفة",
+          "en": "there are",
+          "ar": "هناك / يوجد",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى وجود أكثر من شيء."
         },
         {
-          "en": "types",
-          "ar": "أنواع",
+          "en": "types of",
+          "ar": "أنواع من",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى أصناف أو فئات مختلفة."
         },
         {
           "en": "sentence structures",
           "ar": "بنى الجمل",
           "hard": false,
+          "kind": "word",
+          "note": "أشكال وتراكيب بناء الجمل في اللغة الإنجليزية."
+        },
+        {
+          "en": "So",
+          "ar": "إذن",
+          "hard": false,
           "kind": "word"
         },
         {
-          "en": "sentence",
-          "ar": "جملة",
-          "kind": "word",
-          "hard": false
+          "en": "to",
+          "ar": "لأجل (تسبق الفعل)",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "structures",
-          "ar": "تراكيب",
-          "kind": "word",
-          "hard": false
+          "en": "various",
+          "ar": "مختلفة / متنوعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "use",
-          "ar": "يستخدم",
-          "kind": "word",
-          "hard": false
+          "ar": "استخدامها",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 133.2,
-      "end": 136.48,
+      "start": 132.65,
+      "end": 136.12,
       "en": "Simple, compound, complex, and compound-complex.",
       "ar": "بسيطة، مركّبة، معقّدة، ومركّبة معقّدة.",
       "note": "",
       "words": [
+        {
+          "en": "compound-complex",
+          "ar": "مركّبة معقّدة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مركّبة معقّدة",
+          "note": "جملة تجمع بين عبارتين مستقلتين وعبارة تابعة واحدة على الأقل."
+        },
         {
           "en": "Simple",
           "ar": "بسيطة",
@@ -1482,24 +2215,44 @@
           "kind": "word"
         },
         {
-          "en": "compound-complex",
-          "ar": "مركّبة معقّدة",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "ومركّبة معقّدة"
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 136.92,
-      "end": 141.24,
+      "start": 136.12,
+      "end": 141.35,
       "en": "These are made up of independent and dependent clauses that will vary the lengths of the sentences.",
       "ar": "وتتكوّن من جمل مستقلة وتابعة تُنوّع أطوال الجمل.",
       "note": "",
       "words": [
         {
+          "en": "vary",
+          "ar": "تُنوّع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تُنوّع",
+          "note": "تُنوّع وتغيّر أطوال الجمل لإضفاء إيقاع أفضل على الكتابة."
+        },
+        {
           "en": "made up of",
           "ar": "تتكوّن من",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني يتكوّن من أو يتألّف من."
+        },
+        {
+          "en": "These",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون (فعل مساعد)",
           "hard": false,
           "kind": "word"
         },
@@ -1510,17 +2263,40 @@
           "kind": "word"
         },
         {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "dependent",
           "ar": "تابعة",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "vary",
-          "ar": "تُنوّع",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "تُنوّع"
+          "en": "clauses",
+          "ar": "جمل فرعية / عبارات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "lengths",
@@ -1529,35 +2305,68 @@
           "kind": "word"
         },
         {
-          "en": "made",
-          "ar": "صنع / أجرى",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "clauses",
-          "ar": "العبارات",
-          "kind": "word",
-          "hard": false
+          "en": "of",
+          "ar": "من (حرف إضافة)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
+          "ar": "الجمل",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 141.84,
-      "end": 145.14,
+      "start": 141.35,
+      "end": 145.34,
       "en": "Just make sure that the sentences you write are always grammatically correct.",
       "ar": "فقط تأكد من أن الجمل التي تكتبها صحيحة نحوياً دائماً.",
       "note": "",
       "words": [
         {
+          "en": "grammatically",
+          "ar": "نحوياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نحوياً",
+          "note": "وفق قواعد النحو والصياغة السليمة."
+        },
+        {
           "en": "make sure",
           "ar": "تأكد",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير فعلي شائع يعني التأكد والتحقق."
+        },
+        {
+          "en": "Just",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "من أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentences",
+          "ar": "الجمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "hard": false,
           "kind": "word"
         },
@@ -1568,88 +2377,102 @@
           "kind": "word"
         },
         {
-          "en": "grammatically",
-          "ar": "نحوياً",
-          "hard": true,
-          "kind": "word",
-          "arMatch": "نحوياً"
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "correct",
           "ar": "صحيحة",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "make",
-          "ar": "يجعل / يصنع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sure",
-          "ar": "متأكد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sentences",
-          "ar": "جمل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "always",
-          "ar": "دائمًا",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 145.68,
-      "end": 146.76,
+      "start": 145.34,
+      "end": 146.81,
       "en": "Thank you for watching.",
       "ar": "شكراً لمشاهدتكم.",
       "note": "",
       "words": [
         {
-          "en": "watching",
-          "ar": "مشاهدة",
+          "en": "Thank you",
+          "ar": "شكراً لكم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع ومهذّب لتوجيه الشكر."
+        },
+        {
+          "en": "for",
+          "ar": "على / لأجل",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "Thank",
-          "ar": "يشكر",
-          "kind": "word",
-          "hard": false
+          "en": "watching",
+          "ar": "مشاهدتكم / المشاهدة",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 146.92,
-      "end": 150.54,
+      "start": 146.81,
+      "end": 150.53,
       "en": "Don't forget to subscribe to watch more videos, and visit our website for more information.",
       "ar": "لا تنسوا الاشتراك في القناة لمشاهدة المزيد من الفيديوهات، وزوروا موقعنا للمزيد من المعلومات.",
       "note": "",
       "words": [
         {
-          "en": "forget",
-          "ar": "تنسوا",
-          "hard": false,
-          "kind": "word"
-        },
-        {
           "en": "subscribe",
           "ar": "الاشتراك",
           "hard": true,
           "kind": "word",
-          "arMatch": "الاشتراك"
+          "arMatch": "الاشتراك",
+          "note": "الاشتراك في القناة لمتابعة الفيديوهات الجديدة."
+        },
+        {
+          "en": "Don't forget",
+          "ar": "لا تنسوا",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تذكيري شائع يُستخدم كثيراً في ختام الفيديوهات."
+        },
+        {
+          "en": "to",
+          "ar": "أن / لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "watch",
+          "ar": "مشاهدة / تشاهدوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "المزيد من",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "videos",
           "ar": "الفيديوهات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "hard": false,
           "kind": "word"
         },
@@ -1660,8 +2483,20 @@
           "kind": "word"
         },
         {
+          "en": "our",
+          "ar": "الخاص بنا (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "website",
-          "ar": "موقعنا",
+          "ar": "موقعنا الإلكتروني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "للحصول على / لأجل",
           "hard": false,
           "kind": "word"
         },
@@ -1670,39 +2505,22 @@
           "ar": "المعلومات",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "watch",
-          "ar": "يشاهد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "more",
-          "ar": "أكثر",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 151.4,
-      "end": 162.92,
+      "start": 150.53,
+      "end": 165.8,
       "en": "Thank you.",
       "ar": "شكراً لكم.",
       "note": "",
       "words": [
         {
           "en": "Thank you",
-          "ar": "شكراً",
+          "ar": "شكراً لكم",
           "hard": false,
-          "kind": "word"
-        },
-        {
-          "en": "Thank",
-          "ar": "يشكر",
           "kind": "word",
-          "hard": false
+          "note": "تعبير مهذّب للشكر في ختام الحديث."
         }
       ]
     }

@@ -1,0 +1,7034 @@
+{
+  "id": "why-is-relativity-hard",
+  "order": 399,
+  "ytId": "1rLWVZVWfdY",
+  "title": "Why is Relativity Hard? | Special Relativity Chapter 1",
+  "titleAr": "لماذا تبدو النسبية صعبة؟",
+  "channel": "minutephysics",
+  "credit": "minutephysics",
+  "category": "physics",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "4:04",
+  "durationSec": 244,
+  "description": "يشرح هنري في هذا الدرس الافتتاحي من قناة «minutephysics» لماذا يجد كثيرون النظرية النسبية الخاصة مربكةً بسبب تقديمها غالباً عبر معادلات جبرية معقّدة، ويقترح مقاربةً هندسيةً وبصريةً أكثر حدساً باستخدام مجسّم عملي للزمكان.",
+  "summaryAr": "يناقش الدرس أسباب صعوبة تعلّم النسبية الخاصة في المناهج التقليدية، ويقارن بين الحسابات الجبرية المرهقة والفهم الهندسي البصري، تمهيداً لاستكشاف مفارقة التوأم وانكماش الطول وتمدّد الزمن عبر مجسّم زمكاني عملي.",
+  "thumbnail": "https://i.ytimg.com/vi/1rLWVZVWfdY/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات النسبية والفيزياء مثل «special relativity» و«length contraction» و«time dilation»",
+    "التعرّف على فروع الرياضيات والفيزياء مثل «linear algebra» و«classical mechanics» و«quantum mechanics»",
+    "استخدام الأفعال المركّبة الشائعة مثل «figure out» و«stumble into» و«get used to» و«fit into»",
+    "توظيف التعبيرات الأكاديمية واليومية مثل «set the standard» و«in principle» و«all the while» و«to the extreme»",
+    "فهم أسلوب التقديم العلمي القائم على التشبيه البصري وبناء الحدس الفيزيائي بالإنجليزية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "special relativity",
+      "ar": "النسبية الخاصة",
+      "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+    },
+    {
+      "en": "set the standard",
+      "ar": "وضع المعيار",
+      "note": "تعبير إنجليزي يعني إرساء مستوى رفيع من الجودة يُحتذى به."
+    },
+    {
+      "en": "in principle",
+      "ar": "من حيث المبدأ",
+      "note": "عبارة رسمية تعني نظرياً أو من حيث الأساس بغضّ النظر عن التفاصيل."
+    },
+    {
+      "en": "all the while",
+      "ar": "طوال الوقت",
+      "note": "تعبير يعني استمرار حدوث أمر ما بالتزامن مع حدث آخر."
+    },
+    {
+      "en": "stumble into",
+      "ar": "يقع مصادفةً في",
+      "note": "فعل مركّب يعني الوقوع في خطأ أو التباس دون قصد."
+    },
+    {
+      "en": "get used to",
+      "ar": "يعتاد على",
+      "note": "عبارة شائعة تعني التآلف التدريجي مع فكرة أو تجربة جديدة."
+    },
+    {
+      "en": "to the extreme",
+      "ar": "إلى أقصى حدّ",
+      "note": "عبارة تعني دفع فكرة أو قياس إلى أبعد مدى ممكن."
+    },
+    {
+      "en": "time dilation",
+      "ar": "تمدّد الزمن",
+      "note": "ظاهرة نسبية يتباطأ فيها مرور الزمن للأجسام المتحرّكة بسرعة كبيرة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "figured out",
+      "spoken": "fi-gyər-dowt",
+      "ar": "ربط صوت «d» في نهاية «figured» مباشرة ببداية «out».",
+      "phonetic": "فِگيَرداوت"
+    },
+    {
+      "written": "in spite of",
+      "spoken": "in-spai-dəv",
+      "ar": "تليين «t» في «spite» وربطها بكلمة «of» المخفّفة.",
+      "phonetic": "إِنسبايدَڤ"
+    },
+    {
+      "written": "kind of",
+      "spoken": "kain-dəv",
+      "ar": "وصل «kind» بكلمة «of» المخفّفة في الحديث الطبيعي السريع.",
+      "phonetic": "كايندَڤ"
+    },
+    {
+      "written": "get used to",
+      "spoken": "ge-tyoos-tə",
+      "ar": "دمج نهاية «used» مع «to» وتخفيف حرف العلّة الأخير.",
+      "phonetic": "گِتيوستَ"
+    },
+    {
+      "written": "fit into",
+      "spoken": "fi-din-tə",
+      "ar": "تليين «t» في نهاية «fit» وربطها مباشرة ببداية «into».",
+      "phonetic": "فِدِنتَ"
+    }
+  ],
+  "tags": [
+    "special-relativity",
+    "einstein",
+    "physics",
+    "spacetime",
+    "time-dilation",
+    "length-contraction"
+  ],
+  "lines": [
+    {
+      "start": 1.04,
+      "end": 2.84,
+      "en": "Hi, this is Henry, and this is the first",
+      "ar": "مرحباً، هذا هنري، وهذه هي الحلقة الأولى",
+      "note": "",
+      "words": [
+        {
+          "en": "Hi",
+          "ar": "مرحباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاي",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "Henry",
+          "ar": "هنري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِنري",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "الأولى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِرست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 2.84,
+      "end": 5.36,
+      "en": "in a series of videos about special relativity.",
+      "ar": "في سلسلة من الفيديوهات عن النسبية الخاصة.",
+      "note": "«special relativity» تعني النظرية النسبية الخاصة لأينشتاين.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "series",
+          "ar": "سلسلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيريز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "videos",
+          "ar": "فيديوهات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديوز",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية.",
+          "arMatch": "النسبية الخاصة"
+        }
+      ]
+    },
+    {
+      "start": 5.36,
+      "end": 7.24,
+      "en": "This is definitely not an academic course,",
+      "ar": "هذه بالتأكيد ليست دورةً أكاديمية،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "definitely",
+          "ar": "بالتأكيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفِنِتلي",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "academic",
+          "ar": "أكاديمية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آكَدِمِك",
+          "note": "صفة تتعلّق بالدراسة الجامعية أو الأبحاث المنهجية الرسمية.",
+          "arMatch": "أكاديمية"
+        },
+        {
+          "en": "course",
+          "ar": "دورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كورس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 7.24,
+      "end": 8.64,
+      "en": "but it's going to be a more in-depth",
+      "ar": "بل ستكون أكثر تعمّقاً",
+      "note": "«in-depth» صفة مركّبة تعني معمّقاً ومفصّلاً.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوئِنگ تو",
+          "note": "صيغة مستقبلية شائعة تعني النيّة أو التوقّع لحدوث أمر."
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "in-depth",
+          "ar": "معمّق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِن دِبث",
+          "note": "صفة مركّبة تعني معمّقاً وشاملاً للتفاصيل الدقيقة.",
+          "arMatch": "تعمّقاً"
+        }
+      ]
+    },
+    {
+      "start": 8.64,
+      "end": 10.44,
+      "en": "and developed exploration of a single topic",
+      "ar": "واستكشافاً متطوّراً لموضوع واحد",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "developed",
+          "ar": "متطوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤِلَبت",
+          "note": ""
+        },
+        {
+          "en": "exploration",
+          "ar": "استكشاف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبلَريشَن",
+          "note": "اسم رسمي يعني البحث المتأنّي والتقصّي في موضوع محدّد.",
+          "arMatch": "استكشافاً"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "موضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 10.44,
+      "end": 12.48,
+      "en": "than a typical standalone minutephysics video.",
+      "ar": "مقارنةً بفيديو منفرد تقليدي من «minutephysics».",
+      "note": "«standalone» تعني قائماً بذاته ومنفرداً خارج سلسلة.",
+      "words": [
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "typical",
+          "ar": "تقليدي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِبِكَل",
+          "note": ""
+        },
+        {
+          "en": "standalone",
+          "ar": "منفرد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستاندَلوون",
+          "note": "صفة تعني قائماً بذاته وغير مرتبط بسلسلة أو أجزاء أخرى.",
+          "arMatch": "منفرد"
+        },
+        {
+          "en": "minutephysics",
+          "ar": "مينت فيزيكس (minutephysics)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِنِتفِزِكس",
+          "note": "قناة تعليمية شهيرة على يوتيوب متخصصة في شرح مفاهيم الفيزياء والعلوم بطريقة مبسطة ورسوم سريعة."
+        },
+        {
+          "en": "video",
+          "ar": "فيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 12.48,
+      "end": 15,
+      "en": "I've been greatly inspired and heckled to do this",
+      "ar": "لقد أُلهمتُ بشدّة وتعرّضتُ لمشاكسةٍ لفعل ذلك",
+      "note": "«heckled» تعني مقاطعةً ساخرةً، وهنا استُخدمت بدعابة ودّية.",
+      "words": [
+        {
+          "en": "I've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيڤ",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "كنتُ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "greatly",
+          "ar": "بشدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گريتلي",
+          "note": ""
+        },
+        {
+          "en": "inspired",
+          "ar": "مُلهَماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنسبايَرد",
+          "note": "فعل يعني استلهام فكرة أو دافع إبداعي من شخص أو عمل.",
+          "arMatch": "أُلهمتُ"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "heckled",
+          "ar": "مُشاكَساً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هِكَلد",
+          "note": "فعل يعني المقاطعة الساخرة، ويُستخدم هنا بدعابة بين الأصدقاء.",
+          "arMatch": "لمشاكسةٍ"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 15,
+      "end": 17.36,
+      "en": "by my friend Grant Sanderson of 3Blue1Brown,",
+      "ar": "من صديقي غرانت ساندرسون صاحب قناة «3Blue1Brown»،",
+      "note": "",
+      "words": [
+        {
+          "en": "by",
+          "ar": "من قِبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "my",
+          "ar": "الخاصّ بي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماي",
+          "note": ""
+        },
+        {
+          "en": "friend",
+          "ar": "صديق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرِند",
+          "note": ""
+        },
+        {
+          "en": "Grant Sanderson",
+          "ar": "غرانت ساندرسون",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گرانت ساندَرسَن",
+          "note": "مؤسّس قناة «3Blue1Brown» الشهيرة في شرح الرياضيات بصرياً.",
+          "arMatch": "غرانت ساندرسون"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "3Blue1Brown",
+          "ar": "ثري بلو وان براون (3Blue1Brown)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري بلو وَن براون",
+          "note": "قناة يوتيوب تعليمية مشهورة أسسها غرانت ساندرسون لشرح الرياضيات والعلوم عبر رسوم متحركة بصرية."
+        }
+      ]
+    },
+    {
+      "start": 17.36,
+      "end": 18.92,
+      "en": "who set the standard for this kind of thing",
+      "ar": "الذي وضع المعيار لهذا النوع من المحتوى",
+      "note": "«set the standard» تعبير يعني وضع معياراً يُحتذى به.",
+      "words": [
+        {
+          "en": "who",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هو",
+          "note": ""
+        },
+        {
+          "en": "set the standard",
+          "ar": "وضع المعيار",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "سِت ذَ ستاندَرد",
+          "note": "تعبير يعني تحديد مستوى رفيع من الجودة يُحتذى به.",
+          "arMatch": "وضع المعيار"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "kind of",
+          "ar": "نوع من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كايند أَڤ",
+          "note": "عبارة اسميّة تُستخدم للإشارة إلى صنف أو فئة من الأشياء."
+        },
+        {
+          "en": "thing",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 18.92,
+      "end": 23.6,
+      "en": "with his excellent series on calculus and linear algebra.",
+      "ar": "بسلسلته الممتازة عن التفاضل والتكامل والجبر الخطي.",
+      "note": "",
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "his",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِز",
+          "note": ""
+        },
+        {
+          "en": "excellent",
+          "ar": "ممتازة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسَلَنت",
+          "note": ""
+        },
+        {
+          "en": "series",
+          "ar": "سلسلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيريز",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "calculus",
+          "ar": "التفاضل والتكامل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كالكيولَس",
+          "note": "فرع أساسي في الرياضيات يدرس معدّلات التغيّر والمساحات.",
+          "arMatch": "التفاضل والتكامل"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "linear algebra",
+          "ar": "الجبر الخطي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لِنيَر آلجِبرا",
+          "note": "فرع من الرياضيات يدرس المتجهات والمصفوفات والتحويلات الخطية.",
+          "arMatch": "الجبر الخطي"
+        }
+      ]
+    },
+    {
+      "start": 23.6,
+      "end": 26.92,
+      "en": "So, special relativity. Special relativity",
+      "ar": "إذن، النسبية الخاصة. النسبية الخاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        },
+        {
+          "en": "Special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        }
+      ]
+    },
+    {
+      "start": 26.92,
+      "end": 30.12,
+      "en": "is one of the most popularly famous ideas in physics.",
+      "ar": "هي إحدى أشهر الأفكار الفيزيائية شعبيةً.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "إحدى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "popularly",
+          "ar": "شعبياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوبيولَرلي",
+          "note": ""
+        },
+        {
+          "en": "famous",
+          "ar": "شهرةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيمَس",
+          "note": ""
+        },
+        {
+          "en": "ideas",
+          "ar": "أفكار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيديَز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 30.12,
+      "end": 31.64,
+      "en": "It's the thing that Einstein figured out",
+      "ar": "إنها الأمر الذي توصّل إليه أينشتاين",
+      "note": "«figured out» فعل مركّب يعني التوصّل إلى حلّ أو فهم.",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "thing",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آينشتاين",
+          "note": ""
+        },
+        {
+          "en": "figured out",
+          "ar": "توصّل إليه",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فِگيَرد آوت",
+          "note": "فعل مركّب شائع يعني اكتشاف حلّ أو فهم فكرة معقّدة.",
+          "arMatch": "توصّل إليه"
+        }
+      ]
+    },
+    {
+      "start": 31.64,
+      "end": 33.4,
+      "en": "about the speed of light and space and time",
+      "ar": "بشأن سرعة الضوء والمكان والزمان",
+      "note": "",
+      "words": [
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبيد أَڤ لايت",
+          "note": "الحدّ الأقصى للسرعة في الكون، وهي ثابت أساسي في النسبية.",
+          "arMatch": "سرعة الضوء"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 33.4,
+      "end": 34.8,
+      "en": "and E equals mc squared.",
+      "ar": "ومعادلة «E=mc²».",
+      "note": "«E equals mc squared» هي القراءة المنطوقة لمعادلة «E=mc²».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "E equals mc squared",
+          "ar": "معادلة «E=mc²»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إي إيكوَلز إِم سي سكويرد",
+          "note": "القراءة المنطوقة لمعادلة أينشتاين الشهيرة لتكافؤ الكتلة والطاقة.",
+          "arMatch": "معادلة «E=mc²»"
+        }
+      ]
+    },
+    {
+      "start": 34.8,
+      "end": 36.84,
+      "en": "It changed our understanding of the universe,",
+      "ar": "لقد غيّرت فهمنا للكون،",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "changed",
+          "ar": "غيّرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينجد",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّ بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "understanding",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاندِنگ",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "universe",
+          "ar": "الكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يونِڤِرس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 36.84,
+      "end": 39.2,
+      "en": "and its core ideas are accessible in principle",
+      "ar": "وأفكارها الجوهرية متاحة من حيث المبدأ",
+      "note": "«in principle» عبارة تعني نظرياً أو من حيث المبدأ.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "core",
+          "ar": "جوهرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كور",
+          "note": ""
+        },
+        {
+          "en": "ideas",
+          "ar": "أفكار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيديَز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "accessible",
+          "ar": "متاحة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آكسِسِبَل",
+          "note": "صفة تعني سهل الفهم والوصول إليه دون تعقيد مفرط.",
+          "arMatch": "متاحة"
+        },
+        {
+          "en": "in principle",
+          "ar": "من حيث المبدأ",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن برِنسِبَل",
+          "note": "عبارة تعني نظرياً أو من حيث الأساس.",
+          "arMatch": "من حيث المبدأ"
+        }
+      ]
+    },
+    {
+      "start": 39.2,
+      "end": 42.12,
+      "en": "to anyone who understands some basic algebra and geometry.",
+      "ar": "لأي شخص يفهم قدراً أساسياً من الجبر والهندسة.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "anyone",
+          "ar": "أيّ شخص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنيوَن",
+          "note": ""
+        },
+        {
+          "en": "who",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هو",
+          "note": ""
+        },
+        {
+          "en": "understands",
+          "ar": "يفهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاندز",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "basic",
+          "ar": "أساسي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيسِك",
+          "note": ""
+        },
+        {
+          "en": "algebra",
+          "ar": "الجبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آلجِبرا",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "geometry",
+          "ar": "الهندسة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "جيومِتري",
+          "note": "فرع الرياضيات الذي يدرس الأشكال والمسافات والعلاقات المكانية.",
+          "arMatch": "والهندسة"
+        }
+      ]
+    },
+    {
+      "start": 42.12,
+      "end": 43.88,
+      "en": "You don't even need to know calculus.",
+      "ar": "ولا تحتاج حتى إلى معرفة التفاضل والتكامل.",
+      "note": "",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دونت",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَن",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "calculus",
+          "ar": "التفاضل والتكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كالكيولَس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 43.88,
+      "end": 45.88,
+      "en": "And yet, in spite of this, special relativity",
+      "ar": "ومع ذلك، ورغم هذا، فإن النسبية الخاصة",
+      "note": "«in spite of» عبارة ربط رسمية تعني على الرغم من.",
+      "words": [
+        {
+          "en": "And yet",
+          "ar": "ومع ذلك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آند يِت",
+          "note": "عبارة ربط تبرز مفارقة أو نتيجة غير متوقّعة."
+        },
+        {
+          "en": "in spite of",
+          "ar": "على الرغم من",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن سبايت أَڤ",
+          "note": "عبارة ربط رسمية تعني على الرغم من.",
+          "arMatch": "ورغم"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        }
+      ]
+    },
+    {
+      "start": 45.88,
+      "end": 47.2,
+      "en": "is one of the subjects in physics",
+      "ar": "تُعدّ من الموضوعات في الفيزياء",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "إحدى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "subjects",
+          "ar": "موضوعات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 47.2,
+      "end": 48.92,
+      "en": "that confuses the most people,",
+      "ar": "التي تُربك أكبر عدد من الناس،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "confuses",
+          "ar": "تُربك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنفيوزِز",
+          "note": "فعل يعني إحداث الحيرة والارتباك في الفهم.",
+          "arMatch": "تُربك"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "people",
+          "ar": "الناس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 48.92,
+      "end": 52.12,
+      "en": "and in many cases turns them away from physics altogether.",
+      "ar": "وفي حالات كثيرة تُنفّرهم من الفيزياء تماماً.",
+      "note": "«turns away» فعل مركّب يعني الصدّ أو التنفير من شيء.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "كثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "cases",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيسِز",
+          "note": ""
+        },
+        {
+          "en": "turns",
+          "ar": "تُنفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِرنز",
+          "note": ""
+        },
+        {
+          "en": "them",
+          "ar": "إيّاهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيم",
+          "note": ""
+        },
+        {
+          "en": "away",
+          "ar": "بعيداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَوي",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكس",
+          "note": ""
+        },
+        {
+          "en": "altogether",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أولتَگِذَر",
+          "note": "ظرف يعني بالكامل وبصورة قاطعة.",
+          "arMatch": "تماماً"
+        }
+      ]
+    },
+    {
+      "start": 52.12,
+      "end": 54.16,
+      "en": "I think in part this is because special relativity",
+      "ar": "أعتقد أن هذا يعود جزئياً إلى أن النسبية الخاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "think",
+          "ar": "أعتقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنك",
+          "note": ""
+        },
+        {
+          "en": "in part",
+          "ar": "جزئياً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن بارت",
+          "note": "عبارة تعني أن السبب المذكور يفسّر جزءاً من الظاهرة."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        }
+      ]
+    },
+    {
+      "start": 54.16,
+      "end": 56,
+      "en": "is not quite a big enough subject",
+      "ar": "ليست موضوعاً كبيراً بما يكفي تماماً",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "not quite",
+          "ar": "ليست تماماً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نوت كوايت",
+          "note": "عبارة لطيفة للتخفيف تعني أقلّ قليلاً من الكمال أو الحدّ المطلوب."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "big",
+          "ar": "كبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگ",
+          "note": ""
+        },
+        {
+          "en": "enough",
+          "ar": "بما يكفي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَف",
+          "note": ""
+        },
+        {
+          "en": "subject",
+          "ar": "موضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبجِكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 56,
+      "end": 58.48,
+      "en": "to ever get its own full class in physics departments.",
+      "ar": "لتحظى بمساق دراسي كامل خاصّ بها في أقسام الفيزياء.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "ever",
+          "ar": "قطّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤَر",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "تحظى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "خاصّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "full",
+          "ar": "كامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فُل",
+          "note": ""
+        },
+        {
+          "en": "class",
+          "ar": "مساق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكس",
+          "note": ""
+        },
+        {
+          "en": "departments",
+          "ar": "أقسام",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِبارتمِنتس",
+          "note": "الأقسام العلمية والأكاديمية داخل الجامعات.",
+          "arMatch": "أقسام"
+        }
+      ]
+    },
+    {
+      "start": 58.48,
+      "end": 61.12,
+      "en": "You might see classical mechanics or quantum mechanics",
+      "ar": "قد ترى الميكانيكا الكلاسيكية أو ميكانيكا الكم",
+      "note": "",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "classical mechanics",
+          "ar": "الميكانيكا الكلاسيكية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كلاسِكَل مِكانِكس",
+          "note": "فرع الفيزياء الذي يصف حركة الأجسام وفق قوانين نيوتن.",
+          "arMatch": "الميكانيكا الكلاسيكية"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "quantum mechanics",
+          "ar": "ميكانيكا الكم",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوانتَم مِكانِكس",
+          "note": "فرع الفيزياء الذي يصف سلوك الذرّات والجسيمات دون الذرّية.",
+          "arMatch": "ميكانيكا الكم"
+        }
+      ]
+    },
+    {
+      "start": 61.12,
+      "end": 63.24,
+      "en": "or electromagnetism or intro to general relativity",
+      "ar": "أو الكهرومغناطيسية أو مقدّمةً في النسبية العامة",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "electromagnetism",
+          "ar": "الكهرومغناطيسية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِلِكترومَگنِتِزَم",
+          "note": "فرع الفيزياء الذي يدرس القوى الكهربائية والمغناطيسية والضوء.",
+          "arMatch": "الكهرومغناطيسية"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "intro",
+          "ar": "مقدّمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنترو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "general relativity",
+          "ar": "النسبية العامة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "جِنَرَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تفسّر الجاذبية بانحناء الزمكان.",
+          "arMatch": "النسبية العامة"
+        }
+      ]
+    },
+    {
+      "start": 63.68,
+      "end": 67.36,
+      "en": "on a course syllabus, but it's surprisingly rare to see special relativity.",
+      "ar": "في خطّة المساق الدراسي، لكن من النادر على نحو مفاجئ رؤية النسبية الخاصة.",
+      "note": "«course syllabus» تعني المنهج أو الخطّة الدراسية للمساق.",
+      "words": [
+        {
+          "en": "on",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "course syllabus",
+          "ar": "خطّة المساق الدراسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كورس سِلَبَس",
+          "note": "وثيقة تحدّد موضوعات المادة الدراسية وجدولها ومراجعها.",
+          "arMatch": "خطّة المساق الدراسي"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "surprisingly",
+          "ar": "على نحو مفاجئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَربرايزِنگلي",
+          "note": ""
+        },
+        {
+          "en": "rare",
+          "ar": "نادر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رير",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "رؤية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        }
+      ]
+    },
+    {
+      "start": 67.36,
+      "end": 69.64,
+      "en": "Even though relativity is an essential building block",
+      "ar": "على الرغم من أن النسبية لبنة أساسية جوهرية",
+      "note": "«building block» استعارة شائعة تعني لبنة أو ركيزة أساسية.",
+      "words": [
+        {
+          "en": "Even though",
+          "ar": "على الرغم من أن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيڤَن ذو",
+          "note": "أداة ربط للتناقض تعني بالرغم من وجود حقيقة معيّنة."
+        },
+        {
+          "en": "relativity",
+          "ar": "النسبية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلَتِڤِتي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "essential",
+          "ar": "جوهري",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِسِنشَل",
+          "note": "صفة تعني أساسياً لا غنى عنه.",
+          "arMatch": "جوهرية"
+        },
+        {
+          "en": "building block",
+          "ar": "لبنة أساسية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بِلدِنگ بلوك",
+          "note": "استعارة شائعة تعني ركيزة أساسية يُبنى عليها غيرها.",
+          "arMatch": "لبنة أساسية"
+        }
+      ]
+    },
+    {
+      "start": 69.64,
+      "end": 72.4,
+      "en": "upon which most of the rest of modern physics depends,",
+      "ar": "تعتمد عليها معظم بقية فروع الفيزياء الحديثة،",
+      "note": "",
+      "words": [
+        {
+          "en": "upon",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبون",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "rest",
+          "ar": "بقية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِست",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "modern physics",
+          "ar": "الفيزياء الحديثة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مودِرن فِزِكس",
+          "note": "الفيزياء التي نشأت في القرن العشرين وتشمل النسبية والكم.",
+          "arMatch": "الفيزياء الحديثة"
+        },
+        {
+          "en": "depends",
+          "ar": "تعتمد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِبِندز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 72.4,
+      "end": 75.56,
+      "en": "special relativity is typically relegated to just a few days",
+      "ar": "فإن النسبية الخاصة تُختزَل عادةً في بضعة أيام فقط",
+      "note": "«relegated to» فعل رسمي يعني الإنزال إلى مرتبة ثانوية.",
+      "words": [
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "typically",
+          "ar": "عادةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِبِكلي",
+          "note": ""
+        },
+        {
+          "en": "relegated to",
+          "ar": "تُختزَل في",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِلِگيتِد تو",
+          "note": "فعل رسمي يعني إنزال شيء إلى مرتبة أو مساحة ثانوية.",
+          "arMatch": "تُختزَل عادةً في"
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "few",
+          "ar": "بضعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيو",
+          "note": ""
+        },
+        {
+          "en": "days",
+          "ar": "أيام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 75.56,
+      "end": 78.6,
+      "en": "squeezed into the beginning or end of other physics courses.",
+      "ar": "تُحشَر في بداية أو نهاية مساقات فيزياء أخرى.",
+      "note": "",
+      "words": [
+        {
+          "en": "squeezed into",
+          "ar": "تُحشَر في",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سكويزد إِنتو",
+          "note": "عبارة مجازية تعني ضغط موضوع واسع في وقت ضيّق.",
+          "arMatch": "تُحشَر في"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "beginning",
+          "ar": "بداية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگِنِنگ",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "end",
+          "ar": "نهاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِند",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "أخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكس",
+          "note": ""
+        },
+        {
+          "en": "courses",
+          "ar": "مساقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كورسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 78.6,
+      "end": 81.16,
+      "en": "However, the more important reason special relativity",
+      "ar": "ومع ذلك، فإن السبب الأهمّ لكون النسبية الخاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "However",
+          "ar": "مع ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاوإِڤَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "important",
+          "ar": "الأهمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبورتَنت",
+          "note": ""
+        },
+        {
+          "en": "reason",
+          "ar": "سبب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريزَن",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        }
+      ]
+    },
+    {
+      "start": 81.16,
+      "end": 83.68,
+      "en": "confuses so many people is that it's almost always",
+      "ar": "تُربك هذا العدد الكبير من الناس هو أنها دائماً تقريباً",
+      "note": "",
+      "words": [
+        {
+          "en": "confuses",
+          "ar": "تُربك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنفيوزِز",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "كثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "people",
+          "ar": "الناس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبَل",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "almost",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولموست",
+          "note": ""
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولويز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 83.68,
+      "end": 87.28,
+      "en": "introduced confusingly with lots of complicated algebraic equations,",
+      "ar": "تُقدَّم على نحو مربك بالكثير من المعادلات الجبرية المعقّدة،",
+      "note": "",
+      "words": [
+        {
+          "en": "introduced",
+          "ar": "تُقدَّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنترَديوست",
+          "note": ""
+        },
+        {
+          "en": "confusingly",
+          "ar": "على نحو مربك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنفيوزِنگلي",
+          "note": "ظرف يعني بطريقة تسبّب الحيرة والالتباس.",
+          "arMatch": "على نحو مربك"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "lots of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوتس أَڤ",
+          "note": "عبارة غير رسمية شائعة تعني عدداً كبيراً أو كمية وفيرة."
+        },
+        {
+          "en": "complicated",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكيتِد",
+          "note": ""
+        },
+        {
+          "en": "algebraic",
+          "ar": "جبرية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آلجِبريِك",
+          "note": "صفة منسوبة إلى الجبر ومعادلاته الرمزية.",
+          "arMatch": "الجبرية"
+        },
+        {
+          "en": "equations",
+          "ar": "معادلات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكويجَنز",
+          "note": "علاقات رياضية تُعبّر عن تساوي مقدارين باستخدام الرموز.",
+          "arMatch": "المعادلات"
+        }
+      ]
+    },
+    {
+      "start": 87.28,
+      "end": 90,
+      "en": "with delta x's and delta x primes and square roots,",
+      "ar": "بمتغيّرات «Δx» و«Δx'» والجذور التربيعية،",
+      "note": "«prime» في الرياضيات تشير إلى رمز الشرطة فوق المتغيّر «x'».",
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "delta x's",
+          "ar": "«Δx»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دِلتا إِكسِز",
+          "note": "متغيّرات رياضية تمثّل التغيّر في الموضع المكاني."
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "delta x primes",
+          "ar": "«Δx'»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دِلتا إِكس برايمز",
+          "note": "متغيّرات رياضية تمثّل المسافة في إطار مرجعي متحرّك."
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "square roots",
+          "ar": "الجذور التربيعية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سكوير روتس",
+          "note": "جمع الجذر التربيعي، ويظهر بكثرة في صيغ النسبية الخاصة.",
+          "arMatch": "والجذور التربيعية"
+        }
+      ]
+    },
+    {
+      "start": 90,
+      "end": 92.24,
+      "en": "which sometimes you divide by and sometimes you multiply by.",
+      "ar": "التي تقسم عليها أحياناً وتضرب فيها أحياناً أخرى.",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمتايمز",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "divide by",
+          "ar": "تقسم على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دِڤايد باي",
+          "note": "تعبير رياضي يعني إجراء عملية القسمة على مقدار معيّن."
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمتايمز",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "multiply by",
+          "ar": "تضرب في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَلتِبلاي باي",
+          "note": "تعبير رياضي يعني إجراء عملية الضرب في مقدار معيّن."
+        }
+      ]
+    },
+    {
+      "start": 92.24,
+      "end": 94.08,
+      "en": "And all the while you're scrambling to figure out",
+      "ar": "وطوال الوقت تكافح جاهداً لتكتشف",
+      "note": "«all the while» عبارة تعني طوال تلك المدّة في الوقت نفسه.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "all the while",
+          "ar": "طوال الوقت",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أول ذَ وايل",
+          "note": "تعبير يعني استمرار حدوث أمر بالتزامن مع أمر آخر.",
+          "arMatch": "وطوال الوقت"
+        },
+        {
+          "en": "you're",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "scrambling",
+          "ar": "تكافح جاهداً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكرامبلِنگ",
+          "note": "فعل يصف السعي المحموم والمرتبك لإنجاز أمر بصعوبة.",
+          "arMatch": "تكافح جاهداً"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "figure out",
+          "ar": "تكتشف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِگيَر آوت",
+          "note": "فعل مركّب شائع يعني إيجاد حلّ أو فهم أمر ما بالتفكير."
+        }
+      ]
+    },
+    {
+      "start": 94.08,
+      "end": 96.24,
+      "en": "where in all this symbological mess they're hiding",
+      "ar": "أين يُخفون وسط كل هذه الفوضى الرمزية",
+      "note": "«symbological» صفة طريفة مبتكرة تعني متعلّقاً بالرموز.",
+      "words": [
+        {
+          "en": "where",
+          "ar": "أين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "symbological",
+          "ar": "رمزية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِمبولُجِكَل",
+          "note": "صفة طريفة مبتكرة تعني المثقل بالرموز الرياضية المعقّدة.",
+          "arMatch": "الرمزية"
+        },
+        {
+          "en": "mess",
+          "ar": "فوضى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِس",
+          "note": ""
+        },
+        {
+          "en": "they're",
+          "ar": "إنهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "hiding",
+          "ar": "يُخفون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايدِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 96.24,
+      "end": 101.08,
+      "en": "a supposedly mind-blowing insight about the fundamental nature of space and time.",
+      "ar": "بصيرةً يُفترَض أنها مذهلة للعقل حول الطبيعة الأساسية للمكان والزمان.",
+      "note": "«mind-blowing» صفة مركّبة تعني مذهلاً أو مدهشاً للغاية.",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "supposedly",
+          "ar": "يُفترَض أنها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَبوزِدلي",
+          "note": "ظرف يُستخدم للإشارة إلى أمر يُزعم أو يُفترض حدوثه.",
+          "arMatch": "يُفترَض أنها"
+        },
+        {
+          "en": "mind-blowing",
+          "ar": "مذهلة للعقل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مايند بلوئِنگ",
+          "note": "صفة مركّبة تعني مدهشاً إلى حدّ يفوق التوقّع.",
+          "arMatch": "مذهلة للعقل"
+        },
+        {
+          "en": "insight",
+          "ar": "بصيرة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنسايت",
+          "note": "اسم يعني فهماً عميقاً ومفاجئاً لجوهر فكرة أو ظاهرة.",
+          "arMatch": "بصيرةً"
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "fundamental",
+          "ar": "أساسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَندَمِنتَل",
+          "note": ""
+        },
+        {
+          "en": "nature",
+          "ar": "طبيعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيتشَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 101.08,
+      "end": 103.72,
+      "en": "Special relativity doesn't have to be that way,",
+      "ar": "لا يجب أن تكون النسبية الخاصة بهذا الشكل،",
+      "note": "",
+      "words": [
+        {
+          "en": "Special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزَنت",
+          "note": ""
+        },
+        {
+          "en": "have to",
+          "ar": "تضطرّ إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاڤ تو",
+          "note": "عبارة تعبّر عن الإلزام أو الضرورة."
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "شكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 103.72,
+      "end": 106.72,
+      "en": "and I think the complicated explanations have only survived this long",
+      "ar": "وأعتقد أن الشروح المعقّدة لم تصمد كل هذه المدّة إلا",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "think",
+          "ar": "أعتقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "complicated",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكيتِد",
+          "note": ""
+        },
+        {
+          "en": "explanations",
+          "ar": "شروح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبلَنيشَنز",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "survived",
+          "ar": "صمدت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَرڤايڤد",
+          "note": "فعل يعني البقاء والاستمرار رغم مرور الزمن.",
+          "arMatch": "تصمد"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "long",
+          "ar": "مدّة طويلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 106.72,
+      "end": 108.52,
+      "en": "because they're how Einstein did it.",
+      "ar": "لأنها الطريقة التي فعلها بها أينشتاين.",
+      "note": "",
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "they're",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آينشتاين",
+          "note": ""
+        },
+        {
+          "en": "did",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِد",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 108.52,
+      "end": 109.96,
+      "en": "But he was a professional physicist",
+      "ar": "لكنه كان فيزيائياً محترفاً",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "professional",
+          "ar": "محترف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَفيشَنَل",
+          "note": ""
+        },
+        {
+          "en": "physicist",
+          "ar": "فيزيائي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فِزِسِست",
+          "note": "عالم متخصّص في دراسة الفيزياء وقوانين الطبيعة.",
+          "arMatch": "فيزيائياً"
+        }
+      ]
+    },
+    {
+      "start": 109.96,
+      "end": 112.8,
+      "en": "climbing an intellectual mountain up its steepest face.",
+      "ar": "يتسلّق جبلاً فكرياً من أشدّ سفوحه انحداراً.",
+      "note": "«steepest face» تشير مجازياً إلى أصعب مسار لتعلّم الموضوع.",
+      "words": [
+        {
+          "en": "climbing",
+          "ar": "يتسلّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايمِنگ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "intellectual",
+          "ar": "فكري",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَلِكتشوَل",
+          "note": "صفة تتعلّق بالعقل والتفكير والتحليل المعرفي.",
+          "arMatch": "فكرياً"
+        },
+        {
+          "en": "mountain",
+          "ar": "جبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماونتِن",
+          "note": ""
+        },
+        {
+          "en": "up",
+          "ar": "صعوداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَب",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّ به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "steepest",
+          "ar": "الأشدّ انحداراً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستيبَست",
+          "note": "صيغة التفضيل من «steep» وتعني الأشدّ انحداراً وصعوبة.",
+          "arMatch": "أشدّ"
+        },
+        {
+          "en": "face",
+          "ar": "سفح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 112.8,
+      "end": 114.32,
+      "en": "And I don't think that we should require everyone",
+      "ar": "ولا أعتقد أن علينا إلزام كل شخص",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دونت",
+          "note": ""
+        },
+        {
+          "en": "think",
+          "ar": "أعتقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنك",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شُد",
+          "note": ""
+        },
+        {
+          "en": "require",
+          "ar": "نُلزم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِكوايَر",
+          "note": "فعل رسمي يعني الاشتراط أو فرض أمر على الآخرين.",
+          "arMatch": "إلزام"
+        },
+        {
+          "en": "everyone",
+          "ar": "كلّ شخص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤريوَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 114.32,
+      "end": 116.16,
+      "en": "who learns about special relativity now",
+      "ar": "يتعلّم عن النسبية الخاصة الآن",
+      "note": "",
+      "words": [
+        {
+          "en": "who",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هو",
+          "note": ""
+        },
+        {
+          "en": "learns",
+          "ar": "يتعلّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِرنز",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 116.16,
+      "end": 118.48,
+      "en": "to have to follow the same path Einstein did,",
+      "ar": "بأن يضطرّ إلى سلوك المسار نفسه الذي سلكه أينشتاين،",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "have to",
+          "ar": "يضطرّ إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاڤ تو",
+          "note": "عبارة تعبّر عن الإلزام أو الضرورة."
+        },
+        {
+          "en": "follow",
+          "ar": "يتّبع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "path",
+          "ar": "مسار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باث",
+          "note": ""
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آينشتاين",
+          "note": ""
+        },
+        {
+          "en": "did",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 118.48,
+      "end": 119.72,
+      "en": "especially not now that we have",
+      "ar": "ولا سيما الآن بعد أن صارت لدينا",
+      "note": "",
+      "words": [
+        {
+          "en": "especially",
+          "ar": "لا سيّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِسبِشَلي",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 119.72,
+      "end": 122.72,
+      "en": "super beautiful and simple geometric ways of explaining it.",
+      "ar": "طرائق هندسية بالغة الجمال والبساطة لشرحها.",
+      "note": "",
+      "words": [
+        {
+          "en": "super",
+          "ar": "بالغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوبَر",
+          "note": ""
+        },
+        {
+          "en": "beautiful",
+          "ar": "جميلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيوتِفُل",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "geometric",
+          "ar": "هندسية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "جيومِترِك",
+          "note": "صفة تتعلّق بالهندسة والأشكال والتمثيل المكاني البصري.",
+          "arMatch": "هندسية"
+        },
+        {
+          "en": "ways",
+          "ar": "طرائق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "explaining",
+          "ar": "شرح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبلينِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إيّاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 122.72,
+      "end": 124.28,
+      "en": "Essentially, we figured out afterwards",
+      "ar": "في الجوهر، اكتشفنا لاحقاً",
+      "note": "",
+      "words": [
+        {
+          "en": "Essentially",
+          "ar": "في الجوهر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِسِنشَلي",
+          "note": "ظرف يعني في الأساس أو من حيث الجوهر.",
+          "arMatch": "في الجوهر"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "figured out",
+          "ar": "توصّلنا إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِگيَرد آوت",
+          "note": "صيغة الماضي من الفعل المركّب وتعني اكتشف أو فهم."
+        },
+        {
+          "en": "afterwards",
+          "ar": "لاحقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آفتَروَردز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 124.28,
+      "end": 126.28,
+      "en": "that there's a much easier way to climb the mountain",
+      "ar": "أن هناك طريقاً أسهل بكثير لتسلّق الجبل",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "there's",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "easier",
+          "ar": "أسهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزيَر",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "climb",
+          "ar": "تسلّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "mountain",
+          "ar": "جبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماونتِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 126.28,
+      "end": 128.24,
+      "en": "than what Einstein did, a way that you could",
+      "ar": "مما فعله أينشتاين، طريقاً يمكنك",
+      "note": "",
+      "words": [
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آينشتاين",
+          "note": ""
+        },
+        {
+          "en": "did",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 128.24,
+      "end": 131.6,
+      "en": "probably even figure out on your own with the right prompting.",
+      "ar": "على الأرجح أن تكتشفه بنفسك مع التوجيه المناسب.",
+      "note": "«on your own» تعبير شائع يعني بمفردك ومن دون مساعدة.",
+      "words": [
+        {
+          "en": "probably",
+          "ar": "على الأرجح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَبلي",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَن",
+          "note": ""
+        },
+        {
+          "en": "figure out",
+          "ar": "تكتشف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِگيَر آوت",
+          "note": "فعل مركّب شائع يعني إيجاد حلّ أو فهم أمر ما بالتفكير."
+        },
+        {
+          "en": "on your own",
+          "ar": "بنفسك",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أون يور أون",
+          "note": "تعبير شائع يعني بمفردك واعتماداً على ذاتك.",
+          "arMatch": "بنفسك"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "right",
+          "ar": "مناسب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايت",
+          "note": ""
+        },
+        {
+          "en": "prompting",
+          "ar": "توجيه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برومبتِنگ",
+          "note": "اسم يعني التلميح أو التوجيه اللطيف لتحفيز التفكير.",
+          "arMatch": "التوجيه"
+        }
+      ]
+    },
+    {
+      "start": 131.6,
+      "end": 134.64,
+      "en": "And it's that fundamentally beautiful, simple geometric way",
+      "ar": "وهذه الطريقة الهندسية البسيطة والجميلة جوهرياً",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "fundamentally",
+          "ar": "جوهرياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فَندَمِنتَلي",
+          "note": "ظرف يعني من حيث الأساس والجوهر.",
+          "arMatch": "جوهرياً"
+        },
+        {
+          "en": "beautiful",
+          "ar": "جميلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيوتِفُل",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "geometric",
+          "ar": "هندسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جيومِترِك",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 134.64,
+      "end": 137.24,
+      "en": "to understand space and time that I want you to leave with",
+      "ar": "لفهم المكان والزمان هي ما أريدك أن تخرج به",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "understand",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاند",
+          "note": ""
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "أريد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "leave",
+          "ar": "تخرج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليڤ",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 137.24,
+      "end": 139.52,
+      "en": "after watching this series of videos.",
+      "ar": "بعد مشاهدة هذه السلسلة من الفيديوهات.",
+      "note": "",
+      "words": [
+        {
+          "en": "after",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آفتَر",
+          "note": ""
+        },
+        {
+          "en": "watching",
+          "ar": "مشاهدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووتشِنگ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "series",
+          "ar": "سلسلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيريز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "videos",
+          "ar": "فيديوهات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 139.52,
+      "end": 141.88,
+      "en": "If all goes well, hopefully you'll gain some intuition",
+      "ar": "إذا سار كل شيء على ما يرام، آمل أن تكتسب بعض الحدس",
+      "note": "«if all goes well» عبارة شائعة تعني إذا سارت الأمور كما خُطّط.",
+      "words": [
+        {
+          "en": "If all goes well",
+          "ar": "إذا سار كل شيء على ما يرام",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِف أول گوز وِل",
+          "note": "تعبير شائع يُقال للتعبير عن الأمل في نجاح خطة.",
+          "arMatch": "إذا سار كل شيء على ما يرام"
+        },
+        {
+          "en": "hopefully",
+          "ar": "آمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوبفُلي",
+          "note": ""
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "gain",
+          "ar": "تكتسب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گين",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "intuition",
+          "ar": "حدس",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتويشَن",
+          "note": "الفهم التلقائي العميق لفكرة ما دون اللجوء إلى حسابات معقّدة.",
+          "arMatch": "الحدس"
+        }
+      ]
+    },
+    {
+      "start": 141.88,
+      "end": 144.08,
+      "en": "for what special relativity really is,",
+      "ar": "لماهية النسبية الخاصة حقاً،",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        },
+        {
+          "en": "really",
+          "ar": "حقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 144.08,
+      "end": 146.24,
+      "en": "why it works, why it's right,",
+      "ar": "ولماذا تنجح، ولماذا هي صحيحة،",
+      "note": "",
+      "words": [
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "works",
+          "ar": "تنجح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووركس",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "right",
+          "ar": "صحيحة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 146.24,
+      "end": 150.44,
+      "en": "and why all those paradoxes you've probably heard about aren't paradoxical at all.",
+      "ar": "ولماذا كل تلك المفارقات التي سمعتَ عنها على الأرجح ليست متناقضةً إطلاقاً.",
+      "note": "«paradoxes» تعني المفارقات التي تبدو متناقضةً ظاهرياً.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "paradoxes",
+          "ar": "مفارقات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بارَدوكسِز",
+          "note": "مواقف تبدو متناقضةً منطقياً للوهلة الأولى لكنها قابلة للتفسير.",
+          "arMatch": "المفارقات"
+        },
+        {
+          "en": "you've",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوڤ",
+          "note": ""
+        },
+        {
+          "en": "probably",
+          "ar": "على الأرجح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَبلي",
+          "note": ""
+        },
+        {
+          "en": "heard about",
+          "ar": "سمعتَ عنها",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هِرد أَباوت",
+          "note": "فعل مع حرف جرّ يعني سماع معلومات عن موضوع ما."
+        },
+        {
+          "en": "aren't",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرنت",
+          "note": ""
+        },
+        {
+          "en": "paradoxical",
+          "ar": "متناقضة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بارَدوكسِكَل",
+          "note": "صفة تعني متناقضاً أو مثيراً للمفارقة ظاهرياً.",
+          "arMatch": "متناقضةً"
+        },
+        {
+          "en": "at all",
+          "ar": "إطلاقاً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آت أول",
+          "note": "عبارة تُستخدم في النفي لتأكيد عدم وجود الأمر بتاتاً."
+        }
+      ]
+    },
+    {
+      "start": 150.44,
+      "end": 152.52,
+      "en": "They're just easy confusions to stumble into",
+      "ar": "إنها مجرّد التباسات يسهل الوقوع فيها مصادفةً",
+      "note": "«stumble into» فعل مركّب يعني الوقوع في خطأ أو موقف بلا قصد.",
+      "words": [
+        {
+          "en": "They're",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "easy",
+          "ar": "سهلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزي",
+          "note": ""
+        },
+        {
+          "en": "confusions",
+          "ar": "التباسات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنفيوجَنز",
+          "note": "حالات من الخلط أو سوء الفهم.",
+          "arMatch": "التباسات"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "stumble into",
+          "ar": "الوقوع فيها مصادفةً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستَمبَل إِنتو",
+          "note": "فعل مركّب يعني الوقوع في خطأ أو مأزق بلا قصد.",
+          "arMatch": "الوقوع فيها مصادفةً"
+        }
+      ]
+    },
+    {
+      "start": 152.52,
+      "end": 155.44,
+      "en": "when you're attacking things with an army of square roots.",
+      "ar": "عندما تهاجم المسائل بجيش من الجذور التربيعية.",
+      "note": "",
+      "words": [
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "attacking",
+          "ar": "تهاجم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَتاكِنگ",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "المسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "army",
+          "ar": "جيش",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرمي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "square roots",
+          "ar": "الجذور التربيعية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سكوير روتس",
+          "note": "جمع الجذر التربيعي، وهو العدد الذي يعطي مربّعه القيمة الأصلية."
+        }
+      ]
+    },
+    {
+      "start": 155.44,
+      "end": 157.96,
+      "en": "This is going to require some mental effort from your end.",
+      "ar": "سيتطلّب هذا بعض الجهد الذهني من جهتك.",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوئِنگ تو",
+          "note": "صيغة مستقبلية شائعة تعني النيّة أو التوقّع لحدوث أمر."
+        },
+        {
+          "en": "require",
+          "ar": "يتطلّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوايَر",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "mental effort",
+          "ar": "الجهد الذهني",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِنتَل إِفَرت",
+          "note": "التركيز والطاقة العقلية المطلوبة لاستيعاب فكرة جديدة.",
+          "arMatch": "الجهد الذهني"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "end",
+          "ar": "جهتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 157.96,
+      "end": 161.12,
+      "en": "There's a very real mathematical sense in which learning special relativity",
+      "ar": "ثمة معنى رياضي حقيقي جداً يجعل تعلّم النسبية الخاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "There's",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "real",
+          "ar": "حقيقي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريل",
+          "note": ""
+        },
+        {
+          "en": "mathematical",
+          "ar": "رياضي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماثَماتِكَل",
+          "note": "صفة تتعلّق بالرياضيات وبنيتها المنطقية.",
+          "arMatch": "رياضي"
+        },
+        {
+          "en": "sense",
+          "ar": "معنى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "learning",
+          "ar": "تعلّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِرنِنگ",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        }
+      ]
+    },
+    {
+      "start": 161.12,
+      "end": 164.2,
+      "en": "is kind of like living your entire life thinking the Earth is flat,",
+      "ar": "أشبه بأن تعيش حياتك كلّها معتقداً أن الأرض مسطّحة،",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "kind of like",
+          "ar": "يشبه إلى حدّ ما",
+          "phonetic": "كايند أَڤ لايك",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير محادثة للتقريب والتشبيه بمعنى يشبه إلى حدّ ما."
+        },
+        {
+          "en": "living",
+          "ar": "تعيش",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "entire",
+          "ar": "كامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتايَر",
+          "note": ""
+        },
+        {
+          "en": "life",
+          "ar": "حياة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايف",
+          "note": ""
+        },
+        {
+          "en": "thinking",
+          "ar": "معتقداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنكِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Earth",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِرث",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "flat",
+          "ar": "مسطّحة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلات",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 164.2,
+      "end": 166.36,
+      "en": "and then learning that the Earth is actually round.",
+      "ar": "ثم تكتشف بعد ذلك أن الأرض كروية بالفعل.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "learning",
+          "ar": "تعلّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِرنِنگ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Earth",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِرث",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "بالفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتشوَلي",
+          "note": ""
+        },
+        {
+          "en": "round",
+          "ar": "كروية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "راوند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 166.36,
+      "end": 168.28,
+      "en": "A round Earth isn't actually that complicated",
+      "ar": "الأرض الكروية ليست في الحقيقة بذلك التعقيد",
+      "note": "",
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "round Earth",
+          "ar": "الأرض الكروية",
+          "phonetic": "راوند إِرث",
+          "kind": "phrase",
+          "hard": false,
+          "note": "مصطلح شائع يصف حقيقة الشكل الكروي لكوكب الأرض."
+        },
+        {
+          "en": "isn't",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِزَنت",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "بالفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتشوَلي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "complicated",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكيتِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 168.28,
+      "end": 170.72,
+      "en": "of a thing to picture, I mean, it's just a ball.",
+      "ar": "لتصوّرها، أعني أنها مجرّد كرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "thing",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "picture",
+          "ar": "تصوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكتشَر",
+          "note": ""
+        },
+        {
+          "en": "I mean",
+          "ar": "أعني",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آي مين",
+          "note": "عبارة محادثة تُستخدم للتوضيح أو تقديم مثال مبسّط."
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 170.72,
+      "end": 173.36,
+      "en": "But trying to get used to that idea, to really take it in",
+      "ar": "لكن محاولة الاعتياد على تلك الفكرة، واستيعابها حقاً",
+      "note": "«get used to» تعني الاعتياد التدريجي على أمر جديد.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "trying",
+          "ar": "محاولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترايِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "get used to",
+          "ar": "الاعتياد على",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گِت يوست تو",
+          "note": "عبارة شائعة تعني التآلف التدريجي مع فكرة جديدة.",
+          "arMatch": "الاعتياد على"
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "idea",
+          "ar": "فكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيديا",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "take",
+          "ar": "استيعاب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيك",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "بالكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 173.36,
+      "end": 175.52,
+      "en": "and figure out how your day-to-day experiences",
+      "ar": "ومعرفة كيف أن تجاربك اليومية",
+      "note": "«day-to-day» صفة مركّبة تعني اليومي أو المعتاد كل يوم.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "figure out",
+          "ar": "تكتشف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِگيَر آوت",
+          "note": "فعل مركّب شائع يعني إيجاد حلّ أو فهم أمر ما بالتفكير."
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "day-to-day",
+          "ar": "يومية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دي تو دي",
+          "note": "صفة مركّبة تعني اليومي والمتكرّر في الحياة المعتادة.",
+          "arMatch": "اليومية"
+        },
+        {
+          "en": "experiences",
+          "ar": "تجارب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبيريَنسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 175.52,
+      "end": 177.56,
+      "en": "on this flat-seeming surface of the Earth,",
+      "ar": "على هذا السطح الذي يبدو مسطّحاً من الأرض،",
+      "note": "",
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "flat-seeming",
+          "ar": "يبدو مسطّحاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فلات سيمِنگ",
+          "note": "صفة مركّبة تصف ما يظهر للعين مسطّحاً رغم كرويته.",
+          "arMatch": "الذي يبدو مسطّحاً"
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرفِس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Earth",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِرث",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 177.56,
+      "end": 180.24,
+      "en": "how they fit into this new round Earth idea,",
+      "ar": "كيف تنسجم مع فكرة الأرض الكروية الجديدة هذه،",
+      "note": "«fit into» فعل مركّب يعني الانسجام أو التلاؤم ضمن إطار.",
+      "words": [
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "fit into",
+          "ar": "تنسجم مع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فِت إِنتو",
+          "note": "فعل مركّب يعني التلاؤم والاندماج ضمن إطار أو فكرة.",
+          "arMatch": "تنسجم مع"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "round Earth",
+          "ar": "الأرض الكروية",
+          "phonetic": "راوند إِرث",
+          "kind": "phrase",
+          "hard": false,
+          "note": "مصطلح شائع يصف حقيقة الشكل الكروي لكوكب الأرض."
+        },
+        {
+          "en": "idea",
+          "ar": "فكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيديا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 180.24,
+      "end": 182.76,
+      "en": "that would certainly take some mental effort.",
+      "ar": "فذلك سيتطلّب بالتأكيد بعض الجهد الذهني.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُد",
+          "note": ""
+        },
+        {
+          "en": "certainly",
+          "ar": "بالتأكيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِرتَنلي",
+          "note": ""
+        },
+        {
+          "en": "take",
+          "ar": "يتطلّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيك",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "mental effort",
+          "ar": "الجهد الذهني",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مِنتَل إِفَرت",
+          "note": "التفكير المركّز والطاقة العقلية اللازمة لاستيعاب فكرة جديدة."
+        }
+      ]
+    },
+    {
+      "start": 182.76,
+      "end": 185.16,
+      "en": "It is, though, a totally different kind of mental effort",
+      "ar": "لكنه، مع ذلك، نوع مختلف تماماً من الجهد الذهني",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "though",
+          "ar": "مع ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "totally",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توتَلي",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "kind of",
+          "ar": "نوع من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كايند أَڤ",
+          "note": "عبارة اسميّة تُستخدم للإشارة إلى صنف أو نمط معيّن."
+        },
+        {
+          "en": "mental effort",
+          "ar": "الجهد الذهني",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مِنتَل إِفَرت",
+          "note": "التفكير المركّز والطاقة العقلية اللازمة لاستيعاب فكرة جديدة."
+        }
+      ]
+    },
+    {
+      "start": 185.16,
+      "end": 188.16,
+      "en": "from plugging lots of numbers into complicated square root formulas,",
+      "ar": "عن إدخال الكثير من الأرقام في صيغ الجذور التربيعية المعقّدة،",
+      "note": "«plugging into» هنا تعني تعويض الأرقام داخل معادلة رياضية.",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "plugging",
+          "ar": "إدخال",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بلَگِنگ",
+          "note": "فعل غير رسمي يُستخدم هنا بمعنى تعويض الأرقام في المعادلات.",
+          "arMatch": "إدخال"
+        },
+        {
+          "en": "lots of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوتس أَڤ",
+          "note": "عبارة غير رسمية شائعة تعني عدداً كبيراً أو كمية وفيرة."
+        },
+        {
+          "en": "numbers",
+          "ar": "أرقام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَمبَرز",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "complicated",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكيتِد",
+          "note": ""
+        },
+        {
+          "en": "square root",
+          "ar": "الجذر التربيعي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سكوير روت",
+          "note": "العملية الرياضية العكسية للتربيع، وتظهر بكثرة في معادلات النسبية."
+        },
+        {
+          "en": "formulas",
+          "ar": "صيغ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فورميولَز",
+          "note": "المعادلات أو القوانين الرياضية المصاغة بالرموز.",
+          "arMatch": "صيغ"
+        }
+      ]
+    },
+    {
+      "start": 188.16,
+      "end": 190.28,
+      "en": "and ultimately much more worthwhile.",
+      "ar": "وفي النهاية أكثر جدوى بكثير.",
+      "note": "«worthwhile» صفة تعني جديراً بالاهتمام ويستحق الجهد المبذول.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "ultimately",
+          "ar": "في النهاية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَلتِمِتلي",
+          "note": "ظرف يعني في المحصّلة النهائية أو على المدى البعيد.",
+          "arMatch": "وفي النهاية"
+        },
+        {
+          "en": "much more",
+          "ar": "أكثر بكثير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَتش مور",
+          "note": "عبارة مقارنة وتعني قدراً أكبر بكثير."
+        },
+        {
+          "en": "worthwhile",
+          "ar": "أكثر جدوى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "وورثوايل",
+          "note": "صفة تعني جديراً بالاهتمام ويستحق الجهد المبذول.",
+          "arMatch": "أكثر جدوى"
+        }
+      ]
+    },
+    {
+      "start": 190.28,
+      "end": 192.52,
+      "en": "I mean, you probably have a pretty good intuition",
+      "ar": "أعني أنك على الأرجح تمتلك حدساً جيداً جداً",
+      "note": "",
+      "words": [
+        {
+          "en": "I mean",
+          "ar": "أعني",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آي مين",
+          "note": "عبارة محادثة تُستخدم للتوضيح أو تقديم مثال مبسّط."
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "probably",
+          "ar": "على الأرجح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَبلي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "pretty",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِتي",
+          "note": ""
+        },
+        {
+          "en": "good",
+          "ar": "جيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گُد",
+          "note": ""
+        },
+        {
+          "en": "intuition",
+          "ar": "حدس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتويشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 192.52,
+      "end": 195.04,
+      "en": "about round Earth concepts, like what happens",
+      "ar": "حول مفاهيم الأرض الكروية، مثل ما يحدث",
+      "note": "",
+      "words": [
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "round Earth",
+          "ar": "الأرض الكروية",
+          "phonetic": "راوند إِرث",
+          "kind": "phrase",
+          "hard": false,
+          "note": "مصطلح شائع يصف حقيقة الشكل الكروي لكوكب الأرض."
+        },
+        {
+          "en": "concepts",
+          "ar": "مفاهيم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونسِبتس",
+          "note": "الأفكار الأساسية المجرّدة التي يقوم عليها علم ما.",
+          "arMatch": "مفاهيم"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابَنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 195.04,
+      "end": 196.68,
+      "en": "if you just keep walking east,",
+      "ar": "إذا واصلتَ المشي شرقاً فحسب،",
+      "note": "",
+      "words": [
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فحسب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "keep",
+          "ar": "تواصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيب",
+          "note": ""
+        },
+        {
+          "en": "walking",
+          "ar": "المشي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووكِنگ",
+          "note": ""
+        },
+        {
+          "en": "east",
+          "ar": "شرقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 196.68,
+      "end": 199.24,
+      "en": "and what's the shape of the Earth's shadow on the moon,",
+      "ar": "وما شكل ظلّ الأرض على القمر،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "what's",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَاتس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "shape",
+          "ar": "شكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شيب",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Earth's",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِرثس",
+          "note": ""
+        },
+        {
+          "en": "shadow",
+          "ar": "ظلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شادو",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "moon",
+          "ar": "القمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مون",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 199.24,
+      "end": 203.48,
+      "en": "without having to do complicated calculations in spherical polar coordinates.",
+      "ar": "دون الحاجة إلى إجراء حسابات معقّدة في الإحداثيات القطبية الكروية.",
+      "note": "«spherical polar coordinates» نظام إحداثيات هندسي للأسطح الكروية.",
+      "words": [
+        {
+          "en": "without",
+          "ar": "دون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذاوت",
+          "note": ""
+        },
+        {
+          "en": "having",
+          "ar": "الحاجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "complicated",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكيتِد",
+          "note": ""
+        },
+        {
+          "en": "calculations",
+          "ar": "حسابات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كالكيوليشَنز",
+          "note": "عمليات رياضية دقيقة للوصول إلى نتائج عددية.",
+          "arMatch": "حسابات"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "spherical polar coordinates",
+          "ar": "الإحداثيات القطبية الكروية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سفِرِكَل بولَر كوؤردِنِتس",
+          "note": "نظام إحداثيات هندسي يحدّد المواقع على الأسطح الكروية.",
+          "arMatch": "الإحداثيات القطبية الكروية"
+        }
+      ]
+    },
+    {
+      "start": 203.48,
+      "end": 206.36,
+      "en": "In fact, we're going to take this analogy to the extreme.",
+      "ar": "في الواقع، سنأخذ هذا القياس إلى أقصى حدّ.",
+      "note": "«to the extreme» عبارة تعني الوصول بفكرة إلى أقصى مدى ممكن.",
+      "words": [
+        {
+          "en": "In fact",
+          "ar": "في الواقع",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن فاكت",
+          "note": "عبارة ربط تُستخدم لتأكيد فكرة أو الانتقال إلى تفصيل أقوى."
+        },
+        {
+          "en": "we're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوئِنگ تو",
+          "note": "صيغة مستقبلية شائعة تعني النيّة أو التوقّع لحدوث أمر."
+        },
+        {
+          "en": "take",
+          "ar": "نأخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيك",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "analogy",
+          "ar": "قياس",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَنالَجي",
+          "note": "تشبيه فكرة معقّدة بأخرى مألوفة لتقريب المعنى.",
+          "arMatch": "القياس"
+        },
+        {
+          "en": "to the extreme",
+          "ar": "إلى أقصى حدّ",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "تو ذي إِكستريم",
+          "note": "عبارة تعني الوصول بفكرة أو تشبيه إلى أبعد مدى ممكن.",
+          "arMatch": "إلى أقصى حدّ"
+        }
+      ]
+    },
+    {
+      "start": 206.36,
+      "end": 209.56,
+      "en": "Just like a globe is a really useful hands-on visual way",
+      "ar": "تماماً كما أن المجسّم الكروي وسيلة بصرية عملية مفيدة حقاً",
+      "note": "«hands-on» صفة مركّبة تعني عملياً وتطبيقياً بالممارسة.",
+      "words": [
+        {
+          "en": "Just",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "globe",
+          "ar": "مجسّم كروي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گلوب",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "useful",
+          "ar": "مفيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوسفُل",
+          "note": ""
+        },
+        {
+          "en": "hands-on",
+          "ar": "عملي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاندز أون",
+          "note": "صفة مركّبة تعني تطبيقياً وتفاعلياً بالممارسة المباشرة.",
+          "arMatch": "عملية"
+        },
+        {
+          "en": "visual",
+          "ar": "بصري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِجوَل",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 209.56,
+      "end": 212,
+      "en": "to explore what it means for the Earth to be round,",
+      "ar": "لاستكشاف ما يعنيه أن تكون الأرض كروية،",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "explore",
+          "ar": "استكشاف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبلور",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Earth",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِرث",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "round",
+          "ar": "كروية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "راوند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 212,
+      "end": 214.96,
+      "en": "because a globe comes with roundness built-in,",
+      "ar": "لأن المجسّم الكروي يأتي بالكروية مدمجةً فيه،",
+      "note": "«built-in» صفة مركّبة تعني مدمجاً كجزء أصيل من التصميم.",
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "globe",
+          "ar": "مجسّم كروي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گلوب",
+          "note": ""
+        },
+        {
+          "en": "comes",
+          "ar": "يأتي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "roundness",
+          "ar": "الكروية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "راوندنِس",
+          "note": "اسم يعني خاصية الاستدارة أو الشكل الكروي.",
+          "arMatch": "بالكروية"
+        },
+        {
+          "en": "built-in",
+          "ar": "مدمجة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِلت إِن",
+          "note": "صفة مركّبة تعني متضمّناً كجزء أصيل داخل التصميم.",
+          "arMatch": "مدمجةً"
+        }
+      ]
+    },
+    {
+      "start": 214.96,
+      "end": 218.76,
+      "en": "I've designed and had built a hands-on space-time globe",
+      "ar": "فقد صمّمتُ وأشرفتُ على بناء مجسّم عملي للزمكان",
+      "note": "",
+      "words": [
+        {
+          "en": "I've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيڤ",
+          "note": ""
+        },
+        {
+          "en": "designed",
+          "ar": "صمّمتُ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِزايند",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "had",
+          "ar": "أشرفتُ على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاد",
+          "note": ""
+        },
+        {
+          "en": "built",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hands-on",
+          "ar": "عملي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندز أون",
+          "note": ""
+        },
+        {
+          "en": "space-time",
+          "ar": "الزمكان",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبيس تايم",
+          "note": "المفهوم الفيزيائي الذي يدمج الأبعاد المكانية الثلاثة مع الزمن.",
+          "arMatch": "للزمكان"
+        },
+        {
+          "en": "globe",
+          "ar": "مجسّم كروي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گلوب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 218.76,
+      "end": 220.76,
+      "en": "that has special relativity built in.",
+      "ar": "تأتي النسبية الخاصة مدمجةً فيه.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يحتوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        },
+        {
+          "en": "built in",
+          "ar": "مدمجةً فيه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِلت إِن",
+          "note": "صفة تعني أن الخاصية جزء أصيل داخل التصميم نفسه."
+        }
+      ]
+    },
+    {
+      "start": 220.76,
+      "end": 223.48,
+      "en": "It's not quite as simple as a globe globe,",
+      "ar": "إنه ليس ببساطة المجسّم الأرضي العادي تماماً،",
+      "note": "تكرار «globe globe» أسلوب محكي للتمييز عن مجسّم الزمكان.",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "not quite",
+          "ar": "ليس تماماً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نوت كوايت",
+          "note": "عبارة لطيفة للتخفيف تعني أقلّ قليلاً من الكمال أو الحدّ المطلوب."
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "globe",
+          "ar": "مجسّم كروي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گلوب",
+          "note": ""
+        },
+        {
+          "en": "globe",
+          "ar": "مجسّم كروي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گلوب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 223.48,
+      "end": 226.6,
+      "en": "because special relativity is a little weirder than roundness.",
+      "ar": "لأن النسبية الخاصة أغرب قليلاً من الكروية.",
+      "note": "",
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "little",
+          "ar": "قليلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتَل",
+          "note": ""
+        },
+        {
+          "en": "weirder",
+          "ar": "أغرب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ويردَر",
+          "note": "صيغة مقارنة من «weird» وتعني أكثر غرابةً.",
+          "arMatch": "أغرب"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "roundness",
+          "ar": "الكروية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "راوندنِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 226.6,
+      "end": 229.12,
+      "en": "But the thing I like about this machined aluminum space-time globe",
+      "ar": "لكن ما يعجبني في مجسّم الزمكان هذا المصنوع من الألومنيوم المخروط",
+      "note": "«machined» تعني مُشكَّلاً بدقّة باستخدام آلات خراطة معدنية.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "thing",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "يعجبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "machined",
+          "ar": "مخروط آلياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَشيند",
+          "note": "صفة صناعية تعني مُشكَّلاً بدقّة عبر آلات الخراطة المعدنية.",
+          "arMatch": "المخروط"
+        },
+        {
+          "en": "aluminum",
+          "ar": "الألومنيوم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَلومِنَم",
+          "note": "معدن خفيف متين يُستخدم في صناعة الأدوات والنماذج الدقيقة.",
+          "arMatch": "الألومنيوم"
+        },
+        {
+          "en": "space-time",
+          "ar": "الزمكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيس تايم",
+          "note": ""
+        },
+        {
+          "en": "globe",
+          "ar": "مجسّم كروي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گلوب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 229.12,
+      "end": 231.36,
+      "en": "is that it's a physical manifestation of the intuition",
+      "ar": "هو أنه تجسيد مادي للحدس",
+      "note": "«manifestation» اسم رسمي يعني تجسيداً أو مظهراً ملموساً.",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "physical",
+          "ar": "مادي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكَل",
+          "note": ""
+        },
+        {
+          "en": "manifestation",
+          "ar": "تجسيد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مانِفِستيشَن",
+          "note": "اسم رسمي يعني مظهراً مادياً ملموساً لفكرة مجرّدة.",
+          "arMatch": "تجسيد"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "intuition",
+          "ar": "حدس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتويشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 231.36,
+      "end": 233.88,
+      "en": "that I hope you develop for special relativity.",
+      "ar": "الذي آمل أن تطوّره تجاه النسبية الخاصة.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "hope",
+          "ar": "آمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوب",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "develop",
+          "ar": "تطوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤِلَب",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "تجاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبِشَل رِلَتِڤِتي",
+          "note": "نظرية أينشتاين التي تربط المكان والزمان وسرعة الضوء في الأطر القصورية."
+        }
+      ]
+    },
+    {
+      "start": 233.88,
+      "end": 235.88,
+      "en": "We're going to use it to gain a hands-on understanding",
+      "ar": "سنستخدمه لاكتساب فهم عملي مباشر",
+      "note": "",
+      "words": [
+        {
+          "en": "We're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوئِنگ تو",
+          "note": "صيغة مستقبلية شائعة تعني النيّة أو التوقّع لحدوث أمر."
+        },
+        {
+          "en": "use",
+          "ar": "نستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إيّاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "gain",
+          "ar": "اكتساب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گين",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hands-on",
+          "ar": "عملي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندز أون",
+          "note": ""
+        },
+        {
+          "en": "understanding",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاندِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 235.88,
+      "end": 239.16,
+      "en": "of the twins paradox, length contraction, and time dilation,",
+      "ar": "لمفارقة التوأم، وانكماش الطول، وتمدّد الزمن،",
+      "note": "ثلاث ظواهر أساسية شهيرة في النظرية النسبية الخاصة.",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "twins paradox",
+          "ar": "مفارقة التوأم",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "توِنز بارَدوكس",
+          "note": "تجربة فكرية شهيرة في النسبية الخاصة حول اختلاف العمر بين توأمين.",
+          "arMatch": "لمفارقة التوأم"
+        },
+        {
+          "en": "length contraction",
+          "ar": "انكماش الطول",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لِنگث كَنتراكشَن",
+          "note": "ظاهرة نسبية يبدو فيها طول الجسم المتحرّك بسرعة عالية أقصر.",
+          "arMatch": "وانكماش الطول"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "time dilation",
+          "ar": "تمدّد الزمن",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تايم دايليشَن",
+          "note": "ظاهرة نسبية يتباطأ فيها مرور الزمن للأجسام المتحرّكة بسرعة كبيرة.",
+          "arMatch": "وتمدّد الزمن"
+        }
+      ]
+    },
+    {
+      "start": 239.16,
+      "end": 241.96,
+      "en": "why nothing can go faster than light, and much more.",
+      "ar": "ولماذا لا يمكن لشيء أن يسير أسرع من الضوء، وغير ذلك الكثير.",
+      "note": "",
+      "words": [
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "nothing",
+          "ar": "لا شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَثِنگ",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "go",
+          "ar": "يسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گو",
+          "note": ""
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستَر",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "much more",
+          "ar": "الكثير غير ذلك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَتش مور",
+          "note": "عبارة ختامية شائعة للإشارة إلى موضوعات إضافية عديدة."
+        }
+      ]
+    },
+    {
+      "start": 241.96,
+      "end": 244,
+      "en": "I hope to see you in the next video.",
+      "ar": "آمل أن أراك في الفيديو القادم.",
+      "note": "",
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "hope",
+          "ar": "آمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوب",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "أرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "next",
+          "ar": "القادم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِكست",
+          "note": ""
+        },
+        {
+          "en": "video",
+          "ar": "فيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديو",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

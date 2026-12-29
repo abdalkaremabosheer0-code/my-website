@@ -1,0 +1,3219 @@
+{
+  "id": "e-equals-mc2-is-incomplete",
+  "order": 385,
+  "ytId": "NnMIhxWRGNw",
+  "title": "E=mc² is Incomplete",
+  "titleAr": "معادلة «E=mc²» غير مكتملة",
+  "channel": "minutephysics",
+  "credit": "minutephysics",
+  "category": "physics",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "1:59",
+  "durationSec": 119,
+  "description": "يكشف هذا الدرس من قناة «minutephysics» لماذا تُعدّ معادلة «E=mc²» الشهيرة حالةً خاصة للأجسام الساكنة فقط، ويعرض الصيغة الكاملة التي تشمل الزخم عبر مثلّث قائم الزاوية ونظرية فيثاغورس، مبيّناً لماذا لا يمكن لأيّ جسم ذي كتلة أن يبلغ سرعة الضوء.",
+  "summaryAr": "يوضّح الدرس الصيغة الكاملة لمعادلة الطاقة والزخم النسبية، ويشرح عبر هندسة المثلّث قائم الزاوية كيف تنطبق المعادلة على الأجسام الساكنة والجسيمات عديمة الكتلة كالفوتونات، ولماذا يستحيل على الأجسام ذات الكتلة الوصول إلى سرعة الضوء.",
+  "thumbnail": "https://i.ytimg.com/vi/NnMIhxWRGNw/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات الفيزياء والهندسة مثل «momentum» و«massless particle» و«right triangle» و«hypotenuse»",
+    "فهم الصيغة الكاملة لمعادلة «E=mc²» وربطها هندسياً بنظرية «Pythagorean theorem»",
+    "استخدام عبارات الربط والاستدراك مثل «in question» و«on the other hand» و«no matter how» و«hardly ... at all»",
+    "التعبير عن الاقتراب التدريجي والمقارنة الطردية مثل «closer and closer» و«the closer ..., the closer ...»",
+    "متابعة الشرح الفيزيائي المكثّف وقراءة النسب والكسور مثل «pc over E» بطلاقة"
+  ],
+  "keyPhrases": [
+    {
+      "en": "in question",
+      "ar": "المعنيّ",
+      "note": "عبارة رسمية تُشير إلى الجسم أو الموضوع المحدّد قيد الحديث."
+    },
+    {
+      "en": "right triangle",
+      "ar": "مثلّث قائم الزاوية",
+      "note": "شكل هندسي يحتوي على زاوية قائمة مقدارها 90 درجة ووتر وساقين."
+    },
+    {
+      "en": "Pythagorean theorem",
+      "ar": "نظرية فيثاغورس",
+      "note": "العلاقة الهندسية الشهيرة التي تربط مربع الوتر بمجموع مربعي الضلعين القائمين."
+    },
+    {
+      "en": "on the other hand",
+      "ar": "من ناحية أخرى",
+      "note": "عبارة ربط أساسية للانتقال إلى الحالة المقابلة أو البديلة في المقارنة."
+    },
+    {
+      "en": "massless particle",
+      "ar": "جسيم عديم الكتلة",
+      "note": "مصطلح فيزيائي للجسيمات التي لا تمتلك كتلة سكون مثل فوتونات الضوء."
+    },
+    {
+      "en": "speed of light",
+      "ar": "سرعة الضوء",
+      "note": "الحدّ الأقصى للسرعة في الكون ويمثّلها الرمز «c» في المعادلات."
+    },
+    {
+      "en": "closer and closer",
+      "ar": "أقرب فأقرب",
+      "note": "تعبير شائع لوصف الاقتراب التدريجي المستمر نحو قيمة أو حدّ معيّن."
+    },
+    {
+      "en": "no matter how",
+      "ar": "مهما",
+      "note": "أداة شرط قوية تعني بغضّ النظر عن مدى شدّة المحاولة أو الجهد المبذول."
+    }
+  ],
+  "connected": [
+    {
+      "written": "in fact",
+      "spoken": "in-fakt",
+      "ar": "دمج «in» و«fact» كمقطع واحد متّصل دون توقّف.",
+      "phonetic": "إِنفاكت"
+    },
+    {
+      "written": "get back",
+      "spoken": "ge-bak",
+      "ar": "إدغام صوت «t» في نهاية «get» قبل النطق السريع بكلمة «back».",
+      "phonetic": "گِباك"
+    },
+    {
+      "written": "up to",
+      "spoken": "uhp-tə",
+      "ar": "تخفيف «to» وربطها مباشرةً بعد نهاية «up».",
+      "phonetic": "أَبتَ"
+    },
+    {
+      "written": "at all",
+      "spoken": "ə-tol",
+      "ar": "وصل صوت «t» في نهاية «at» مباشرةً ببداية «all».",
+      "phonetic": "أَتول"
+    },
+    {
+      "written": "closer and closer",
+      "spoken": "kloh-sə-rən-kloh-sər",
+      "ar": "تخفيف «and» وربط الكلمات الثلاث بانسيابية في الإيقاع السريع.",
+      "phonetic": "كلوسَرَنكلوسَر"
+    }
+  ],
+  "tags": [
+    "e-equals-mc2",
+    "momentum",
+    "special-relativity",
+    "physics",
+    "pythagorean-theorem",
+    "speed-of-light"
+  ],
+  "lines": [
+    {
+      "start": 0,
+      "end": 4.16,
+      "en": "E equals mc squared may be the most famous equation in the world,",
+      "ar": "قد تكون معادلة «E» تساوي «mc» تربيع أشهر معادلة في العالم،",
+      "note": "«may be» تُستخدم للتسليم بفكرة شائعة قبل استدراكها.",
+      "words": [
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "تساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "mc",
+          "ar": "الرمز «mc» للكتلة وسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "تربيع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكويرد",
+          "note": "مصطلح رياضي يعني ضرب القيمة في نفسها للحصول على مربعها.",
+          "arMatch": "تربيع"
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مي",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "famous",
+          "ar": "شهرةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيمَس",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "معادلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكويجَن",
+          "note": "تعبير رياضي يربط بين كمّيات فيزيائية بعلامة المساواة.",
+          "arMatch": "معادلة"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "world",
+          "ar": "العالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وورلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 4.16,
+      "end": 7.12,
+      "en": "but what you might not know is that it isn't the whole story.",
+      "ar": "لكن ما قد لا تعرفه هو أنّها ليست القصة الكاملة.",
+      "note": "«isn't the whole story» تعبير شائع يعني أن الحقيقة ناقصة.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "isn't",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِزَنت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "الكاملة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هول",
+          "note": "صفة تعني التامّة أو الشاملة لجميع الجوانب دون نقصان.",
+          "arMatch": "الكاملة"
+        },
+        {
+          "en": "story",
+          "ar": "القصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستوري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 7.12,
+      "end": 10.72,
+      "en": "It just describes objects that have mass and that aren't moving.",
+      "ar": "فهي تصف فقط الأجسام التي تمتلك كتلةً ولا تتحرّك.",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "describes",
+          "ar": "تصف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسكرايبز",
+          "note": "فعل علمي يعني التعبير عن سلوك جسم أو ظاهرة بدقّة.",
+          "arMatch": "تصف"
+        },
+        {
+          "en": "objects",
+          "ar": "الأجسام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "mass",
+          "ar": "كتلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماس",
+          "note": "كمّية المادة الموجودة في الجسم ومقياس قصوره الذاتي.",
+          "arMatch": "كتلةً"
+        },
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "aren't",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرَنت",
+          "note": ""
+        },
+        {
+          "en": "moving",
+          "ar": "متحرّكة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 10.72,
+      "end": 14.65,
+      "en": "The full equation is E squared equals mc squared squared",
+      "ar": "المعادلة الكاملة هي مربع «E» يساوي مربع «mc» تربيع",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "full",
+          "ar": "الكاملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فُل",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكويجَن",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "يساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "mc",
+          "ar": "الرمز «mc» للكتلة وسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "تربيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 14.65,
+      "end": 17.8,
+      "en": "plus p times c squared,",
+      "ar": "زائد مربع «p» مضروباً في «c»،",
+      "note": "",
+      "words": [
+        {
+          "en": "plus",
+          "ar": "زائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَس",
+          "note": ""
+        },
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 17.8,
+      "end": 20.96,
+      "en": "where p represents the momentum of the object in question.",
+      "ar": "حيث يمثّل «p» زخم الجسم المعنيّ.",
+      "note": "«in question» عبارة رسمية تعني المقصود أو قيد البحث.",
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "represents",
+          "ar": "يمثّل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِبرِزِنتس",
+          "note": "فعل علمي يعني أن رمزاً معيّناً يدلّ على كمّية فيزيائية.",
+          "arMatch": "يمثّل"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "momentum",
+          "ar": "الزخم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مومِنتَم",
+          "note": "كمّية الحركة الفيزيائية التي تجمع بين كتلة الجسم وسرعته.",
+          "arMatch": "زخم"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "object",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكت",
+          "note": ""
+        },
+        {
+          "en": "in question",
+          "ar": "المعنيّ",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن كوِستشَن",
+          "note": "تعبير رسمي يُشير إلى الشيء المحدّد الذي يدور حوله الحديث الآن.",
+          "arMatch": "المعنيّ"
+        }
+      ]
+    },
+    {
+      "start": 20.96,
+      "end": 22.76,
+      "en": "This might all seem a bit confusing,",
+      "ar": "قد يبدو كل هذا مربكاً بعض الشيء،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "seem",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "bit",
+          "ar": "قليلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِت",
+          "note": ""
+        },
+        {
+          "en": "confusing",
+          "ar": "مربكاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنفيوزِنگ",
+          "note": "صفة تعني صعب الفهم أو مثير للحيرة للوهلة الأولى.",
+          "arMatch": "مربكاً"
+        }
+      ]
+    },
+    {
+      "start": 22.76,
+      "end": 24.76,
+      "en": "but in fact, you can draw it as a right triangle",
+      "ar": "لكن في الواقع، يمكنك رسمها على شكل مثلّث قائم الزاوية",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "in fact",
+          "ar": "في الواقع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن فاكت",
+          "note": "عبارة ربط تُستخدم لتأكيد حقيقة مهمّة أو تصحيح انطباع أولي."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "draw",
+          "ar": "ترسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "درو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "تلك المعادلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "على شكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "right triangle",
+          "ar": "مثلّث قائم الزاوية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رايت ترايانگَل",
+          "note": "مثلّث هندسي تبلغ إحدى زواياه 90 درجة بالضبط.",
+          "arMatch": "مثلّث قائم الزاوية"
+        }
+      ]
+    },
+    {
+      "start": 24.76,
+      "end": 28.56,
+      "en": "with sides E, mc squared, and p times c,",
+      "ar": "أضلاعه «E»، و«mc» تربيع، و«p» مضروباً في «c»،",
+      "note": "",
+      "words": [
+        {
+          "en": "with",
+          "ar": "ذو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "sides",
+          "ar": "أضلاع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايدز",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "mc",
+          "ar": "الرمز «mc» للكتلة وسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "تربيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 28.56,
+      "end": 30.36,
+      "en": "and just use the Pythagorean theorem,",
+      "ar": "وتستخدم ببساطة نظرية فيثاغورس،",
+      "note": "«Pythagorean theorem» تُنطق بتشديد المقطع الرابع «ree».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "ببساطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Pythagorean theorem",
+          "ar": "نظرية فيثاغورس",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بايثاگوريَن ثيرَم",
+          "note": "قاعدة هندسية تنصّ على أن مربع الوتر يساوي مجموع مربعي الضلعين القائمين.",
+          "arMatch": "نظرية فيثاغورس"
+        }
+      ]
+    },
+    {
+      "start": 30.36,
+      "end": 34.4,
+      "en": "a squared plus b squared equals c squared, to give you the equation.",
+      "ar": "مربع «a» زائد مربع «b» يساوي مربع «c»، لتعطيك المعادلة.",
+      "note": "",
+      "words": [
+        {
+          "en": "a",
+          "ar": "الرمز «a» للضلع الأول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "plus",
+          "ar": "زائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَس",
+          "note": ""
+        },
+        {
+          "en": "b",
+          "ar": "الرمز «b» للضلع الثاني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "يساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» للوتر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "give",
+          "ar": "تعطي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤ",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "إيّاك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكويجَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 34.4,
+      "end": 37.04,
+      "en": "Also, from here it's clear to see that for an object",
+      "ar": "كذلك، يتّضح من هنا أنّه بالنسبة لجسم",
+      "note": "",
+      "words": [
+        {
+          "en": "Also",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "clear",
+          "ar": "واضح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلير",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "بالنسبة إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "object",
+          "ar": "جسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 37.04,
+      "end": 39.28,
+      "en": "that isn't moving, and thus doesn't have any momentum,",
+      "ar": "لا يتحرّك، وبالتالي لا يمتلك أيّ زخم،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "isn't",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِزَنت",
+          "note": ""
+        },
+        {
+          "en": "moving",
+          "ar": "متحرّكاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "thus",
+          "ar": "بالتالي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ذَس",
+          "note": "أداة ربط علمية رسمية تعني ونتيجةً لذلك.",
+          "arMatch": "وبالتالي"
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا يفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزَنت",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أيّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "momentum",
+          "ar": "زخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومِنتَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 39.28,
+      "end": 40.64,
+      "en": "and thus p is zero,",
+      "ar": "وبالتالي يكون «p» صفراً،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "thus",
+          "ar": "بالتالي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَس",
+          "note": ""
+        },
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "zero",
+          "ar": "صفراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيرو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 40.64,
+      "end": 43.92,
+      "en": "we get back our good old friend E equals mc squared.",
+      "ar": "نستعيد صديقتنا القديمة المألوفة «E» تساوي «mc» تربيع.",
+      "note": "«good old» عبارة ودودة تُستخدم للإشارة إلى شيء مألوف ومحبوب.",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "get back",
+          "ar": "نستعيد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گِت باك",
+          "note": "فعل مركّب يعني استرجاع شيء سابق أو العودة إليه مجدّداً.",
+          "arMatch": "نستعيد"
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "good old",
+          "ar": "القديمة المألوفة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "گُد أولد",
+          "note": "تعبير ودّي يُستخدم لوصف أمر مألوف اعتدنا عليه منذ زمن.",
+          "arMatch": "القديمة المألوفة"
+        },
+        {
+          "en": "friend",
+          "ar": "صديقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرِند",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "تساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "mc",
+          "ar": "الرمز «mc» للكتلة وسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي",
+          "note": ""
+        },
+        {
+          "en": "squared",
+          "ar": "تربيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكويرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 43.92,
+      "end": 47.84,
+      "en": "On the other hand, if the particle in question is massless like light,",
+      "ar": "من ناحية أخرى، إذا كان الجسيم المعنيّ عديم الكتلة مثل الضوء،",
+      "note": "«massless» تتكوّن من «mass» واللاحقة «-less» التي تعني عديم.",
+      "words": [
+        {
+          "en": "On the other hand",
+          "ar": "من ناحية أخرى",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أون ذي أَذَر هاند",
+          "note": "عبارة ربط أساسية تُستخدم لعرض الحالة المقابلة أو البديلة.",
+          "arMatch": "من ناحية أخرى"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "particle",
+          "ar": "الجسيم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بارتِكَل",
+          "note": "وحدة فيزيائية دقيقة جداً مثل الإلكترون أو الفوتون.",
+          "arMatch": "الجسيم"
+        },
+        {
+          "en": "in question",
+          "ar": "المعنيّ",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن كوِستشَن",
+          "note": "تعبير رسمي يعني المقصود في السياق الحالي."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "massless",
+          "ar": "عديم الكتلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماسلِس",
+          "note": "صفة علمية تصف جسيماً كتلته السكونية تساوي صفراً تماماً.",
+          "arMatch": "عديم الكتلة"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 47.84,
+      "end": 51.6,
+      "en": "then mass is zero, and we get E equals p times c.",
+      "ar": "فعندئذٍ تكون الكتلة صفراً، ونحصل على «E» تساوي «p» مضروباً في «c».",
+      "note": "",
+      "words": [
+        {
+          "en": "then",
+          "ar": "عندئذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "mass",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "zero",
+          "ar": "صفراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيرو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "نحصل على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "تساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 51.6,
+      "end": 53.96,
+      "en": "This tells us that the energy of a massless particle",
+      "ar": "يخبرنا هذا أن طاقة الجسيم عديم الكتلة",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "tells",
+          "ar": "يخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِلز",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إيّانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "massless particle",
+          "ar": "جسيم عديم الكتلة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ماسلِس بارتِكَل",
+          "note": "مصطلح فيزيائي يُطلق على الجسيمات التي تتحرّك بسرعة الضوء ولا كتلة سكون لها.",
+          "arMatch": "الجسيم عديم الكتلة"
+        }
+      ]
+    },
+    {
+      "start": 53.96,
+      "end": 56.96,
+      "en": "like a photon of light is the same as its momentum",
+      "ar": "مثل فوتون الضوء هي نفسها زخمه",
+      "note": "",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "photon",
+          "ar": "فوتون",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فوتون",
+          "note": "الجسيم الأوّلي الحامل للضوء والإشعاع الكهرومغناطيسي.",
+          "arMatch": "فوتون"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "momentum",
+          "ar": "زخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومِنتَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 56.96,
+      "end": 58.8,
+      "en": "up to a factor of the speed of light.",
+      "ar": "بفارق معاملٍ مقداره سرعة الضوء.",
+      "note": "«up to a factor of» عبارة رياضية تعني باستثناء معامل ضرب ثابت.",
+      "words": [
+        {
+          "en": "up to",
+          "ar": "بفارق",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَب تو",
+          "note": "عبارة رياضية تعني التساوي باستثناء ثابت ضربي محدّد.",
+          "arMatch": "بفارق"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "factor",
+          "ar": "معامل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فاكتَر",
+          "note": "قيمة عددية تُضرب في كمّية أخرى لتغيير مقياسها أو وحدتها.",
+          "arMatch": "معاملٍ"
+        },
+        {
+          "en": "of",
+          "ar": "مقداره",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبيد أَڤ لايت",
+          "note": "السرعة القصوى الثابتة للضوء في الفراغ ويرمز لها بالحرف «c».",
+          "arMatch": "سرعة الضوء"
+        }
+      ]
+    },
+    {
+      "start": 58.8,
+      "end": 62.32,
+      "en": "In fact, the closer the energy of something is to p times c,",
+      "ar": "في الواقع، كلّما كانت طاقة شيء ما أقرب إلى «p» مضروباً في «c»،",
+      "note": "تركيب «the closer ..., the closer ...» يعبّر عن علاقة طردية.",
+      "words": [
+        {
+          "en": "In fact",
+          "ar": "في الواقع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن فاكت",
+          "note": "عبارة ربط لتقديم نتيجة أعمق أو حقيقة دقيقة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "closer",
+          "ar": "أقرب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلوسَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 62.32,
+      "end": 65.16,
+      "en": "the closer that something is to behaving like light.",
+      "ar": "كان ذلك الشيء أقرب إلى التصرّف مثل الضوء.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "closer",
+          "ar": "أقرب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلوسَر",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "الشيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "behaving",
+          "ar": "التصرّف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِهيڤِنگ",
+          "note": "صيغة مصدرية تعني إظهار سلوك فيزيائي مشابه لظاهرة معيّنة.",
+          "arMatch": "التصرّف"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 65.16,
+      "end": 67.08,
+      "en": "I mean, look here: this tiny little bit of mass",
+      "ar": "أعني، انظر هنا: هذا القدر الضئيل الصغير من الكتلة",
+      "note": "",
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "mean",
+          "ar": "أعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مين",
+          "note": ""
+        },
+        {
+          "en": "look",
+          "ar": "انظر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لُك",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "tiny",
+          "ar": "الضئيل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تايني",
+          "note": "صفة تعني بالغ الصغر مقارنة ببقية الكمّيات.",
+          "arMatch": "الضئيل"
+        },
+        {
+          "en": "little",
+          "ar": "الصغير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتَل",
+          "note": ""
+        },
+        {
+          "en": "bit",
+          "ar": "قدر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "mass",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 67.08,
+      "end": 68.72,
+      "en": "is hardly mass at all.",
+      "ar": "لا يُكاد يُعدّ كتلةً على الإطلاق.",
+      "note": "«hardly ... at all» تركيب نفي مخفّف يعني بالكاد إطلاقاً.",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "hardly",
+          "ar": "بالكاد لا",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاردلي",
+          "note": "ظرف نفي جزئي يعني تقريباً لا أو بقدر ضئيل للغاية.",
+          "arMatch": "لا يُكاد"
+        },
+        {
+          "en": "mass",
+          "ar": "كتلةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماس",
+          "note": ""
+        },
+        {
+          "en": "at all",
+          "ar": "على الإطلاق",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "آت أول",
+          "note": "عبارة تأكيد تُستخدم في الجمل المنفية لتقوية معنى النفي.",
+          "arMatch": "على الإطلاق"
+        }
+      ]
+    },
+    {
+      "start": 68.72,
+      "end": 71.2,
+      "en": "Anyway, as an example, an object's velocity",
+      "ar": "على أيّ حال، وكمثال، فإنّ السرعة المتّجهة لأيّ جسم",
+      "note": "",
+      "words": [
+        {
+          "en": "Anyway",
+          "ar": "على أيّ حال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنيوي",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "example",
+          "ar": "مثال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزامبَل",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "object's",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "السرعة المتّجهة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤِلوسِتي",
+          "note": "كمّية فيزيائية تعبّر عن سرعة الجسم مع تحديد اتجاه حركته.",
+          "arMatch": "السرعة المتّجهة"
+        }
+      ]
+    },
+    {
+      "start": 71.2,
+      "end": 73.68,
+      "en": "is equal to the speed of light times the ratio",
+      "ar": "تساوي سرعة الضوء مضروبةً في نسبة",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "equal",
+          "ar": "مساويةً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيكوَل",
+          "note": "صفة رياضية تعني التطابق التام في المقدار أو القيمة.",
+          "arMatch": "تساوي"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبيد أَڤ لايت",
+          "note": "السرعة القصوى الثابتة للضوء في الفراغ."
+        },
+        {
+          "en": "times",
+          "ar": "مضروبةً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ratio",
+          "ar": "نسبة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريشيو",
+          "note": "العلاقة الكمّية بين مقدارين عبر قسمة أحدهما على الآخر.",
+          "arMatch": "نسبة"
+        }
+      ]
+    },
+    {
+      "start": 73.68,
+      "end": 77.2,
+      "en": "of the object's momentum to energy, or pc over E.",
+      "ar": "زخم الجسم إلى طاقته، أو «pc» على «E».",
+      "note": "«pc over E» قراءة منطوقة للكسر الرياضي «pc/E».",
+      "words": [
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "object's",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "momentum",
+          "ar": "زخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومِنتَم",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "pc",
+          "ar": "الرمز «pc» للزخم في سرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي سي",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "مقسوماً على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "E",
+          "ar": "الرمز «E» للطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 77.2,
+      "end": 78.92,
+      "en": "If your momentum increases,",
+      "ar": "إذا ازداد زخمك،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "momentum",
+          "ar": "زخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومِنتَم",
+          "note": ""
+        },
+        {
+          "en": "increases",
+          "ar": "ازداد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكريسِز",
+          "note": "فعل يعني ارتفاع قيمة الكمّية أو نموّها.",
+          "arMatch": "ازداد"
+        }
+      ]
+    },
+    {
+      "start": 78.92,
+      "end": 82.32,
+      "en": "p times c gets closer and closer to equaling your energy,",
+      "ar": "يقترب «p» مضروباً في «c» أكثر فأكثر من مساواة طاقتك،",
+      "note": "«closer and closer» تعني الاقتراب التدريجي المستمر.",
+      "words": [
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "gets",
+          "ar": "يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِتس",
+          "note": ""
+        },
+        {
+          "en": "closer and closer",
+          "ar": "أقرب فأقرب",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "كلوسَر أَند كلوسَر",
+          "note": "تعبير يُستخدم لوصف الاقتراب المستمر والمتدرّج نحو حدّ معيّن.",
+          "arMatch": "أكثر فأكثر"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "equaling",
+          "ar": "مساواة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيكوَلِنگ",
+          "note": "صيغة مصدرية تعني بلوغ القيمة نفسها بالضبط.",
+          "arMatch": "مساواة"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 82.32,
+      "end": 85.2,
+      "en": "so their ratio gets closer and closer to being one,",
+      "ar": "فتقترب النسبة بينهما أكثر فأكثر من أن تكون واحداً،",
+      "note": "",
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "ratio",
+          "ar": "النسبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريشيو",
+          "note": ""
+        },
+        {
+          "en": "gets",
+          "ar": "تصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِتس",
+          "note": ""
+        },
+        {
+          "en": "closer and closer",
+          "ar": "أقرب فأقرب",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "كلوسَر أَند كلوسَر",
+          "note": "تعبير يدلّ على الاقتراب التدريجي المستمر."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "being",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيِنگ",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 85.2,
+      "end": 88.08,
+      "en": "and your speed gets closer and closer to light speed.",
+      "ar": "وتقترب سرعتك أكثر فأكثر من سرعة الضوء.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "speed",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيد",
+          "note": ""
+        },
+        {
+          "en": "gets",
+          "ar": "تصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِتس",
+          "note": ""
+        },
+        {
+          "en": "closer and closer",
+          "ar": "أقرب فأقرب",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "كلوسَر أَند كلوسَر",
+          "note": "تعبير يدلّ على الاقتراب التدريجي المستمر."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "light speed",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لايت سبيد",
+          "note": "صيغة مختصرة شائعة لمصطلح سرعة الضوء القصوى في الفيزياء.",
+          "arMatch": "سرعة الضوء"
+        }
+      ]
+    },
+    {
+      "start": 88.08,
+      "end": 90.2,
+      "en": "But because of that tiny little bit of mass,",
+      "ar": "لكن بسبب ذلك القدر الضئيل الصغير من الكتلة،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "because of",
+          "ar": "بسبب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِكوز أَڤ",
+          "note": "عبارة ربط سببية يتبعها اسم أو عبارة اسمية لبيان السبب."
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "tiny",
+          "ar": "الضئيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايني",
+          "note": ""
+        },
+        {
+          "en": "little",
+          "ar": "الصغير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتَل",
+          "note": ""
+        },
+        {
+          "en": "bit",
+          "ar": "قدر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "mass",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 90.2,
+      "end": 91.56,
+      "en": "the momentum side of the triangle",
+      "ar": "فإنّ ضلع الزخم في المثلّث",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "momentum",
+          "ar": "الزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومِنتَم",
+          "note": ""
+        },
+        {
+          "en": "side",
+          "ar": "ضلع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايد",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "triangle",
+          "ar": "المثلّث",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترايانگَل",
+          "note": "شكل هندسي ثلاثي الأضلاع يُستخدم هنا لتمثيل العلاقة بين الطاقة والزخم.",
+          "arMatch": "المثلّث"
+        }
+      ]
+    },
+    {
+      "start": 91.56,
+      "end": 94.72,
+      "en": "will always be a little bit smaller than the energy side.",
+      "ar": "سيظلّ دائماً أصغر قليلاً من ضلع الطاقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولويز",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "a little bit",
+          "ar": "قليلاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لِتَل بِت",
+          "note": "عبارة يومية شائعة تعني بقدر طفيف أو بسيط."
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولَر",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "side",
+          "ar": "ضلع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 94.72,
+      "end": 97.2,
+      "en": "No matter how hard you try to increase your momentum,",
+      "ar": "مهما حاولتَ جاهداً أن تزيد زخمك،",
+      "note": "«No matter how» أداة شرط تعني مهما بلغت درجة المحاولة.",
+      "words": [
+        {
+          "en": "No matter how",
+          "ar": "مهما",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "نو ماتَر هاو",
+          "note": "تعبير شرطي يعني بغضّ النظر عن مدى شدّة الفعل أو المحاولة.",
+          "arMatch": "مهما"
+        },
+        {
+          "en": "hard",
+          "ar": "جاهداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هارد",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "try",
+          "ar": "تحاول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "increase",
+          "ar": "تزيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكريس",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "momentum",
+          "ar": "زخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومِنتَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 97.2,
+      "end": 98.72,
+      "en": "it never quite gets to the point",
+      "ar": "فإنّه لا يصل تماماً إلى النقطة",
+      "note": "«never quite» تعبير دقيق يعني لا يصل تماماً إلى الحدّ المطلوب.",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "never",
+          "ar": "أبداً لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِڤَر",
+          "note": ""
+        },
+        {
+          "en": "quite",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوايت",
+          "note": "ظرف يعني بالكامل أو إلى الدرجة التامّة، ويُستخدم كثيراً مع النفي.",
+          "arMatch": "تماماً"
+        },
+        {
+          "en": "gets",
+          "ar": "يصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِتس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "point",
+          "ar": "النقطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوينت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 98.72,
+      "end": 100.88,
+      "en": "where p times c equals your energy,",
+      "ar": "التي يساوي فيها «p» مضروباً في «c» طاقتك،",
+      "note": "",
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "p",
+          "ar": "الرمز «p» للزخم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "مضروباً في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "c",
+          "ar": "الرمز «c» لسرعة الضوء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "يساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "طاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 100.88,
+      "end": 104.16,
+      "en": "and thus your velocity can never quite reach the speed of light,",
+      "ar": "وبالتالي لا يمكن لسرعتك أبداً أن تبلغ تماماً سرعة الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "العطف للربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "thus",
+          "ar": "بالتالي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَس",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "velocity",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِلوسِتي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "never",
+          "ar": "أبداً لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِڤَر",
+          "note": ""
+        },
+        {
+          "en": "quite",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوايت",
+          "note": ""
+        },
+        {
+          "en": "reach",
+          "ar": "تبلغ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريتش",
+          "note": "فعل يعني الوصول إلى حدّ أو مستوى معيّن.",
+          "arMatch": "تبلغ"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبيد أَڤ لايت",
+          "note": "السرعة القصوى للضوء في الفراغ."
+        }
+      ]
+    },
+    {
+      "start": 104.16,
+      "end": 107.89,
+      "en": "all because the hypotenuse of a right triangle is longer than its legs.",
+      "ar": "وكل ذلك لأنّ وتر المثلّث قائم الزاوية أطول من ساقيه.",
+      "note": "«hypotenuse» هو الوتر المقابل للقائمة، و«legs» الساقان.",
+      "words": [
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "hypotenuse",
+          "ar": "الوتر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هايبوتِنيوس",
+          "note": "أطول ضلع في المثلّث قائم الزاوية وهو المقابل للزاوية القائمة.",
+          "arMatch": "وتر"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "right triangle",
+          "ar": "مثلّث قائم الزاوية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رايت ترايانگَل",
+          "note": "مثلّث إحدى زواياه 90 درجة."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "longer",
+          "ar": "أطول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونگَر",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "legs",
+          "ar": "ساقيه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "لِگز",
+          "note": "مصطلح هندسي يُطلق على الضلعين القائمين في المثلّث قائم الزاوية.",
+          "arMatch": "ساقيه"
+        }
+      ]
+    }
+  ]
+}

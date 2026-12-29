@@ -1,0 +1,5748 @@
+{
+  "id": "inside-your-computer",
+  "order": 405,
+  "ytId": "AkFi90lZmXA",
+  "title": "Inside your computer - Bettina Bair",
+  "titleAr": "ماذا يحدث داخل حاسوبك عند نقرة فأرة؟",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "technology",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "3:56",
+  "durationSec": 236,
+  "description": "تأخذنا بيتينا باير في هذا الدرس من «TED-Ed» في رحلة سريعة داخل الحاسوب لتتبع مسار نقرة فأرة واحدة عبر الأجهزة الطرفية ونظام الإدخال والإخراج ووحدة المعالجة المركزية «CPU» والبرامج والذاكرة.",
+  "summaryAr": "يشرح الدرس كيف تتحوّل نقرة فأرة بسيطة إلى سلسلة متكاملة من الإشارات والتعليمات بين النظام الفرعي للإدخال والإخراج «I/O» ووحدة المعالجة المركزية «CPU» وبرامج التشغيل والذاكرة، كاشفاً معمارية الحاسوب بلغة بصرية مبسّطة.",
+  "thumbnail": "https://i.ytimg.com/vi/AkFi90lZmXA/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات معمارية الحاسوب مثل «central processing unit» و«I/O subsystem» و«device driver» و«peripherals»",
+    "التعرّف على مفردات البرمجة والذاكرة مثل «programming language» و«compiled» و«bits» و«fetching» و«executing»",
+    "استخدام الأفعال المركّبة الشائعة مثل «shrink down» و«take up» و«look up» و«find out» و«light up»",
+    "توظيف التعبيرات الطبيعية مثل «runs the show» و«all the same» و«drop everything» و«one heck of a»",
+    "فهم كيفية سرد العمليات التقنية المتسلسلة بالإنجليزية بأسلوب تعليمي واضح وسلس"
+  ],
+  "keyPhrases": [
+    {
+      "en": "central processing unit",
+      "ar": "وحدة المعالجة المركزية",
+      "note": "العقل الأساسي للحاسوب الذي يجلب التعليمات من الذاكرة وينفّذها بمليارات العمليات في الثانية."
+    },
+    {
+      "en": "I/O subsystem",
+      "ar": "نظام الإدخال والإخراج الفرعي",
+      "note": "النظام الوسيط الذي يدير تواصل الحاسوب مع أجهزته الطرفية ويحمي المعالج من المشتّتات."
+    },
+    {
+      "en": "device driver",
+      "ar": "برنامج تشغيل الجهاز",
+      "note": "برنامج متخصّص يمكّن نظام التشغيل والمعالج من فهم أوامر جهاز محدّد كالفأرة أو الشاشة."
+    },
+    {
+      "en": "programming language",
+      "ar": "لغة برمجة",
+      "note": "لغة مقروءة للبشر مثل «Java» أو «C++» أو «Python» تُكتب بها البرامج قبل ترجمتها إلى لغة الآلة."
+    },
+    {
+      "en": "runs the show",
+      "ar": "يدير كلّ شيء",
+      "note": "تعبير اصطلاحي شائع يعني يتولّى القيادة والتحكّم الكامل في سير العمل."
+    },
+    {
+      "en": "drop everything",
+      "ar": "يترك كلّ شيء فوراً",
+      "note": "تعبير يعني التوقّف الفوري عن أيّ مهمّة حالية للتفرّغ لأمر عاجل."
+    },
+    {
+      "en": "look up",
+      "ar": "يبحث عن معلومة",
+      "note": "فعل مركّب يعني البحث عن عنوان أو بيانات محدّدة داخل سجلّ أو ذاكرة."
+    },
+    {
+      "en": "hard drive",
+      "ar": "القرص الصلب",
+      "note": "وحدة التخزين الدائمة في الحاسوب التي تُحفظ عليها الملفّات والبرامج."
+    }
+  ],
+  "connected": [
+    {
+      "written": "a lot of",
+      "spoken": "ə-lo-dəv",
+      "ar": "تخفيف «of» وربطها مع «lot» مع تليين حرف «t» في النطق السريع.",
+      "phonetic": "أَ لودَڤ"
+    },
+    {
+      "written": "take up",
+      "spoken": "tei-kəp",
+      "ar": "ربط صوت «k» في نهاية «take» مباشرة ببداية «up» كمقطع واحد.",
+      "phonetic": "تيكَب"
+    },
+    {
+      "written": "find out",
+      "spoken": "fain-dowt",
+      "ar": "وصل صوت «d» في نهاية «find» مباشرة ببداية «out» بسلاسة.",
+      "phonetic": "فاينداوت"
+    },
+    {
+      "written": "light up",
+      "spoken": "lai-dəp",
+      "ar": "تليين حرف «t» في نهاية «light» وربطه مباشرة ببداية «up».",
+      "phonetic": "لايدَب"
+    },
+    {
+      "written": "deal with",
+      "spoken": "deel-wɪð",
+      "ar": "انسياب صوت «l» في نهاية «deal» مباشرة إلى «with» دون توقّف.",
+      "phonetic": "ديلوِذ"
+    }
+  ],
+  "tags": [
+    "computer-architecture",
+    "cpu",
+    "hardware",
+    "programming",
+    "memory",
+    "technology"
+  ],
+  "lines": [
+    {
+      "start": 15.52,
+      "end": 17.36,
+      "en": "Do you remember when you first realized",
+      "ar": "هل تتذكّر متى أدركت لأوّل مرّة",
+      "note": "",
+      "words": [
+        {
+          "en": "Do",
+          "ar": "هل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "remember",
+          "ar": "تتذكّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِمِمبَر",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "متى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "أوّل مرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِرست",
+          "note": ""
+        },
+        {
+          "en": "realized",
+          "ar": "أدركت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريَلايزد",
+          "note": "فعل يعني أدرك حقيقة ما أو فهمها بوضوح فجأة.",
+          "arMatch": "أدركت"
+        }
+      ]
+    },
+    {
+      "start": 17.36,
+      "end": 20.72,
+      "en": "that your computer was more than just a monitor and keyboard?",
+      "ar": "أنّ حاسوبك أكثر من مجرّد شاشة ولوحة مفاتيح؟",
+      "note": "«monitor and keyboard» تعني الشاشة ولوحة المفاتيح.",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "monitor",
+          "ar": "شاشة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مونِتَر",
+          "note": "شاشة العرض التي تُظهر واجهة الحاسوب والصور والنصوص للمستخدم.",
+          "arMatch": "شاشة"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "keyboard",
+          "ar": "لوحة مفاتيح",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كيبورد",
+          "note": "لوحة الأزرار التي تُستخدم لإدخال النصوص والأوامر إلى الحاسوب.",
+          "arMatch": "لوحة مفاتيح"
+        }
+      ]
+    },
+    {
+      "start": 20.72,
+      "end": 23.36,
+      "en": "That between the mouse click and the video playing,",
+      "ar": "وأنّه بين نقرة الفأرة وتشغيل الفيديو،",
+      "note": "",
+      "words": [
+        {
+          "en": "That",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "mouse click",
+          "ar": "نقرة الفأرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ماوس كلِك",
+          "note": "النقر على زر الفأرة لإرسال أمر فوري إلى نظام الحاسوب.",
+          "arMatch": "نقرة الفأرة"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديو",
+          "note": ""
+        },
+        {
+          "en": "playing",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلييِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 23.36,
+      "end": 25.68,
+      "en": "there was something that captured your intention,",
+      "ar": "كان هناك شيء التقط نيّتك،",
+      "note": "«captured your intention» أي التقط قصدك وأدرك ما تريده.",
+      "words": [
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "captured",
+          "ar": "التقط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كابتشَرد",
+          "note": "فعل يعني التقط أو رصد شيئاً بدقّة، وهنا يعني رصد قصد المستخدم.",
+          "arMatch": "التقط"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "intention",
+          "ar": "نيّتك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتِنشَن",
+          "note": "اسم يعني النيّة أو القصد وراء الفعل الذي يقوم به المستخدم.",
+          "arMatch": "نيّتك"
+        }
+      ]
+    },
+    {
+      "start": 25.68,
+      "end": 28.24,
+      "en": "understood it, and made it real?",
+      "ar": "وفهمها وجعلها حقيقة؟",
+      "note": "",
+      "words": [
+        {
+          "en": "understood",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستود",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "made",
+          "ar": "جعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميد",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "real",
+          "ar": "حقيقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 28.72,
+      "end": 31.09,
+      "en": "What is that something? Is it gremlins?",
+      "ar": "ما هو ذلك الشيء؟ هل هي كائنات خرافية؟",
+      "note": "«gremlins» كائنات خرافية يُزعم أنّها تعبث بالآلات.",
+      "words": [
+        {
+          "en": "What",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        },
+        {
+          "en": "Is",
+          "ar": "هل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "gremlins",
+          "ar": "كائنات خرافية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گرِملِنز",
+          "note": "كائنات خرافية مشاكسة في الثقافة الشعبية يُلقى عليها اللوم عند تعطّل الآلات.",
+          "arMatch": "كائنات خرافية"
+        }
+      ]
+    },
+    {
+      "start": 32,
+      "end": 33.68,
+      "en": "Let's imagine that we can shrink down",
+      "ar": "دعنا نتخيّل أنّنا نستطيع أن نتقلّص",
+      "note": "",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "imagine",
+          "ar": "نتخيّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِماجِن",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "shrink down",
+          "ar": "نتقلّص",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "شرِنك داون",
+          "note": "فعل مركّب يعني يصغر حجمه تدريجياً ليصبح ضئيلاً جدّاً.",
+          "arMatch": "نتقلّص"
+        }
+      ]
+    },
+    {
+      "start": 33.68,
+      "end": 36.08,
+      "en": "to the size of an electron and inject ourselves",
+      "ar": "إلى حجم إلكترون ونحقن أنفسنا",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "size",
+          "ar": "حجم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "electron",
+          "ar": "إلكترون",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِلِكترون",
+          "note": "جسيم دون ذرّي سالب الشحنة يحمل التيّار الكهربائي في الدوائر.",
+          "arMatch": "إلكترون"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "inject",
+          "ar": "نحقن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنجِكت",
+          "note": "فعل يعني يُدخل أو يحقن شيئاً داخل وسط أو مسار محدّد.",
+          "arMatch": "نحقن"
+        },
+        {
+          "en": "ourselves",
+          "ar": "أنفسنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورسلڤز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 36.08,
+      "end": 38.08,
+      "en": "into a click of a mouse.",
+      "ar": "داخل نقرة فأرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "click",
+          "ar": "نقرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلِك",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 38.08,
+      "end": 39.92,
+      "en": "If you took your mouse apart, you'd see",
+      "ar": "لو فكّكت فأرتك، لوجدت",
+      "note": "«take apart» فعل مركّب يعني يفكّك جهازاً إلى أجزائه.",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "took",
+          "ar": "فكّكت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توك",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        },
+        {
+          "en": "apart",
+          "ar": "إلى أجزاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبارت",
+          "note": ""
+        },
+        {
+          "en": "you'd",
+          "ar": "ستجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يود",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 39.92,
+      "end": 42.32,
+      "en": "that it's really a very simple machine.",
+      "ar": "أنّها في الحقيقة آلة بسيطة جدّاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "machine",
+          "ar": "آلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَشين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 42.32,
+      "end": 44.16,
+      "en": "It has a couple buttons and a system",
+      "ar": "فهي تحتوي على زرّين ونظام",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "تحتوي على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "couple",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَبَل",
+          "note": ""
+        },
+        {
+          "en": "buttons",
+          "ar": "أزرار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَتِنز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "نظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 44.16,
+      "end": 45.97,
+      "en": "for detecting motion and distance.",
+      "ar": "لرصد الحركة والمسافة.",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "detecting",
+          "ar": "رصد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِتِكتِنگ",
+          "note": "اسم فعل يعني اكتشاف أو استشعار وجود شيء أو تغيّره.",
+          "arMatch": "رصد"
+        },
+        {
+          "en": "motion",
+          "ar": "الحركة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "موشَن",
+          "note": "اسم يعني التحرّك أو الانتقال من موضع إلى آخر.",
+          "arMatch": "الحركة"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "distance",
+          "ar": "المسافة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِستَنس",
+          "note": "المقدار المكاني الذي تقطعه الفأرة عند تحريكها.",
+          "arMatch": "المسافة"
+        }
+      ]
+    },
+    {
+      "start": 46.8,
+      "end": 48.16,
+      "en": "You might have an optical mouse",
+      "ar": "قد تكون لديك فأرة ضوئية",
+      "note": "«optical mouse» الفأرة الضوئية التي تتعقّب الحركة بالضوء.",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "optical mouse",
+          "ar": "فأرة ضوئية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبتِكَل ماوس",
+          "note": "فأرة حاسوب تعتمد على مصدر ضوئي ومستشعر لتحديد اتّجاه الحركة.",
+          "arMatch": "فأرة ضوئية"
+        }
+      ]
+    },
+    {
+      "start": 48.16,
+      "end": 50.8,
+      "en": "that makes these measurements with lights and sensors,",
+      "ar": "تجري هذه القياسات بواسطة أضواء ومستشعرات،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "تجري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميكس",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "measurements",
+          "ar": "القياسات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِجَرمِنتس",
+          "note": "جمع قياس، ويعني القيم التي يرصدها الجهاز للحركة أو المسافة.",
+          "arMatch": "القياسات"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "lights",
+          "ar": "أضواء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايتس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "sensors",
+          "ar": "مستشعرات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِنسَرز",
+          "note": "أجهزة إلكترونية دقيقة تلتقط الإشارات الفيزيائية كالضوء أو الحركة.",
+          "arMatch": "مستشعرات"
+        }
+      ]
+    },
+    {
+      "start": 50.8,
+      "end": 53.12,
+      "en": "but older ones did this with a hard rubber ball",
+      "ar": "لكنّ الأنواع الأقدم كانت تفعل ذلك بكرة مطّاطية صلبة",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "older",
+          "ar": "الأقدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولدَر",
+          "note": ""
+        },
+        {
+          "en": "ones",
+          "ar": "الأنواع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَنز",
+          "note": ""
+        },
+        {
+          "en": "did",
+          "ar": "فعلت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِد",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hard",
+          "ar": "صلبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هارد",
+          "note": ""
+        },
+        {
+          "en": "rubber",
+          "ar": "مطّاطية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رَبَر",
+          "note": "مادّة مرنة كانت تُصنع منها كرة الفأرة القديمة لزيادة الاحتكاك.",
+          "arMatch": "مطّاطية"
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 53.12,
+      "end": 55.41,
+      "en": "and some plastic wheels. Same concept.",
+      "ar": "وبعض العجلات البلاستيكية. نفس المفهوم.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "plastic",
+          "ar": "بلاستيكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلاستِك",
+          "note": ""
+        },
+        {
+          "en": "wheels",
+          "ar": "عجلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويلز",
+          "note": ""
+        },
+        {
+          "en": "Same",
+          "ar": "نفس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "concept",
+          "ar": "المفهوم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونسِبت",
+          "note": "الفكرة الأساسية أو المبدأ العام الذي يقوم عليه نظام أو تصميم.",
+          "arMatch": "المفهوم"
+        }
+      ]
+    },
+    {
+      "start": 56.4,
+      "end": 58,
+      "en": "When you click the button on your mouse,",
+      "ar": "عندما تنقر على الزرّ في فأرتك،",
+      "note": "",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "click",
+          "ar": "تنقر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلِك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَتِن",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 58,
+      "end": 61.92,
+      "en": "it sends a message to the computer with information about its position.",
+      "ar": "ترسل رسالةً إلى الحاسوب تحمل معلومات حول موضعها.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "sends",
+          "ar": "ترسل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِندز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "message",
+          "ar": "رسالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِج",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "information",
+          "ar": "معلومات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرميشَن",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "position",
+          "ar": "موضعها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَزِشَن",
+          "note": "المكان الدقيق الذي توجد فيه الفأرة أو المؤشّر في لحظة معيّنة.",
+          "arMatch": "موضعها"
+        }
+      ]
+    },
+    {
+      "start": 61.92,
+      "end": 63.6,
+      "en": "When your mouse click is received,",
+      "ar": "عندما تُستقبَل نقرة فأرتك،",
+      "note": "",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "mouse click",
+          "ar": "نقرة فأرتك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ماوس كلِك",
+          "note": "ضغطة زر الفأرة التي تُرسَل كإشارة إلى الحاسوب."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "received",
+          "ar": "تُستقبَل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِسيڤد",
+          "note": "فعل مبني للمجهول يعني يتمّ تسلّم الإشارة أو الرسالة من قِبل النظام.",
+          "arMatch": "تُستقبَل"
+        }
+      ]
+    },
+    {
+      "start": 63.6,
+      "end": 66.96,
+      "en": "it's handled by the basic input output subsystem.",
+      "ar": "تُعالَج بواسطة النظام الفرعي الأساسي للإدخال والإخراج.",
+      "note": "«basic input output subsystem» يدير التواصل مع الملحقات.",
+      "words": [
+        {
+          "en": "it's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "handled",
+          "ar": "تُعالَج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاندَلد",
+          "note": "فعل يعني تُدار أو تُعالَج عملية أو إشارة من قِبل مكوّن معيّن.",
+          "arMatch": "تُعالَج"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "basic input output subsystem",
+          "ar": "النظام الفرعي الأساسي للإدخال والإخراج",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بيسِك إِنبوت أوتبوت سَبسِستَم",
+          "note": "النظام المسؤول عن استقبال إشارات الأجهزة الطرفية وإرسال الأوامر إليها.",
+          "arMatch": "النظام الفرعي الأساسي للإدخال والإخراج"
+        }
+      ]
+    },
+    {
+      "start": 66.96,
+      "end": 70,
+      "en": "This subsystem acts like the eyes and ears and mouth",
+      "ar": "يعمل هذا النظام الفرعي مثل العيون والآذان والفم",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "subsystem",
+          "ar": "النظام الفرعي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَبسِستَم",
+          "note": "وحدة متكاملة تعمل كجزء متخصّص ضمن نظام حاسوبي أكبر.",
+          "arMatch": "النظام الفرعي"
+        },
+        {
+          "en": "acts",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "eyes",
+          "ar": "العيون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "ears",
+          "ar": "الآذان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيرز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "mouth",
+          "ar": "الفم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوث",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 70,
+      "end": 71.41,
+      "en": "and hands of the computer.",
+      "ar": "والأيدي بالنسبة للحاسوب.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "hands",
+          "ar": "الأيدي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 72.08,
+      "end": 74.24,
+      "en": "Basically, it provides a way for the computer",
+      "ar": "أساساً، يوفّر طريقةً للحاسوب",
+      "note": "",
+      "words": [
+        {
+          "en": "Basically",
+          "ar": "أساساً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيسِكلي",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "provides",
+          "ar": "يوفّر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برَڤايدز",
+          "note": "فعل يعني يمدّ أو يتيح وسيلةً أو خدمةً معيّنة.",
+          "arMatch": "يوفّر"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 74.24,
+      "end": 76.4,
+      "en": "to interact with its environment,",
+      "ar": "ليتفاعل مع بيئته،",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "interact",
+          "ar": "يتفاعل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرآكت",
+          "note": "فعل يعني يتواصل ويتبادل التأثير مع المحيط أو المستخدم.",
+          "arMatch": "يتفاعل"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "environment",
+          "ar": "بيئته",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنڤايرَنمِنت",
+          "note": "المحيط الخارجي الذي يتفاعل معه الحاسوب عبر أجهزة الإدخال والإخراج.",
+          "arMatch": "بيئته"
+        }
+      ]
+    },
+    {
+      "start": 76.4,
+      "end": 79.12,
+      "en": "but it also acts like a buffer to keep the CPU",
+      "ar": "لكنه يعمل أيضاً كحاجز وسيط لحماية المعالج",
+      "note": "«buffer» حاجز مؤقّت يخفّف الضغط عن «CPU».",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "acts",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "buffer",
+          "ar": "حاجز وسيط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَفَر",
+          "note": "وسيط عازل أو ذاكرة مؤقّتة تمتصّ الضغط وتحمي المعالج من التزاحم.",
+          "arMatch": "حاجز وسيط"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "keep",
+          "ar": "يبقي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيب",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 79.12,
+      "end": 80.85,
+      "en": "from being overwhelmed by distractions.",
+      "ar": "من أن يُثقَل بالمشتّتات.",
+      "note": "",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "being",
+          "ar": "أن يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيِنگ",
+          "note": ""
+        },
+        {
+          "en": "overwhelmed",
+          "ar": "يُثقَل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوڤَروِلمد",
+          "note": "صفة تعني مثقَلاً أو مغموراً بكثرة المهام إلى حدّ الإرباك.",
+          "arMatch": "يُثقَل"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "distractions",
+          "ar": "المشتّتات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِستراكشِنز",
+          "note": "جمع مشتّت، ويعني الإشارات الجانبية التي تصرف الانتباه عن المهمّة الأساسية.",
+          "arMatch": "بالمشتّتات"
+        }
+      ]
+    },
+    {
+      "start": 81.52,
+      "end": 83.92,
+      "en": "In this case, the I/O subsystem decides",
+      "ar": "في هذه الحالة، يقرّر نظام الإدخال والإخراج الفرعي",
+      "note": "«I/O» اختصار «Input/Output» أي الإدخال والإخراج.",
+      "words": [
+        {
+          "en": "In this case",
+          "ar": "في هذه الحالة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن ذِس كيس",
+          "note": "تعبير انتقالي يشير إلى الموقف المحدّد قيد الشرح."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "I/O subsystem",
+          "ar": "نظام الإدخال والإخراج الفرعي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "آي أو سَبسِستَم",
+          "note": "النظام الفرعي المسؤول عن عمليات الإدخال والإخراج «Input/Output» في الحاسوب.",
+          "arMatch": "نظام الإدخال والإخراج الفرعي"
+        },
+        {
+          "en": "decides",
+          "ar": "يقرّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسايدز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 83.92,
+      "end": 85.92,
+      "en": "that your mouse click is pretty important,",
+      "ar": "أنّ نقرة فأرتك مهمّة جدّاً،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "mouse click",
+          "ar": "نقرة فأرتك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ماوس كلِك",
+          "note": "ضغطة زر الفأرة التي يرسلها المستخدم."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "pretty",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِتي",
+          "note": ""
+        },
+        {
+          "en": "important",
+          "ar": "مهمّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبورتَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 85.92,
+      "end": 88.13,
+      "en": "so it generates an interrupt to the CPU:",
+      "ar": "لذلك يولّد إشارة مقاطعة إلى المعالج:",
+      "note": "«interrupt» إشارة عاجلة تطلب انتباه المعالج فوراً.",
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "generates",
+          "ar": "يولّد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "جِنَريتس",
+          "note": "فعل يعني يُنتج أو يُصدر إشارةً أو طاقةً أو بيانات جديدة.",
+          "arMatch": "يولّد"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "interrupt",
+          "ar": "إشارة مقاطعة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرَبت",
+          "note": "إشارة تقنية تنبّه المعالج لترك مهمّته الحالية والتعامل مع حدث عاجل.",
+          "arMatch": "إشارة مقاطعة"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 88.96,
+      "end": 91.68,
+      "en": "\"Hey, CPU, got a click here!\"",
+      "ar": "«مهلاً أيّها المعالج، لدينا نقرة هنا!»",
+      "note": "",
+      "words": [
+        {
+          "en": "Hey",
+          "ar": "مهلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "got",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گوت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "click",
+          "ar": "نقرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلِك",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 91.92,
+      "end": 94.32,
+      "en": "The CPU, or central processing unit,",
+      "ar": "المعالج، أو وحدة المعالجة المركزية،",
+      "note": "«central processing unit» الاسم الكامل لاختصار «CPU».",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "central processing unit",
+          "ar": "وحدة المعالجة المركزية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِنترَل بروسِسِنگ يونِت",
+          "note": "المكوّن الأساسي في الحاسوب الذي ينفّذ التعليمات ويدير العمليات الحسابية والمنطقية.",
+          "arMatch": "وحدة المعالجة المركزية"
+        }
+      ]
+    },
+    {
+      "start": 94.32,
+      "end": 96.56,
+      "en": "is the brains of the whole computer.",
+      "ar": "هو العقل المدبّر للحاسوب بأكمله.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "brains",
+          "ar": "العقل المدبّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برينز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "بأكمله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هول",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 96.56,
+      "end": 99.12,
+      "en": "Just like your brain doesn't take up your whole body,",
+      "ar": "تماماً كما لا يشغل دماغك كامل جسمك،",
+      "note": "«take up» فعل مركّب يعني يشغل حيّزاً أو مساحة.",
+      "words": [
+        {
+          "en": "Just like",
+          "ar": "تماماً كما",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جَست لايك",
+          "note": "عبارة تشبيه تعني بالطريقة نفسها تماماً."
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "brain",
+          "ar": "دماغك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برين",
+          "note": ""
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزِنت",
+          "note": ""
+        },
+        {
+          "en": "take up",
+          "ar": "يشغل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تيك أَب",
+          "note": "فعل مركّب يعني يشغل حيّزاً أو مساحة أو وقتاً معيّناً.",
+          "arMatch": "يشغل"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "بأكمله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هول",
+          "note": ""
+        },
+        {
+          "en": "body",
+          "ar": "جسمك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بودي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 99.12,
+      "end": 101.52,
+      "en": "the CPU doesn't take up the whole computer,",
+      "ar": "لا يشغل المعالج كامل الحاسوب،",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزِنت",
+          "note": ""
+        },
+        {
+          "en": "take up",
+          "ar": "يشغل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تيك أَب",
+          "note": "فعل مركّب يعني يشغل حيّزاً أو مساحة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "بأكمله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هول",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 101.52,
+      "end": 104.24,
+      "en": "but it runs the show all the same.",
+      "ar": "لكنه يدير كلّ شيء على أيّة حال.",
+      "note": "«run the show» تعبير اصطلاحي يعني يتحكّم في كلّ شيء.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "runs the show",
+          "ar": "يدير كلّ شيء",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "رَنز ذَ شو",
+          "note": "تعبير شائع يعني يتولّى القيادة والتحكّم الكامل في سير الأمور.",
+          "arMatch": "يدير كلّ شيء"
+        },
+        {
+          "en": "all the same",
+          "ar": "على أيّة حال",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أول ذَ سيم",
+          "note": "تعبير يعني رغم ذلك أو على أيّة حال.",
+          "arMatch": "على أيّة حال"
+        }
+      ]
+    },
+    {
+      "start": 104.24,
+      "end": 106.8,
+      "en": "And the CPU's job, its whole job,",
+      "ar": "ومهمّة المعالج، مهمّته الكاملة،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU's",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يوز",
+          "note": ""
+        },
+        {
+          "en": "job",
+          "ar": "مهمّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوب",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "بأكمله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هول",
+          "note": ""
+        },
+        {
+          "en": "job",
+          "ar": "مهمّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 106.8,
+      "end": 109.89,
+      "en": "is fetching instructions from memory and executing them.",
+      "ar": "هي جلب التعليمات من الذاكرة وتنفيذها.",
+      "note": "«fetch and execute» الدورة الأساسية لعمل المعالج.",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "fetching",
+          "ar": "جلب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فِتشِنگ",
+          "note": "مصطلح حاسوبي يعني قراءة التعليمات وإحضارها من الذاكرة إلى المعالج.",
+          "arMatch": "جلب"
+        },
+        {
+          "en": "instructions",
+          "ar": "التعليمات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنسترَكشِنز",
+          "note": "الأوامر البرمجية الدقيقة التي ينفّذها المعالج خطوةً بخطوة.",
+          "arMatch": "التعليمات"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "executing",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسِكيوتِنگ",
+          "note": "مصطلح تقني يعني تطبيق التعليمات البرمجية وتشغيلها فعلياً.",
+          "arMatch": "تنفيذ"
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 110.56,
+      "end": 113.6,
+      "en": "So while you're typing, typing, typing, maybe really fast,",
+      "ar": "لذا بينما تكتب وتكتب وتكتب، وربّما بسرعة كبيرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "typing",
+          "ar": "تكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايبِنگ",
+          "note": ""
+        },
+        {
+          "en": "typing",
+          "ar": "تكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايبِنگ",
+          "note": ""
+        },
+        {
+          "en": "typing",
+          "ar": "تكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايبِنگ",
+          "note": ""
+        },
+        {
+          "en": "maybe",
+          "ar": "ربّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميبي",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "fast",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 113.6,
+      "end": 115.2,
+      "en": "like 60 words a minute,",
+      "ar": "مثل 60 كلمة في الدقيقة،",
+      "note": "",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "60",
+          "ar": "ستّين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكستي",
+          "note": ""
+        },
+        {
+          "en": "words",
+          "ar": "كلمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِردز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "minute",
+          "ar": "دقيقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِنِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 115.2,
+      "end": 119.2,
+      "en": "the CPU is fetching and executing billions of instructions a second.",
+      "ar": "يجلب المعالج وينفّذ مليارات التعليمات في الثانية.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "fetching",
+          "ar": "جلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِتشِنگ",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "executing",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسِكيوتِنگ",
+          "note": ""
+        },
+        {
+          "en": "billions",
+          "ar": "مليارات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِليَنز",
+          "note": "عدد هائل يساوي ألف مليون، ويُبرز السرعة الفائقة للمعالج.",
+          "arMatch": "مليارات"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "instructions",
+          "ar": "التعليمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسترَكشِنز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "second",
+          "ar": "ثانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكَند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 119.2,
+      "end": 122.4,
+      "en": "Yes, billions every second.",
+      "ar": "نعم، مليارات في كلّ ثانية.",
+      "note": "",
+      "words": [
+        {
+          "en": "Yes",
+          "ar": "نعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِس",
+          "note": ""
+        },
+        {
+          "en": "billions",
+          "ar": "مليارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِليَنز",
+          "note": ""
+        },
+        {
+          "en": "every",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "second",
+          "ar": "ثانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكَند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 122.4,
+      "end": 124.96,
+      "en": "Instructions to move your mouse around on the screen,",
+      "ar": "تعليمات لتحريك فأرتك عبر الشاشة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Instructions",
+          "ar": "التعليمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسترَكشِنز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "move",
+          "ar": "تحريك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَراوند",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "screen",
+          "ar": "الشاشة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكرين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 124.96,
+      "end": 127.36,
+      "en": "to run that clock widget on your desktop,",
+      "ar": "ولتشغيل أداة الساعة تلك على سطح مكتبك،",
+      "note": "«clock widget» تطبيق مصغّر يعرض الساعة على سطح المكتب.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "clock widget",
+          "ar": "أداة الساعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كلوك وِجِت",
+          "note": "عنصر واجهة مصغّر يظهر على سطح المكتب لعرض الوقت باستمرار.",
+          "arMatch": "أداة الساعة"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "desktop",
+          "ar": "سطح مكتبك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسكتوب",
+          "note": "الشاشة الرئيسية لنظام التشغيل التي تظهر عليها الأيقونات والأدوات.",
+          "arMatch": "سطح مكتبك"
+        }
+      ]
+    },
+    {
+      "start": 127.36,
+      "end": 130.32,
+      "en": "play your internet radio, manage the files you're editing",
+      "ar": "وتشغيل راديو الإنترنت، وإدارة الملفّات التي تحرّرها",
+      "note": "",
+      "words": [
+        {
+          "en": "play",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلي",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "internet radio",
+          "ar": "راديو الإنترنت",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنتَرنِت ريديو",
+          "note": "بثّ إذاعي صوتي يُستمع إليه مباشرة عبر شبكة الإنترنت.",
+          "arMatch": "راديو الإنترنت"
+        },
+        {
+          "en": "manage",
+          "ar": "إدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِج",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "files",
+          "ar": "الملفّات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايلز",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "editing",
+          "ar": "تحرّرها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِدِتِنگ",
+          "note": "فعل يعني تعديل محتوى ملفّ أو نصّ وتنقيحه.",
+          "arMatch": "تحرّرها"
+        }
+      ]
+    },
+    {
+      "start": 130.32,
+      "end": 132.88,
+      "en": "on the hard drive, and much, much more.",
+      "ar": "على القرص الصلب، وأكثر من ذلك بكثير.",
+      "note": "«hard drive» وحدة التخزين الرئيسية للملفّات في الحاسوب.",
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "hard drive",
+          "ar": "القرص الصلب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هارد درايڤ",
+          "note": "وحدة تخزين دائمة تُحفظ عليها نظام التشغيل والملفّات والبرامج.",
+          "arMatch": "القرص الصلب"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 132.88,
+      "end": 135.49,
+      "en": "Your computer's CPU is one heck of a multitasker.",
+      "ar": "معالج حاسوبك بارع للغاية في تعدّد المهام.",
+      "note": "«one heck of a» تعبير عامّي لطيف للتعجّب والمبالغة.",
+      "words": [
+        {
+          "en": "Your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "computer's",
+          "ar": "حاسوبك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "one heck of a",
+          "ar": "بارع للغاية",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "وَن هِك أَڤ أَ",
+          "note": "تعبير غير رسمي يُستخدم لإظهار الإعجاب الشديد بمدى روعة أو قوّة شيء ما.",
+          "arMatch": "بارع للغاية"
+        },
+        {
+          "en": "multitasker",
+          "ar": "في تعدّد المهام",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَلتيتاسكَر",
+          "note": "شخص أو نظام قادر على إنجاز عدّة مهام في الوقت نفسه بكفاءة.",
+          "arMatch": "في تعدّد المهام"
+        }
+      ]
+    },
+    {
+      "start": 136.72,
+      "end": 140,
+      "en": "But oh my gosh, there's a very important mouse click coming through now!",
+      "ar": "لكن يا إلهي، هناك نقرة فأرة مهمّة جدّاً تصل الآن!",
+      "note": "«come through» فعل مركّب يعني يصل أو يمرّ عبر النظام.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "oh my gosh",
+          "ar": "يا إلهي",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أو ماي گوش",
+          "note": "تعبير تعجّب لطيف وشائع في الإنجليزية اليومية."
+        },
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "important",
+          "ar": "مهمّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبورتَنت",
+          "note": ""
+        },
+        {
+          "en": "mouse click",
+          "ar": "نقرة فأرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ماوس كلِك",
+          "note": "ضغطة زر الفأرة الواردة إلى المعالج."
+        },
+        {
+          "en": "coming through",
+          "ar": "تصل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَمِنگ ثرو",
+          "note": "فعل مركّب يعني تصل إشارة أو رسالة وتمرّ عبر الشبكة أو النظام.",
+          "arMatch": "تصل"
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 140,
+      "end": 142.96,
+      "en": "Let's drop everything now and deal with that.",
+      "ar": "دعنا نترك كلّ شيء الآن ونتعامل معها.",
+      "note": "«drop everything» يعني التوقّف فوراً عن كلّ عمل آخر.",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "drop everything",
+          "ar": "نترك كلّ شيء",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "دروب إِڤريثِنگ",
+          "note": "تعبير يعني التوقّف الفوري عمّا تفعله للتفرّغ لأمر عاجل.",
+          "arMatch": "نترك كلّ شيء"
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "deal with",
+          "ar": "نتعامل مع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديل وِذ",
+          "note": "فعل مركّب شائع يعني يعالج أمراً أو يتولّى التعامل مع موقف محدّد.",
+          "arMatch": "نتعامل مع"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 143.12,
+      "end": 146.32,
+      "en": "There are programs for everything that the CPU does:",
+      "ar": "توجد برامج لكلّ شيء يقوم به المعالج:",
+      "note": "",
+      "words": [
+        {
+          "en": "There",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "programs",
+          "ar": "برامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرامز",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "everything",
+          "ar": "كلّ شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤريثِنگ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "does",
+          "ar": "يفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 146.32,
+      "end": 149.2,
+      "en": "a special program for the mouse, for the clock widget,",
+      "ar": "برنامج خاص للفأرة، وآخر لأداة الساعة،",
+      "note": "",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "special",
+          "ar": "خاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِشَل",
+          "note": ""
+        },
+        {
+          "en": "program",
+          "ar": "برنامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرام",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "clock widget",
+          "ar": "أداة الساعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كلوك وِجِت",
+          "note": "تطبيق الساعة المصغّر على سطح المكتب."
+        }
+      ]
+    },
+    {
+      "start": 149.2,
+      "end": 152.53,
+      "en": "for the internet radio, and for dealing with letters sent by the keyboard.",
+      "ar": "ولراديو الإنترنت، وللتعامل مع الأحرف المرسلة من لوحة المفاتيح.",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "internet radio",
+          "ar": "راديو الإنترنت",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِنتَرنِت ريديو",
+          "note": "بثّ صوتي عبر الإنترنت."
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "dealing with",
+          "ar": "التعامل مع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ديلِنگ وِذ",
+          "note": "فعل مركّب يعني معالجة أمر أو إدارته."
+        },
+        {
+          "en": "letters",
+          "ar": "الأحرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتَرز",
+          "note": ""
+        },
+        {
+          "en": "sent",
+          "ar": "المرسلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنت",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "keyboard",
+          "ar": "لوحة مفاتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيبورد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 153.36,
+      "end": 155.68,
+      "en": "Each program was initially written by a human",
+      "ar": "كلّ برنامج كُتب في البداية على يد إنسان",
+      "note": "",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "program",
+          "ar": "برنامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرام",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "initially",
+          "ar": "في البداية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنِشَلي",
+          "note": "ظرف يعني في المرحلة الأولى أو عند البداية.",
+          "arMatch": "في البداية"
+        },
+        {
+          "en": "written",
+          "ar": "مكتوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِتِن",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "human",
+          "ar": "إنسان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيومَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 155.68,
+      "end": 157.76,
+      "en": "in a human readable programming language",
+      "ar": "بلغة برمجة مقروءة للبشر",
+      "note": "«programming language» لغة تُكتب بها أوامر الحاسوب.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "human readable",
+          "ar": "مقروءة للبشر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هيومَن ريدَبَل",
+          "note": "وصف لشيفرة أو صيغة يستطيع الإنسان قراءتها وفهمها بسهولة.",
+          "arMatch": "مقروءة للبشر"
+        },
+        {
+          "en": "programming language",
+          "ar": "لغة برمجة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بروگرامِنگ لانگوِج",
+          "note": "لغة رسمية يستخدمها المبرمجون لكتابة التعليمات التي ينفّذها الحاسوب.",
+          "arMatch": "لغة برمجة"
+        }
+      ]
+    },
+    {
+      "start": 157.76,
+      "end": 161.12,
+      "en": "like Java, C++, or Python.",
+      "ar": "مثل «Java» أو «C++» أو «Python».",
+      "note": "تُعدّ «Java» و«C++» و«Python» من أشهر لغات البرمجة.",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Java",
+          "ar": "جافا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤا",
+          "note": "لغة برمجة كائنية التوجه واسعة الاستخدام لتطوير التطبيقات والخوادم."
+        },
+        {
+          "en": "C++",
+          "ar": "«C++»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سي بلَس بلَس",
+          "note": "لغة برمجة عالية الأداء تُستخدم في بناء الأنظمة والألعاب والبرمجيات المعقّدة.",
+          "arMatch": "«C++»"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بايثون",
+          "note": "لغة برمجة عالية المستوى سهلة القراءة وتُستخدم في الذكاء الاصطناعي وتطوير الويب."
+        }
+      ]
+    },
+    {
+      "start": 161.28,
+      "end": 163.76,
+      "en": "But human programs take up a lot of space",
+      "ar": "لكنّ البرامج البشرية تشغل مساحةً كبيرة",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "human",
+          "ar": "إنسان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيومَن",
+          "note": ""
+        },
+        {
+          "en": "programs",
+          "ar": "برامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرامز",
+          "note": ""
+        },
+        {
+          "en": "take up",
+          "ar": "تشغل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تيك أَب",
+          "note": "فعل مركّب يعني يستهلك مساحة أو حيّزاً."
+        },
+        {
+          "en": "a lot of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "عبارة كمّية تعني مقداراً كبيراً من شيء ما."
+        },
+        {
+          "en": "space",
+          "ar": "مساحة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 163.76,
+      "end": 167.44,
+      "en": "and contain a lot of unnecessary information to a computer,",
+      "ar": "وتحتوي على الكثير من المعلومات غير الضرورية للحاسوب،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "contain",
+          "ar": "تحتوي على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتين",
+          "note": ""
+        },
+        {
+          "en": "a lot of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "عبارة كمّية تعني مقداراً كبيراً من شيء ما."
+        },
+        {
+          "en": "unnecessary",
+          "ar": "غير الضرورية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَننِسِسَري",
+          "note": "صفة تعني زائداً عن الحاجة ولا يلزم لتنفيذ المهمّة.",
+          "arMatch": "غير الضرورية"
+        },
+        {
+          "en": "information",
+          "ar": "معلومات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرميشَن",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 167.44,
+      "end": 169.28,
+      "en": "so they are compiled and made smaller",
+      "ar": "لذا تُترجَم برمجياً وتُصغَّر حجماً",
+      "note": "«compiled» أي تُحوَّل الشيفرة إلى لغة الآلة القابلة للتنفيذ.",
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "compiled",
+          "ar": "تُترجَم برمجياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبايلد",
+          "note": "مصطلح برمجي يعني تحويل الشيفرة المكتوبة بلغة بشرية إلى لغة الآلة.",
+          "arMatch": "تُترجَم برمجياً"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "made",
+          "ar": "جعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميد",
+          "note": ""
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 169.28,
+      "end": 172.8,
+      "en": "and stored in bits of ones and zeros in memory.",
+      "ar": "وتُخزَّن في بتّات من الآحاد والأصفار داخل الذاكرة.",
+      "note": "«bits of ones and zeros» النظام الثنائي الذي يفهمه الحاسوب.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "stored",
+          "ar": "تُخزَّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستورد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "bits",
+          "ar": "بتّات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِتس",
+          "note": "أصغر وحدة بيانات في الحاسوب، وتأخذ قيمة واحد أو صفر فقط.",
+          "arMatch": "بتّات"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "ones",
+          "ar": "الآحاد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَنز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "zeros",
+          "ar": "أصفار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيروز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 172.8,
+      "end": 175.44,
+      "en": "The CPU realizes that it needs instructions",
+      "ar": "يدرك المعالج أنّه يحتاج إلى تعليمات",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "realizes",
+          "ar": "يدرك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريَلايزِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاج إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "instructions",
+          "ar": "التعليمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسترَكشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 175.44,
+      "end": 177.2,
+      "en": "for how to deal with this mouse click,",
+      "ar": "حول كيفية التعامل مع نقرة الفأرة هذه،",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "deal with",
+          "ar": "التعامل مع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ديل وِذ",
+          "note": "فعل مركّب يعني معالجة حدث أو موقف محدّد."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "mouse click",
+          "ar": "نقرة الفأرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ماوس كلِك",
+          "note": "ضغطة زر الفأرة التي وصلت إلى المعالج."
+        }
+      ]
+    },
+    {
+      "start": 177.2,
+      "end": 179.6,
+      "en": "so it looks up the address for the mouse program",
+      "ar": "لذا يبحث عن عنوان برنامج الفأرة",
+      "note": "«look up» فعل مركّب يعني يبحث عن معلومة في دليل أو ذاكرة.",
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "looks up",
+          "ar": "يبحث عن",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لوكس أَب",
+          "note": "فعل مركّب يعني يبحث عن معلومة أو عنوان محدّد داخل سجلّ أو ذاكرة.",
+          "arMatch": "يبحث عن"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "address",
+          "ar": "عنوان",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَدرِس",
+          "note": "الموقع الرقمي المحدّد الذي تُخزَّن فيه بيانات أو برنامج داخل الذاكرة.",
+          "arMatch": "عنوان"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        },
+        {
+          "en": "program",
+          "ar": "برنامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرام",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 179.6,
+      "end": 184.24,
+      "en": "and sends a request to the memory subsystem for instructions stored there.",
+      "ar": "ويرسل طلباً إلى النظام الفرعي للذاكرة لجلب التعليمات المخزّنة هناك.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "sends",
+          "ar": "ترسل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِندز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "request",
+          "ar": "طلباً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِكوِست",
+          "note": "رسالة يرسلها مكوّن في الحاسوب لطلب بيانات أو خدمة من مكوّن آخر.",
+          "arMatch": "طلباً"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "memory subsystem",
+          "ar": "النظام الفرعي للذاكرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِمَري سَبسِستَم",
+          "note": "الجزء المسؤول عن تخزين البيانات والتعليمات وتزويد المعالج بها عند الطلب.",
+          "arMatch": "النظام الفرعي للذاكرة"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "instructions",
+          "ar": "التعليمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسترَكشِنز",
+          "note": ""
+        },
+        {
+          "en": "stored",
+          "ar": "تُخزَّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستورد",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 185.44,
+      "end": 187.44,
+      "en": "Each instruction in the mouse device driver",
+      "ar": "كلّ تعليمة في برنامج تشغيل الفأرة",
+      "note": "«device driver» برنامج يمكّن النظام من التحكّم في جهاز محدّد.",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "instruction",
+          "ar": "تعليمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسترَكشَن",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        },
+        {
+          "en": "device driver",
+          "ar": "برنامج تشغيل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دِڤايس درايڤَر",
+          "note": "برنامج وسيط يترجم أوامر نظام التشغيل ليتحكّم في جهاز مادي محدّد كالفأرة.",
+          "arMatch": "برنامج تشغيل"
+        }
+      ]
+    },
+    {
+      "start": 187.44,
+      "end": 189.84,
+      "en": "is duly fetched and executed.",
+      "ar": "تُجلَب وتُنفَّذ على النحو المطلوب.",
+      "note": "«duly» ظرف رسمي يعني بالطريقة الصحيحة وفي الوقت المناسب.",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "duly",
+          "ar": "على النحو المطلوب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديولي",
+          "note": "ظرف رسمي يعني على الوجه الأكمل وبالترتيب الصحيح المنتظَر.",
+          "arMatch": "على النحو المطلوب"
+        },
+        {
+          "en": "fetched",
+          "ar": "تُجلَب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِتشت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "executed",
+          "ar": "تُنفَّذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسِكيوتِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 189.84,
+      "end": 192.24,
+      "en": "And that's not nearly the end of the story,",
+      "ar": "وهذه ليست حتّى قريبةً من نهاية القصّة،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "nearly",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيرلي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "end",
+          "ar": "نهاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِند",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "story",
+          "ar": "القصّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستوري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 192.24,
+      "end": 194.72,
+      "en": "because the CPU learns that the mouse was clicked",
+      "ar": "لأنّ المعالج يعرف أنّ الفأرة قد نُقِر عليها",
+      "note": "",
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "learns",
+          "ar": "يعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِرنز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "clicked",
+          "ar": "نُقِر عليها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلِكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 194.72,
+      "end": 196.24,
+      "en": "when the cursor was over a picture",
+      "ar": "عندما كان المؤشّر فوق صورة",
+      "note": "«cursor» السهم أو المؤشّر الذي يتحرّك على الشاشة.",
+      "words": [
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cursor",
+          "ar": "المؤشّر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كِرسَر",
+          "note": "الرمز المتحرّك على الشاشة الذي يحدّد موضع الفأرة أو الكتابة.",
+          "arMatch": "المؤشّر"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "فوق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "picture",
+          "ar": "صورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكتشَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 196.24,
+      "end": 198.16,
+      "en": "of a button on the monitor screen.",
+      "ar": "لزرّ على شاشة العرض.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَتِن",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "monitor",
+          "ar": "شاشة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مونِتَر",
+          "note": ""
+        },
+        {
+          "en": "screen",
+          "ar": "الشاشة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكرين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 198.16,
+      "end": 201.28,
+      "en": "And so the CPU asks memory for the monitor program",
+      "ar": "وهكذا يطلب المعالج من الذاكرة برنامج الشاشة",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "asks",
+          "ar": "يطلب من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آسكس",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "monitor program",
+          "ar": "برنامج الشاشة",
+          "phonetic": "مونِتَر بروگرام",
+          "kind": "phrase",
+          "hard": false,
+          "arMatch": "",
+          "note": "البرنامج المسؤول عن التحكّم في عرض العناصر على شاشة الحاسوب."
+        }
+      ]
+    },
+    {
+      "start": 201.28,
+      "end": 203.6,
+      "en": "to find out what that button is.",
+      "ar": "ليكتشف ماهيّة ذلك الزرّ.",
+      "note": "«find out» فعل مركّب يعني يكتشف أو يتوصّل إلى حقيقة ما.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "find out",
+          "ar": "يكتشف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فايند أوت",
+          "note": "فعل مركّب شائع يعني يكتشف معلومة أو يتحقّق من حقيقة أمر ما.",
+          "arMatch": "يكتشف"
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَتِن",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 203.6,
+      "end": 205.68,
+      "en": "And then the CPU has to ask memory",
+      "ar": "وبعد ذلك يتعيّن على المعالج أن يطلب من الذاكرة",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "has to",
+          "ar": "يتعيّن عليه أن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاز تو",
+          "note": "عبارة تفيد الضرورة والالتزام بالقيام بفعل محدّد."
+        },
+        {
+          "en": "ask",
+          "ar": "يطلب من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آسك",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 205.68,
+      "end": 207.28,
+      "en": "for the program for the button,",
+      "ar": "البرنامج الخاص بذلك الزرّ،",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "program",
+          "ar": "برنامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرام",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَتِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 207.28,
+      "end": 210.56,
+      "en": "which means that the CPU needs the monitor program again",
+      "ar": "مما يعني أنّ المعالج يحتاج إلى برنامج الشاشة مجدّداً",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "الأمر الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاج إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "monitor program",
+          "ar": "برنامج الشاشة",
+          "phonetic": "مونِتَر بروگرام",
+          "kind": "phrase",
+          "hard": false,
+          "arMatch": "",
+          "note": "البرنامج المسؤول عن التحكّم في عرض العناصر على شاشة الحاسوب."
+        },
+        {
+          "en": "again",
+          "ar": "مجدّداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَگِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 210.56,
+      "end": 212.88,
+      "en": "to show the video associated with the button.",
+      "ar": "لإظهار الفيديو المرتبط بالزرّ.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "show",
+          "ar": "إظهار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديو",
+          "note": ""
+        },
+        {
+          "en": "associated",
+          "ar": "المرتبط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَسوشييتِد",
+          "note": "صفة تعني مرتبطاً أو مقترناً بشيء آخر وظيفياً أو منطقياً.",
+          "arMatch": "المرتبط"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَتِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 212.88,
+      "end": 215.36,
+      "en": "And so it goes, and let's just say",
+      "ar": "وهكذا دواليك، ودعنا نقول فحسب",
+      "note": "«and so it goes» تعبير يعني وتستمر السلسلة بالمنوال نفسه.",
+      "words": [
+        {
+          "en": "And so it goes",
+          "ar": "وهكذا دواليك",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "آند سو إِت گوز",
+          "note": "تعبير يُستخدم للدلالة على استمرار سلسلة متكرّرة من الأحداث بالوتيرة نفسها.",
+          "arMatch": "وهكذا دواليك"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "say",
+          "ar": "نقول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 215.36,
+      "end": 217.52,
+      "en": "that there are a lot of programs involved",
+      "ar": "إنّ هناك الكثير من البرامج المشاركة",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "a lot of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "عبارة تعني عدداً كبيراً من الأشياء."
+        },
+        {
+          "en": "programs",
+          "ar": "برامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرامز",
+          "note": ""
+        },
+        {
+          "en": "involved",
+          "ar": "المشاركة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنڤولڤد",
+          "note": "صفة تعني مشاركاً أو داخلاً في تنفيذ عملية معيّنة.",
+          "arMatch": "المشاركة"
+        }
+      ]
+    },
+    {
+      "start": 217.52,
+      "end": 219.6,
+      "en": "before you even see the button on the screen",
+      "ar": "قبل أن ترى حتّى الزرّ على الشاشة",
+      "note": "",
+      "words": [
+        {
+          "en": "before",
+          "ar": "قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِفور",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "button",
+          "ar": "الزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَتِن",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "screen",
+          "ar": "الشاشة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكرين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 219.6,
+      "end": 221.6,
+      "en": "light up when you clicked it.",
+      "ar": "يضيء عندما نقرت عليه.",
+      "note": "«light up» فعل مركّب يعني يضيء أو يتوهّج.",
+      "words": [
+        {
+          "en": "light up",
+          "ar": "يضيء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لايت أَب",
+          "note": "فعل مركّب يعني يشتعل ضوؤه أو يتغيّر لونه استجابةً للنقر.",
+          "arMatch": "يضيء"
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "clicked",
+          "ar": "نقرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلِكت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 221.6,
+      "end": 224.16,
+      "en": "So just the simple task of clicking your mouse",
+      "ar": "لذا فمجرّد المهمّة البسيطة المتمثّلة في نقر فأرتك",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "task",
+          "ar": "مهمّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تاسك",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "clicking",
+          "ar": "نقر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلِكِنگ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "mouse",
+          "ar": "فأرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماوس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 224.16,
+      "end": 227.57,
+      "en": "means visiting all the critical components of your computer's architecture:",
+      "ar": "تعني زيارة جميع المكوّنات الأساسية في معمارية حاسوبك:",
+      "note": "«computer's architecture» التصميم البنيوي لمكوّنات الحاسوب.",
+      "words": [
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "visiting",
+          "ar": "زيارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِزِتِنگ",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "critical",
+          "ar": "الأساسية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كرِتِكَل",
+          "note": "صفة تعني بالغ الأهمّية وحاسماً لعمل النظام.",
+          "arMatch": "الأساسية"
+        },
+        {
+          "en": "components",
+          "ar": "المكوّنات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبونِنتس",
+          "note": "الأجزاء أو العناصر الأساسية التي يتكوّن منها جهاز أو نظام.",
+          "arMatch": "المكوّنات"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "computer's",
+          "ar": "حاسوبك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        },
+        {
+          "en": "architecture",
+          "ar": "معمارية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آركِتِكتشَر",
+          "note": "مصطلح هندسي يعني البنية التصميمية الشاملة لنظام الحاسوب وترابط أجزائه.",
+          "arMatch": "معمارية"
+        }
+      ]
+    },
+    {
+      "start": 228.32,
+      "end": 231.36,
+      "en": "peripherals, the basic input output system,",
+      "ar": "الأجهزة الطرفية، ونظام الإدخال والإخراج الأساسي،",
+      "note": "«peripherals» الأجهزة الملحقة كالفأرة ولوحة المفاتيح.",
+      "words": [
+        {
+          "en": "peripherals",
+          "ar": "الأجهزة الطرفية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَرِفَرَلز",
+          "note": "الأجهزة الخارجية الموصولة بالحاسوب مثل الفأرة ولوحة المفاتيح والشاشة.",
+          "arMatch": "الأجهزة الطرفية"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "basic input output system",
+          "ar": "نظام الإدخال والإخراج الأساسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بيسِك إِنبوت أوتبوت سِستَم",
+          "note": "النظام الأساسي الذي يدير تواصل الحاسوب مع أجهزته الطرفية.",
+          "arMatch": "نظام الإدخال والإخراج الأساسي"
+        }
+      ]
+    },
+    {
+      "start": 231.36,
+      "end": 235.41,
+      "en": "the CPU, programs, and memory, and not one gremlin.",
+      "ar": "والمعالج، والبرامج، والذاكرة، ولا كائن خرافي واحد.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي بي يو",
+          "note": ""
+        },
+        {
+          "en": "programs",
+          "ar": "برامج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروگرامز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "gremlin",
+          "ar": "كائن خرافي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرِملِن",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

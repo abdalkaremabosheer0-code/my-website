@@ -1,0 +1,4027 @@
+{
+  "id": "how-statistics-can-be-misleading",
+  "order": 78,
+  "ytId": "sxYrzzy3cq8",
+  "title": "How Statistics Can Be Misleading — Mark Liddell",
+  "titleAr": "كيف يمكن للإحصائيات أن تكون مضللة؟ — مارك ليدل",
+  "category": "news",
+  "credit": "TED-Ed / Mark Liddell",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "يشرح هذا الدرس من TED-Ed كيف يمكن للإحصائيات أن تقودنا إلى استنتاجات معاكسة تماماً للواقع من خلال ظاهرة «مفارقة سيمبسون». عبر أمثلة واقعية من المستشفيات ودراسات التدخين وأحكام القضاء، يوضّح مارك ليدل أهمية كشف «المتغيّر الكامن» قبل الثقة بالأرقام الإجمالية.",
+  "learnAr": [
+    "مصطلحات إحصائية وتحليلية أساسية مثل lurking variable وaggregated data وsurvival rate",
+    "أفعال مركّبة وتعابير إنجليزية طبيعية مثل upside down وstumbled upon وpops up وfalling for",
+    "فهم أسلوب عرض الحجج والأمثلة الواقعية في اللغة الإنجليزية الأكاديمية والإعلامية",
+    "التدرّب على الربط الصوتي في الكلام المتصل وتخفيف حروف الجر أثناء التظليل"
+  ],
+  "keyPhrases": [
+    {
+      "en": "upside down",
+      "ar": "رأساً على عقب"
+    },
+    {
+      "en": "stumbled upon",
+      "ar": "عثر عليه مصادفةً"
+    },
+    {
+      "en": "lurking variable",
+      "ar": "المتغيّر الكامن"
+    },
+    {
+      "en": "pops up",
+      "ar": "يظهر فجأةً"
+    },
+    {
+      "en": "from time to time",
+      "ar": "من حين لآخر"
+    },
+    {
+      "en": "on average",
+      "ar": "في المتوسط"
+    },
+    {
+      "en": "falling for",
+      "ar": "الوقوع في فخّ / الانخداع"
+    },
+    {
+      "en": "one-size-fits-all",
+      "ar": "حلّ واحد يصلح للجميع"
+    }
+  ],
+  "connected": [
+    {
+      "en": "out of → ou-tuv",
+      "ar": "ربط t في out مع of بصوت خفيف وسريع"
+    },
+    {
+      "en": "looks like → look-slike",
+      "ar": "دمج صوت s في نهاية looks مع بداية like بسلاسة"
+    },
+    {
+      "en": "stumbled upon → stum-bul-duh-pon",
+      "ar": "وصل نهاية stumbled مباشرة مع بداية upon دون توقف"
+    },
+    {
+      "en": "pops up → pop-sup",
+      "ar": "ربط صوت s في pops مع بداية up ككلمة واحدة"
+    },
+    {
+      "en": "on average → o-na-vrij",
+      "ar": "ربط n في on مع بداية average في النطق المتصل"
+    },
+    {
+      "en": "falling for → faw-ling-fer",
+      "ar": "تخفيف for إلى fer في الكلام السريع"
+    }
+  ],
+  "tags": [
+    "statistics",
+    "critical thinking",
+    "data",
+    "math",
+    "TED-Ed"
+  ],
+  "lines": [
+    {
+      "start": 6.6,
+      "end": 9.8,
+      "en": "Statistics are persuasive, so much so",
+      "ar": "الإحصائيات مقنعة للغاية، لدرجة أن",
+      "note": "so much so تعني «لدرجة كبيرة أن» لبيان شدّة الأثر.",
+      "words": [
+        {
+          "en": "Statistics",
+          "ar": "الإحصائيات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الإحصائيات",
+          "phonetic": "stəˈtɪstɪks",
+          "note": "علم جمع البيانات الرقمية وتحليلها لاستخلاص نتائج."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "persuasive",
+          "ar": "مقنعة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مقنعة",
+          "phonetic": "pərˈsweɪsɪv",
+          "note": "صفة تعني «قادر على الإقناع والتأثير في الرأي»."
+        },
+        {
+          "en": "so much so",
+          "ar": "لدرجة أن / إلى حدّ كبير",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني «إلى حدّ كبير بحيث يترتب عليه كذا»."
+        }
+      ]
+    },
+    {
+      "start": 9.8,
+      "end": 12.92,
+      "en": "that people, organizations, and whole countries",
+      "ar": "الناس والمنظمات وبلداناً بأكملها",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "people",
+          "ar": "الناس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "organizations",
+          "ar": "المنظمات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "whole",
+          "ar": "بأكملها / كاملة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "countries",
+          "ar": "البلدان / الدول",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 12.92,
+      "end": 17.48,
+      "en": "base some of their most important decisions on organized data.",
+      "ar": "تبني بعض أهم قراراتها على بيانات منظّمة.",
+      "note": "base ... on تعني «يبني قراراً أو رأياً على أساس معيّن».",
+      "words": [
+        {
+          "en": "base",
+          "ar": "تبني / تؤسّس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "أكثر / أهم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "important",
+          "ar": "مهمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "decisions",
+          "ar": "قرارات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "organized",
+          "ar": "منظّمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 17.48,
+      "end": 19.32,
+      "en": "But there's a problem with that.",
+      "ar": "لكن هناك مشكلة في ذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there's",
+          "ar": "هناك (اختصار there is)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "مشكلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "في / مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 19.32,
+      "end": 23.32,
+      "en": "Any set of statistics might have something lurking inside it,",
+      "ar": "أي مجموعة إحصائيات قد يتربّص بداخلها شيء ما،",
+      "note": "lurking توحي بشيء خفيّ ينتظر في الظلّ ليُحدث مفاجأة.",
+      "words": [
+        {
+          "en": "Any",
+          "ar": "أي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "set",
+          "ar": "مجموعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "statistics",
+          "ar": "الإحصائيات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "might",
+          "ar": "قد / ربما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "تحتوي على / لديها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lurking",
+          "ar": "يتربّص / كامن في الخفاء",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يتربّص",
+          "phonetic": "ˈlɜːrkɪŋ",
+          "note": "فعل يعني «يختبئ أو يكمن بصمت» وغالباً لشيء خفيّ مؤثّر."
+        },
+        {
+          "en": "inside",
+          "ar": "داخل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ها (تعود على المجموعة)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 23.32,
+      "end": 27.28,
+      "en": "something that can turn the results completely upside down.",
+      "ar": "شيء يمكنه أن يقلب النتائج رأساً على عقب تماماً.",
+      "note": "turn ... upside down تعبير مجازي يعني «يقلب الأمر تماماً».",
+      "words": [
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنه أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "turn",
+          "ar": "يقلب / يحوّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "results",
+          "ar": "النتائج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "completely",
+          "ar": "تماماً / كلياً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "upside down",
+          "ar": "رأساً على عقب",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "رأساً على عقب",
+          "phonetic": "ˌʌpsaɪd ˈdaʊn",
+          "note": "تعبير شائع يعني قلب شيء أو عكس نتيجته بالكامل."
+        }
+      ]
+    },
+    {
+      "start": 27.28,
+      "end": 30.0,
+      "en": "For example, imagine you need to choose between",
+      "ar": "على سبيل المثال، تخيّل أنك بحاجة للاختيار بين",
+      "note": "",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة انتقالية شائعة لتقديم مثال توضيحي."
+        },
+        {
+          "en": "imagine",
+          "ar": "تخيّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى / أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choose",
+          "ar": "تختار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 30.0,
+      "end": 33.56,
+      "en": "two hospitals for an elderly relative's surgery.",
+      "ar": "مستشفيين لإجراء جراحة لقريبة مسنّة.",
+      "note": "",
+      "words": [
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hospitals",
+          "ar": "مستشفيين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل / لإجراء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "elderly",
+          "ar": "مسنّ / كبير في السن",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مسنّة",
+          "phonetic": "ˈeldərli",
+          "note": "صفة مهذّبة لوصف كبار السنّ."
+        },
+        {
+          "en": "relative's",
+          "ar": "قريب / قريبة (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surgery",
+          "ar": "عملية جراحية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جراحة",
+          "phonetic": "ˈsɜːrdʒəri",
+          "note": "عملية طبية جراحية تُجرى في المستشفى."
+        }
+      ]
+    },
+    {
+      "start": 33.56,
+      "end": 36.72,
+      "en": "Out of each hospital's last 1,000 patients,",
+      "ar": "من بين آخر ألف مريض في كل مستشفى،",
+      "note": "",
+      "words": [
+        {
+          "en": "Out of",
+          "ar": "من بين / من أصل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم لبيان نسبة جزء من مجموع كليّ."
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hospital's",
+          "ar": "المستشفى (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "last",
+          "ar": "آخر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1,000 patients",
+          "ar": "ألف مريض",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب عددي يشير إلى عيّنة من ألف مريض."
+        }
+      ]
+    },
+    {
+      "start": 36.72,
+      "end": 42.88,
+      "en": "900 survived at Hospital A, while only 800 survived at Hospital B.",
+      "ar": "نجا 900 في المستشفى أ، بينما نجا 800 فقط في المستشفى ب.",
+      "note": "",
+      "words": [
+        {
+          "en": "900",
+          "ar": "تسعمئة (900)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "survived",
+          "ar": "نجا / ظلّ على قيد الحياة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نجا",
+          "phonetic": "sərˈvaɪvd",
+          "note": "الماضي من survive بمعنى «ينجو من مرض أو خطر»."
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "A",
+          "ar": "أ (الرمز A)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "while",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "800",
+          "ar": "ثمانمئة (800)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "B",
+          "ar": "ب (الرمز B)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 42.88,
+      "end": 46.04,
+      "en": "So it looks like Hospital A is the better choice.",
+      "ar": "لذا يبدو أن المستشفى أ هو الخيار الأفضل.",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "الأمر (ضمير غير شخصي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "looks like",
+          "ar": "يبدو أن / يبدو كأنه",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يومي شائع يعني «يظهر من الوهلة الأولى أن»."
+        },
+        {
+          "en": "Hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "A",
+          "ar": "أ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو / يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better",
+          "ar": "الأفضل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choice",
+          "ar": "الخيار",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 46.04,
+      "end": 48.88,
+      "en": "But before you make your decision, remember that",
+      "ar": "لكن قبل أن تتخذ قرارك، تذكّر أن",
+      "note": "نقول بالإنجليزية make a decision لا do a decision.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "before",
+          "ar": "قبل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "make your decision",
+          "ar": "تتخذ قرارك",
+          "hard": false,
+          "kind": "word",
+          "note": "متلازمة لفظية ثابتة: الفعل make يأتي مع decision."
+        },
+        {
+          "en": "remember",
+          "ar": "تذكّر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 48.88,
+      "end": 53.72,
+      "en": "not all patients arrive at the hospital with the same level of health.",
+      "ar": "ليس كل المرضى يصلون إلى المستشفى بالمستوى الصحي نفسه.",
+      "note": "",
+      "words": [
+        {
+          "en": "not",
+          "ar": "ليس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "كل / جميع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patients",
+          "ar": "المرضى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arrive",
+          "ar": "يصلون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "ب (حرف جر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "same",
+          "ar": "نفس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "level",
+          "ar": "مستوى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "health",
+          "ar": "الصحة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 53.72,
+      "end": 57.12,
+      "en": "And if we divide each hospital's last 1,000 patients",
+      "ar": "وإذا قسّمنا آخر ألف مريض في كل مستشفى",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "divide",
+          "ar": "نقسّم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hospital's",
+          "ar": "المستشفى (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "last",
+          "ar": "آخر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1,000 patients",
+          "ar": "ألف مريض",
+          "hard": false,
+          "kind": "word",
+          "note": "يشير إلى مجموعة الألف مريض الأخيرة في كل مستشفى."
+        }
+      ]
+    },
+    {
+      "start": 57.12,
+      "end": 59.32,
+      "en": "into those who arrived in good health",
+      "ar": "إلى أولئك الذين وصلوا بصحة جيدة",
+      "note": "",
+      "words": [
+        {
+          "en": "into",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "those",
+          "ar": "أولئك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "who",
+          "ar": "الذين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arrived",
+          "ar": "وصلوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in good health",
+          "ar": "بصحة جيدة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع لوصف الحالة الصحية السليمة."
+        }
+      ]
+    },
+    {
+      "start": 59.32,
+      "end": 61.32,
+      "en": "and those who arrived in poor health,",
+      "ar": "وأولئك الذين وصلوا بصحة متدهورة،",
+      "note": "in poor health تعني «بصحة ضعيفة أو متدهورة» لا «فقيرة».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "those",
+          "ar": "أولئك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "who",
+          "ar": "الذين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arrived",
+          "ar": "وصلوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in poor health",
+          "ar": "بصحة متدهورة / ضعيفة",
+          "hard": false,
+          "kind": "word",
+          "note": "تأتي poor هنا بمعنى «ضعيف أو متردٍّ» وليس فقيراً مادياً."
+        }
+      ]
+    },
+    {
+      "start": 61.32,
+      "end": 64.08,
+      "en": "the picture starts to look very different.",
+      "ar": "تأخذ الصورة في التغيّر تماماً.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "picture",
+          "ar": "الصورة / المشهد العام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "starts to",
+          "ar": "تبدأ في أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب فعلي شائع لبيان بداية تغيّر أو تحوّل."
+        },
+        {
+          "en": "look",
+          "ar": "تبدو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "very",
+          "ar": "جداً / تماماً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 64.08,
+      "end": 68.12,
+      "en": "Hospital A had only 100 patients who arrived in poor health,",
+      "ar": "لم يستقبل المستشفى أ سوى 100 مريض وصلوا بصحة متدهورة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "A",
+          "ar": "أ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "had",
+          "ar": "كان لديه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "only",
+          "ar": "فقط / سوى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "100",
+          "ar": "مئة (100)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patients",
+          "ar": "مريض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "who",
+          "ar": "الذين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arrived",
+          "ar": "وصلوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in poor health",
+          "ar": "بصحة متدهورة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يصف المرضى ذوي الحالة الصحية الحرجة عند الوصول."
+        }
+      ]
+    },
+    {
+      "start": 68.12,
+      "end": 72.36,
+      "en": "of which 30 survived, but Hospital B had 400,",
+      "ar": "نجا منهم 30، بينما كان لدى المستشفى ب 400 مريض،",
+      "note": "of which تعني «منهم / من بينها» وتُستخدم في الأسلوب الرسمي.",
+      "words": [
+        {
+          "en": "of which",
+          "ar": "منهم / من بينها",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب ربط رسمي للإشارة إلى جزء من مجموعة سابقة."
+        },
+        {
+          "en": "30",
+          "ar": "ثلاثون (30)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "survived",
+          "ar": "نجا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن / بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "B",
+          "ar": "ب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "had",
+          "ar": "كان لديه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "400",
+          "ar": "أربعمئة (400)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 72.36,
+      "end": 75.0,
+      "en": "and they were able to save 210.",
+      "ar": "وتمكنوا من إنقاذ 210 منهم.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هم (طاقم المستشفى)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "were",
+          "ar": "كانوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "able to",
+          "ar": "قادرين على / تمكنوا من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعادل could للدلالة على القدرة أو النجاح في فعل."
+        },
+        {
+          "en": "save",
+          "ar": "إنقاذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "210",
+          "ar": "مئتين وعشرة (210)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 75.0,
+      "end": 77.24,
+      "en": "So Hospital B is the better choice",
+      "ar": "لذا فالمستشفى ب هو الخيار الأفضل",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "B",
+          "ar": "ب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better",
+          "ar": "الأفضل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choice",
+          "ar": "الخيار",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 77.24,
+      "end": 80.76,
+      "en": "for patients who arrive at hospital in poor health,",
+      "ar": "للمرضى الذين يصلون إلى المستشفى بصحة متدهورة،",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "ل / بالنسبة إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patients",
+          "ar": "المرضى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "who",
+          "ar": "الذين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arrive",
+          "ar": "يصلون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in poor health",
+          "ar": "بصحة متدهورة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يصف الحالة الصحية السيئة عند دخول المستشفى."
+        }
+      ]
+    },
+    {
+      "start": 80.76,
+      "end": 84.64,
+      "en": "with a survival rate of 52.5%.",
+      "ar": "بمعدل نجاة يبلغ 52.5%.",
+      "note": "",
+      "words": [
+        {
+          "en": "with",
+          "ar": "ب (حرف جر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "survival rate",
+          "ar": "معدل النجاة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بمعدل نجاة",
+          "phonetic": "sərˈvaɪvəl reɪt",
+          "note": "مصطلح إحصائي وطبي يشير إلى نسبة من ينجون من حالة أو علاج."
+        },
+        {
+          "en": "of 52.5%",
+          "ar": "يبلغ 52.5%",
+          "hard": false,
+          "kind": "word",
+          "note": "نسبة مئوية: تُقرأ بالإنجليزية fifty-two point five percent."
+        }
+      ]
+    },
+    {
+      "start": 84.64,
+      "end": 86.72,
+      "en": "And what if your relative's health is good",
+      "ar": "وماذا لو كانت صحة قريبتك جيدة",
+      "note": "what if تُستخدم لطرح افتراض أو سيناريو بديل.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what if",
+          "ar": "ماذا لو",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة سؤال افتراضي تعني «ما النتيجة لو حدث كذا؟»."
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "relative's",
+          "ar": "قريبتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "health",
+          "ar": "صحة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "good",
+          "ar": "جيدة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 86.72,
+      "end": 88.48,
+      "en": "when she arrives at the hospital?",
+      "ar": "عندما تصل إلى المستشفى؟",
+      "note": "",
+      "words": [
+        {
+          "en": "when",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "she",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arrives",
+          "ar": "تصل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 88.48,
+      "end": 92.2,
+      "en": "Strangely enough, Hospital B is still the better choice,",
+      "ar": "الغريب في الأمر أن المستشفى ب لا يزال الخيار الأفضل،",
+      "note": "Strangely enough تعني «ومن الغريب أن» لتقديم مفاجأة.",
+      "words": [
+        {
+          "en": "Strangely enough",
+          "ar": "الغريب في الأمر / من الغريب أن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "الغريب في الأمر",
+          "phonetic": "ˈstreɪndʒli ɪˈnʌf",
+          "note": "تعبير شائع يُمهّد لحقيقة مفاجئة أو غير متوقعة."
+        },
+        {
+          "en": "Hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "B",
+          "ar": "ب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "still",
+          "ar": "لا يزال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better",
+          "ar": "الأفضل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choice",
+          "ar": "الخيار",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 92.2,
+      "end": 95.56,
+      "en": "with a survival rate of over 98%.",
+      "ar": "بمعدل نجاة يتجاوز 98%.",
+      "note": "",
+      "words": [
+        {
+          "en": "with",
+          "ar": "ب (حرف جر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "survival rate",
+          "ar": "معدل نجاة",
+          "hard": false,
+          "kind": "word",
+          "note": "نسبة الناجين من إجمالي المرضى في هذه الفئة."
+        },
+        {
+          "en": "of",
+          "ar": "من / يبلغ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "over 98%",
+          "ar": "أكثر من 98%",
+          "hard": false,
+          "kind": "word",
+          "note": "تعني أكثر من 98 بالمئة، وتُقرأ over ninety-eight percent."
+        }
+      ]
+    },
+    {
+      "start": 95.56,
+      "end": 99.04,
+      "en": "So how can Hospital A have a better overall survival rate",
+      "ar": "فكيف يمكن للمستشفى أ أن يحقق معدل نجاة إجمالياً أفضل",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Hospital A",
+          "ar": "المستشفى أ",
+          "hard": false,
+          "kind": "word",
+          "note": "يشير إلى المستشفى الأول في المثال."
+        },
+        {
+          "en": "have",
+          "ar": "أن يكون لديه / يحقق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better",
+          "ar": "أفضل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "overall",
+          "ar": "إجمالي / عام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إجمالياً",
+          "phonetic": "ˌoʊvərˈɔːl",
+          "note": "صفة تعني «كليّ أو شامل لجميع الفئات معاً»."
+        },
+        {
+          "en": "survival rate",
+          "ar": "معدل نجاة",
+          "hard": false,
+          "kind": "word",
+          "note": "نسبة النجاة المحسوبة على المجموع الكلي للمرضى."
+        }
+      ]
+    },
+    {
+      "start": 99.04,
+      "end": 101.4,
+      "en": "if Hospital B has better survival rates",
+      "ar": "إذا كان المستشفى ب يحقق معدلات نجاة أفضل",
+      "note": "",
+      "words": [
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Hospital",
+          "ar": "المستشفى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "B",
+          "ar": "ب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "لديه / يحقق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better",
+          "ar": "أفضل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "survival rates",
+          "ar": "معدلات نجاة",
+          "hard": false,
+          "kind": "word",
+          "note": "جمع survival rate، أي نسب النجاة في كل فئة على حدة."
+        }
+      ]
+    },
+    {
+      "start": 101.4,
+      "end": 104.88,
+      "en": "for patients in each of the two groups?",
+      "ar": "للمرضى في كلٍّ من المجموعتين؟",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "ل / بالنسبة إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patients",
+          "ar": "المرضى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "groups",
+          "ar": "المجموعتين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 104.88,
+      "end": 108.68,
+      "en": "What we've stumbled upon is a case of Simpson's paradox,",
+      "ar": "ما عثرنا عليه مصادفةً هو حالة من مفارقة سيمبسون،",
+      "note": "stumble upon فعل مركّب يعني «يعثر على شيء بالصدفة».",
+      "words": [
+        {
+          "en": "What",
+          "ar": "ما / الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we've",
+          "ar": "نحن قد (اختصار we have)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "stumbled upon",
+          "ar": "عثرنا عليه مصادفةً",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "عثرنا عليه مصادفةً",
+          "phonetic": "ˈstʌmbəld əˈpɑːn",
+          "note": "فعل مركّب يعني اكتشاف شيء أو الوقوع عليه دون قصد مسبق."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "case",
+          "ar": "حالة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Simpson's paradox",
+          "ar": "مفارقة سيمبسون",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مفارقة سيمبسون",
+          "phonetic": "ˈsɪmpsənz ˈpærədɑːks",
+          "note": "ظاهرة إحصائية تنعكس فيها النتيجة عند تقسيم البيانات إلى فئات."
+        }
+      ]
+    },
+    {
+      "start": 108.68,
+      "end": 110.56,
+      "en": "where the same set of data can appear",
+      "ar": "حيث يمكن لمجموعة البيانات نفسها أن تبدو",
+      "note": "",
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "same",
+          "ar": "نفس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "set",
+          "ar": "مجموعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "appear",
+          "ar": "تبدو / تظهر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 110.56,
+      "end": 114.52,
+      "en": "to show opposite trends depending on how it's grouped.",
+      "ar": "وكأنها تُظهر اتجاهات متعاكسة اعتماداً على طريقة تجميعها.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "show",
+          "ar": "تُظهر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "opposite",
+          "ar": "متعاكسة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "trends",
+          "ar": "اتجاهات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اتجاهات",
+          "phonetic": "trendz",
+          "note": "جمع trend، وتعني في الإحصاء «المسار أو النمط العام للبيانات»."
+        },
+        {
+          "en": "depending on",
+          "ar": "اعتماداً على / بحسب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير ربط شائع يعني أن النتيجة تتوقف على عامل معيّن."
+        },
+        {
+          "en": "how",
+          "ar": "كيف / طريقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "هي (اختصار it is)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "grouped",
+          "ar": "مجمّعة / مصنّفة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 114.52,
+      "end": 118.92,
+      "en": "This often occurs when aggregated data hides a conditional variable,",
+      "ar": "غالباً ما يحدث هذا حين تُخفي البيانات المجمّعة متغيّراً شرطياً،",
+      "note": "aggregated data تعني «البيانات المجمّعة ككتلة واحدة».",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "occurs",
+          "ar": "يحدث",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يحدث",
+          "phonetic": "əˈkɜːrz",
+          "note": "فعل رسمي مرادف لكلمة happens بمعنى «يقع أو يحدث»."
+        },
+        {
+          "en": "when",
+          "ar": "عندما / حين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "aggregated",
+          "ar": "مجمّعة / مدمجة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المجمّعة",
+          "phonetic": "ˈæɡrɪɡeɪtɪd",
+          "note": "صفة تعني «مجموع معاً في إجمالي واحد» دون تفصيل الفئات."
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hides",
+          "ar": "تُخفي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "conditional",
+          "ar": "شرطي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "شرطياً",
+          "phonetic": "kənˈdɪʃənəl",
+          "note": "صفة تعني «مرتبط بشرط أو فئة محددة»."
+        },
+        {
+          "en": "variable",
+          "ar": "متغيّر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متغيّراً",
+          "phonetic": "ˈveriəbl",
+          "note": "عنصر أو عامل قابل للتغيّر ويؤثر في نتائج الدراسة."
+        }
+      ]
+    },
+    {
+      "start": 118.92,
+      "end": 121.24,
+      "en": "sometimes known as a lurking variable,",
+      "ar": "يُعرف أحياناً باسم «المتغيّر الكامن»،",
+      "note": "",
+      "words": [
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "known as",
+          "ar": "يُعرف باسم / يُسمّى",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع لتقديم اسم بديل أو مصطلح معروف لشيء ما."
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lurking variable",
+          "ar": "المتغيّر الكامن / الخفيّ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المتغيّر الكامن",
+          "phonetic": "ˈlɜːrkɪŋ ˈveriəbl",
+          "note": "مصطلح إحصائي لعامل خفيّ غير ظاهر في الجدول لكنه يغيّر النتيجة."
+        }
+      ]
+    },
+    {
+      "start": 121.24,
+      "end": 126.52,
+      "en": "which is a hidden additional factor that significantly influences results.",
+      "ar": "وهو عامل إضافي خفيّ يؤثر بشكل كبير في النتائج.",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "والذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hidden",
+          "ar": "خفيّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "additional",
+          "ar": "إضافي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "factor",
+          "ar": "عامل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "significantly",
+          "ar": "بشكل كبير / ملحوظ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بشكل كبير",
+          "phonetic": "sɪɡˈnɪfɪkəntli",
+          "note": "ظرف يعني «بدرجة كبيرة ومؤثّرة»."
+        },
+        {
+          "en": "influences",
+          "ar": "يؤثر في",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يؤثر",
+          "phonetic": "ˈɪnfluənsɪz",
+          "note": "فعل يعني «يُحدث أثراً في نتيجة أو قرار»."
+        },
+        {
+          "en": "results",
+          "ar": "النتائج",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 126.52,
+      "end": 130.2,
+      "en": "Here, the hidden factor is the relative proportion of patients",
+      "ar": "هنا، العامل الخفيّ هو النسبة المتفاوتة للمرضى",
+      "note": "",
+      "words": [
+        {
+          "en": "Here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hidden",
+          "ar": "الخفيّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "factor",
+          "ar": "العامل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "relative",
+          "ar": "نسبية / متفاوتة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "proportion",
+          "ar": "نسبة / حصة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "النسبة",
+          "phonetic": "prəˈpɔːrʃən",
+          "note": "اسم يعني «النسبة أو المقدار النسبي لجزء من الكل»."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patients",
+          "ar": "المرضى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 130.2,
+      "end": 133.12,
+      "en": "who arrive in good or poor health.",
+      "ar": "الذين يصلون بصحة جيدة أو متدهورة.",
+      "note": "",
+      "words": [
+        {
+          "en": "who",
+          "ar": "الذين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arrive",
+          "ar": "يصلون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "good",
+          "ar": "جيدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "poor",
+          "ar": "متدهورة / ضعيفة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "health",
+          "ar": "صحة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 133.12,
+      "end": 136.4,
+      "en": "Simpson's paradox isn't just a hypothetical scenario.",
+      "ar": "مفارقة سيمبسون ليست مجرد سيناريو افتراضي.",
+      "note": "",
+      "words": [
+        {
+          "en": "Simpson's paradox",
+          "ar": "مفارقة سيمبسون",
+          "hard": false,
+          "kind": "word",
+          "note": "المفارقة الإحصائية التي تنقلب فيها النتيجة عند تفصيل الفئات."
+        },
+        {
+          "en": "isn't",
+          "ar": "ليست (اختصار is not)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hypothetical",
+          "ar": "افتراضي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "افتراضي",
+          "phonetic": "ˌhaɪpəˈθetɪkəl",
+          "note": "صفة تعني «مفترض نظرياً وليس واقعياً بالضرورة»."
+        },
+        {
+          "en": "scenario",
+          "ar": "سيناريو / موقف متخيّل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "سيناريو",
+          "phonetic": "səˈnerioʊ",
+          "note": "تسلسل أحداث أو موقف محتمل يُطرح للشرح أو التخطيط."
+        }
+      ]
+    },
+    {
+      "start": 136.4,
+      "end": 137.8,
+      "en": "It pops up from time to time",
+      "ar": "إنها تظهر فجأةً من حين لآخر",
+      "note": "pop up تعني «يظهر فجأة»، وfrom time to time تعني «أحياناً».",
+      "words": [
+        {
+          "en": "It",
+          "ar": "إنها (تعود على المفارقة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pops up",
+          "ar": "تظهر فجأةً / تبرز",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تظهر فجأةً",
+          "phonetic": "pɑːps ʌp",
+          "note": "فعل مركّب حيوي يعني «يظهر بشكل غير متوقع»."
+        },
+        {
+          "en": "from time to time",
+          "ar": "من حين لآخر",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "من حين لآخر",
+          "phonetic": "frʌm taɪm tuː taɪm",
+          "note": "تعبير شائع مرادف لكلمة occasionally بمعنى «بين فترة وأخرى»."
+        }
+      ]
+    },
+    {
+      "start": 137.8,
+      "end": 142.12,
+      "en": "in the real world, sometimes in important contexts.",
+      "ar": "في العالم الحقيقي، وأحياناً في سياقات مهمة.",
+      "note": "",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "real",
+          "ar": "الحقيقي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "world",
+          "ar": "العالم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "important",
+          "ar": "مهمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "contexts",
+          "ar": "سياقات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "سياقات",
+          "phonetic": "ˈkɑːnteksts",
+          "note": "جمع context، أي الظروف أو المجالات التي يرد فيها أمر ما."
+        }
+      ]
+    },
+    {
+      "start": 142.12,
+      "end": 145.2,
+      "en": "One study in the UK appeared to show that smokers",
+      "ar": "أظهرت إحدى الدراسات في المملكة المتحدة ظاهرياً أن المدخنين",
+      "note": "appeared to show توحي بأن النتيجة ظاهرية وليست حقيقية.",
+      "words": [
+        {
+          "en": "One",
+          "ar": "إحدى / واحدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "study",
+          "ar": "دراسة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "UK",
+          "ar": "المملكة المتحدة (بريطانيا)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "appeared to",
+          "ar": "بدت وكأنها / أظهرت ظاهرياً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى انطباع ظاهري قد يكون مضللاً."
+        },
+        {
+          "en": "show",
+          "ar": "تُظهر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "smokers",
+          "ar": "المدخنين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 145.2,
+      "end": 149.48,
+      "en": "had a higher survival rate than non-smokers over a 20-year time period.",
+      "ar": "حققوا معدل نجاة أعلى من غير المدخنين على مدى فترة 20 عاماً.",
+      "note": "",
+      "words": [
+        {
+          "en": "had",
+          "ar": "كان لديهم / حققوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "higher",
+          "ar": "أعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "survival rate",
+          "ar": "معدل نجاة",
+          "hard": false,
+          "kind": "word",
+          "note": "نسبة من بقوا على قيد الحياة خلال مدة الدراسة."
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "non-smokers",
+          "ar": "غير المدخنين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "over",
+          "ar": "على مدى / خلال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "20-year",
+          "ar": "مدتها 20 عاماً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time period",
+          "ar": "فترة زمنية",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يشير إلى مدة زمنية محددة."
+        }
+      ]
+    },
+    {
+      "start": 150.0,
+      "end": 153.52,
+      "en": "That is, until dividing the participants by age group",
+      "ar": "ذلك إلى أن كشف تقسيم المشاركين حسب الفئة العمرية",
+      "note": "That is, until... أسلوب استدراك لقلب الفكرة السابقة.",
+      "words": [
+        {
+          "en": "That is",
+          "ar": "هذا / أعني",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة استدراك وتوضيح تمهّد لتصحيح الانطباع السابق."
+        },
+        {
+          "en": "until",
+          "ar": "حتى / إلى أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dividing",
+          "ar": "تقسيم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "participants",
+          "ar": "المشاركين",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المشاركين",
+          "phonetic": "pɑːrˈtɪsɪpənts",
+          "note": "الأشخاص الذين شاركوا في الدراسة أو التجربة."
+        },
+        {
+          "en": "by",
+          "ar": "حسب / وفقاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "age group",
+          "ar": "الفئة العمرية",
+          "hard": false,
+          "kind": "word",
+          "note": "تصنيف الأشخاص في شرائح حسب أعمارهم."
+        }
+      ]
+    },
+    {
+      "start": 153.52,
+      "end": 157.64,
+      "en": "showed that the non-smokers were significantly older on average,",
+      "ar": "أن غير المدخنين كانوا أكبر سناً بكثير في المتوسط،",
+      "note": "",
+      "words": [
+        {
+          "en": "showed",
+          "ar": "أظهر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "non-smokers",
+          "ar": "غير المدخنين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "were",
+          "ar": "كانوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "significantly",
+          "ar": "بكثير / بشكل ملحوظ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "older",
+          "ar": "أكبر سناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on average",
+          "ar": "في المتوسط",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "في المتوسط",
+          "phonetic": "ɑːn ˈævərɪdʒ",
+          "note": "تعبير شائع جداً يُستخدم عند الحديث عن المعدّل العام."
+        }
+      ]
+    },
+    {
+      "start": 157.64,
+      "end": 160.96,
+      "en": "and thus more likely to die during the trial period,",
+      "ar": "وبالتالي كانوا أكثر عرضة للوفاة خلال فترة التجربة،",
+      "note": "thus رابط رسمي يعادل therefore ويعني «وبالتالي».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thus",
+          "ar": "وبالتالي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وبالتالي",
+          "phonetic": "ðʌs",
+          "note": "رابط رسمي موجز يعني «نتيجةً لذلك»."
+        },
+        {
+          "en": "more likely",
+          "ar": "أكثر عرضة / أكثر احتمالاً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع لبيان ارتفاع احتمالية وقوع أمر ما."
+        },
+        {
+          "en": "to",
+          "ar": "أن / إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "die",
+          "ar": "يموتوا / يتوفّوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "during",
+          "ar": "خلال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "trial",
+          "ar": "التجربة / الدراسة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التجربة",
+          "phonetic": "ˈtraɪəl",
+          "note": "تعني هنا «تجربة علمية أو سريرية» لا محاكمة قضائية."
+        },
+        {
+          "en": "period",
+          "ar": "فترة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 160.96,
+      "end": 164.84,
+      "en": "precisely because they were living longer in general.",
+      "ar": "تحديداً لأنهم كانوا يعيشون عمراً أطول بوجه عام.",
+      "note": "",
+      "words": [
+        {
+          "en": "precisely",
+          "ar": "تحديداً / بالضبط",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تحديداً",
+          "phonetic": "prɪˈsaɪsli",
+          "note": "ظرف للتأكيد الدقيق بمعنى «على وجه التحديد»."
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "were",
+          "ar": "كانوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "living",
+          "ar": "يعيشون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "longer",
+          "ar": "مدة أطول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in general",
+          "ar": "بوجه عام / عموماً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني «بشكل عام دون الدخول في استثناءات»."
+        }
+      ]
+    },
+    {
+      "start": 164.84,
+      "end": 167.24,
+      "en": "Here, the age groups are the lurking variable",
+      "ar": "هنا، الفئات العمرية هي المتغيّر الكامن",
+      "note": "",
+      "words": [
+        {
+          "en": "Here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "age groups",
+          "ar": "الفئات العمرية",
+          "hard": false,
+          "kind": "word",
+          "note": "شرائح الأعمار التي قُسّم المشاركون إليها."
+        },
+        {
+          "en": "are",
+          "ar": "هي / تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lurking variable",
+          "ar": "المتغيّر الكامن",
+          "hard": false,
+          "kind": "word",
+          "note": "العامل الخفيّ الذي كان يغيّر دلالة الأرقام الإجمالية."
+        }
+      ]
+    },
+    {
+      "start": 167.24,
+      "end": 170.48,
+      "en": "and are vital to correctly interpret the data.",
+      "ar": "وهي ضرورية للغاية لتفسير البيانات بشكل صحيح.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "vital",
+          "ar": "ضرورية للغاية / حيوية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ضرورية للغاية",
+          "phonetic": "ˈvaɪtəl",
+          "note": "صفة قوية تعني «بالغ الأهمية ولا غنى عنه»."
+        },
+        {
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "correctly",
+          "ar": "بشكل صحيح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "interpret",
+          "ar": "تفسير / تأويل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لتفسير",
+          "phonetic": "ɪnˈtɜːrprɪt",
+          "note": "فعل يعني «فهم المعنى الحقيقي للبيانات أو شرحه»."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 170.48,
+      "end": 174.64,
+      "en": "In another example, an analysis of Florida's death penalty cases",
+      "ar": "وفي مثال آخر، بدا أن تحليلاً لقضايا عقوبة الإعدام في فلوريدا",
+      "note": "",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "another",
+          "ar": "آخر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "example",
+          "ar": "مثال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "analysis",
+          "ar": "تحليل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تحليلاً",
+          "phonetic": "əˈnæləsɪs",
+          "note": "فحص تفصيلي لبيانات أو ظاهرة لفهمها."
+        },
+        {
+          "en": "of",
+          "ar": "من / خاص ب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Florida's",
+          "ar": "ولاية فلوريدا (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "death penalty",
+          "ar": "عقوبة الإعدام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عقوبة الإعدام",
+          "phonetic": "deθ ˈpenəlti",
+          "note": "مصطلح قانوني يشير إلى الحكم بالإعدام في الجرائم الكبرى."
+        },
+        {
+          "en": "cases",
+          "ar": "قضايا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 174.64,
+      "end": 178.4,
+      "en": "seemed to reveal no racial disparity in sentencing",
+      "ar": "يكشف عن عدم وجود تفاوت عرقي في إصدار الأحكام",
+      "note": "disparity كلمة رسمية تعني «تفاوتاً أو فرقاً غير عادل».",
+      "words": [
+        {
+          "en": "seemed to",
+          "ar": "بدا وكأنه",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب يشير إلى نتيجة ظاهرية أولية."
+        },
+        {
+          "en": "reveal",
+          "ar": "يكشف عن",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يكشف عن",
+          "phonetic": "rɪˈviːl",
+          "note": "فعل يعني «يُظهر حقيقة أو معلومة كانت غير واضحة»."
+        },
+        {
+          "en": "no",
+          "ar": "لا / عدم وجود",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "racial",
+          "ar": "عرقي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عرقي",
+          "phonetic": "ˈreɪʃəl",
+          "note": "صفة تتعلق بالعِرق أو الأصل الإثني."
+        },
+        {
+          "en": "disparity",
+          "ar": "تفاوت / فجوة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تفاوت",
+          "phonetic": "dɪˈspærəti",
+          "note": "اسم رسمي يعني «فرقاً واضحاً وغير متكافئ بين فئتين»."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentencing",
+          "ar": "إصدار الأحكام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إصدار الأحكام",
+          "phonetic": "ˈsentənsɪŋ",
+          "note": "مصطلح قانوني يعني تحديد العقوبة القضائية بعد الإدانة."
+        }
+      ]
+    },
+    {
+      "start": 178.4,
+      "end": 182.0,
+      "en": "between Black and white defendants convicted of murder.",
+      "ar": "بين المتهمين السود والبيض المدانين بجريمة القتل.",
+      "note": "",
+      "words": [
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Black",
+          "ar": "السود",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "white",
+          "ar": "البيض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "defendants",
+          "ar": "المتهمين",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المتهمين",
+          "phonetic": "dɪˈfendənts",
+          "note": "مصطلح قانوني يُطلق على المدّعى عليه أو المتهم في المحكمة."
+        },
+        {
+          "en": "convicted of",
+          "ar": "مدانين بجريمة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المدانين",
+          "phonetic": "kənˈvɪktɪd ʌv",
+          "note": "تعبير قانوني يعني ثبوت الجريمة على شخص بحكم قضائي."
+        },
+        {
+          "en": "murder",
+          "ar": "جريمة القتل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 182.0,
+      "end": 184.84,
+      "en": "But dividing the cases by the race of the victim",
+      "ar": "لكن تقسيم القضايا حسب عِرق الضحية",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dividing",
+          "ar": "تقسيم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cases",
+          "ar": "القضايا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "حسب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "race",
+          "ar": "عِرق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من (للإضافة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "victim",
+          "ar": "الضحية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الضحية",
+          "phonetic": "ˈvɪktɪm",
+          "note": "الشخص الذي تعرّض للجريمة أو الأذى."
+        }
+      ]
+    },
+    {
+      "start": 184.84,
+      "end": 188.16,
+      "en": "told a different story. In either situation,",
+      "ar": "روى قصة مختلفة؛ ففي كلتا الحالتين،",
+      "note": "tell a different story تعبير مجازي يعني «يكشف حقيقة مغايرة».",
+      "words": [
+        {
+          "en": "told",
+          "ar": "روى / كشف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "story",
+          "ar": "قصة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "In either situation",
+          "ar": "في كلتا الحالتين",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط تعني في أيٍّ من الموقفين أو الاحتمالين."
+        }
+      ]
+    },
+    {
+      "start": 188.16,
+      "end": 191.48,
+      "en": "Black defendants were more likely to be sentenced to death.",
+      "ar": "كان المتهمون السود أكثر عرضة للحكم عليهم بالإعدام.",
+      "note": "",
+      "words": [
+        {
+          "en": "Black",
+          "ar": "السود",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "defendants",
+          "ar": "المتهمون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "were",
+          "ar": "كانوا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more likely",
+          "ar": "أكثر عرضة / احتمالاً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع لبيان ارتفاع احتمال حدوث النتيجة."
+        },
+        {
+          "en": "to",
+          "ar": "أن / ل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "يكون (للمبني للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentenced to death",
+          "ar": "يُحكم عليهم بالإعدام",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير قانوني يعني صدور حكم الإعدام بحق المدان."
+        }
+      ]
+    },
+    {
+      "start": 191.48,
+      "end": 195.56,
+      "en": "The slightly higher overall sentencing rate for white defendants",
+      "ar": "أما معدل الأحكام الإجمالي الأعلى قليلاً للمتهمين البيض",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "slightly",
+          "ar": "قليلاً / بدرجة طفيفة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "قليلاً",
+          "phonetic": "ˈslaɪtli",
+          "note": "ظرف يعني «بقدر بسيط أو طفيف»."
+        },
+        {
+          "en": "higher",
+          "ar": "الأعلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "overall",
+          "ar": "الإجمالي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sentencing",
+          "ar": "إصدار الأحكام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rate",
+          "ar": "معدل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "ل / بالنسبة إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "white",
+          "ar": "البيض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "defendants",
+          "ar": "المتهمين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 195.56,
+      "end": 198.96,
+      "en": "was due to the fact that cases with white victims",
+      "ar": "فكان يعود إلى حقيقة أن القضايا ذات الضحايا البيض",
+      "note": "due to the fact that صيغة رسمية تعني «بسبب أن».",
+      "words": [
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "due to",
+          "ar": "بسبب / يعود إلى",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "يعود إلى",
+          "phonetic": "duː tuː",
+          "note": "تعبير سببي شائع يعني «بسبب» أو «نتيجة لكذا»."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fact",
+          "ar": "حقيقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cases",
+          "ar": "القضايا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "التي فيها / ذات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "white",
+          "ar": "البيض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "victims",
+          "ar": "الضحايا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 198.96,
+      "end": 201.76,
+      "en": "were more likely to elicit a death sentence",
+      "ar": "كانت أكثر احتمالاً لاستصدار حكم بالإعدام",
+      "note": "elicit فعل رسمي يعني «يستدعي أو يستخلص ردّ فعل أو قراراً».",
+      "words": [
+        {
+          "en": "were",
+          "ar": "كانت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more likely",
+          "ar": "أكثر ميلاً / احتمالاً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير لبيان رجحان وقوع نتيجة معيّنة."
+        },
+        {
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "elicit",
+          "ar": "تستدعي / تستصدر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لاستصدار",
+          "phonetic": "ɪˈlɪsɪt",
+          "note": "فعل رسمي يعني «يُفضي إلى استجابة أو قرار محدد»."
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "death sentence",
+          "ar": "حكم بالإعدام",
+          "hard": false,
+          "kind": "word",
+          "note": "العقوبة القضائية الصادرة بالإعدام في قضية معيّنة."
+        }
+      ]
+    },
+    {
+      "start": 201.76,
+      "end": 204.0,
+      "en": "than cases where the victim was Black,",
+      "ar": "مقارنةً بالقضايا التي كانت فيها الضحية من السود،",
+      "note": "",
+      "words": [
+        {
+          "en": "than",
+          "ar": "مقارنةً مع / من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cases",
+          "ar": "القضايا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "where",
+          "ar": "حيث / التي فيها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "victim",
+          "ar": "الضحية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Black",
+          "ar": "من السود",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 204.0,
+      "end": 208.64,
+      "en": "and most murders occurred between people of the same race.",
+      "ar": "ومعظم جرائم القتل وقعت بين أشخاص من العِرق نفسه.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "معظم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "murders",
+          "ar": "جرائم القتل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "occurred",
+          "ar": "وقعت / حدثت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "people",
+          "ar": "أشخاص",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "same",
+          "ar": "نفس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "race",
+          "ar": "العِرق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 208.64,
+      "end": 211.52,
+      "en": "So how do we avoid falling for the paradox?",
+      "ar": "إذاً، كيف نتجنّب الوقوع في فخّ هذه المفارقة؟",
+      "note": "fall for فعل مركّب يعني «ينخدع بشيء أو يقع في فخّه».",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد للسؤال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "avoid",
+          "ar": "نتجنّب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "falling for",
+          "ar": "الوقوع في فخّ / الانخداع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "الوقوع في فخّ",
+          "phonetic": "ˈfɔːlɪŋ fɔːr",
+          "note": "فعل مركّب شائع يعني «ينخدع بحيلة أو مظهر مضلّل»."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "paradox",
+          "ar": "المفارقة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 211.52,
+      "end": 215.04,
+      "en": "Unfortunately, there is no one-size-fits-all answer.",
+      "ar": "للأسف، لا توجد إجابة واحدة تصلح للجميع.",
+      "note": "one-size-fits-all صفة مركّبة تعني «حلّ واحد يناسب كل الحالات».",
+      "words": [
+        {
+          "en": "Unfortunately",
+          "ar": "للأسف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "توجد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one-size-fits-all",
+          "ar": "واحدة تصلح للجميع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "واحدة تصلح للجميع",
+          "phonetic": "ˌwʌn saɪz fɪts ˈɔːl",
+          "note": "تعبير شائع يصف حلاً نمطياً يُفترض أنه يناسب جميع المواقف."
+        },
+        {
+          "en": "answer",
+          "ar": "إجابة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 215.04,
+      "end": 218.56,
+      "en": "Data can be grouped and divided in any number of ways,",
+      "ar": "يمكن تجميع البيانات وتقسيمها بعدد لا يُحصى من الطرق،",
+      "note": "any number of تعني «أي عدد من / طرق عديدة جداً».",
+      "words": [
+        {
+          "en": "Data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون (للمبني للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "grouped",
+          "ar": "تُجمّع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "divided",
+          "ar": "تُقسّم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "any number of",
+          "ar": "عدد كبير من / أي عدد من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني «طرق أو خيارات كثيرة ومتعددة»."
+        },
+        {
+          "en": "ways",
+          "ar": "الطرق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 218.56,
+      "end": 222.4,
+      "en": "and overall numbers may sometimes give a more accurate picture",
+      "ar": "وقد تُعطي الأرقام الإجمالية أحياناً صورة أكثر دقة",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "overall",
+          "ar": "الإجمالية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "numbers",
+          "ar": "الأرقام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "give",
+          "ar": "تُعطي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "accurate",
+          "ar": "دقة / دقيقة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دقة",
+          "phonetic": "ˈækjərət",
+          "note": "صفة تعني «دقيق ومطابق للواقع دون أخطاء»."
+        },
+        {
+          "en": "picture",
+          "ar": "صورة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 222.4,
+      "end": 226.68,
+      "en": "than data divided into misleading or arbitrary categories.",
+      "ar": "من البيانات المقسّمة إلى فئات مضلّلة أو اعتباطية.",
+      "note": "arbitrary تعني «عشوائي أو اعتباطي بلا معيار منطقي».",
+      "words": [
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "divided",
+          "ar": "المقسّمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "misleading",
+          "ar": "مضلّلة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مضلّلة",
+          "phonetic": "ˌmɪsˈliːdɪŋ",
+          "note": "صفة تعني «يوحي بفكرة خاطئة أو يخدع القارئ»."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "arbitrary",
+          "ar": "اعتباطية / عشوائية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اعتباطية",
+          "phonetic": "ˈɑːrbɪtreri",
+          "note": "صفة تعني «قائم على الصدفة أو المزاج دون أساس علمي»."
+        },
+        {
+          "en": "categories",
+          "ar": "فئات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "فئات",
+          "phonetic": "ˈkætəɡɔːriz",
+          "note": "جمع category، أي مجموعات تصنيفية تشترك في صفة."
+        }
+      ]
+    },
+    {
+      "start": 226.68,
+      "end": 230.44,
+      "en": "All we can do is carefully study the actual situations",
+      "ar": "كل ما بوسعنا فعله هو دراسة المواقف الفعلية بعناية",
+      "note": "",
+      "words": [
+        {
+          "en": "All",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "أن نفعله",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "carefully",
+          "ar": "بعناية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "study",
+          "ar": "ندرس / دراسة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "actual",
+          "ar": "الفعلية / الحقيقية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "situations",
+          "ar": "المواقف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 230.44,
+      "end": 236.0,
+      "en": "the statistics describe, and consider whether lurking variables may be present.",
+      "ar": "التي تصفها الإحصائيات، والتفكير فيما إذا كانت هناك متغيّرات كامنة.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "statistics",
+          "ar": "الإحصائيات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "describe",
+          "ar": "تصفها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "consider",
+          "ar": "نفكّر في / نأخذ بالحسبان",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "والتفكير",
+          "phonetic": "kənˈsɪdər",
+          "note": "فعل يعني «يدرس الأمر بتأنٍّ قبل الحكم»."
+        },
+        {
+          "en": "whether",
+          "ar": "فيما إذا كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lurking variables",
+          "ar": "متغيّرات كامنة",
+          "hard": false,
+          "kind": "word",
+          "note": "عوامل خفيّة قد تؤثّر في النتائج دون أن تظهر مباشرة."
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "present",
+          "ar": "موجودة / حاضرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 236.0,
+      "end": 238.56,
+      "en": "Otherwise, we leave ourselves vulnerable to those",
+      "ar": "وإلا فإننا نترك أنفسنا عُرضةً لأولئك",
+      "note": "vulnerable to تعني «عُرضة لخطر أو استغلال من قِبل...».",
+      "words": [
+        {
+          "en": "Otherwise",
+          "ar": "وإلا",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وإلا",
+          "phonetic": "ˈʌðərwaɪz",
+          "note": "رابط يعني «في حال عدم حدوث ذلك، ستكون النتيجة كذا»."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "leave",
+          "ar": "نترك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ourselves",
+          "ar": "أنفسنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "vulnerable to",
+          "ar": "عُرضةً ل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عُرضةً",
+          "phonetic": "ˈvʌlnərəbəl tuː",
+          "note": "تعبير شائع يعني سهل التأثر بالأذى أو الخداع أو الاستغلال."
+        },
+        {
+          "en": "those",
+          "ar": "أولئك",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 238.56,
+      "end": 243.12,
+      "en": "who would use data to manipulate others and promote their own agendas.",
+      "ar": "الذين يستغلون البيانات للتلاعب بالآخرين والترويج لأجنداتهم الخاصة.",
+      "note": "promote an agenda تعني «يروّج لمصالح أو أهداف خفيّة».",
+      "words": [
+        {
+          "en": "who",
+          "ar": "الذين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "would",
+          "ar": "قد / يميلون إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "use",
+          "ar": "يستخدمون / يستغلون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "manipulate",
+          "ar": "يتلاعبوا بالآخرين",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "للتلاعب",
+          "phonetic": "məˈnɪpjuleɪt",
+          "note": "فعل يعني «التأثير في الناس بذكاء ومكر لخدمة مصلحة خاصة»."
+        },
+        {
+          "en": "others",
+          "ar": "الآخرين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "promote",
+          "ar": "يروّجوا لأهداف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "والترويج",
+          "phonetic": "prəˈmoʊt",
+          "note": "فعل يعني «يدعم أو ينشر فكرة أو مصلحة لتعزيزها»."
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "own",
+          "ar": "الخاصة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "agendas",
+          "ar": "أجنداتهم / أهدافهم الخفيّة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لأجنداتهم",
+          "phonetic": "əˈdʒendəz",
+          "note": "جمع agenda، وتعني هنا «أهدافاً أو مصالح خفيّة يسعى شخص لتحقيقها»."
+        }
+      ]
+    }
+  ]
+}

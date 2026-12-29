@@ -1,0 +1,3930 @@
+{
+  "id": "how-batteries-work",
+  "order": 41,
+  "title": "How batteries work — Adam Jacobson",
+  "category": "chemistry",
+  "ytId": "9OVtk6G2TnQ",
+  "durationSec": 259.26,
+  "summaryAr": "يشرح هذا الدرس من TED-Ed كيف نشأت البطارية من جدال علمي بين جلفاني وفولتا في القرن الثامن عشر، ويوضّح آلية الأكسدة والاختزال التي تولّد التيار الكهربائي، ولماذا تفقد البطاريات القابلة للشحن كفاءتها بمرور الوقت، مع نظرة على بطاريات المستقبل.",
+  "lines": [
+    {
+      "start": 6.72,
+      "end": 12.28,
+      "en": "You probably know the feeling. Your phone utters its final plaintive bleep",
+      "ar": "ربما تعرف هذا الشعور؛ حين يُطلق هاتفك صفيره الأخير الحزين",
+      "note": "utter تعني «يُصدر صوتاً»، وplaintive «حزين أو مُستغيث».",
+      "words": [
+        {
+          "en": "utters",
+          "ar": "يُصدر صوتاً",
+          "arMatch": "يُطلق",
+          "phonetic": "uh-derz",
+          "hard": true,
+          "kind": "word",
+          "note": "فعل أدبي يعني يلفظ أو يُصدر صوتاً خافتاً."
+        },
+        {
+          "en": "plaintive",
+          "ar": "حزين ومُستغيث",
+          "arMatch": "الحزين",
+          "phonetic": "playn-tiv",
+          "hard": true,
+          "kind": "word",
+          "note": "صفة تصف صوتاً يحمل نبرة حزن أو استعطاف."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "probably",
+          "ar": "ربما",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "prah-buh-blee"
+        },
+        {
+          "en": "know",
+          "ar": "تعرف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "feeling",
+          "ar": "الشعور",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Your",
+          "ar": "خاصّتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "phone",
+          "ar": "هاتف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "خاصّته (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "final",
+          "ar": "الأخير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "bleep",
+          "ar": "صفير إلكتروني",
+          "hard": false,
+          "kind": "word",
+          "note": "صوت تنبيه قصير تصدره الأجهزة الإلكترونية.",
+          "phonetic": "bleep"
+        }
+      ]
+    },
+    {
+      "start": 12.28,
+      "end": 14.68,
+      "en": "and cuts out in the middle of your call.",
+      "ar": "وينقطع الخط في منتصف مكالمتك.",
+      "note": "cuts out فعل مركّب يعني «ينقطع فجأة»، ويُربَط «كات-ساوت».",
+      "words": [
+        {
+          "en": "cuts out",
+          "ar": "ينقطع فجأة",
+          "arMatch": "وينقطع",
+          "phonetic": "kuhts-owt",
+          "hard": true,
+          "kind": "slang",
+          "note": "تعبير شائع لانقطاع الاتصال أو توقّف جهاز فجأة."
+        },
+        {
+          "en": "in the middle of",
+          "ar": "في منتصف",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير ثابت يعني في أثناء أو منتصف حدوث شيء ما."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "خاصّتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "call",
+          "ar": "مكالمة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "kawl"
+        }
+      ]
+    },
+    {
+      "start": 14.68,
+      "end": 17.72,
+      "en": "In that moment, you may feel more like throwing your battery",
+      "ar": "في تلك اللحظة، قد تميل أكثر إلى رمي بطاريتك",
+      "note": "",
+      "words": [
+        {
+          "en": "feel more like",
+          "ar": "تميل أكثر إلى",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يعني أنك تميل أو ترغب في فعل شيء أكثر من غيره."
+        },
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "moment",
+          "ar": "اللحظة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "moh-muhnt"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "throwing",
+          "ar": "رمي",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "throh-ing"
+        },
+        {
+          "en": "your",
+          "ar": "خاصّتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "battery",
+          "ar": "بطارية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ba-duh-ree"
+        }
+      ]
+    },
+    {
+      "start": 17.72,
+      "end": 20.76,
+      "en": "across the room than singing its praises.",
+      "ar": "عبر الغرفة بدلاً من التغنّي بفضلها.",
+      "note": "sing its praises تعبير مجازي يعني «يمدح شيئاً بحماس».",
+      "words": [
+        {
+          "en": "singing its praises",
+          "ar": "التغنّي بفضلها",
+          "arMatch": "التغنّي بفضلها",
+          "phonetic": "sing-ing its pray-ziz",
+          "hard": true,
+          "kind": "slang",
+          "note": "تعبير اصطلاحي يعني الإشادة بشيء ومدحه كثيراً."
+        },
+        {
+          "en": "across",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "uh-kraws"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "room",
+          "ar": "الغرفة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "room"
+        },
+        {
+          "en": "than",
+          "ar": "مِن (للمقارنة)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 20.76,
+      "end": 24.48,
+      "en": "But batteries are a triumph of science.",
+      "ar": "لكن البطاريات تُعدّ انتصاراً للعلم.",
+      "note": "",
+      "words": [
+        {
+          "en": "triumph",
+          "ar": "انتصار عظيم",
+          "arMatch": "انتصاراً",
+          "phonetic": "try-uhmf",
+          "hard": true,
+          "kind": "word",
+          "note": "إنجاز باهر أو انتصار؛ الحرفان ph يُنطقان «ف»."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "batteries",
+          "ar": "البطاريات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ba-duh-reez"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "حرف إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "science",
+          "ar": "العلم",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "sy-uhns"
+        }
+      ]
+    },
+    {
+      "start": 24.48,
+      "end": 27.92,
+      "en": "They allow smartphones and other technologies to exist",
+      "ar": "فهي تتيح للهواتف الذكية وغيرها من التقنيات أن توجد",
+      "note": "",
+      "words": [
+        {
+          "en": "They",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "allow",
+          "ar": "تتيح",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "uh-low"
+        },
+        {
+          "en": "smartphones",
+          "ar": "الهواتف الذكية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "technologies",
+          "ar": "التقنيات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "tek-nah-luh-jeez"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "exist",
+          "ar": "توجد",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ig-zist"
+        }
+      ]
+    },
+    {
+      "start": 27.92,
+      "end": 32.64,
+      "en": "without anchoring us to an infernal tangle of power cables.",
+      "ar": "دون تقييدنا بتشابكٍ جهنّمي من أسلاك الكهرباء.",
+      "note": "anchoring تعني «تثبيت أو تقييد»، وtangle «تشابك مُربك».",
+      "words": [
+        {
+          "en": "anchoring",
+          "ar": "تقييد وتثبيت",
+          "arMatch": "تقييدنا",
+          "phonetic": "ang-ker-ing",
+          "hard": true,
+          "kind": "word",
+          "note": "من anchor (مرساة)، وتُستخدم مجازياً بمعنى التقييد بمكان."
+        },
+        {
+          "en": "infernal",
+          "ar": "جهنّمي ومزعج جداً",
+          "arMatch": "جهنّمي",
+          "phonetic": "in-fer-nuhl",
+          "hard": true,
+          "kind": "word",
+          "note": "صفة مبالغة لوصف شيء شديد الإزعاج."
+        },
+        {
+          "en": "power cables",
+          "ar": "أسلاك الكهرباء",
+          "hard": false,
+          "kind": "word",
+          "note": "مركّب اسمي يُقصد به الكابلات التي تمدّ الأجهزة بالطاقة الكهربائية."
+        },
+        {
+          "en": "without",
+          "ar": "دون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "us",
+          "ar": "إيّانا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tangle",
+          "ar": "تشابك",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "tang-guhl"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 32.64,
+      "end": 35.72,
+      "en": "Yet even the best batteries will diminish daily,",
+      "ar": "ومع ذلك، فإن أفضل البطاريات تتضاءل كفاءتها يومياً،",
+      "note": "",
+      "words": [
+        {
+          "en": "diminish",
+          "ar": "تتضاءل وتضعف",
+          "arMatch": "تتضاءل",
+          "phonetic": "di-mi-nish",
+          "hard": true,
+          "kind": "word",
+          "note": "فعل رسمي يعني يتناقص تدريجياً."
+        },
+        {
+          "en": "Yet",
+          "ar": "مع ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "best",
+          "ar": "أفضل",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "best"
+        },
+        {
+          "en": "batteries",
+          "ar": "البطاريات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "daily",
+          "ar": "يومياً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "day-lee"
+        }
+      ]
+    },
+    {
+      "start": 35.72,
+      "end": 39.56,
+      "en": "slowly losing capacity until they finally die.",
+      "ar": "وتفقد سعتها ببطء حتى تنفد تماماً في النهاية.",
+      "note": "",
+      "words": [
+        {
+          "en": "capacity",
+          "ar": "سعة التخزين",
+          "arMatch": "سعتها",
+          "phonetic": "kuh-pa-suh-dee",
+          "hard": true,
+          "kind": "word",
+          "note": "أقصى قدر يمكن للبطارية تخزينه من الشحنة."
+        },
+        {
+          "en": "slowly",
+          "ar": "ببطء",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "sloh-lee"
+        },
+        {
+          "en": "losing",
+          "ar": "تفقد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "until",
+          "ar": "حتى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "finally",
+          "ar": "في النهاية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "fy-nuh-lee"
+        },
+        {
+          "en": "die",
+          "ar": "تنفد تماماً",
+          "hard": false,
+          "kind": "word",
+          "note": "يُستخدم فعل die مع البطاريات بمعنى نفاد شحنتها وتوقّفها عن العمل."
+        }
+      ]
+    },
+    {
+      "start": 39.56,
+      "end": 42,
+      "en": "So why does this happen, and how do our batteries",
+      "ar": "فلماذا يحدث هذا، وكيف تستطيع بطارياتنا",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "does",
+          "ar": "فعل مساعد للسؤال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happen",
+          "ar": "يحدث",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ha-puhn"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد للسؤال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "خاصّتنا (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "batteries",
+          "ar": "بطاريات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ba-duh-reez"
+        }
+      ]
+    },
+    {
+      "start": 42,
+      "end": 45.64,
+      "en": "even store so much charge in the first place?",
+      "ar": "تخزين كل هذه الشحنة من الأساس؟",
+      "note": "in the first place تعبير يعني «في المقام الأول / من الأساس».",
+      "words": [
+        {
+          "en": "in the first place",
+          "ar": "من الأساس",
+          "arMatch": "من الأساس",
+          "phonetic": "in thuh ferst plays",
+          "hard": true,
+          "kind": "slang",
+          "note": "تعبير شائع يُضاف في نهاية السؤال للتأكيد."
+        },
+        {
+          "en": "so much",
+          "ar": "كل هذا القدر من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للتأكيد على ضخامة الكمية."
+        },
+        {
+          "en": "even",
+          "ar": "أصلاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "store",
+          "ar": "تخزّن",
+          "hard": false,
+          "kind": "word",
+          "note": "تأتي هنا كفعل بمعنى يحفظ أو يخزّن لا «متجر».",
+          "phonetic": "stor"
+        },
+        {
+          "en": "charge",
+          "ar": "شحنة كهربائية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "charj"
+        }
+      ]
+    },
+    {
+      "start": 45.64,
+      "end": 50.24,
+      "en": "It all started in the 1780s with two Italian scientists,",
+      "ar": "بدأ كل شيء في ثمانينيات القرن الثامن عشر مع عالِمين إيطاليين،",
+      "note": "1780s تُقرأ seventeen-eighties، مع ربط started in.",
+      "words": [
+        {
+          "en": "It",
+          "ar": "الأمر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "كلّه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "started",
+          "ar": "بدأ",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "star-did"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1780s",
+          "ar": "ثمانينيات القرن الثامن عشر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Italian",
+          "ar": "إيطاليين",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ih-tal-yuhn"
+        },
+        {
+          "en": "scientists",
+          "ar": "عالِمين",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "sy-uhn-tists"
+        }
+      ]
+    },
+    {
+      "start": 50.24,
+      "end": 55.12,
+      "en": "Luigi Galvani and Alessandro Volta, and a frog.",
+      "ar": "لويجي جلفاني وأليساندرو فولتا، وضفدع.",
+      "note": "",
+      "words": [
+        {
+          "en": "Luigi Galvani",
+          "ar": "لويجي جلفاني",
+          "hard": false,
+          "kind": "word",
+          "note": "طبيب وعالم فيزياء إيطالي رائد في دراسة الكهرباء الحيوية."
+        },
+        {
+          "en": "Alessandro Volta",
+          "ar": "أليساندرو فولتا",
+          "hard": false,
+          "kind": "word",
+          "note": "عالم فيزياء إيطالي اخترع أول بطارية كهربائية وسُمّي الفولت باسمه."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "frog",
+          "ar": "ضفدع",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "frawg"
+        }
+      ]
+    },
+    {
+      "start": 55.12,
+      "end": 58.6,
+      "en": "Legend has it that as Galvani was studying a frog's leg,",
+      "ar": "تروي الأسطورة أن جلفاني بينما كان يدرس ساق ضفدع،",
+      "note": "Legend has it تعبير سردي يعني «تقول الرواية أو الأسطورة».",
+      "words": [
+        {
+          "en": "Legend has it",
+          "ar": "تروي الأسطورة",
+          "arMatch": "تروي الأسطورة",
+          "phonetic": "le-juhnd ha-zit",
+          "hard": true,
+          "kind": "slang",
+          "note": "صيغة مشهورة لبدء حكاية تاريخية غير مؤكّدة تماماً."
+        },
+        {
+          "en": "that",
+          "ar": "أنَّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Galvani",
+          "ar": "جلفاني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "studying",
+          "ar": "يدرس",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "stuh-dee-ing"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "frog's",
+          "ar": "ضفدع (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "leg",
+          "ar": "ساق",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "leg"
+        }
+      ]
+    },
+    {
+      "start": 58.6,
+      "end": 62.2,
+      "en": "he brushed a metal instrument up against one of its nerves,",
+      "ar": "لامس بأداة معدنية أحد أعصابها بخفّة،",
+      "note": "brushed up against تعني «لامس شيئاً بخفّة عرضياً».",
+      "words": [
+        {
+          "en": "brushed",
+          "ar": "لامس بخفّة",
+          "arMatch": "لامس",
+          "phonetic": "bruhsht",
+          "hard": true,
+          "kind": "word",
+          "note": "نهاية ed تُنطق «ت» بعد صوت sh."
+        },
+        {
+          "en": "up against",
+          "ar": "ملامِساً",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يُكمل الفعل brushed هنا ليفيد الملامسة الخفيفة المباشرة لشيء ما."
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "metal",
+          "ar": "معدنية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "instrument",
+          "ar": "أداة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "in-struh-muhnt"
+        },
+        {
+          "en": "one",
+          "ar": "أحد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "خاصّتها (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "nerves",
+          "ar": "أعصاب",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "nervz"
+        }
+      ]
+    },
+    {
+      "start": 62.2,
+      "end": 67.28,
+      "en": "making the leg muscles jerk. Galvani called this animal electricity,",
+      "ar": "فجعل عضلات الساق تنتفض. وأطلق جلفاني على هذا «الكهرباء الحيوانية»،",
+      "note": "muscles فيها حرف c صامت وتُلفظ «مَاسِلز».",
+      "words": [
+        {
+          "en": "jerk",
+          "ar": "تنتفض فجأة",
+          "arMatch": "تنتفض",
+          "phonetic": "jerk",
+          "hard": true,
+          "kind": "word",
+          "note": "فعل يعني يتحرّك بحركة مفاجئة وخاطفة."
+        },
+        {
+          "en": "animal electricity",
+          "ar": "الكهرباء الحيوانية",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح أطلقه جلفاني ظناً منه أن الكائنات الحية تولّد كهرباء خاصة بها."
+        },
+        {
+          "en": "making",
+          "ar": "فجعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "leg",
+          "ar": "الساق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "muscles",
+          "ar": "عضلات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "muh-suhlz"
+        },
+        {
+          "en": "Galvani",
+          "ar": "جلفاني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "called",
+          "ar": "أطلق على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 67.28,
+      "end": 69.88,
+      "en": "believing that a type of electricity was stored",
+      "ar": "معتقداً أن نوعاً من الكهرباء كان مخزّناً",
+      "note": "",
+      "words": [
+        {
+          "en": "believing",
+          "ar": "معتقداً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "bih-lee-ving"
+        },
+        {
+          "en": "that",
+          "ar": "أنَّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "typ"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "electricity",
+          "ar": "الكهرباء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "stored",
+          "ar": "مخزّناً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "stord"
+        }
+      ]
+    },
+    {
+      "start": 69.88,
+      "end": 73.68,
+      "en": "in the very stuff of life. But Volta disagreed,",
+      "ar": "في جوهر الحياة نفسه. لكن فولتا خالفه الرأي،",
+      "note": "the very stuff of life تعني «صميم الحياة وجوهرها».",
+      "words": [
+        {
+          "en": "the very stuff of life",
+          "ar": "جوهر الحياة نفسه",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير بلاغي يعني المادة الأساسية أو صميم الحياة ذاتها."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Volta",
+          "ar": "فولتا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "disagreed",
+          "ar": "خالفه الرأي",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "di-suh-greed"
+        }
+      ]
+    },
+    {
+      "start": 73.68,
+      "end": 77.8,
+      "en": "arguing that it was the metal itself that made the leg twitch.",
+      "ar": "مجادلاً بأن المعدن نفسه هو ما جعل الساق ترتعش.",
+      "note": "",
+      "words": [
+        {
+          "en": "twitch",
+          "ar": "ترتعش وتختلج",
+          "arMatch": "ترتعش",
+          "phonetic": "twich",
+          "hard": true,
+          "kind": "word",
+          "note": "حركة عضلية لا إرادية سريعة وخفيفة."
+        },
+        {
+          "en": "arguing",
+          "ar": "مجادلاً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ar-gyoo-ing"
+        },
+        {
+          "en": "that",
+          "ar": "أنَّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "metal",
+          "ar": "المعدن",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "me-duhl"
+        },
+        {
+          "en": "itself",
+          "ar": "نفسه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "made",
+          "ar": "جعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "leg",
+          "ar": "الساق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 77.8,
+      "end": 82.44,
+      "en": "The debate was eventually settled with Volta's groundbreaking experiment.",
+      "ar": "وحُسم الجدال في نهاية المطاف بتجربة فولتا الرائدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "groundbreaking",
+          "ar": "رائدة ومبتكرة",
+          "arMatch": "الرائدة",
+          "phonetic": "grownd-bray-king",
+          "hard": true,
+          "kind": "word",
+          "note": "صفة للأعمال العلمية التي تُحدث نقلة نوعية."
+        },
+        {
+          "en": "The",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "debate",
+          "ar": "الجدال",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "dih-bayt"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "eventually",
+          "ar": "في نهاية المطاف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "settled",
+          "ar": "حُسم",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "se-duhld"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Volta's",
+          "ar": "فولتا (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "experiment",
+          "ar": "تجربة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ik-sper-uh-muhnt"
+        }
+      ]
+    },
+    {
+      "start": 82.44,
+      "end": 86.16,
+      "en": "He tested his idea with a stack of alternating layers",
+      "ar": "فقد اختبر فكرته بعمود من طبقات متناوبة",
+      "note": "",
+      "words": [
+        {
+          "en": "alternating",
+          "ar": "متناوبة",
+          "arMatch": "متناوبة",
+          "phonetic": "awl-ter-nay-ding",
+          "hard": true,
+          "kind": "word",
+          "note": "تتعاقب بالتبادل واحدة تلو الأخرى."
+        },
+        {
+          "en": "He",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tested",
+          "ar": "اختبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "his",
+          "ar": "خاصّته (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "idea",
+          "ar": "فكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "stack",
+          "ar": "عمود متراص",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "stak"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "layers",
+          "ar": "طبقات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "lay-erz"
+        }
+      ]
+    },
+    {
+      "start": 86.16,
+      "end": 90.24,
+      "en": "of zinc and copper separated by paper or cloth",
+      "ar": "من الزنك والنحاس يفصل بينها ورق أو قماش",
+      "note": "",
+      "words": [
+        {
+          "en": "separated by",
+          "ar": "يفصل بينها",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير وصفي يعني وجود فاصل بين طبقتين أو شيئين."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "zinc",
+          "ar": "الزنك",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "zingk"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "copper",
+          "ar": "النحاس",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "kah-per"
+        },
+        {
+          "en": "paper",
+          "ar": "ورق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cloth",
+          "ar": "قماش",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 90.24,
+      "end": 94.44,
+      "en": "soaked in a saltwater solution. What happened in Volta's cell",
+      "ar": "منقوع في محلول ملحي. ما حدث في خلية فولتا",
+      "note": "soaked in تُربَط «سوك-تِن»، وsolution هنا تعني «محلول».",
+      "words": [
+        {
+          "en": "soaked",
+          "ar": "منقوع ومشبّع",
+          "arMatch": "منقوع",
+          "phonetic": "sohkt",
+          "hard": true,
+          "kind": "word",
+          "note": "مبلّل تماماً؛ نهاية ed تُنطق «ت»."
+        },
+        {
+          "en": "saltwater solution",
+          "ar": "محلول ملحي",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح كيميائي يعني ماءً مذاباً فيه ملح يعمل موصلاً للأيونات."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "What",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happened",
+          "ar": "حدث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Volta's",
+          "ar": "فولتا (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cell",
+          "ar": "خلية كهربائية",
+          "hard": false,
+          "kind": "word",
+          "note": "في الكيمياء تعني وحدة توليد الكهرباء في البطارية لا الخلية الحيوية."
+        }
+      ]
+    },
+    {
+      "start": 94.44,
+      "end": 98.92,
+      "en": "is something chemists now call oxidation and reduction.",
+      "ar": "هو ما يسمّيه الكيميائيون اليوم الأكسدة والاختزال.",
+      "note": "",
+      "words": [
+        {
+          "en": "oxidation",
+          "ar": "الأكسدة",
+          "arMatch": "الأكسدة",
+          "phonetic": "ahk-suh-day-shuhn",
+          "hard": true,
+          "kind": "word",
+          "note": "تفاعل كيميائي تفقد فيه المادة إلكترونات."
+        },
+        {
+          "en": "reduction",
+          "ar": "الاختزال",
+          "arMatch": "والاختزال",
+          "phonetic": "rih-duhk-shuhn",
+          "hard": true,
+          "kind": "word",
+          "note": "تفاعل كيميائي تكتسب فيه المادة إلكترونات."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "something",
+          "ar": "شيء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "chemists",
+          "ar": "الكيميائيون",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ke-mists"
+        },
+        {
+          "en": "now",
+          "ar": "اليوم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "call",
+          "ar": "يسمّون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 98.92,
+      "end": 103.04,
+      "en": "The zinc oxidizes, which means it loses electrons,",
+      "ar": "فالزنك يتأكسد، ما يعني أنه يفقد إلكترونات،",
+      "note": "",
+      "words": [
+        {
+          "en": "oxidizes",
+          "ar": "يتأكسد",
+          "arMatch": "يتأكسد",
+          "phonetic": "ahk-suh-dy-ziz",
+          "hard": true,
+          "kind": "word",
+          "note": "فعل مضارع من oxidize."
+        },
+        {
+          "en": "which means",
+          "ar": "ما يعني",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تفسيرية تُستخدم لتوضيح معنى المصطلح السابق لها."
+        },
+        {
+          "en": "The",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "zinc",
+          "ar": "الزنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "loses",
+          "ar": "يفقد",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "loo-ziz"
+        },
+        {
+          "en": "electrons",
+          "ar": "إلكترونات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ih-lek-trahnz"
+        }
+      ]
+    },
+    {
+      "start": 103.04,
+      "end": 106.24,
+      "en": "which are in turn gained by the ions in the water",
+      "ar": "تكتسبها بدورها الأيونات الموجودة في الماء",
+      "note": "in turn تعني «بدورها / بالتتابع».",
+      "words": [
+        {
+          "en": "in turn",
+          "ar": "بدورها",
+          "arMatch": "بدورها",
+          "phonetic": "in tern",
+          "hard": true,
+          "kind": "slang",
+          "note": "تعبير ربط يعني بالتتابع أو بدورها."
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "arMatch": "الأيونات",
+          "phonetic": "eye-ahnz",
+          "hard": true,
+          "kind": "word",
+          "note": "ذرات أو جزيئات تحمل شحنة كهربائية."
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون (مبني للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "gained",
+          "ar": "مكتسبة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "gaynd"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "water",
+          "ar": "الماء",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "wah-der"
+        }
+      ]
+    },
+    {
+      "start": 106.24,
+      "end": 110.68,
+      "en": "in a process called reduction, producing hydrogen gas.",
+      "ar": "في عملية تُسمّى الاختزال، فينتج عن ذلك غاز الهيدروجين.",
+      "note": "",
+      "words": [
+        {
+          "en": "hydrogen gas",
+          "ar": "غاز الهيدروجين",
+          "hard": false,
+          "kind": "word",
+          "note": "عنصر غازي ينتج هنا كأثر جانبي لتفاعل الاختزال في الماء."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "process",
+          "ar": "عملية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "prah-ses"
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reduction",
+          "ar": "الاختزال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "producing",
+          "ar": "مُنتجةً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "pruh-doo-sing"
+        }
+      ]
+    },
+    {
+      "start": 110.68,
+      "end": 113.72,
+      "en": "Volta would have been shocked to learn that last bit.",
+      "ar": "ولكان فولتا قد صُدم لو علم بهذه الجزئية الأخيرة.",
+      "note": "would have been تُخفَّف سريعاً إلى «وُدَڤ بِن».",
+      "words": [
+        {
+          "en": "would have been",
+          "ar": "لكان قد",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة شرطية في الماضي تُعبّر عمّا كان سيحدث لو تحقّق أمر معيّن."
+        },
+        {
+          "en": "Volta",
+          "ar": "فولتا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "shocked",
+          "ar": "صُدم",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "shahkt"
+        },
+        {
+          "en": "to",
+          "ar": "لكي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "learn",
+          "ar": "يعلم",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "lern"
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "last",
+          "ar": "الأخيرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "bit",
+          "ar": "الجزئية",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم هنا بمعنى معلومة أو تفصيل صغير.",
+          "phonetic": "bit"
+        }
+      ]
+    },
+    {
+      "start": 113.72,
+      "end": 116.48,
+      "en": "He thought the reaction was happening in the copper",
+      "ar": "فقد ظنّ أن التفاعل كان يحدث في النحاس",
+      "note": "",
+      "words": [
+        {
+          "en": "He",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thought",
+          "ar": "ظنّ",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "thawt"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reaction",
+          "ar": "التفاعل",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ree-ak-shuhn"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happening",
+          "ar": "يحدث",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ha-puh-ning"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "copper",
+          "ar": "النحاس",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 116.48,
+      "end": 121.28,
+      "en": "rather than the solution. Nonetheless, we honor Volta's discovery today",
+      "ar": "لا في المحلول. ومع ذلك، نكرّم اكتشاف فولتا اليوم",
+      "note": "",
+      "words": [
+        {
+          "en": "Nonetheless",
+          "ar": "ومع ذلك",
+          "arMatch": "ومع ذلك",
+          "phonetic": "nuhn-thuh-les",
+          "hard": true,
+          "kind": "word",
+          "note": "رابط استدراك رسمي يُستخدم للانتقال إلى نتيجة مغايرة."
+        },
+        {
+          "en": "rather than",
+          "ar": "بدلاً من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير للمقارنة والتفضيل يعني «لا» أو «بدلاً من»."
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "solution",
+          "ar": "المحلول",
+          "hard": false,
+          "kind": "word",
+          "note": "في الكيمياء تعني سائلاً مُذاباً فيه مادة لا «حلّاً»."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "honor",
+          "ar": "نكرّم",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ah-ner"
+        },
+        {
+          "en": "Volta's",
+          "ar": "فولتا (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "discovery",
+          "ar": "اكتشاف",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "dih-skuh-vuh-ree"
+        },
+        {
+          "en": "today",
+          "ar": "اليوم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 121.28,
+      "end": 125.48,
+      "en": "by naming our standard unit of electric potential the volt.",
+      "ar": "بتسمية وحدتنا القياسية للجهد الكهربائي باسم «الفولت».",
+      "note": "",
+      "words": [
+        {
+          "en": "electric potential",
+          "ar": "الجهد الكهربائي",
+          "arMatch": "للجهد الكهربائي",
+          "phonetic": "ih-lek-trik puh-ten-shuhl",
+          "hard": true,
+          "kind": "word",
+          "note": "فرق الطاقة الكهربائية الذي يدفع الإلكترونات للحركة."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "naming",
+          "ar": "تسمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "خاصّتنا (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "standard",
+          "ar": "القياسية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "stan-derd"
+        },
+        {
+          "en": "unit",
+          "ar": "وحدة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "yoo-nit"
+        },
+        {
+          "en": "of",
+          "ar": "حرف إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "volt",
+          "ar": "الفولت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 126.12,
+      "end": 131.68,
+      "en": "This oxidation-reduction cycle creates a flow of electrons between two substances,",
+      "ar": "تُنشئ دورة الأكسدة والاختزال هذه تدفّقاً للإلكترونات بين مادتين،",
+      "note": "",
+      "words": [
+        {
+          "en": "substances",
+          "ar": "مادتين",
+          "arMatch": "مادتين",
+          "phonetic": "suhb-stuhn-siz",
+          "hard": true,
+          "kind": "word",
+          "note": "جمع substance؛ مواد كيميائية محدّدة."
+        },
+        {
+          "en": "flow of electrons",
+          "ar": "تدفّق الإلكترونات",
+          "hard": false,
+          "kind": "word",
+          "note": "المقصود به حركة الإلكترونات المستمرة التي تشكّل التيار الكهربائي."
+        },
+        {
+          "en": "This",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "oxidation-reduction",
+          "ar": "الأكسدة والاختزال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cycle",
+          "ar": "دورة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "sy-kuhl"
+        },
+        {
+          "en": "creates",
+          "ar": "تُنشئ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 131.68,
+      "end": 134.36,
+      "en": "and if you hook a light bulb or vacuum cleaner up",
+      "ar": "وإذا وصلتَ مصباحاً كهربائياً أو مكنسة كهربائية",
+      "note": "hook ... up فعل مركّب يعني «يوصل جهازاً بمصدر كهرباء».",
+      "words": [
+        {
+          "en": "hook",
+          "ar": "وصلتَ",
+          "arMatch": "وصلتَ",
+          "phonetic": "huk",
+          "hard": true,
+          "kind": "slang",
+          "note": "مع up تعني توصيل جهاز بدائرة كهربائية."
+        },
+        {
+          "en": "light bulb",
+          "ar": "مصباح كهربائي",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح شائع للمصباح الزجاجي المنزلي.",
+          "phonetic": "lyt buhlb"
+        },
+        {
+          "en": "vacuum cleaner",
+          "ar": "مكنسة كهربائية",
+          "hard": false,
+          "kind": "word",
+          "note": "جهاز منزلي للتنظيف بالشفط.",
+          "phonetic": "va-kyoom klee-ner"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "up",
+          "ar": "بالتوصيل",
+          "hard": false,
+          "kind": "word",
+          "note": "جزء من الفعل المركّب hook up الذي يعني توصيل جهاز بدائرة كهربائية."
+        }
+      ]
+    },
+    {
+      "start": 134.36,
+      "end": 136.88,
+      "en": "between the two, you'll give it power.",
+      "ar": "بينهما، فستمدّها بالطاقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "bih-tween"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "two",
+          "ar": "الاثنين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you'll",
+          "ar": "ستقوم (أنت)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "give",
+          "ar": "تمنح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إيّاها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "power",
+          "ar": "طاقة كهربائية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "pow-er"
+        }
+      ]
+    },
+    {
+      "start": 136.88,
+      "end": 141.32,
+      "en": "Since the 1700s, scientists have improved on Volta's design.",
+      "ar": "ومنذ القرن الثامن عشر، طوّر العلماء تصميم فولتا.",
+      "note": "improve on تعني «يحسّن شيئاً قائماً ويبني عليه».",
+      "words": [
+        {
+          "en": "improved on",
+          "ar": "طوّر وحسّن",
+          "arMatch": "طوّر",
+          "phonetic": "im-proovd ahn",
+          "hard": true,
+          "kind": "word",
+          "note": "إدخال تحسينات على اختراع أو تصميم سابق."
+        },
+        {
+          "en": "Since",
+          "ar": "منذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1700s",
+          "ar": "القرن الثامن عشر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "قد (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Volta's",
+          "ar": "فولتا (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "design",
+          "ar": "تصميم",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "dih-zyn"
+        }
+      ]
+    },
+    {
+      "start": 141.32,
+      "end": 146.4,
+      "en": "They've replaced the chemical solution with dry cells filled with chemical paste,",
+      "ar": "فقد استبدلوا المحلول الكيميائي بخلايا جافة مملوءة بمعجون كيميائي،",
+      "note": "",
+      "words": [
+        {
+          "en": "dry cells",
+          "ar": "خلايا جافة",
+          "arMatch": "بخلايا جافة",
+          "phonetic": "dry selz",
+          "hard": true,
+          "kind": "word",
+          "note": "بطاريات تستخدم معجوناً رطباً بدلاً من سائل حرّ."
+        },
+        {
+          "en": "chemical solution",
+          "ar": "المحلول الكيميائي",
+          "hard": false,
+          "kind": "word",
+          "note": "سائل يحتوي على مواد كيميائية موصلة للتيار داخل البطارية."
+        },
+        {
+          "en": "filled with",
+          "ar": "مملوءة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير وصفي يعني محشوّة أو ممتلئة بمادة معيّنة."
+        },
+        {
+          "en": "chemical paste",
+          "ar": "معجون كيميائي",
+          "hard": false,
+          "kind": "word",
+          "note": "مادة شبه صلبة بديلة للسائل تمنع تسرّب محتويات البطارية الجافة."
+        },
+        {
+          "en": "They've",
+          "ar": "لقد (هم)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "replaced",
+          "ar": "استبدلوا",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "rih-playst"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 146.4,
+      "end": 149.92,
+      "en": "but the principle is the same: a metal oxidizes,",
+      "ar": "لكن المبدأ واحد: معدنٌ يتأكسد،",
+      "note": "",
+      "words": [
+        {
+          "en": "principle",
+          "ar": "المبدأ",
+          "arMatch": "المبدأ",
+          "phonetic": "prin-suh-puhl",
+          "hard": true,
+          "kind": "word",
+          "note": "قاعدة علمية أساسية؛ تنتهي بحرفَي le لا al."
+        },
+        {
+          "en": "the same",
+          "ar": "نفسه",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني متطابق أو لا يتغيّر."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "metal",
+          "ar": "معدن",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "me-duhl"
+        },
+        {
+          "en": "oxidizes",
+          "ar": "يتأكسد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 149.92,
+      "end": 152.08,
+      "en": "sending electrons to do some work",
+      "ar": "فيرسل إلكترونات لتؤدّي عملاً ما",
+      "note": "",
+      "words": [
+        {
+          "en": "do some work",
+          "ar": "تؤدّي عملاً ما",
+          "hard": false,
+          "kind": "word",
+          "note": "في الفيزياء يُقصد بالعمل هنا تشغيل جهاز أو بذل طاقة كهربائية."
+        },
+        {
+          "en": "sending",
+          "ar": "مُرسِلاً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "sen-ding"
+        },
+        {
+          "en": "electrons",
+          "ar": "إلكترونات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 152.08,
+      "end": 155.76,
+      "en": "before they are regained by a substance being reduced.",
+      "ar": "قبل أن تستعيدها مادة أخرى تخضع للاختزال.",
+      "note": "",
+      "words": [
+        {
+          "en": "regained",
+          "ar": "تستعيدها",
+          "arMatch": "تستعيدها",
+          "phonetic": "rih-gaynd",
+          "hard": true,
+          "kind": "word",
+          "note": "البادئة re تفيد الاستعادة مرّة أخرى."
+        },
+        {
+          "en": "reduced",
+          "ar": "تخضع للاختزال",
+          "arMatch": "للاختزال",
+          "phonetic": "rih-doost",
+          "hard": true,
+          "kind": "word",
+          "note": "في الكيمياء تعني اختُزلت باكتساب إلكترونات."
+        },
+        {
+          "en": "before",
+          "ar": "قبل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون (مبني للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "substance",
+          "ar": "مادة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "suhb-stuhns"
+        },
+        {
+          "en": "being",
+          "ar": "قيد (مبني للمجهول)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 155.76,
+      "end": 158.52,
+      "en": "But any battery has a finite supply of metal,",
+      "ar": "لكن لكل بطارية مخزوناً محدوداً من المعدن،",
+      "note": "finite تُلفظ «فاي-نايت» وتعني «محدود» وعكسها infinite.",
+      "words": [
+        {
+          "en": "finite",
+          "ar": "محدود",
+          "arMatch": "محدوداً",
+          "phonetic": "fy-nyt",
+          "hard": true,
+          "kind": "word",
+          "note": "له حد ونهاية؛ انتبه لصوت «آي» في المقطعين."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "battery",
+          "ar": "بطارية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "supply",
+          "ar": "مخزون",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "suh-ply"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "metal",
+          "ar": "المعدن",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 158.52,
+      "end": 162.2,
+      "en": "and once most of it has oxidized, the battery dies.",
+      "ar": "وما إن يتأكسد معظمه حتى تنفد البطارية.",
+      "note": "",
+      "words": [
+        {
+          "en": "most of",
+          "ar": "معظم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يدلّ على الغالبية العظمى من كمية أو مجموعة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "once",
+          "ar": "ما إن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إيّاه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "قد (فعل مساعد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "oxidized",
+          "ar": "تأكسد",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ahk-suh-dyzd"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "battery",
+          "ar": "البطارية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dies",
+          "ar": "تنفد",
+          "hard": false,
+          "kind": "word",
+          "note": "يُستخدم مع البطاريات بمعنى انتهاء شحنتها أو عمرها الافتراضي.",
+          "phonetic": "dyz"
+        }
+      ]
+    },
+    {
+      "start": 162.2,
+      "end": 166.6,
+      "en": "So rechargeable batteries give us a temporary solution to this problem",
+      "ar": "لذا تقدّم لنا البطاريات القابلة للشحن حلاً مؤقتاً لهذه المشكلة",
+      "note": "",
+      "words": [
+        {
+          "en": "rechargeable",
+          "ar": "القابلة للشحن",
+          "arMatch": "القابلة للشحن",
+          "phonetic": "ree-char-juh-buhl",
+          "hard": true,
+          "kind": "word",
+          "note": "مركّبة من re (إعادة) وcharge (شحن) وable (قابل للعمل)."
+        },
+        {
+          "en": "So",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "batteries",
+          "ar": "البطاريات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "give",
+          "ar": "تمنح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "temporary",
+          "ar": "مؤقتاً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "tem-puh-rer-ee"
+        },
+        {
+          "en": "solution",
+          "ar": "حلاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "المشكلة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "prah-bluhm"
+        }
+      ]
+    },
+    {
+      "start": 166.6,
+      "end": 170.72,
+      "en": "by making the oxidation-reduction process reversible.",
+      "ar": "عبر جعل عملية الأكسدة والاختزال قابلة للعكس.",
+      "note": "",
+      "words": [
+        {
+          "en": "reversible",
+          "ar": "قابلة للعكس",
+          "arMatch": "قابلة للعكس",
+          "phonetic": "rih-ver-suh-buhl",
+          "hard": true,
+          "kind": "word",
+          "note": "يمكن إجراؤها بالاتجاه المعاكس لإعادة الحالة الأصلية."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "making",
+          "ar": "جعل",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "may-king"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "oxidation-reduction",
+          "ar": "الأكسدة والاختزال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "process",
+          "ar": "عملية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "prah-ses"
+        }
+      ]
+    },
+    {
+      "start": 170.72,
+      "end": 173.8,
+      "en": "Electrons can flow back in the opposite direction",
+      "ar": "إذ يمكن للإلكترونات أن تتدفّق عائدةً في الاتجاه المعاكس",
+      "note": "",
+      "words": [
+        {
+          "en": "flow back",
+          "ar": "تتدفّق عائدةً",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني ارتداد التدفّق أو رجوعه في الاتجاه المعاكس."
+        },
+        {
+          "en": "in the opposite direction",
+          "ar": "في الاتجاه المعاكس",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير ثابت يدلّ على انعكاس مسار الحركة أو التيار."
+        },
+        {
+          "en": "Electrons",
+          "ar": "الإلكترونات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 173.8,
+      "end": 177.16,
+      "en": "with the application of electricity. Plugging in a charger",
+      "ar": "عند تطبيق تيار كهربائي. فتوصيل الشاحن",
+      "note": "Plugging in تعني «توصيل القابس في الكهرباء».",
+      "words": [
+        {
+          "en": "application",
+          "ar": "تطبيق وإعمال",
+          "arMatch": "تطبيق",
+          "phonetic": "a-pluh-kay-shuhn",
+          "hard": true,
+          "kind": "word",
+          "note": "هنا بمعنى تسليط أو تطبيق طاقة، لا «تطبيق هاتف»."
+        },
+        {
+          "en": "Plugging in",
+          "ar": "توصيل بالقابس",
+          "arMatch": "فتوصيل",
+          "phonetic": "pluh-ging in",
+          "hard": true,
+          "kind": "slang",
+          "note": "فعل مركّب يومي لتوصيل جهاز بمقبس الكهرباء."
+        },
+        {
+          "en": "with",
+          "ar": "عند",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "حرف إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "electricity",
+          "ar": "الكهرباء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "charger",
+          "ar": "شاحن",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "char-jer"
+        }
+      ]
+    },
+    {
+      "start": 177.16,
+      "end": 180.92,
+      "en": "draws the electricity from a wall outlet that drives the reaction",
+      "ar": "يسحب الكهرباء من مقبس الحائط ليُحرّك التفاعل",
+      "note": "draws هنا تعني «يسحب تياراً»، وwall outlet «مقبس الحائط».",
+      "words": [
+        {
+          "en": "wall outlet",
+          "ar": "مقبس الحائط",
+          "arMatch": "مقبس الحائط",
+          "phonetic": "wawl owt-let",
+          "hard": true,
+          "kind": "word",
+          "note": "المصطلح الأمريكي الشائع لمقبس الكهرباء الجداري."
+        },
+        {
+          "en": "draws",
+          "ar": "يسحب",
+          "hard": false,
+          "kind": "word",
+          "note": "في الكهرباء يعني استجرار الطاقة أو سحب التيار من المصدر.",
+          "phonetic": "drawz"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "electricity",
+          "ar": "الكهرباء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "drives",
+          "ar": "يحرّك",
+          "hard": false,
+          "kind": "word",
+          "note": "بمعنى يدفع التفاعل الكيميائي للاستمرار أو الحدوث.",
+          "phonetic": "dryvz"
+        },
+        {
+          "en": "reaction",
+          "ar": "التفاعل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 180.92,
+      "end": 184.36,
+      "en": "to regenerate the metal, making more electrons available",
+      "ar": "كي يُعيد توليد المعدن، فيجعل مزيداً من الإلكترونات متاحاً",
+      "note": "",
+      "words": [
+        {
+          "en": "regenerate",
+          "ar": "يُعيد توليد",
+          "arMatch": "يُعيد توليد",
+          "phonetic": "rih-je-nuh-rayt",
+          "hard": true,
+          "kind": "word",
+          "note": "إعادة بناء المادة إلى حالتها الأصلية."
+        },
+        {
+          "en": "to",
+          "ar": "كي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "metal",
+          "ar": "المعدن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "making",
+          "ar": "فيجعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "مزيداً من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "electrons",
+          "ar": "الإلكترونات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "available",
+          "ar": "متاحاً",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "uh-vay-luh-buhl"
+        }
+      ]
+    },
+    {
+      "start": 184.36,
+      "end": 187.36,
+      "en": "for oxidation the next time you need them.",
+      "ar": "للأكسدة في المرة القادمة التي تحتاجها فيها.",
+      "note": "",
+      "words": [
+        {
+          "en": "the next time",
+          "ar": "في المرة القادمة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير زمني يشير إلى المرة التالية التي يتكرر فيها الأمر."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "oxidation",
+          "ar": "الأكسدة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ahk-suh-day-shuhn"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "need"
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 187.36,
+      "end": 190.52,
+      "en": "But even rechargeable batteries don't last forever.",
+      "ar": "لكن حتى البطاريات القابلة للشحن لا تدوم إلى الأبد.",
+      "note": "",
+      "words": [
+        {
+          "en": "last forever",
+          "ar": "تدوم إلى الأبد",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني البقاء والاستمرار دون تلف أو نهاية."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "rechargeable",
+          "ar": "القابلة للشحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "batteries",
+          "ar": "البطاريات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 190.52,
+      "end": 194.24,
+      "en": "Over time, the repetition of this process causes imperfections",
+      "ar": "فبمرور الوقت، يسبّب تكرار هذه العملية عيوباً",
+      "note": "",
+      "words": [
+        {
+          "en": "imperfections",
+          "ar": "عيوب وشوائب",
+          "arMatch": "عيوباً",
+          "phonetic": "im-per-fek-shuhnz",
+          "hard": true,
+          "kind": "word",
+          "note": "البادئة im تنفي perfection فتعني نواقص أو عيوباً."
+        },
+        {
+          "en": "Over time",
+          "ar": "بمرور الوقت",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير زمني يعني تدريجياً مع تعاقب الأيام والاستخدام."
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "repetition",
+          "ar": "تكرار",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "re-puh-ti-shuhn"
+        },
+        {
+          "en": "of",
+          "ar": "حرف إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "causes",
+          "ar": "يسبّب",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "kaw-ziz"
+        }
+      ]
+    },
+    {
+      "start": 194.24,
+      "end": 199.56,
+      "en": "and irregularities in the metal's surface that prevent it from oxidizing properly.",
+      "ar": "وعدم انتظام في سطح المعدن تمنعه من التأكسد على نحو سليم.",
+      "note": "prevent it from تُربَط «پريڤِن-تِت فرَم» بسلاسة.",
+      "words": [
+        {
+          "en": "irregularities",
+          "ar": "عدم انتظام",
+          "arMatch": "وعدم انتظام",
+          "phonetic": "ih-re-gyuh-ler-uh-deez",
+          "hard": true,
+          "kind": "word",
+          "note": "تفاوتات أو تشوّهات تخلّ بانتظام السطح."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "metal's",
+          "ar": "المعدن (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ser-fis"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "prevent",
+          "ar": "تمنع",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "prih-vent"
+        },
+        {
+          "en": "it",
+          "ar": "إيّاه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "oxidizing",
+          "ar": "التأكسد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "properly",
+          "ar": "على نحو سليم",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "prah-per-lee"
+        }
+      ]
+    },
+    {
+      "start": 199.56,
+      "end": 203,
+      "en": "The electrons are no longer available to flow through a circuit,",
+      "ar": "فلا تعود الإلكترونات متاحة للتدفّق عبر الدائرة الكهربائية،",
+      "note": "circuit تُلفظ «سير-كِت» دون نطق حرف u.",
+      "words": [
+        {
+          "en": "circuit",
+          "ar": "الدائرة الكهربائية",
+          "arMatch": "الدائرة الكهربائية",
+          "phonetic": "ser-kit",
+          "hard": true,
+          "kind": "word",
+          "note": "مسار مغلق يسري فيه التيار الكهربائي."
+        },
+        {
+          "en": "no longer",
+          "ar": "لم تعد",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير نفي زمني يعني أن حالةً كانت قائمة وتوقّفت الآن."
+        },
+        {
+          "en": "flow through",
+          "ar": "تتدفّق عبر",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني مرور التيار أو السائل داخل مسار أو دائرة."
+        },
+        {
+          "en": "The",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "electrons",
+          "ar": "الإلكترونات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "available",
+          "ar": "متاحة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "uh-vay-luh-buhl"
+        },
+        {
+          "en": "to",
+          "ar": "لكي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 203,
+      "end": 207.76,
+      "en": "and the battery dies. Some everyday rechargeable batteries will die",
+      "ar": "وتموت البطارية. وبعض البطاريات اليومية القابلة للشحن تتلف",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "battery",
+          "ar": "البطارية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dies",
+          "ar": "تموت",
+          "hard": false,
+          "kind": "word",
+          "note": "يُستخدم مع البطاريات بمعنى نفادها وتوقّفها عن العمل."
+        },
+        {
+          "en": "Some",
+          "ar": "بعض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "everyday",
+          "ar": "اليومية",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ev-ree-day"
+        },
+        {
+          "en": "rechargeable",
+          "ar": "القابلة للشحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "batteries",
+          "ar": "البطاريات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "die",
+          "ar": "تتلف",
+          "hard": false,
+          "kind": "word",
+          "note": "يُقصد به هنا فقدان البطارية قدرتها على العمل نهائياً.",
+          "phonetic": "dy"
+        }
+      ]
+    },
+    {
+      "start": 207.76,
+      "end": 211.32,
+      "en": "after only hundreds of discharge-recharge cycles,",
+      "ar": "بعد مئاتٍ فقط من دورات التفريغ وإعادة الشحن،",
+      "note": "discharge-recharge تقابل لفظي بين التفريغ وإعادة الشحن.",
+      "words": [
+        {
+          "en": "discharge-recharge",
+          "ar": "التفريغ وإعادة الشحن",
+          "arMatch": "التفريغ وإعادة الشحن",
+          "phonetic": "dis-charj ree-charj",
+          "hard": true,
+          "kind": "word",
+          "note": "دورة استهلاك البطارية ثم شحنها مجدّداً."
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hundreds",
+          "ar": "مئات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "huhn-dridz"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cycles",
+          "ar": "دورات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "sy-kuhlz"
+        }
+      ]
+    },
+    {
+      "start": 211.32,
+      "end": 216.48,
+      "en": "while newer, advanced batteries can survive and function for thousands.",
+      "ar": "بينما تستطيع البطاريات الأحدث والأكثر تطوّراً الصمود والعمل لآلاف الدورات.",
+      "note": "",
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "newer",
+          "ar": "الأحدث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "advanced",
+          "ar": "المتطوّرة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ad-vanst"
+        },
+        {
+          "en": "batteries",
+          "ar": "البطاريات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "survive",
+          "ar": "الصمود",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ser-vyv"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "function",
+          "ar": "العمل",
+          "hard": false,
+          "kind": "word",
+          "note": "تأتي هنا كفعل بمعنى يؤدّي وظيفته بنجاح.",
+          "phonetic": "fuhngk-shuhn"
+        },
+        {
+          "en": "for",
+          "ar": "على مدى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thousands",
+          "ar": "آلاف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 216.48,
+      "end": 220,
+      "en": "Batteries of the future may be light, thin sheets that operate",
+      "ar": "وقد تكون بطاريات المستقبل رقائق خفيفة ونحيلة تعمل",
+      "note": "",
+      "words": [
+        {
+          "en": "Batteries",
+          "ar": "بطاريات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "حرف إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "future",
+          "ar": "المستقبل",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "fyoo-cher"
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "light",
+          "ar": "خفيفة",
+          "hard": false,
+          "kind": "word",
+          "note": "صفة هنا بمعنى خفيفة الوزن لا «ضوء»."
+        },
+        {
+          "en": "thin",
+          "ar": "نحيلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sheets",
+          "ar": "رقائق",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "sheets"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "operate",
+          "ar": "تعمل",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ah-puh-rayt"
+        }
+      ]
+    },
+    {
+      "start": 220,
+      "end": 222.8,
+      "en": "on the principles of quantum physics and last",
+      "ar": "وفق مبادئ فيزياء الكم وتدوم",
+      "note": "",
+      "words": [
+        {
+          "en": "quantum physics",
+          "ar": "فيزياء الكم",
+          "arMatch": "فيزياء الكم",
+          "phonetic": "kwahn-tuhm fi-ziks",
+          "hard": true,
+          "kind": "word",
+          "note": "فرع الفيزياء الذي يدرس سلوك المادة على المستوى الذري."
+        },
+        {
+          "en": "on",
+          "ar": "وفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "principles",
+          "ar": "مبادئ",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "prin-suh-puhlz"
+        },
+        {
+          "en": "of",
+          "ar": "حرف إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "last",
+          "ar": "تدوم",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل هنا بمعنى يستمر ويبقى صالحاً للعمل."
+        }
+      ]
+    },
+    {
+      "start": 222.8,
+      "end": 226.12,
+      "en": "for hundreds of thousands of charge cycles.",
+      "ar": "لمئات الآلاف من دورات الشحن.",
+      "note": "",
+      "words": [
+        {
+          "en": "hundreds of thousands",
+          "ar": "مئات الآلاف",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير عددي يشير إلى أرقام ضخمة تتجاوز المئة ألف."
+        },
+        {
+          "en": "charge cycles",
+          "ar": "دورات الشحن",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح تقني يعني عدد مرات شحن البطارية وتفريغها بالكامل."
+        },
+        {
+          "en": "for",
+          "ar": "على مدى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 226.12,
+      "end": 229.12,
+      "en": "But until scientists find a way to take advantage of motion",
+      "ar": "لكن إلى أن يجد العلماء طريقة للاستفادة من الحركة",
+      "note": "take advantage of تعني «يستفيد من / يستغلّ».",
+      "words": [
+        {
+          "en": "take advantage of",
+          "ar": "الاستفادة من",
+          "arMatch": "للاستفادة من",
+          "phonetic": "tayk ad-van-tij uhv",
+          "hard": true,
+          "kind": "slang",
+          "note": "تعبير شائع يعني استثمار ميزة أو مورد متاح."
+        },
+        {
+          "en": "find a way",
+          "ar": "يجدوا طريقة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني التوصّل إلى حلّ أو وسيلة لتحقيق هدف."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "until",
+          "ar": "إلى أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "motion",
+          "ar": "الحركة",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "moh-shuhn"
+        }
+      ]
+    },
+    {
+      "start": 229.12,
+      "end": 232.04,
+      "en": "to recharge your cell battery like cars do,",
+      "ar": "لإعادة شحن بطارية هاتفك كما تفعل السيارات،",
+      "note": "",
+      "words": [
+        {
+          "en": "cell battery",
+          "ar": "بطارية الهاتف",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار شائع في الأمريكية لبطارية الهاتف المحمول."
+        },
+        {
+          "en": "to",
+          "ar": "لكي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "recharge",
+          "ar": "إعادة شحن",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "ree-charj"
+        },
+        {
+          "en": "your",
+          "ar": "خاصّتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "كما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cars",
+          "ar": "السيارات",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "karz"
+        },
+        {
+          "en": "do",
+          "ar": "تفعل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 232.04,
+      "end": 234.88,
+      "en": "or fit solar panels somewhere on your device,",
+      "ar": "أو تركيب ألواح شمسية في مكان ما على جهازك،",
+      "note": "",
+      "words": [
+        {
+          "en": "solar panels",
+          "ar": "ألواح شمسية",
+          "arMatch": "ألواح شمسية",
+          "phonetic": "soh-ler pa-nuhlz",
+          "hard": true,
+          "kind": "word",
+          "note": "ألواح تحوّل ضوء الشمس إلى كهرباء."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fit",
+          "ar": "تركيب",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل يعني تثبيت قطعة أو ملاءمتها في موضع معيّن.",
+          "phonetic": "fit"
+        },
+        {
+          "en": "somewhere",
+          "ar": "في مكان ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "خاصّتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "device",
+          "ar": "جهاز",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "dih-vys"
+        }
+      ]
+    },
+    {
+      "start": 234.88,
+      "end": 238.6,
+      "en": "plugging your charger into the wall rather than expending one battery",
+      "ar": "فإن توصيل شاحنك بالحائط بدلاً من استنزاف بطارية",
+      "note": "expending فعل رسمي يعني «استهلاك أو استنزاف».",
+      "words": [
+        {
+          "en": "expending",
+          "ar": "استنزاف واستهلاك",
+          "arMatch": "استنزاف",
+          "phonetic": "ik-spen-ding",
+          "hard": true,
+          "kind": "word",
+          "note": "استهلاك طاقة أو مورد حتى ينفد."
+        },
+        {
+          "en": "rather than",
+          "ar": "بدلاً من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير للمقارنة والتفضيل يعني «بدلاً من»."
+        },
+        {
+          "en": "plugging",
+          "ar": "توصيل",
+          "hard": false,
+          "kind": "word",
+          "note": "من الفعل المركّب plug into ويعني إدخال القابس في المقبس."
+        },
+        {
+          "en": "your",
+          "ar": "خاصّتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "charger",
+          "ar": "شاحن",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "char-jer"
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "ال (أداة تعريف)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wall",
+          "ar": "الحائط",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "wawl"
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "battery",
+          "ar": "بطارية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 238.6,
+      "end": 258.77,
+      "en": "to charge another is your best bet to forestall that fatal bleep.",
+      "ar": "لشحن أخرى هو خيارك الأفضل لتأجيل ذلك الصفير القاتل.",
+      "note": "best bet تعني «أفضل خيار»، وforestall «يؤجّل أو يتفادى».",
+      "words": [
+        {
+          "en": "best bet",
+          "ar": "خيارك الأفضل",
+          "arMatch": "خيارك الأفضل",
+          "phonetic": "best bet",
+          "hard": true,
+          "kind": "slang",
+          "note": "تعبير يومي يعني الخيار الأكثر أماناً ونجاحاً."
+        },
+        {
+          "en": "forestall",
+          "ar": "تأجيل وتفادي",
+          "arMatch": "لتأجيل",
+          "phonetic": "for-stawl",
+          "hard": true,
+          "kind": "word",
+          "note": "فعل رسمي يعني يمنع أو يؤخّر حدوث أمر غير مرغوب."
+        },
+        {
+          "en": "to",
+          "ar": "لكي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "charge",
+          "ar": "شحن",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل هنا بمعنى تزويد البطارية بالطاقة الكهربائية."
+        },
+        {
+          "en": "another",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "خاصّتك (للملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fatal",
+          "ar": "القاتل",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "fay-duhl"
+        },
+        {
+          "en": "bleep",
+          "ar": "الصفير",
+          "hard": false,
+          "kind": "word",
+          "phonetic": "bleep"
+        }
+      ]
+    }
+  ],
+  "titleAr": "كيف تعمل البطاريات؟ — آدم جاكوبسون",
+  "credit": "TED-Ed / Adam Jacobson"
+}

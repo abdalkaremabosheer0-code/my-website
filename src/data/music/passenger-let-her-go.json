@@ -6,7 +6,7 @@
   "title": "Let Her Go",
   "titleAr": "دعها ترحل",
   "artist": "Passenger",
-  "genre": "Indie Folk",
+  "genre": "Folk & Acoustic",
   "credit": "Passenger",
   "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
   "summaryAr": "أغنية إندي هادئة وواضحة النطق عن تقدير الأشياء والأشخاص بعد فوات الأوان، غنية بالتعبيرات اليومية السلسة.",
@@ -18,7 +18,7 @@
   "keyPhrases": [
     {
       "en": "burning low",
-      "ar": "يخبو لهيبه"
+      "ar": "يضعف وهجه / يخبو لهيبه"
     },
     {
       "en": "let her go",
@@ -40,11 +40,11 @@
   "connected": [
     {
       "en": "let her go → led-er go",
-      "ar": "تخفيف t وإسقاط h في الكلام والغناء السريع"
+      "ar": "تخفيف t وإسقاط h في الكلام والغناء السريع («ليدِر گو»)"
     },
     {
-      "en": "missing home → missin' home",
-      "ar": "تخفيف نهاية -ing في الغناء الطبيعي"
+      "en": "burning low → burnin' low",
+      "ar": "تخفيف نهاية -ing في الغناء والكلام الطبيعي"
     },
     {
       "en": "'cause → cuz",
@@ -60,21 +60,29 @@
   ],
   "lines": [
     {
-      "start": 26.0,
-      "end": 29.65,
+      "start": 25.8,
+      "end": 29.61,
       "en": "Well you only need the light when it's burning low",
-      "ar": "حسنًا، لا تحتاج إلى الضوء إلا عندما يوشك على الانطفاء",
+      "ar": "حسناً، لا تحتاج إلى الضوء إلا عندما يضعف وهجه",
+      "note": "تعبير burning low يعني يضعف وهجه أو يخبو نوره، ويُستخدم مجازياً للأمل أو الضوء قبل انطفائه.",
       "words": [
         {
           "en": "burning low",
           "ar": "يوشك على الانطفاء / يضعف وهجه",
           "kind": "slang",
           "hard": true,
-          "arMatch": "يوشك على الانطفاء"
+          "arMatch": "يضعف وهجه",
+          "note": "تعبير مجازي يعني أن النور أو اللهب يخبو ويوشك على الانطفاء، ويُستعار هنا للأمل أو الدفء قبل فقدانه."
         },
         {
           "en": "Well",
           "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
@@ -91,6 +99,12 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "light",
           "ar": "الضوء",
           "kind": "word",
@@ -101,16 +115,29 @@
           "ar": "عندما",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه (اختصار it is)",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 29.69,
-      "end": 32.51,
+      "start": 29.83,
+      "end": 32.75,
       "en": "Only miss the sun when it starts to snow",
       "ar": "ولا تشتاق إلى الشمس إلا عندما تبدأ الثلوج في التساقط",
+      "note": "",
       "words": [
+        {
+          "en": "starts to snow",
+          "ar": "تبدأ الثلوج بالتساقط",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع لوصف بداية تساقط الثلج؛ يُستخدم هنا رمزاً للبرد والفقد بعد دفء الشمس."
+        },
         {
           "en": "Only",
           "ar": "فقط / إلا",
@@ -120,6 +147,12 @@
         {
           "en": "miss",
           "ar": "تشتاق إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
           "kind": "word",
           "hard": false
         },
@@ -136,32 +169,27 @@
           "hard": false
         },
         {
-          "en": "starts",
-          "ar": "يبدأ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "snow",
-          "ar": "يتساقط الثلج",
+          "en": "it",
+          "ar": "الجو (ضمير غير شخصي للطقس)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 32.55,
-      "end": 35.27,
+      "start": 32.97,
+      "end": 38.65,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "في الغناء السريع تُربط let her go وتُخفف إلى «ليدِر گو» بإسقاط صوت h وتحويل t إلى Flap T.",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -176,8 +204,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -187,21 +227,29 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 35.31,
-      "end": 40.2,
+      "start": 38.87,
+      "end": 42.46,
       "en": "Only know you've been high when you're feeling low",
       "ar": "ولا تدرك أنك كنت في قمة السعادة إلا عندما تشعر بالكآبة",
+      "note": "تضاد مجازي جميل بين been high (في قمة السعادة) وfeeling low (الشعور بالحزن والانكسار).",
       "words": [
         {
           "en": "feeling low",
           "ar": "تشعر بالكآبة والحزن",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تشعر بالكآبة"
+          "arMatch": "تشعر بالكآبة",
+          "note": "تعبير يومي شائع لوصف الشعور بالانكسار أو الضيق النفسي والحزن."
+        },
+        {
+          "en": "been high",
+          "ar": "كنتَ في قمة السعادة",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير مجازي يعني البهجة والانتشاء في أوج السعادة، ويأتي هنا في تضاد مباشر مع feeling low."
         },
         {
           "en": "Only",
@@ -217,19 +265,7 @@
         },
         {
           "en": "you've",
-          "ar": "لقد كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "been",
-          "ar": "كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "high",
-          "ar": "في قمة السعادة",
+          "ar": "أنك قد (اختصار you have)",
           "kind": "word",
           "hard": false
         },
@@ -241,25 +277,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 42.64,
-      "end": 45.32,
+      "start": 42.68,
+      "end": 45.61,
       "en": "Only hate the road when you're missin' home",
-      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى المنزل",
+      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى الوطن",
+      "note": "إسقاط حرف g في missin' شائع جداً في الكلام اليومي والغناء الشعبي.",
       "words": [
         {
           "en": "missin' home",
           "ar": "تشتاق إلى المنزل / الوطن",
-          "kind": "word",
+          "kind": "slang",
           "hard": true,
-          "arMatch": "تشتاق إلى المنزل"
+          "arMatch": "تشتاق إلى الوطن",
+          "note": "صيغة عامية غنائية من missing home بإسقاط حرف g للتعبير عن الحنين للبيت والوطن."
         },
         {
           "en": "Only",
@@ -274,8 +311,14 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "road",
-          "ar": "الطريق",
+          "ar": "الطريق / السفر",
           "kind": "word",
           "hard": false
         },
@@ -287,25 +330,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 45.36,
-      "end": 51.79,
+      "start": 45.83,
+      "end": 51.56,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -320,8 +364,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -331,37 +387,57 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 51.83,
-      "end": 56.72,
+      "start": 51.78,
+      "end": 55.15,
       "en": "And you let her go",
-      "ar": "وقد تركتها تذهب",
+      "ar": "وقد تركتها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تركتها تذهب"
+          "arMatch": "تركتها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
+        },
+        {
+          "en": "And",
+          "ar": "و / وقد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 65.6,
-      "end": 68.29,
+      "start": 65.35,
+      "end": 67.75,
       "en": "Staring at the bottom of your glass",
       "ar": "تحدّق في قاع كأسك",
+      "note": "انتبه لربط staring at معاً في الغناء السريع دون توقف بين الكلمتين.",
       "words": [
         {
           "en": "Staring at",
           "ar": "تحدّق في",
           "kind": "word",
           "hard": true,
-          "arMatch": "تحدّق في"
+          "arMatch": "تحدّق في",
+          "note": "فعل مركّب مع حرف الجر at يعني إطالة النظر بتركيز أو شرود."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "bottom",
@@ -370,8 +446,14 @@
           "hard": false
         },
         {
+          "en": "of",
+          "ar": "من / إضافة",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "your",
-          "ar": "لك / خاصتك",
+          "ar": "خاصتك (ضمير ملكية)",
           "kind": "word",
           "hard": false
         },
@@ -381,21 +463,29 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 68.33,
-      "end": 71.08,
+      "start": 67.97,
+      "end": 70.66,
       "en": "Hoping one day you'll make a dream last",
-      "ar": "آملاً أن تتمكن يوماً ما من جعل الحلم يدوم",
+      "ar": "آملاً أن تجعل حلماً يدوم يوماً ما",
+      "note": "تُستخدم last هنا كفعل بمعنى «يدوم» أو «يستمر»، في عبارة make a dream last.",
       "words": [
         {
           "en": "make a dream last",
           "ar": "تجعل الحلم يدوم",
           "kind": "slang",
           "hard": true,
-          "arMatch": "جعل الحلم يدوم"
+          "arMatch": "تجعل حلماً يدوم",
+          "note": "تعبير شاعري يعني الحفاظ على حلم جميل ليدوم طويلاً دون أن ينتهي."
+        },
+        {
+          "en": "one day",
+          "ar": "يوماً ما",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية شائعة للإشارة إلى يوم غير محدد في المستقبل يُؤمل حدوث أمر فيه."
         },
         {
           "en": "Hoping",
@@ -404,32 +494,40 @@
           "hard": false
         },
         {
-          "en": "one",
-          "ar": "واحد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "day",
-          "ar": "يوم",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "you'll",
-          "ar": "سوف",
+          "ar": "سوف (اختصار you will)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 71.12,
-      "end": 76.01,
+      "start": 70.88,
+      "end": 77.74,
       "en": "But dreams come slow and they go so fast",
       "ar": "لكن الأحلام تأتي ببطء وتذهب بسرعة كبيرة",
+      "note": "",
       "words": [
+        {
+          "en": "come slow",
+          "ar": "تأتي ببطء",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شعري يصف بطء تحقق الأحلام وتأخر قدومها، ويقابله go so fast."
+        },
+        {
+          "en": "go so fast",
+          "ar": "تمضي بسرعة خاطفة",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير عاطفي يصف سرعة انقضاء اللحظات والأحلام الجميلة قبل أن نشبع منها."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "dreams",
           "ar": "الأحلام",
@@ -437,38 +535,39 @@
           "hard": false
         },
         {
-          "en": "come",
-          "ar": "تأتي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "slow",
-          "ar": "ببطء",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "they",
-          "ar": "هم / هي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "fast",
-          "ar": "بسرعة",
+          "ar": "هي (تعود على الأحلام)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 78.42,
-      "end": 80.19,
+      "start": 77.84,
+      "end": 80.1,
       "en": "You see her when you close your eyes",
       "ar": "تراها عندما تغمض عينيك",
+      "note": "",
       "words": [
+        {
+          "en": "close your eyes",
+          "ar": "تُغمض عينيك",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني إغماض العينين عند النوم أو الاستغراق في الذكريات."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "see",
           "ar": "ترى",
@@ -477,7 +576,7 @@
         },
         {
           "en": "her",
-          "ar": "إياها / ها",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -486,34 +585,23 @@
           "ar": "عندما",
           "kind": "word",
           "hard": false
-        },
-        {
-          "en": "close",
-          "ar": "تُغمض",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "your",
-          "ar": "لك / خاصتك",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "eyes",
-          "ar": "عينيك",
-          "kind": "word",
-          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 80.24,
-      "end": 84.0,
+      "start": 80.32,
+      "end": 83.48,
       "en": "Maybe one day you'll understand why",
       "ar": "ربما ستفهم يوماً ما السبب",
+      "note": "",
       "words": [
+        {
+          "en": "one day",
+          "ar": "يوماً ما",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية شائعة للإشارة إلى يوم غير محدد في المستقبل يُؤمل حدوث أمر فيه."
+        },
         {
           "en": "Maybe",
           "ar": "ربما",
@@ -521,20 +609,8 @@
           "hard": false
         },
         {
-          "en": "one",
-          "ar": "واحد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "day",
-          "ar": "يوم",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "you'll",
-          "ar": "سوف",
+          "ar": "سوف (اختصار you will)",
           "kind": "word",
           "hard": false
         },
@@ -550,25 +626,32 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 84.04,
-      "end": 89.45,
+      "start": 83.7,
+      "end": 89.32,
       "en": "Everything you touch surely dies",
       "ar": "كل ما تلمسه يموت بالتأكيد",
+      "note": "",
       "words": [
         {
           "en": "surely",
           "ar": "بالتأكيد / حتماً",
           "kind": "word",
           "hard": true,
-          "arMatch": "بالتأكيد"
+          "arMatch": "بالتأكيد",
+          "note": "ظرف للتأكيد بمعنى لا محالة أو حتماً، يُضفي هنا نبرة يأس وحتمية."
         },
         {
           "en": "Everything",
-          "ar": "كل شيء",
+          "ar": "كل شيء / كل ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
@@ -580,25 +663,38 @@
         },
         {
           "en": "dies",
-          "ar": "يموت",
+          "ar": "يموت / يذبل",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 89.49,
-      "end": 93.1,
+      "start": 89.54,
+      "end": 92.96,
       "en": "But you only need the light when it's burning low",
-      "ar": "لكنك لا تحتاج إلى الضوء إلا عندما يوشك على الانطفاء",
+      "ar": "لكنك لا تحتاج إلى الضوء إلا عندما يضعف وهجه",
+      "note": "",
       "words": [
         {
           "en": "burning low",
           "ar": "يوشك على الانطفاء / يضعف وهجه",
           "kind": "slang",
           "hard": true,
-          "arMatch": "يوشك على الانطفاء"
+          "arMatch": "يضعف وهجه",
+          "note": "تعبير مجازي يعني أن النور أو اللهب يخبو ويوشك على الانطفاء، ويُستعار هنا للأمل أو الدفء قبل فقدانه."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "only",
@@ -613,6 +709,12 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "light",
           "ar": "الضوء",
           "kind": "word",
@@ -623,16 +725,29 @@
           "ar": "عندما",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه (اختصار it is)",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 93.14,
-      "end": 96.77,
+      "start": 93.18,
+      "end": 96.2,
       "en": "Only miss the sun when it starts to snow",
       "ar": "ولا تشتاق إلى الشمس إلا عندما تبدأ الثلوج في التساقط",
+      "note": "",
       "words": [
+        {
+          "en": "starts to snow",
+          "ar": "تبدأ الثلوج بالتساقط",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع لوصف بداية تساقط الثلج؛ يُستخدم هنا رمزاً للبرد والفقد بعد دفء الشمس."
+        },
         {
           "en": "Only",
           "ar": "فقط / إلا",
@@ -642,6 +757,12 @@
         {
           "en": "miss",
           "ar": "تشتاق إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
           "kind": "word",
           "hard": false
         },
@@ -658,32 +779,27 @@
           "hard": false
         },
         {
-          "en": "starts",
-          "ar": "يبدأ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "snow",
-          "ar": "يتساقط الثلج",
+          "en": "it",
+          "ar": "الجو (ضمير غير شخصي للطقس)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 96.81,
-      "end": 102.33,
+      "start": 96.42,
+      "end": 102.31,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -698,8 +814,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -709,21 +837,29 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 102.37,
-      "end": 105.98,
+      "start": 102.41,
+      "end": 105.78,
       "en": "Only know you've been high when you're feeling low",
       "ar": "ولا تدرك أنك كنت في قمة السعادة إلا عندما تشعر بالكآبة",
+      "note": "",
       "words": [
         {
           "en": "feeling low",
           "ar": "تشعر بالكآبة والحزن",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تشعر بالكآبة"
+          "arMatch": "تشعر بالكآبة",
+          "note": "تعبير يومي شائع لوصف الشعور بالانكسار أو الضيق النفسي والحزن."
+        },
+        {
+          "en": "been high",
+          "ar": "كنتَ في قمة السعادة",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير مجازي يعني البهجة والانتشاء في أوج السعادة، ويأتي هنا في تضاد مباشر مع feeling low."
         },
         {
           "en": "Only",
@@ -739,19 +875,7 @@
         },
         {
           "en": "you've",
-          "ar": "لقد كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "been",
-          "ar": "كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "high",
-          "ar": "في قمة السعادة",
+          "ar": "أنك قد (اختصار you have)",
           "kind": "word",
           "hard": false
         },
@@ -763,25 +887,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 106.02,
-      "end": 108.7,
+      "start": 106.0,
+      "end": 109.06,
       "en": "Only hate the road when you're missin' home",
-      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى المنزل",
+      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى الوطن",
+      "note": "",
       "words": [
         {
           "en": "missin' home",
           "ar": "تشتاق إلى المنزل / الوطن",
-          "kind": "word",
+          "kind": "slang",
           "hard": true,
-          "arMatch": "تشتاق إلى المنزل"
+          "arMatch": "تشتاق إلى الوطن",
+          "note": "صيغة عامية غنائية من missing home بإسقاط حرف g للتعبير عن الحنين للبيت والوطن."
         },
         {
           "en": "Only",
@@ -796,8 +921,14 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "road",
-          "ar": "الطريق",
+          "ar": "الطريق / السفر",
           "kind": "word",
           "hard": false
         },
@@ -809,25 +940,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 108.74,
-      "end": 113.63,
+      "start": 109.28,
+      "end": 116.2,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -842,8 +974,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -853,65 +997,75 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 116.1,
-      "end": 118.9,
+      "start": 116.3,
+      "end": 118.37,
       "en": "Staring at the ceiling in the dark",
       "ar": "تحدّق في السقف في الظلام",
+      "note": "",
       "words": [
         {
           "en": "Staring at",
           "ar": "تحدّق في",
           "kind": "word",
           "hard": true,
-          "arMatch": "تحدّق في"
+          "arMatch": "تحدّق في",
+          "note": "فعل مركّب مع حرف الجر at يعني إطالة النظر بتركيز أو شرود."
+        },
+        {
+          "en": "in the dark",
+          "ar": "في الظلام",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني في العتمة، ويوحي هنا بالوحدة والأرق ليلاً."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "ceiling",
           "ar": "السقف",
           "kind": "word",
           "hard": false
-        },
-        {
-          "en": "dark",
-          "ar": "الظلام",
-          "kind": "word",
-          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 118.94,
-      "end": 121.64,
+      "start": 118.59,
+      "end": 121.43,
       "en": "Same old empty feeling in your heart",
-      "ar": "نفس الشعور القديم بالفراغ في قلبك",
+      "ar": "الشعور القديم نفسه بالفراغ في قلبك",
+      "note": "عبارة same old تُستخدم يومياً للدلالة على شعور أو وضع مألوف ومتكرر.",
       "words": [
         {
           "en": "Same old",
           "ar": "نفس القديم المعتاد",
           "kind": "slang",
           "hard": true,
-          "arMatch": "نفس الشعور القديم"
+          "arMatch": "الشعور القديم نفسه",
+          "note": "تعبير يومي شائع لوصف حال مألوفة ومتكررة تبعث على الملل أو الأسى."
         },
         {
-          "en": "empty",
-          "ar": "الفارغ",
+          "en": "empty feeling",
+          "ar": "شعور بالفراغ",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير عاطفي يصف الإحساس بالخواء الداخلي وفقدان المعنى بعد الفراق."
         },
         {
-          "en": "feeling",
-          "ar": "تشعر",
+          "en": "in",
+          "ar": "في",
           "kind": "word",
           "hard": false
         },
         {
           "en": "your",
-          "ar": "لك / خاصتك",
+          "ar": "خاصتك (ضمير ملكية)",
           "kind": "word",
           "hard": false
         },
@@ -921,70 +1075,80 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 121.68,
-      "end": 128.01,
+      "start": 121.65,
+      "end": 128.51,
       "en": "'Cause love comes slow and it goes so fast",
       "ar": "لأن الحب يأتي ببطء ويذهب بسرعة كبيرة",
+      "note": "",
       "words": [
+        {
+          "en": "comes slow",
+          "ar": "يأتي ببطء",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شعري يصف بطء نمو الحب وتكوّنه، ويقابله goes so fast."
+        },
+        {
+          "en": "goes so fast",
+          "ar": "يمضي بسرعة خاطفة",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير عاطفي يصف سرعة زوال الحب واللحظات الجميلة."
+        },
         {
           "en": "'Cause",
           "ar": "لأن (اختصار because)",
-          "kind": "word",
-          "hard": false
+          "kind": "slang",
+          "hard": false,
+          "note": "اختصار شائع لكلمة because في الكلام اليومي وكلمات الأغاني."
         },
         {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "الحب",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "comes",
-          "ar": "يأتي",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "slow",
-          "ar": "ببطء",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "goes",
-          "ar": "يذهب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "fast",
-          "ar": "بسرعة",
+          "en": "it",
+          "ar": "هو (يعود على الحب)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 128.05,
-      "end": 130.82,
+      "start": 128.61,
+      "end": 130.8,
       "en": "Well you see her when you fall asleep",
-      "ar": "حسنًا، تراها عندما تغفو",
+      "ar": "حسناً، تراها عندما تغفو",
+      "note": "عبارة fall asleep تعني يغفو أو يخلد للنوم، وتُربط الكلمتان بسلاسة في النطق.",
       "words": [
         {
           "en": "fall asleep",
           "ar": "تغفو / تنام",
           "kind": "word",
           "hard": true,
-          "arMatch": "تغفو"
+          "arMatch": "تغفو",
+          "note": "تعبير فعلي شائع يعني الاستغراق في النوم أو الغفو تدريجياً."
         },
         {
           "en": "Well",
           "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
@@ -996,7 +1160,7 @@
         },
         {
           "en": "her",
-          "ar": "إياها / ها",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -1006,18 +1170,30 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 130.86,
-      "end": 134.44,
+      "start": 131.02,
+      "end": 133.64,
       "en": "But never to touch and never to keep",
-      "ar": "لكن دون أن تلمسها أبداً ودون أن تحتفظ بها أبداً",
+      "ar": "لكن دون أن تلمسها أو تحتفظ بها أبداً",
+      "note": "",
       "words": [
         {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "never",
-          "ar": "أبداً",
+          "ar": "أبداً / لا قط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن (أداة مصدر)",
           "kind": "word",
           "hard": false
         },
@@ -1028,23 +1204,43 @@
           "hard": false
         },
         {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "keep",
           "ar": "تحتفظ بها",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 134.48,
-      "end": 136.33,
+      "start": 133.86,
+      "end": 136.1,
       "en": "'Cause you loved her too much",
       "ar": "لأنك أحببتها أكثر من اللازم",
+      "note": "",
       "words": [
+        {
+          "en": "too much",
+          "ar": "أكثر من اللازم",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يدل على الإفراط والزيادة عن الحد الطبيعي."
+        },
         {
           "en": "'Cause",
           "ar": "لأن (اختصار because)",
+          "kind": "slang",
+          "hard": false,
+          "note": "اختصار شائع لكلمة because في الكلام اليومي وكلمات الأغاني."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
@@ -1056,53 +1252,55 @@
         },
         {
           "en": "her",
-          "ar": "إياها / ها",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "too",
-          "ar": "أكثر من اللازم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "much",
-          "ar": "كثيراً",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 136.37,
-      "end": 140.88,
+      "start": 136.32,
+      "end": 140.31,
       "en": "And you dived too deep",
-      "ar": "وغصتَ في أعماقها أكثر من اللازم",
+      "ar": "وغصتَ عميقاً أكثر من اللازم",
+      "note": "الفعل dived هو الماضي البريطاني لفعل dive، بينما يُستخدم dove أكثر في الإنجليزية الأمريكية.",
       "words": [
         {
           "en": "dived too deep",
           "ar": "غصتَ عميقاً أكثر من اللازم",
           "kind": "slang",
           "hard": true,
-          "arMatch": "وغصتَ في أعماقها أكثر من اللازم"
+          "arMatch": "غصتَ عميقاً أكثر من اللازم",
+          "note": "تعبير مجازي يعني الانغماس العاطفي المفرط في علاقة؛ وdived هو الماضي البريطاني للفعل dive."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 140.92,
-      "end": 143.68,
+      "start": 140.53,
+      "end": 143.98,
       "en": "Well you only need the light when it's burning low",
-      "ar": "حسنًا، لا تحتاج إلى الضوء إلا عندما يضعف وهجه",
+      "ar": "حسناً، لا تحتاج إلى الضوء إلا عندما يضعف وهجه",
+      "note": "",
       "words": [
         {
           "en": "burning low",
           "ar": "يوشك على الانطفاء / يضعف وهجه",
           "kind": "slang",
           "hard": true,
-          "arMatch": "يضعف وهجه"
+          "arMatch": "يضعف وهجه",
+          "note": "تعبير مجازي يعني أن النور أو اللهب يخبو ويوشك على الانطفاء، ويُستعار هنا للأمل أو الدفء قبل فقدانه."
         },
         {
           "en": "Well",
@@ -1111,6 +1309,12 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "only",
           "ar": "فقط / إلا",
           "kind": "word",
@@ -1119,6 +1323,12 @@
         {
           "en": "need",
           "ar": "تحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
           "kind": "word",
           "hard": false
         },
@@ -1133,16 +1343,29 @@
           "ar": "عندما",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه (اختصار it is)",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 143.72,
-      "end": 147.27,
+      "start": 144.2,
+      "end": 147.24,
       "en": "Only miss the sun when it starts to snow",
       "ar": "ولا تشتاق إلى الشمس إلا عندما تبدأ الثلوج في التساقط",
+      "note": "",
       "words": [
+        {
+          "en": "starts to snow",
+          "ar": "تبدأ الثلوج بالتساقط",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع لوصف بداية تساقط الثلج؛ يُستخدم هنا رمزاً للبرد والفقد بعد دفء الشمس."
+        },
         {
           "en": "Only",
           "ar": "فقط / إلا",
@@ -1152,6 +1375,12 @@
         {
           "en": "miss",
           "ar": "تشتاق إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
           "kind": "word",
           "hard": false
         },
@@ -1168,32 +1397,27 @@
           "hard": false
         },
         {
-          "en": "starts",
-          "ar": "يبدأ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "snow",
-          "ar": "يتساقط الثلج",
+          "en": "it",
+          "ar": "الجو (ضمير غير شخصي للطقس)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 147.31,
-      "end": 153.82,
+      "start": 147.46,
+      "end": 153.16,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -1208,8 +1432,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -1219,21 +1455,29 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 153.86,
-      "end": 156.55,
+      "start": 153.38,
+      "end": 156.84,
       "en": "Only know you've been high when you're feeling low",
       "ar": "ولا تدرك أنك كنت في قمة السعادة إلا عندما تشعر بالكآبة",
+      "note": "",
       "words": [
         {
           "en": "feeling low",
           "ar": "تشعر بالكآبة والحزن",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تشعر بالكآبة"
+          "arMatch": "تشعر بالكآبة",
+          "note": "تعبير يومي شائع لوصف الشعور بالانكسار أو الضيق النفسي والحزن."
+        },
+        {
+          "en": "been high",
+          "ar": "كنتَ في قمة السعادة",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير مجازي يعني البهجة والانتشاء في أوج السعادة، ويأتي هنا في تضاد مباشر مع feeling low."
         },
         {
           "en": "Only",
@@ -1249,19 +1493,7 @@
         },
         {
           "en": "you've",
-          "ar": "لقد كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "been",
-          "ar": "كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "high",
-          "ar": "في قمة السعادة",
+          "ar": "أنك قد (اختصار you have)",
           "kind": "word",
           "hard": false
         },
@@ -1273,25 +1505,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 156.59,
-      "end": 160.21,
+      "start": 157.06,
+      "end": 160.0,
       "en": "Only hate the road when you're missin' home",
-      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى المنزل",
+      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى الوطن",
+      "note": "",
       "words": [
         {
           "en": "missin' home",
           "ar": "تشتاق إلى المنزل / الوطن",
-          "kind": "word",
+          "kind": "slang",
           "hard": true,
-          "arMatch": "تشتاق إلى المنزل"
+          "arMatch": "تشتاق إلى الوطن",
+          "note": "صيغة عامية غنائية من missing home بإسقاط حرف g للتعبير عن الحنين للبيت والوطن."
         },
         {
           "en": "Only",
@@ -1306,8 +1539,14 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "road",
-          "ar": "الطريق",
+          "ar": "الطريق / السفر",
           "kind": "word",
           "hard": false
         },
@@ -1319,25 +1558,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 160.25,
-      "end": 165.76,
+      "start": 160.22,
+      "end": 166.24,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -1352,8 +1592,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -1363,79 +1615,158 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 165.8,
-      "end": 170.69,
+      "start": 166.34,
+      "end": 172.42,
       "en": "And you let her go (oh, oh, ooh, oh no)",
-      "ar": "وتتركها تذهب (أوه، أوه، لا)",
+      "ar": "وتتركها ترحل (أوه، أوه، لا)",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
+        },
+        {
+          "en": "oh no",
+          "ar": "آه لا / يا للأسف",
+          "kind": "slang",
+          "hard": false,
+          "note": "نداء تعجّب وتحسّر شائع للتعبير عن الصدمة أو الندم."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "oh",
+          "ar": "آه (تأوّه غنائي)",
+          "kind": "slang",
+          "hard": false
+        },
+        {
+          "en": "ooh",
+          "ar": "أوه (تأوّه غنائي عاطفي)",
+          "kind": "slang",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 173.13,
-      "end": 178.58,
+      "start": 172.64,
+      "end": 178.92,
       "en": "And you let her go (oh, oh, ooh, oh no)",
-      "ar": "وتتركها تذهب (أوه، أوه، لا)",
+      "ar": "وتتركها ترحل (أوه، أوه، لا)",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
+        },
+        {
+          "en": "oh no",
+          "ar": "آه لا / يا للأسف",
+          "kind": "slang",
+          "hard": false,
+          "note": "نداء تعجّب وتحسّر شائع للتعبير عن الصدمة أو الندم."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "oh",
+          "ar": "آه (تأوّه غنائي)",
+          "kind": "slang",
+          "hard": false
+        },
+        {
+          "en": "ooh",
+          "ar": "أوه (تأوّه غنائي عاطفي)",
+          "kind": "slang",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 178.62,
-      "end": 183.51,
+      "start": 179.14,
+      "end": 182.42,
       "en": "Will you let her go?",
-      "ar": "هل ستتركها تذهب؟",
+      "ar": "هل ستتركها ترحل؟",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "ستتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Will",
-          "ar": "هل / سوف",
+          "ar": "هل سوف (للسؤال عن المستقبل)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 191.41,
-      "end": 195.1,
+      "start": 191.87,
+      "end": 195.26,
       "en": "'Cause you only need the light when it's burning low",
       "ar": "لأنك لا تحتاج إلى الضوء إلا عندما يضعف وهجه",
+      "note": "",
       "words": [
         {
           "en": "burning low",
           "ar": "يوشك على الانطفاء / يضعف وهجه",
           "kind": "slang",
           "hard": true,
-          "arMatch": "يضعف وهجه"
+          "arMatch": "يضعف وهجه",
+          "note": "تعبير مجازي يعني أن النور أو اللهب يخبو ويوشك على الانطفاء، ويُستعار هنا للأمل أو الدفء قبل فقدانه."
         },
         {
           "en": "'Cause",
           "ar": "لأن (اختصار because)",
+          "kind": "slang",
+          "hard": false,
+          "note": "اختصار شائع لكلمة because في الكلام اليومي وكلمات الأغاني."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
@@ -1452,6 +1783,12 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "light",
           "ar": "الضوء",
           "kind": "word",
@@ -1462,16 +1799,29 @@
           "ar": "عندما",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه (اختصار it is)",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 195.14,
-      "end": 197.8,
+      "start": 195.48,
+      "end": 198.61,
       "en": "Only miss the sun when it starts to snow",
       "ar": "ولا تشتاق إلى الشمس إلا عندما تبدأ الثلوج في التساقط",
+      "note": "",
       "words": [
+        {
+          "en": "starts to snow",
+          "ar": "تبدأ الثلوج بالتساقط",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع لوصف بداية تساقط الثلج؛ يُستخدم هنا رمزاً للبرد والفقد بعد دفء الشمس."
+        },
         {
           "en": "Only",
           "ar": "فقط / إلا",
@@ -1481,6 +1831,12 @@
         {
           "en": "miss",
           "ar": "تشتاق إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
           "kind": "word",
           "hard": false
         },
@@ -1497,32 +1853,27 @@
           "hard": false
         },
         {
-          "en": "starts",
-          "ar": "يبدأ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "snow",
-          "ar": "يتساقط الثلج",
+          "en": "it",
+          "ar": "الجو (ضمير غير شخصي للطقس)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 197.84,
-      "end": 204.39,
+      "start": 198.83,
+      "end": 204.48,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -1537,8 +1888,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -1548,21 +1911,29 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 204.43,
-      "end": 207.08,
+      "start": 204.7,
+      "end": 208.17,
       "en": "Only know you've been high when you're feeling low",
       "ar": "ولا تدرك أنك كنت في قمة السعادة إلا عندما تشعر بالكآبة",
+      "note": "",
       "words": [
         {
           "en": "feeling low",
           "ar": "تشعر بالكآبة والحزن",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تشعر بالكآبة"
+          "arMatch": "تشعر بالكآبة",
+          "note": "تعبير يومي شائع لوصف الشعور بالانكسار أو الضيق النفسي والحزن."
+        },
+        {
+          "en": "been high",
+          "ar": "كنتَ في قمة السعادة",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير مجازي يعني البهجة والانتشاء في أوج السعادة، ويأتي هنا في تضاد مباشر مع feeling low."
         },
         {
           "en": "Only",
@@ -1578,19 +1949,7 @@
         },
         {
           "en": "you've",
-          "ar": "لقد كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "been",
-          "ar": "كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "high",
-          "ar": "في قمة السعادة",
+          "ar": "أنك قد (اختصار you have)",
           "kind": "word",
           "hard": false
         },
@@ -1602,25 +1961,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 207.12,
-      "end": 210.74,
+      "start": 208.39,
+      "end": 211.23,
       "en": "Only hate the road when you're missin' home",
-      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى المنزل",
+      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى الوطن",
+      "note": "",
       "words": [
         {
           "en": "missin' home",
           "ar": "تشتاق إلى المنزل / الوطن",
-          "kind": "word",
+          "kind": "slang",
           "hard": true,
-          "arMatch": "تشتاق إلى المنزل"
+          "arMatch": "تشتاق إلى الوطن",
+          "note": "صيغة عامية غنائية من missing home بإسقاط حرف g للتعبير عن الحنين للبيت والوطن."
         },
         {
           "en": "Only",
@@ -1635,8 +1995,14 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "road",
-          "ar": "الطريق",
+          "ar": "الطريق / السفر",
           "kind": "word",
           "hard": false
         },
@@ -1648,25 +2014,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 210.78,
-      "end": 217.2,
+      "start": 211.45,
+      "end": 217.44,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -1681,8 +2048,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -1692,25 +2071,33 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 217.24,
-      "end": 220.08,
+      "start": 217.54,
+      "end": 221.15,
       "en": "'Cause you only need the light when it's burning low",
       "ar": "لأنك لا تحتاج إلى الضوء إلا عندما يضعف وهجه",
+      "note": "",
       "words": [
         {
           "en": "burning low",
           "ar": "يوشك على الانطفاء / يضعف وهجه",
           "kind": "slang",
           "hard": true,
-          "arMatch": "يضعف وهجه"
+          "arMatch": "يضعف وهجه",
+          "note": "تعبير مجازي يعني أن النور أو اللهب يخبو ويوشك على الانطفاء، ويُستعار هنا للأمل أو الدفء قبل فقدانه."
         },
         {
           "en": "'Cause",
           "ar": "لأن (اختصار because)",
+          "kind": "slang",
+          "hard": false,
+          "note": "اختصار شائع لكلمة because في الكلام اليومي وكلمات الأغاني."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
@@ -1727,6 +2114,12 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "light",
           "ar": "الضوء",
           "kind": "word",
@@ -1737,16 +2130,29 @@
           "ar": "عندما",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه (اختصار it is)",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 220.12,
-      "end": 223.65,
+      "start": 221.37,
+      "end": 224.51,
       "en": "Only miss the sun when it starts to snow",
       "ar": "ولا تشتاق إلى الشمس إلا عندما تبدأ الثلوج في التساقط",
+      "note": "",
       "words": [
+        {
+          "en": "starts to snow",
+          "ar": "تبدأ الثلوج بالتساقط",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع لوصف بداية تساقط الثلج؛ يُستخدم هنا رمزاً للبرد والفقد بعد دفء الشمس."
+        },
         {
           "en": "Only",
           "ar": "فقط / إلا",
@@ -1756,6 +2162,12 @@
         {
           "en": "miss",
           "ar": "تشتاق إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
           "kind": "word",
           "hard": false
         },
@@ -1772,32 +2184,27 @@
           "hard": false
         },
         {
-          "en": "starts",
-          "ar": "يبدأ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "snow",
-          "ar": "يتساقط الثلج",
+          "en": "it",
+          "ar": "الجو (ضمير غير شخصي للطقس)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 223.69,
-      "end": 230.08,
+      "start": 224.73,
+      "end": 231.5,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -1812,8 +2219,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -1823,21 +2242,29 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 230.12,
-      "end": 233.75,
+      "start": 231.6,
+      "end": 235.45,
       "en": "Only know you've been high when you're feeling low",
       "ar": "ولا تدرك أنك كنت في قمة السعادة إلا عندما تشعر بالكآبة",
+      "note": "",
       "words": [
         {
           "en": "feeling low",
           "ar": "تشعر بالكآبة والحزن",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تشعر بالكآبة"
+          "arMatch": "تشعر بالكآبة",
+          "note": "تعبير يومي شائع لوصف الشعور بالانكسار أو الضيق النفسي والحزن."
+        },
+        {
+          "en": "been high",
+          "ar": "كنتَ في قمة السعادة",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير مجازي يعني البهجة والانتشاء في أوج السعادة، ويأتي هنا في تضاد مباشر مع feeling low."
         },
         {
           "en": "Only",
@@ -1853,19 +2280,7 @@
         },
         {
           "en": "you've",
-          "ar": "لقد كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "been",
-          "ar": "كنت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "high",
-          "ar": "في قمة السعادة",
+          "ar": "أنك قد (اختصار you have)",
           "kind": "word",
           "hard": false
         },
@@ -1877,25 +2292,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 233.79,
-      "end": 237.42,
+      "start": 235.67,
+      "end": 239.14,
       "en": "Only hate the road when you're missin' home",
-      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى المنزل",
+      "ar": "ولا تكره الطريق إلا عندما تشتاق إلى الوطن",
+      "note": "",
       "words": [
         {
           "en": "missin' home",
           "ar": "تشتاق إلى المنزل / الوطن",
-          "kind": "word",
+          "kind": "slang",
           "hard": true,
-          "arMatch": "تشتاق إلى المنزل"
+          "arMatch": "تشتاق إلى الوطن",
+          "note": "صيغة عامية غنائية من missing home بإسقاط حرف g للتعبير عن الحنين للبيت والوطن."
         },
         {
           "en": "Only",
@@ -1910,8 +2326,14 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف (ال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "road",
-          "ar": "الطريق",
+          "ar": "الطريق / السفر",
           "kind": "word",
           "hard": false
         },
@@ -1923,25 +2345,26 @@
         },
         {
           "en": "you're",
-          "ar": "أنت",
+          "ar": "أنت (اختصار you are)",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 237.46,
-      "end": 241.98,
+      "start": 239.36,
+      "end": 246.27,
       "en": "Only know you love her when you let her go",
-      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها تذهب",
+      "ar": "ولا تدرك أنك تحبها إلا عندما تتركها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تتركها تذهب"
+          "arMatch": "تتركها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
         },
         {
           "en": "Only",
@@ -1956,8 +2379,20 @@
           "hard": false
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "love",
-          "ar": "تحب / الحب",
+          "ar": "تحب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "her",
+          "ar": "إياها (ضمير مؤنث)",
           "kind": "word",
           "hard": false
         },
@@ -1967,24 +2402,36 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 242.02,
-      "end": 248.49,
+      "start": 246.37,
+      "end": 249.05,
       "en": "And you let her go",
-      "ar": "وأنت تركتها تذهب",
+      "ar": "وقد تركتها ترحل",
+      "note": "",
       "words": [
         {
           "en": "let her go",
           "ar": "تتركها ترحل / تذهب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تركتها تذهب"
+          "arMatch": "تركتها ترحل",
+          "note": "تعبير عاطفي شائع يعني ترك شخص يمضي في طريقه أو التخلي عن العلاقة."
+        },
+        {
+          "en": "And",
+          "ar": "و / وقد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     }
   ]
 }

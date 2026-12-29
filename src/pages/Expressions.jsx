@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
-import { EXPRESSIONS, EXP_TYPES, getExpressionOfTheDay, typeLabel } from '../data/expressions.js'
+import { useSearchParams } from 'react-router-dom'
+import { EXPRESSIONS, EXP_TYPES, EXP_VIBES, getExpressionOfTheDay, typeLabel, vibeLabel } from '../data/expressions.js'
 import { speakWord } from '../data/vocabulary.js'
 import './Expressions.css'
 
 const FAVS_KEY = 'sayit-expressions-favs'
+const MY_WORDS_KEY = 'sayit-my-words'
 
 function loadList(key) {
   try {
@@ -58,23 +60,97 @@ function CloseIcon() {
 }
 
 export default function Expressions() {
-  const [type, setType] = useState('idiom')
-  const [favOnly, setFavOnly] = useState(false)
+  const [searchParams, setSearchParams] = useSearchParams()
+  const rawType = searchParams.get('type')
+  const type = EXP_TYPES.some((t) => t.id === rawType) ? rawType : 'all'
+  const rawVibe = searchParams.get('vibe')
+  const vibe = EXP_VIBES.some((v) => v.id === rawVibe) ? rawVibe : 'all'
+  const favOnly = searchParams.get('favs') === '1'
+  const activeSlug = searchParams.get('open') || null
+
+  const updateParams = (patch, push = false) => {
+    const next = new URLSearchParams(searchParams)
+    for (const [k, v] of Object.entries(patch)) {
+      if (!v || v === 'all' || v === '0') {
+        next.delete(k)
+      } else {
+        next.set(k, String(v))
+      }
+    }
+    setSearchParams(next, { replace: !push })
+  }
+
+  const setType = (nextType) => updateParams({ type: nextType, favs: '0' }, false)
+  const setVibe = (nextVibe) => updateParams({ vibe: nextVibe }, false)
+  const setFavOnly = (updater) => {
+    const val = typeof updater === 'function' ? updater(favOnly) : Boolean(updater)
+    updateParams({ favs: val ? '1' : '0' }, false)
+  }
+  const setActiveSlug = (slug) => updateParams({ open: slug || '' }, Boolean(slug) !== Boolean(activeSlug))
+
   const [query, setQuery] = useState('')
   const [favs, setFavs] = useState(() => loadList(FAVS_KEY))
-  const [activeSlug, setActiveSlug] = useState(null)
+  const [myWords, setMyWords] = useState(() => loadList(MY_WORDS_KEY))
   const [copiedSlug, setCopiedSlug] = useState('')
 
   useEffect(() => {
-    const refresh = () => setFavs(loadList(FAVS_KEY))
+    const refresh = () => {
+      setFavs(loadList(FAVS_KEY))
+      setMyWords(loadList(MY_WORDS_KEY))
+    }
+    const refreshWords = () => setMyWords(loadList(MY_WORDS_KEY))
     window.addEventListener('sayit:synced', refresh)
-    return () => window.removeEventListener('sayit:synced', refresh)
+    window.addEventListener('sayit:words', refreshWords)
+    return () => {
+      window.removeEventListener('sayit:synced', refresh)
+      window.removeEventListener('sayit:words', refreshWords)
+    }
   }, [])
+
+  useEffect(() => {
+    return () => {
+      try {
+        window.speechSynthesis?.cancel()
+      } catch {
+        /* ignore */
+      }
+    }
+  }, [activeSlug])
 
   useEffect(() => saveList(FAVS_KEY, favs), [favs])
 
   const toggleFav = (slug) =>
     setFavs((f) => (f.includes(slug) ? f.filter((x) => x !== slug) : [...f, slug]))
+
+  const isSavedInMyWords = (enText) => {
+    const lw = String(enText || '').trim().toLowerCase()
+    return Boolean(lw) && myWords.some((w) => String(w.en || '').trim().toLowerCase() === lw)
+  }
+
+  const saveExpressionToMyWords = (item) => {
+    if (!item?.en) return
+    const lw = item.en.trim().toLowerCase()
+    setMyWords((prev) => {
+      if (prev.some((w) => String(w.en || '').trim().toLowerCase() === lw)) {
+        return prev
+      }
+      const entry = {
+        id: `expressions:${item.slug}`,
+        en: item.en,
+        ar: item.ar || '',
+        source: 'expressions',
+        expSlug: item.slug,
+        ...(item.example?.en ? { sentence: item.example.en } : {}),
+        ...(item.example?.ar ? { sentenceAr: item.example.ar } : {}),
+        videoTitle: `${typeLabel(item.type)}${item.author ? ` · ${item.author}` : ''}`,
+        at: Date.now(),
+      }
+      const next = [entry, ...prev]
+      saveList(MY_WORDS_KEY, next)
+      window.dispatchEvent(new Event('sayit:words'))
+      return next
+    })
+  }
 
   const copyExpression = async (item) => {
     try {
@@ -99,42 +175,66 @@ export default function Expressions() {
     () =>
       EXPRESSIONS.filter((item) => {
         if (favOnly && !favs.includes(item.slug)) return false
-        if (!favOnly && item.type !== type) return false
+        if (!favOnly && type !== 'all' && item.type !== type) return false
+        if (vibe !== 'all' && item.vibe !== vibe) return false
         if (!q) return true
         return (
           item.en.toLowerCase().includes(q) ||
           item.ar.includes(q) ||
           (item.literalAr || '').includes(q) ||
           (item.whenAr || '').includes(q) ||
-          (item.author || '').toLowerCase().includes(q)
+          (item.arabicEq || '').includes(q) ||
+          (item.author || '').toLowerCase().includes(q) ||
+          (item.example?.en || '').toLowerCase().includes(q) ||
+          (item.example?.ar || '').includes(q)
         )
       }),
-    [favOnly, favs, type, q],
+    [favOnly, favs, type, vibe, q],
   )
 
   const daily = getExpressionOfTheDay()
-  const hasFilter = favOnly || Boolean(q)
-  const activeIdx = activeSlug ? list.findIndex((x) => x.slug === activeSlug) : -1
+  const hasFilter = favOnly || type !== 'all' || vibe !== 'all' || Boolean(q)
+  const listIdx = activeSlug ? list.findIndex((x) => x.slug === activeSlug) : -1
   const activeItem =
-    activeIdx >= 0 ? list[activeIdx] : activeSlug ? EXPRESSIONS.find((x) => x.slug === activeSlug) || null : null
+    listIdx >= 0 ? list[listIdx] : activeSlug ? EXPRESSIONS.find((x) => x.slug === activeSlug) || null : null
+  const navDeck = listIdx >= 0 ? list : EXPRESSIONS
+  const navIdx = activeItem ? navDeck.findIndex((x) => x.slug === activeItem.slug) : -1
+
+  const hasActiveModal = Boolean(activeItem)
+
+  useEffect(() => {
+    if (!hasActiveModal) return undefined
+    const prevOverflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.body.style.overflow = prevOverflow
+    }
+  }, [hasActiveModal])
 
   // Close modal with Escape & navigate with arrows
   useEffect(() => {
-    if (!activeItem) return undefined
+    if (!hasActiveModal) return undefined
+    const goOpen = (slug) => {
+      const next = new URLSearchParams(searchParams)
+      if (!slug) next.delete('open')
+      else next.set('open', slug)
+      setSearchParams(next, { replace: true })
+    }
     const onKey = (e) => {
-      if (e.key === 'Escape') setActiveSlug(null)
-      else if (e.key === 'ArrowRight' && activeIdx >= 0 && activeIdx < list.length - 1) {
-        setActiveSlug(list[activeIdx + 1].slug)
-      } else if (e.key === 'ArrowLeft' && activeIdx > 0) {
-        setActiveSlug(list[activeIdx - 1].slug)
+      if (e.key === 'Escape') {
+        goOpen('')
+      } else if (e.key === 'ArrowRight' && navIdx >= 0 && navIdx < navDeck.length - 1) {
+        goOpen(navDeck[navIdx + 1].slug)
+      } else if (e.key === 'ArrowLeft' && navIdx > 0) {
+        goOpen(navDeck[navIdx - 1].slug)
       }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [activeItem, activeIdx, list])
+  }, [hasActiveModal, navIdx, navDeck, searchParams, setSearchParams])
 
   const resetFilters = () => {
-    setFavOnly(false)
+    updateParams({ type: 'all', vibe: 'all', favs: '0' }, false)
     setQuery('')
   }
 
@@ -149,12 +249,24 @@ export default function Expressions() {
 
       {/* Sleek Editorial Pick of the Day */}
       {daily && (
-        <section className="ex-daily" onClick={() => setActiveSlug(daily.slug)} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && setActiveSlug(daily.slug)}>
+        <section
+          className="ex-daily"
+          onClick={() => setActiveSlug(daily.slug)}
+          role="button"
+          tabIndex={0}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault()
+              setActiveSlug(daily.slug)
+            }
+          }}
+        >
           <span className="ex-daily-mark" aria-hidden="true">“</span>
           <div className="ex-daily-body">
             <div className="ex-daily-meta">
               <span className="ex-daily-tag">★ Pick of the Day</span>
               <span className={`ex-type-pill ${daily.type}`}>{typeLabel(daily.type)}</span>
+              {daily.vibe && <span className="ex-vibe-pill">{vibeLabel(daily.vibe)}</span>}
               {daily.author && <span className="ex-daily-author">— {daily.author}</span>}
             </div>
             <p className="ex-daily-en">{daily.en}</p>
@@ -173,14 +285,14 @@ export default function Expressions() {
 
       {/* Main Gallery Shell */}
       <section className="ex-shell">
-        {/* Editorial Underline Type Tabs (Idioms / Proverbs / Quotes only) */}
+        {/* Editorial Underline Type Tabs (All / Idioms / Proverbs / Quotes) */}
         <div className="ex-tabs" role="tablist">
-          {EXP_TYPES.filter((t) => t.id !== 'all').map((t) => (
+          {EXP_TYPES.map((t) => (
             <button
               key={t.id}
               type="button"
               className={`ex-tab type-${t.id} ${type === t.id && !favOnly ? 'on' : ''}`}
-              onClick={() => { setType(t.id); setFavOnly(false) }}
+              onClick={() => setType(t.id)}
             >
               <span>{t.label}</span>
               <b>{counts[t.id] ?? 0}</b>
@@ -210,6 +322,20 @@ export default function Expressions() {
           </button>
         </div>
 
+        <div className="ex-vibes-row" role="group" aria-label="Filter by vibe">
+          <span className="ex-vibe-label">Vibe</span>
+          {EXP_VIBES.map((v) => (
+            <button
+              key={v.id}
+              type="button"
+              className={`ex-vibe-chip ${vibe === v.id ? 'on' : ''}`}
+              onClick={() => setVibe(v.id)}
+            >
+              {v.label}
+            </button>
+          ))}
+        </div>
+
         <div className="ex-meta-bar">
           <p className="ex-count">{list.length} of {EXPRESSIONS.length} expressions</p>
           {hasFilter && (
@@ -227,10 +353,21 @@ export default function Expressions() {
                 <article
                   className={`ex-card type-${item.type}`}
                   key={item.slug}
+                  role="button"
+                  tabIndex={0}
                   onClick={() => setActiveSlug(item.slug)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault()
+                      setActiveSlug(item.slug)
+                    }
+                  }}
                 >
                   <div className="ex-card-top">
-                    <span className={`ex-type-pill ${item.type}`}>{typeLabel(item.type)}</span>
+                    <div className="ex-daily-meta">
+                      <span className={`ex-type-pill ${item.type}`}>{typeLabel(item.type)}</span>
+                      {item.vibe && <span className="ex-vibe-pill">{vibeLabel(item.vibe)}</span>}
+                    </div>
                     <div className="ex-card-icons" onClick={(e) => e.stopPropagation()}>
                       <button
                         type="button"
@@ -280,6 +417,7 @@ export default function Expressions() {
             <div className="ex-modal-top">
               <div className="ex-daily-meta">
                 <span className={`ex-type-pill ${activeItem.type}`}>{typeLabel(activeItem.type)}</span>
+                {activeItem.vibe && <span className="ex-vibe-pill">{vibeLabel(activeItem.vibe)}</span>}
                 {activeItem.author && <span className="ex-daily-author">— {activeItem.author}</span>}
               </div>
               <div className="ex-card-icons">
@@ -308,6 +446,13 @@ export default function Expressions() {
                 </button>
                 <button type="button" className="ex-copy-btn" onClick={() => copyExpression(activeItem)}>
                   {copiedSlug === activeItem.slug ? '✓ Copied' : 'Copy'}
+                </button>
+                <button
+                  type="button"
+                  className={`ex-save-mw ${isSavedInMyWords(activeItem.en) ? 'saved' : ''}`}
+                  onClick={() => saveExpressionToMyWords(activeItem)}
+                >
+                  {isSavedInMyWords(activeItem.en) ? '✓ In My Words' : '+ My Words'}
                 </button>
               </div>
             </div>
@@ -343,22 +488,22 @@ export default function Expressions() {
               )}
             </div>
 
-            {activeIdx >= 0 && list.length > 1 && (
+            {navIdx >= 0 && navDeck.length > 1 && (
               <div className="ex-modal-nav">
                 <button
                   type="button"
                   className="ex-nav-btn"
-                  disabled={activeIdx <= 0}
-                  onClick={() => setActiveSlug(list[activeIdx - 1].slug)}
+                  disabled={navIdx <= 0}
+                  onClick={() => updateParams({ open: navDeck[navIdx - 1].slug }, false)}
                 >
                   ← Previous
                 </button>
-                <span>{activeIdx + 1} / {list.length}</span>
+                <span>{navIdx + 1} / {navDeck.length}</span>
                 <button
                   type="button"
                   className="ex-nav-btn"
-                  disabled={activeIdx >= list.length - 1}
-                  onClick={() => setActiveSlug(list[activeIdx + 1].slug)}
+                  disabled={navIdx >= navDeck.length - 1}
+                  onClick={() => updateParams({ open: navDeck[navIdx + 1].slug }, false)}
                 >
                   Next →
                 </button>

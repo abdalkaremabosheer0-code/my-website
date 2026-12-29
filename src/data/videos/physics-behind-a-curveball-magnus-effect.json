@@ -1,0 +1,4205 @@
+{
+  "id": "physics-behind-a-curveball-magnus-effect",
+  "order": 177,
+  "ytId": "YIPO3W081Hw",
+  "title": "The Physics Behind a Curveball: The Magnus Effect",
+  "titleAr": "الفيزياء وراء الكرة المنحنية: تأثير ماغنوس",
+  "channel": "Physics Girl",
+  "credit": "Physics Girl — Dianna Cowern",
+  "category": "sports",
+  "level": "medium",
+  "difficulty": "medium",
+  "duration": "3:32",
+  "durationSec": 212,
+  "description": "تشرح ديانا كاورن من قناة Physics Girl بصحبة صديقها كايل كيف ينحني مسار كرة القدم في الهواء عبر تأثير ماغنوس وقانون نيوتن الثالث، بدءاً من الركلة اللولبية وحتى تسديدة ناكل بول المضطربة.",
+  "summaryAr": "تشرح ديانا كاورن من قناة Physics Girl بصحبة صديقها كايل كيف ينحني مسار كرة القدم في الهواء عبر تأثير ماغنوس وقانون نيوتن الثالث، بدءاً من الركلة اللولبية وحتى تسديدة ناكل بول المضطربة.",
+  "thumbnail": "https://i.ytimg.com/vi/YIPO3W081Hw/hqdefault.jpg",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "learnAr": [
+    "إتقان الأفعال المركبة وتراكيب الحركة مثل dragged around وdeflected off وslows down وend up",
+    "اكتساب مفردات الفيزياء والرياضة مثل trajectory وvector وNewton's Third Law وMagnus effect وturbulence",
+    "فهم أساليب الشرح التطبيقي والحوار العفوي السريع بين مقدمَين",
+    "التدرّب على ربط الكلام الطبيعي في التعابير اليومية مثل get good at وtake a look وall sorts of"
+  ],
+  "keyPhrases": [
+    {
+      "en": "the other day",
+      "ar": "قبل بضعة أيام"
+    },
+    {
+      "en": "bend it",
+      "ar": "يلفّ الكرة في مسار مقوّس"
+    },
+    {
+      "en": "dragged around",
+      "ar": "يُسحب حول السطح"
+    },
+    {
+      "en": "deflected off",
+      "ar": "ينحرف عن مساره"
+    },
+    {
+      "en": "slows down",
+      "ar": "يتباطأ"
+    },
+    {
+      "en": "end up",
+      "ar": "ينتهي به الأمر"
+    },
+    {
+      "en": "Newton's Third Law",
+      "ar": "قانون نيوتن الثالث"
+    },
+    {
+      "en": "Magnus effect",
+      "ar": "تأثير ماغنوس"
+    }
+  ],
+  "connected": [
+    {
+      "en": "get good at → get-good-at",
+      "ar": "إدغام صوت t في نهاية get مع بداية good بسلاسة"
+    },
+    {
+      "en": "take a look → tay-kuh-look",
+      "ar": "وصل نهاية take الساكنة بأداة التنكير المخفّفة a"
+    },
+    {
+      "en": "dragged around → dragd-uh-rownd",
+      "ar": "ربط نهاية dragged بحرف العلة في بداية around"
+    },
+    {
+      "en": "slows down → slohz-down",
+      "ar": "وصل صوت z في slows مباشرة ببداية down"
+    },
+    {
+      "en": "end up → en-dup",
+      "ar": "إدغام صوت d في end مع بداية up في مقطع واحد"
+    },
+    {
+      "en": "all sorts of → awl-sort-suv",
+      "ar": "تخفيف of إلى صوت uv وربطها مع sorts"
+    }
+  ],
+  "tags": [
+    "physics",
+    "soccer",
+    "Magnus effect",
+    "sports science",
+    "aerodynamics",
+    "Physics Girl"
+  ],
+  "lines": [
+    {
+      "start": 2.28,
+      "end": 5.52,
+      "en": "We were at this event the other day,",
+      "ar": "كنا في هذه الفعالية قبل بضعة أيام،",
+      "note": "التعبير the other day يعني مؤخراً أو قبل أيام قليلة.",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "were",
+          "ar": "كنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "event",
+          "ar": "الفعالية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the other day",
+          "ar": "قبل بضعة أيام",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "قبل بضعة أيام",
+          "phonetic": "ذي أذَر داي",
+          "note": "تعبير محكي شائع يُشير إلى يوم قريب في الماضي دون تحديده."
+        }
+      ]
+    },
+    {
+      "start": 5.52,
+      "end": 10.6,
+      "en": "and I saw a guy kick a ball. I was distraught",
+      "ar": "ورأيت شاباً يركل كرة. لقد أُصبت بالذهول",
+      "note": "الصفة distraught تعني مضطرباً بشدة، وتُستخدم هنا بمزاح.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "saw",
+          "ar": "رأيت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "guy",
+          "ar": "شاباً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "kick",
+          "ar": "يركل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يركل",
+          "phonetic": "كِك",
+          "note": "فعل يعني ضرب الكرة أو أي جسم بالقدم."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "was",
+          "ar": "كنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "distraught",
+          "ar": "أُصبت بالذهول",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "أُصبت بالذهول",
+          "phonetic": "دِس-تروت",
+          "note": "صفة قوية تعني منزعجاً أو مصدوماً بشدة، وتُستعمل هنا للمبالغة الطريفة."
+        }
+      ]
+    },
+    {
+      "start": 10.6,
+      "end": 14.2,
+      "en": "over the curved trajectory of the ball.",
+      "ar": "بسبب المسار المنحني الذي سلكته الكرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "over",
+          "ar": "بسبب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curved",
+          "ar": "المنحني",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المنحني",
+          "phonetic": "كِرفد",
+          "note": "صفة تعني مقوّساً أو مائلاً عن الخط المستقيم."
+        },
+        {
+          "en": "trajectory",
+          "ar": "المسار",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المسار",
+          "phonetic": "ترا-جِك-تَ-ري",
+          "note": "اسم علمي يعني المسار المقوّس الذي يتبعه جسم مقذوف في الهواء."
+        },
+        {
+          "en": "of",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 14.2,
+      "end": 16.6,
+      "en": "How did they do that? And since you can't get good",
+      "ar": "كيف فعلوا ذلك؟ وبما أنك لا تستطيع أن تصبح بارعاً",
+      "note": "",
+      "words": [
+        {
+          "en": "How",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "did",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "يفعلون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can't",
+          "ar": "لا تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get good",
+          "ar": "تصبح بارعاً",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تصبح بارعاً",
+          "phonetic": "گِت گود",
+          "note": "عبارة محكية تعني التحسّن وإتقان مهارة ما بالممارسة."
+        }
+      ]
+    },
+    {
+      "start": 16.6,
+      "end": 20.48,
+      "en": "at soccer using physics, I better consult a friend.",
+      "ar": "في كرة القدم باستخدام الفيزياء، فالأفضل أن أستشير صديقاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "soccer",
+          "ar": "كرة القدم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "كرة القدم",
+          "phonetic": "سو-كَر",
+          "note": "الاسم الأمريكي الشائع لرياضة كرة القدم."
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفيزياء",
+          "phonetic": "فِز-ِكس",
+          "note": "اسم علم الطبيعة الذي يدرس المادة والطاقة والحركة والقوى."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "better",
+          "ar": "من الأفضل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "consult",
+          "ar": "أستشير",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "أستشير",
+          "phonetic": "كَن-سَلت",
+          "note": "فعل رسمي يعني طلب المشورة أو الرأي من شخص خبير."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "friend",
+          "ar": "صديقاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 21.56,
+      "end": 24.8,
+      "en": "Kyle! Kyle, I want to be able to bend it.",
+      "ar": "كايل! كايل، أريد أن أتمكن من لفّ الكرة في الهواء.",
+      "note": "الفعل bend it في كرة القدم يعني تسديد الكرة بمسار مقوّس.",
+      "words": [
+        {
+          "en": "Kyle",
+          "ar": "كايل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Kyle",
+          "ar": "كايل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "أريد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "able",
+          "ar": "قادراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bend it",
+          "ar": "لفّ الكرة",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "لفّ الكرة",
+          "phonetic": "بِند إت",
+          "note": "تعبير رياضي شائع يعني ركل الكرة بحيث تنحني في مسار مقوّس."
+        }
+      ]
+    },
+    {
+      "start": 24.8,
+      "end": 28.48,
+      "en": "Okay, okay, so look. I bet you that I can take this ball,",
+      "ar": "حسناً، حسناً، انظري. أراهنك أنني أستطيع أخذ هذه الكرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Okay",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "okay",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "look",
+          "ar": "انظري",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bet",
+          "ar": "أراهن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنتِ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "أستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "take",
+          "ar": "أخذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "الكرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 28.48,
+      "end": 31.6,
+      "en": "set it in that corner and bend it into that goal.",
+      "ar": "ووضعها في تلك الزاوية ولفّها لتدخل ذلك المرمى.",
+      "note": "",
+      "words": [
+        {
+          "en": "set",
+          "ar": "وضع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "corner",
+          "ar": "الزاوية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bend it",
+          "ar": "لفّها",
+          "kind": "expression",
+          "hard": false
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goal",
+          "ar": "المرمى",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 31.6,
+      "end": 33.96,
+      "en": "So I'm skeptical about this because you can't even see",
+      "ar": "أنا متشككة في هذا الأمر لأنك لا تستطيع حتى رؤية",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "skeptical",
+          "ar": "متشككة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متشككة",
+          "phonetic": "سكِب-تِ-كَل",
+          "note": "صفة تعني غير مقتنع بسهولة ويميل إلى الشك حتى يرى دليلاً."
+        },
+        {
+          "en": "about",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can't",
+          "ar": "لا تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "رؤية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 33.96,
+      "end": 36.68,
+      "en": "the opening of the goal; all you can see is the goal post.",
+      "ar": "فتحة المرمى؛ كل ما يمكنك رؤيته هو قائم المرمى.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "opening",
+          "ar": "فتحة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goal",
+          "ar": "مرمى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "رؤيته",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goal post",
+          "ar": "قائم المرمى",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "قائم المرمى",
+          "phonetic": "گول-بوست",
+          "note": "اسم رياضي يعني العمود الرأسي الذي يشكّل جانب المرمى."
+        }
+      ]
+    },
+    {
+      "start": 36.68,
+      "end": 44.44,
+      "en": "And from the vector that you trace from the corner to...",
+      "ar": "ومن المتجه الذي ترسمه من الزاوية إلى...",
+      "note": "كلمة vector في الفيزياء تعني متجهاً له مقدار واتجاه.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vector",
+          "ar": "المتجه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المتجه",
+          "phonetic": "فِك-تَر",
+          "note": "مصطلح فيزيائي ورياضي يعني كمية لها مقدار واتجاه محدد."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trace",
+          "ar": "ترسمه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ترسمه",
+          "phonetic": "ترايس",
+          "note": "فعل يعني تتبع مساراً أو خطاً ذهنياً من نقطة إلى أخرى."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "corner",
+          "ar": "الزاوية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 44.44,
+      "end": 47.21,
+      "en": "It's magic! No, it's physics. Do it again!",
+      "ar": "إنه سحر! كلا، إنها الفيزياء. افعلها مجدداً!",
+      "note": "",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "magic",
+          "ar": "سحر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "No",
+          "ar": "كلا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Do",
+          "ar": "افعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "again",
+          "ar": "مجدداً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 54.28,
+      "end": 58.12,
+      "en": "Ah, how did you do that? Well, it's a pretty standard technique",
+      "ar": "آه، كيف فعلت ذلك؟ حسناً، إنها تقنية قياسية شائعة",
+      "note": "",
+      "words": [
+        {
+          "en": "Ah",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "did",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعلت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pretty",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "standard",
+          "ar": "قياسية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "قياسية",
+          "phonetic": "ستان-دَرد",
+          "note": "صفة تعني معتاداً أو متعارفاً عليه بوصفه قاعدة عامة."
+        },
+        {
+          "en": "technique",
+          "ar": "تقنية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تقنية",
+          "phonetic": "تِك-نيك",
+          "note": "اسم يعني أسلوباً عملياً أو مهارة محددة لأداء عمل ما."
+        }
+      ]
+    },
+    {
+      "start": 58.12,
+      "end": 60.28,
+      "en": "in soccer. You use the inside of your foot",
+      "ar": "في كرة القدم. تستخدم الجزء الداخلي من قدمك",
+      "note": "",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "soccer",
+          "ar": "كرة القدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "inside",
+          "ar": "الجزء الداخلي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "ك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "foot",
+          "ar": "قدم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 60.28,
+      "end": 62.88,
+      "en": "to generate spin on the ball. That spin is actually going",
+      "ar": "لتوليد دوران على الكرة. هذا الدوران سيجعل الكرة فعلياً",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "generate",
+          "ar": "توليد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "توليد",
+          "phonetic": "جِن-َر-ايت",
+          "note": "فعل يعني إنتاج طاقة أو حركة أو قوة جديدة."
+        },
+        {
+          "en": "spin",
+          "ar": "دوران",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "دوران",
+          "phonetic": "سبِن",
+          "note": "اسم وفعل يعني الدوران السريع للجسم حول محوره."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "That",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spin",
+          "ar": "الدوران",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "going",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 62.88,
+      "end": 64.88,
+      "en": "to make the ball curve into the goal.",
+      "ar": "تنحني وتلتف إلى داخل المرمى.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "تجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curve",
+          "ar": "تنحني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "into",
+          "ar": "إلى داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goal",
+          "ar": "مرمى",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 64.88,
+      "end": 66.68,
+      "en": "Let's take a look at how that happens.",
+      "ar": "دعونا نلقي نظرة على كيفية حدوث ذلك.",
+      "note": "",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعونا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "take a look",
+          "ar": "نلقي نظرة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "نلقي نظرة",
+          "phonetic": "تايك أ لوك",
+          "note": "عبارة شائعة تعني نفحص أو نتابع عن كثب."
+        },
+        {
+          "en": "at",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 66.68,
+      "end": 69.6,
+      "en": "As Kyle kicks the ball with his right foot on the right side,",
+      "ar": "عندما يركل كايل الكرة بقدمه اليمنى على الجانب الأيمن،",
+      "note": "",
+      "words": [
+        {
+          "en": "As",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Kyle",
+          "ar": "كايل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "kicks",
+          "ar": "يركل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "his",
+          "ar": "ه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "اليمنى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "foot",
+          "ar": "قدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "الأيمن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "side",
+          "ar": "الجانب",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 69.6,
+      "end": 71.16,
+      "en": "he imparts a spin on the ball.",
+      "ar": "فإنه يُكسب الكرة حركة دوران.",
+      "note": "الفعل imparts رسمي ويعني يمنح أو يضفي صفة أو حركة.",
+      "words": [
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "imparts",
+          "ar": "يُكسب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يُكسب",
+          "phonetic": "إم-بارتس",
+          "note": "فعل رسمي وعلمي يعني ينقل قوة أو حركة أو صفة إلى جسم آخر."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spin",
+          "ar": "دوران",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 71.16,
+      "end": 73.48,
+      "en": "The ball traveling in this direction means air is flowing",
+      "ar": "انطلاق الكرة في هذا الاتجاه يعني أن الهواء يتدفق",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "traveling",
+          "ar": "المنطلقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "direction",
+          "ar": "الاتجاه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الاتجاه",
+          "phonetic": "دَ-رِك-شَن",
+          "note": "اسم يعني الجهة أو المسار الذي يتحرك نحوه الجسم."
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flowing",
+          "ar": "يتدفق",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يتدفق",
+          "phonetic": "فلو-ِنگ",
+          "note": "فعل يصف حركة السوائل أو الغازات بانسياب مستمر."
+        }
+      ]
+    },
+    {
+      "start": 73.48,
+      "end": 76.04,
+      "en": "across it in the opposite direction. But right near the ball,",
+      "ar": "عبرها في الاتجاه المعاكس. ولكن بالقرب تماماً من الكرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "across",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "opposite",
+          "ar": "المعاكس",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المعاكس",
+          "phonetic": "أوب-َ-زِت",
+          "note": "صفة تعني المقابل تماماً أو المتجه في الاتجاه المضاد."
+        },
+        {
+          "en": "direction",
+          "ar": "الاتجاه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "But",
+          "ar": "ولكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "near",
+          "ar": "بالقرب من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 76.04,
+      "end": 78.44,
+      "en": "there is a thin layer of air dragged around.",
+      "ar": "توجد طبقة رقيقة من الهواء تُسحب معها في الدوران.",
+      "note": "الفعل dragged around يعني يُسحب أو يُجرّ حول السطح.",
+      "words": [
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "thin",
+          "ar": "رقيقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "layer",
+          "ar": "طبقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dragged around",
+          "ar": "تُسحب معها",
+          "kind": "phrasal",
+          "hard": true,
+          "arMatch": "تُسحب معها",
+          "phonetic": "دراگد أ-راوند",
+          "note": "فعل مركب يعني سحب الهواء الملاصق للكرة أثناء دورانها حول محورها."
+        }
+      ]
+    },
+    {
+      "start": 78.44,
+      "end": 80.6,
+      "en": "As oncoming streams of air pass the ball,",
+      "ar": "ومع مرور تيارات الهواء القادمة بمحاذاة الكرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "As",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "oncoming",
+          "ar": "القادمة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "القادمة",
+          "phonetic": "أون-كَم-ِنگ",
+          "note": "صفة تعني مقبلاً أو متجهاً نحوك مباشرة."
+        },
+        {
+          "en": "streams",
+          "ar": "تيارات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pass",
+          "ar": "تمر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 80.6,
+      "end": 82.84,
+      "en": "the side moving in the same direction as the spinning ball",
+      "ar": "فإن الجانب المتحرك في نفس اتجاه دوران الكرة",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "side",
+          "ar": "الجانب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving",
+          "ar": "المتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "direction",
+          "ar": "اتجاه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spinning",
+          "ar": "الدائرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 82.84,
+      "end": 85.28,
+      "en": "is accelerated, follows the curve of the ball,",
+      "ar": "يتسارع، ويتبع انحناء سطح الكرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "accelerated",
+          "ar": "يتسارع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يتسارع",
+          "phonetic": "أك-سِل-َر-اي-تِد",
+          "note": "فعل علمي يعني تزداد سرعته بفعل قوة أو حركة مضافة."
+        },
+        {
+          "en": "follows",
+          "ar": "يتبع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curve",
+          "ar": "انحناء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 85.28,
+      "end": 86.92,
+      "en": "and is deflected off to the right.",
+      "ar": "وينحرف متجهاً نحو اليمين.",
+      "note": "الفعل deflected off يعني ينحرف عن مساره الأصلي.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "deflected off",
+          "ar": "ينحرف",
+          "kind": "phrasal",
+          "hard": true,
+          "arMatch": "ينحرف",
+          "phonetic": "دِف-لِك-تِد أوف",
+          "note": "فعل مركب يعني يغير اتجاهه وينحرف بعيداً عن مساره المستقيم."
+        },
+        {
+          "en": "to",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "اليمين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 86.92,
+      "end": 88.96,
+      "en": "The side that is moving against the spinning ball",
+      "ar": "أما الجانب الذي يتحرك عكس دوران الكرة",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "side",
+          "ar": "الجانب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving",
+          "ar": "يتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "against",
+          "ar": "عكس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spinning",
+          "ar": "الدائرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 88.96,
+      "end": 91.88,
+      "en": "meets opposing air and can't continue around the ball.",
+      "ar": "فيواجه هواءً معاكساً ولا يستطيع المواصلة حول الكرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "meets",
+          "ar": "يواجه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "opposing",
+          "ar": "معاكساً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معاكساً",
+          "phonetic": "أ-بو-زِنگ",
+          "note": "صفة تعني مقاوماً أو متجهاً في الاتجاه المضاد."
+        },
+        {
+          "en": "air",
+          "ar": "هواءً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can't",
+          "ar": "لا يستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "continue",
+          "ar": "المواصلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المواصلة",
+          "phonetic": "كَن-تِن-يو",
+          "note": "فعل يعني الاستمرار في الحركة أو العمل دون توقف."
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 91.88,
+      "end": 93.64,
+      "en": "It slows down and goes straight.",
+      "ar": "إنه يتباطأ ويمضي في خط مستقيم.",
+      "note": "الفعل المركب slows down يعني تتناقص سرعته تدريجياً.",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "slows down",
+          "ar": "يتباطأ",
+          "kind": "phrasal",
+          "hard": true,
+          "arMatch": "يتباطأ",
+          "phonetic": "سلوز داون",
+          "note": "فعل مركب شائع يعني تنخفض سرعته أو تقل وتيرته."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goes straight",
+          "ar": "يمضي في خط مستقيم",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 93.64,
+      "end": 96.44,
+      "en": "We end up getting a net flow of air to the right,",
+      "ar": "وينتهي بنا الأمر بتدفق محصّل للهواء نحو اليمين،",
+      "note": "الفعل المركب end up يعني ينتهي به المطاف إلى نتيجة ما.",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "end up",
+          "ar": "ينتهي بنا الأمر",
+          "kind": "phrasal",
+          "hard": true,
+          "arMatch": "ينتهي بنا الأمر",
+          "phonetic": "إند أب",
+          "note": "فعل مركب شائع يعني الوصول في النهاية إلى نتيجة أو وضع معيّن."
+        },
+        {
+          "en": "getting",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "net",
+          "ar": "محصّل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "محصّل",
+          "phonetic": "نِت",
+          "note": "صفة علمية ومالية تعني الصافي أو النهائي بعد جمع القوى المتضادة."
+        },
+        {
+          "en": "flow",
+          "ar": "تدفق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "اليمين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 96.44,
+      "end": 98.12,
+      "en": "and the ball must move left.",
+      "ar": "ولذلك لا بد للكرة أن تتحرك نحو اليسار.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "must",
+          "ar": "لا بد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "تتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "left",
+          "ar": "يساراً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 98.12,
+      "end": 99.92,
+      "en": "Wait, wait, wait! That's Newton's Third Law!",
+      "ar": "مهلاً، مهلاً، مهلاً! هذا هو قانون نيوتن الثالث!",
+      "note": "لكل فعل رد فعل مساوٍ له في المقدار ومعاكس له في الاتجاه.",
+      "words": [
+        {
+          "en": "Wait",
+          "ar": "مهلاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wait",
+          "ar": "مهلاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wait",
+          "ar": "مهلاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "That's",
+          "ar": "هذا هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Newton's Third Law",
+          "ar": "قانون نيوتن الثالث",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "قانون نيوتن الثالث",
+          "phonetic": "نيو-تِنز ثِرد لو",
+          "note": "مبدأ فيزيائي ينص على أن لكل فعل رد فعل مساوياً له ومعاكساً في الاتجاه."
+        }
+      ]
+    },
+    {
+      "start": 99.92,
+      "end": 102.16,
+      "en": "Yes! Thank you, Kyle! Just like a rocket.",
+      "ar": "نعم! شكراً لك يا كايل! تماماً مثل الصاروخ.",
+      "note": "",
+      "words": [
+        {
+          "en": "Yes",
+          "ar": "نعم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Thank",
+          "ar": "شكراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Kyle",
+          "ar": "كايل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Just",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rocket",
+          "ar": "الصاروخ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 102.16,
+      "end": 105.88,
+      "en": "If you push a gas one direction, namely downwards out of the rocket,",
+      "ar": "إذا دفعت غازاً في اتجاه واحد، أي إلى الأسفل خارج الصاروخ،",
+      "note": "كلمة namely تعني «وبالتحديد» لتوضيح ما قبلها.",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "push",
+          "ar": "دفعت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "gas",
+          "ar": "غازاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "direction",
+          "ar": "اتجاه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "namely",
+          "ar": "أي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "أي",
+          "phonetic": "نايم-لي",
+          "note": "ظرف توضيحي يعني «وبالتحديد» أو «أعني بذلك»."
+        },
+        {
+          "en": "downwards",
+          "ar": "إلى الأسفل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "out",
+          "ar": "خارج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rocket",
+          "ar": "الصاروخ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 105.88,
+      "end": 107.24,
+      "en": "then the rocket has to go up.",
+      "ar": "فعندئذٍ لا بد للصاروخ أن ينطلق للأعلى.",
+      "note": "",
+      "words": [
+        {
+          "en": "then",
+          "ar": "فعندئذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rocket",
+          "ar": "صاروخ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has to",
+          "ar": "لا بد أن",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "go up",
+          "ar": "ينطلق للأعلى",
+          "kind": "phrasal",
+          "hard": false,
+          "note": "فعل مركّب يعني يتحرك أو يرتفع نحو الأعلى."
+        }
+      ]
+    },
+    {
+      "start": 107.24,
+      "end": 110.76,
+      "en": "So what you're saying is my shot is like a rocket?",
+      "ar": "إذن ما تقولينه هو أن تسديدتي تشبه الصاروخ؟",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you're",
+          "ar": "أنتِ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "saying",
+          "ar": "تقولينه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "my",
+          "ar": "تي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "shot",
+          "ar": "تسديدة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تسديدتي",
+          "phonetic": "شوت",
+          "note": "اسم رياضي يعني ركلة أو رمية موجهة نحو المرمى."
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rocket",
+          "ar": "الصاروخ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 110.76,
+      "end": 114.08,
+      "en": "Yes, thank you, Kyle! Like the rocket, as the air moves",
+      "ar": "نعم، شكراً لك يا كايل! مثل الصاروخ، فبينما يتحرك الهواء",
+      "note": "",
+      "words": [
+        {
+          "en": "Yes",
+          "ar": "نعم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "thank",
+          "ar": "شكراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Kyle",
+          "ar": "كايل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rocket",
+          "ar": "صاروخ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "هواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moves",
+          "ar": "يتحرك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 114.08,
+      "end": 117,
+      "en": "in one direction, the ball has to go the other direction.",
+      "ar": "في اتجاه واحد، لا بد للكرة أن تذهب في الاتجاه الآخر.",
+      "note": "",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "direction",
+          "ar": "اتجاه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has to",
+          "ar": "لا بد أن",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "go",
+          "ar": "تذهب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "other",
+          "ar": "الآخر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "direction",
+          "ar": "الاتجاه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 117,
+      "end": 119.92,
+      "en": "Also, since the air is slowing down on the right side,",
+      "ar": "كما أنه نظراً لأن الهواء يتباطأ على الجانب الأيمن،",
+      "note": "الفعل slowing down يصف تباطؤ الهواء عند الاصطدام.",
+      "words": [
+        {
+          "en": "Also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "هواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "slowing down",
+          "ar": "يتباطأ",
+          "kind": "phrasal",
+          "hard": true,
+          "arMatch": "يتباطأ",
+          "phonetic": "سلو-ِنگ داون",
+          "note": "فعل مركب يعني تناقص السرعة تدريجياً."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "الأيمن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "side",
+          "ar": "الجانب",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 119.92,
+      "end": 122.44,
+      "en": "you get a buildup of air, which creates a higher pressure",
+      "ar": "يحدث لديك تراكم للهواء، مما يولّد ضغطاً أعلى",
+      "note": "الاسم buildup يعني تراكماً أو تجمّعاً تدريجياً.",
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "يحدث لديك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "buildup",
+          "ar": "تراكم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تراكم",
+          "phonetic": "بِلد-أب",
+          "note": "اسم مركب يعني تزايداً أو تراكماً تدريجياً لمادة أو ضغط في مكان ما."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "creates",
+          "ar": "يولّد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يولّد",
+          "phonetic": "كري-ايتس",
+          "note": "فعل يعني يُنتج أو يُحدث أثراً أو حالة جديدة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "higher",
+          "ar": "أعلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pressure",
+          "ar": "ضغطاً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ضغطاً",
+          "phonetic": "برِ-شَر",
+          "note": "اسم فيزيائي يعني القوة المؤثرة عمودياً على وحدة المساحة."
+        }
+      ]
+    },
+    {
+      "start": 122.44,
+      "end": 125.12,
+      "en": "on that side and pushes the ball to the left.",
+      "ar": "على ذلك الجانب ويدفع الكرة نحو اليسار.",
+      "note": "",
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "side",
+          "ar": "الجانب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pushes",
+          "ar": "يدفع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يدفع",
+          "phonetic": "بوش-ِز",
+          "note": "فعل يعني التأثير بقوة لتحريك جسم بعيداً في اتجاه معين."
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "left",
+          "ar": "اليسار",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 125.12,
+      "end": 128.08,
+      "en": "The air flow is extremely important; you could not make",
+      "ar": "تدفّق الهواء مهم للغاية؛ فلن تستطيع تنفيذ",
+      "note": "كلمة air flow تصف حركة الهواء حول الكرة.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air flow",
+          "ar": "تدفّق الهواء",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تدفّق الهواء",
+          "phonetic": "إير فلو",
+          "note": "مصطلح فيزيائي يصف حركة الهواء المستمرة حول جسم متحرك."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "extremely",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "للغاية",
+          "phonetic": "إكس-تريم-لي",
+          "note": "ظرف يعني إلى أقصى درجة ممكنة."
+        },
+        {
+          "en": "important",
+          "ar": "مهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 128.08,
+      "end": 130.64,
+      "en": "this kick in a vacuum. It's not some weird thing",
+      "ar": "هذه الركلة في الفراغ. إنه ليس شيئاً غريباً",
+      "note": "الاسم vacuum يعني الفضاء الخالي تماماً من الهواء.",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "kick",
+          "ar": "الركلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vacuum",
+          "ar": "الفراغ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفراغ",
+          "phonetic": "فاك-يوم",
+          "note": "اسم علمي يعني حيزاً خالياً تماماً من الهواء والمادة."
+        },
+        {
+          "en": "It's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "weird",
+          "ar": "غريباً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "thing",
+          "ar": "شيئاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 130.64,
+      "end": 133.52,
+      "en": "the ball does to itself to curve; you need air flowing",
+      "ar": "تفعله الكرة بنفسها لتنحني؛ بل تحتاج إلى هواء يتدفق",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "does",
+          "ar": "تفعله",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "itself",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curve",
+          "ar": "تنحني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "هواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "flowing",
+          "ar": "يتدفق",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 133.52,
+      "end": 137.24,
+      "en": "across the ball to push the ball. This is called the Magnus effect.",
+      "ar": "عبر الكرة ليدفعها. وهذا ما يُسمى تأثير ماغنوس.",
+      "note": "سُمّي تأثير ماغنوس نسبة للفيزيائي الألماني هاينريش ماغنوس.",
+      "words": [
+        {
+          "en": "across",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "push",
+          "ar": "يدفع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يُسمى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "called",
+          "ar": "مدعو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Magnus effect",
+          "ar": "تأثير ماغنوس",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تأثير ماغنوس",
+          "phonetic": "ماگ-نَس إ-فِكت",
+          "note": "ظاهرة فيزيائية ينحرف فيها مسار جسم دوّار يتحرك داخل مائع كالهواء."
+        }
+      ]
+    },
+    {
+      "start": 137.24,
+      "end": 138.64,
+      "en": "So you can use this phenomenon",
+      "ar": "لذا يمكنك استخدام هذه الظاهرة الفيزيائية",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "phenomenon",
+          "ar": "الظاهرة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الظاهرة",
+          "phonetic": "فِ-نوم-ِ-نَن",
+          "note": "اسم علمي يعني حدثاً طبيعياً أو فيزيائياً قابلاً للملاحظة والدراسة."
+        }
+      ]
+    },
+    {
+      "start": 138.64,
+      "end": 140.72,
+      "en": "to do all sorts of shots in soccer.",
+      "ar": "لتنفيذ شتى أنواع التسديدات في كرة القدم.",
+      "note": "العبارة all sorts of تعني «أنواعاً مختلفة وممتعة من».",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all sorts of",
+          "ar": "شتى أنواع",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "شتى أنواع",
+          "phonetic": "أول سورتس أوف",
+          "note": "عبارة شائعة تعني أنواعاً مختلفة ومتعددة من شيء ما."
+        },
+        {
+          "en": "shots",
+          "ar": "التسديدات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "soccer",
+          "ar": "كرة القدم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 140.72,
+      "end": 143.32,
+      "en": "As we already saw, I can use the inside of my foot",
+      "ar": "وكما رأينا بالفعل، يمكنني استخدام باطن قدمي",
+      "note": "",
+      "words": [
+        {
+          "en": "As",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "already",
+          "ar": "بالفعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "saw",
+          "ar": "رأينا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "inside",
+          "ar": "باطن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "my",
+          "ar": "ي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "foot",
+          "ar": "قدم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 143.32,
+      "end": 145.92,
+      "en": "to make the ball curve left. I can also use the outside",
+      "ar": "لجعل الكرة تنحني يساراً. كما يمكنني استخدام الجزء الخارجي",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "جعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curve",
+          "ar": "تنحني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "left",
+          "ar": "يساراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "outside",
+          "ar": "الجزء الخارجي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الجزء الخارجي",
+          "phonetic": "آوت-سايد",
+          "note": "اسم أو صفة تشير إلى الجانب الخارجي من القدم أو الجسم."
+        }
+      ]
+    },
+    {
+      "start": 145.92,
+      "end": 147.96,
+      "en": "of my foot to make the ball spin the other way,",
+      "ar": "من قدمي لجعل الكرة تدور في الاتجاه المعاكس،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "my",
+          "ar": "ي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "foot",
+          "ar": "قدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "جعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spin",
+          "ar": "تدور",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "other",
+          "ar": "المعاكس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "way",
+          "ar": "الاتجاه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 147.96,
+      "end": 150.04,
+      "en": "and then it curves right. If I wanted to,",
+      "ar": "وعندها تنحني يميناً. وإذا أردت ذلك،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "then",
+          "ar": "عندها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curves",
+          "ar": "تنحني",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تنحني",
+          "phonetic": "كِرفز",
+          "note": "فعل يعني تميل عن الخط المستقيم في مسار مقوّس."
+        },
+        {
+          "en": "right",
+          "ar": "يميناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wanted",
+          "ar": "أردت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 150.04,
+      "end": 152.36,
+      "en": "I could even hit the bottom of the ball, give it backspin,",
+      "ar": "فيمكنني حتى ضرب أسفل الكرة وإعطاؤها دوراناً خلفياً،",
+      "note": "الكلمة backspin تعني دوراناً عكسياً للخلف يرفع الكرة.",
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "يمكنني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hit",
+          "ar": "ضرب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bottom",
+          "ar": "أسفل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "give",
+          "ar": "إعطاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "backspin",
+          "ar": "دوراناً خلفياً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "دوراناً خلفياً",
+          "phonetic": "باك-سبِن",
+          "note": "مصطلح رياضي يعني دوران الكرة للخلف مما يولّد قوة رفع للأعلى."
+        }
+      ]
+    },
+    {
+      "start": 152.76,
+      "end": 155.24,
+      "en": "and send it up into the air. With a backspin,",
+      "ar": "وإرسالها عالياً في الهواء. ومع الدوران الخلفي،",
+      "note": "الفعل send it up يعني قذفها أو ركلها للأعلى.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "send it up",
+          "ar": "إرسالها عالياً",
+          "kind": "phrasal",
+          "hard": true,
+          "arMatch": "إرسالها عالياً",
+          "phonetic": "سِند إت أب",
+          "note": "فعل مركب يعني ركل الكرة أو قذفها لترتفع في الهواء."
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "air",
+          "ar": "هواء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "With",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "backspin",
+          "ar": "الدوران الخلفي",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 155.24,
+      "end": 157.12,
+      "en": "it's actually going to curve upwards.",
+      "ar": "فإنها ستنحني فعلياً نحو الأعلى.",
+      "note": "",
+      "words": [
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "going",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curve",
+          "ar": "تنحني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "upwards",
+          "ar": "نحو الأعلى",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نحو الأعلى",
+          "phonetic": "أب-وِردز",
+          "note": "ظرف اتجاه يعني متجهاً إلى فوق أو صاعداً."
+        }
+      ]
+    },
+    {
+      "start": 157.12,
+      "end": 159.36,
+      "en": "Finally, if I want to get real tricky with it,",
+      "ar": "وأخيراً، إذا أردت أن أكون ماكراً حقاً في التسديدة،",
+      "note": "العبارة get real tricky تعني تنفيذ خدعة ذكية يصعب صدّها.",
+      "words": [
+        {
+          "en": "Finally",
+          "ar": "وأخيراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "أردت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get real tricky",
+          "ar": "أكون ماكراً حقاً",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "أكون ماكراً حقاً",
+          "phonetic": "گِت ريل ترِكي",
+          "note": "تعبير محكي يعني تنفيذ حركة ذكية أو مخادعة يصعب توقّعها."
+        },
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 159.36,
+      "end": 161.48,
+      "en": "I could put no spin on it at all, like a knuckleball.",
+      "ar": "يمكنني ألا أضع أي دوران عليها إطلاقاً، مثل تسديدة «ناكل بول».",
+      "note": "تسديدة knuckleball تفتقر للدوران فتتمايل بشكل مفاجئ.",
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "يمكنني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "put",
+          "ar": "أضع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spin",
+          "ar": "دوران",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at all",
+          "ar": "إطلاقاً",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "knuckleball",
+          "ar": "ناكل بول",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ناكل بول",
+          "phonetic": "نا-كَل-بول",
+          "note": "تسديدة بدون دوران تجعل الهواء المضطرب يحرف الكرة عشوائياً."
+        }
+      ]
+    },
+    {
+      "start": 162.28,
+      "end": 163.36,
+      "en": "When this happens,",
+      "ar": "وعندما يحدث هذا،",
+      "note": "",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 163.36,
+      "end": 166.6,
+      "en": "you get turbulence, unpredictable on both sides of the ball,",
+      "ar": "تحصل على اضطراب هوائي، غير متوقع على جانبي الكرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "get",
+          "ar": "تحصل على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "turbulence",
+          "ar": "اضطراب هوائي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "اضطراب هوائي",
+          "phonetic": "تِر-بيو-لَنس",
+          "note": "اسم علمي يعني حركة مضطربة وغير منتظمة في تدفق الهواء."
+        },
+        {
+          "en": "unpredictable",
+          "ar": "غير متوقع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "غير متوقع",
+          "phonetic": "أن-برِ-دِك-تَ-بَل",
+          "note": "صفة تعني متقلباً بحيث يستحيل التنبؤ بمساره مسبقاً."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "both",
+          "ar": "كلا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sides",
+          "ar": "جانبي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ball",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 166.6,
+      "end": 168.2,
+      "en": "and the keeper doesn't know where it's going.",
+      "ar": "ولا يعرف حارس المرمى إلى أين تتجه الكرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "keeper",
+          "ar": "حارس المرمى",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حارس المرمى",
+          "phonetic": "كي-بَر",
+          "note": "اختصار رياضي شائع لكلمة goalkeeper أي حارس المرمى."
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "know",
+          "ar": "يعرف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "where",
+          "ar": "أين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "going",
+          "ar": "تتجه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 168.2,
+      "end": 171.96,
+      "en": "Should we try the knuckleball? That one's going to be a little tougher.",
+      "ar": "هل نجرب تسديدة ناكل بول؟ تلك ستكون أصعب قليلاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "Should",
+          "ar": "هل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "try",
+          "ar": "نجرب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "knuckleball",
+          "ar": "ناكل بول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "That",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one's",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "going",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "little",
+          "ar": "قليلاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tougher",
+          "ar": "أصعب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "أصعب",
+          "phonetic": "تَ-فَر",
+          "note": "صيغة مقارنة من tough وتعني أكثر صعوبة وتحدياً."
+        }
+      ]
+    },
+    {
+      "start": 171.96,
+      "end": 175.84,
+      "en": "That's the physics of soccer. Thank you for your help, Kyle!",
+      "ar": "تلك هي فيزياء كرة القدم. شكراً لك على مساعدتك يا كايل!",
+      "note": "تختتم الجملة بتلخيص لطيف لموضوع الفيديو الرياضي.",
+      "words": [
+        {
+          "en": "That's",
+          "ar": "تلك هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physics",
+          "ar": "فيزياء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "soccer",
+          "ar": "كرة القدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Thank",
+          "ar": "شكراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "ك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "help",
+          "ar": "مساعدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Kyle",
+          "ar": "كايل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    }
+  ]
+}

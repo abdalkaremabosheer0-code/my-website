@@ -1,0 +1,4328 @@
+{
+  "id": "linux-in-100-seconds",
+  "order": 404,
+  "ytId": "rrB13utjYV4",
+  "title": "Linux in 100 Seconds",
+  "titleAr": "نظام «Linux» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:33",
+  "durationSec": 153,
+  "description": "يقدّم هذا الدرس السريع من قناة «Fireship» مدخلاً شاملاً إلى نظام التشغيل مفتوح المصدر «Linux»، بدءاً من نشأته على يد «Linus Torvalds» وبنية النواة ومشروع «GNU»، وصولاً إلى أشهر أوامر الطرفية وإدارة الملفات والحزم.",
+  "summaryAr": "يشرح الدرس أساسيات «Linux» في دقيقتين ونصف، مستعرضاً انتشاره في الخوادم والأجهزة الذكية، وبنيته الداخلية من «bootloader» والنواة، ثم تطبيقاً عملياً لأهم أوامر سطر الأوامر مثل «ls» و«grep» و«chmod» و«sudo».",
+  "thumbnail": "https://i.ytimg.com/vi/rrB13utjYV4/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات أنظمة التشغيل الأساسية مثل «open-source» و«kernel» و«device drivers» و«file system»",
+    "التعرّف على أشهر أوامر الطرفية في «Linux» مثل «ls» و«touch» و«grep» و«chown» و«chmod» و«sudo»",
+    "فهم عبارات الشرح والتفضيل الشائعة مثل «the vast majority» و«by far» و«just to name a few»",
+    "استخدام الأفعال المركّبة والتعابير المحكيّة مثل «fire up» و«went through» و«a bunch of»",
+    "متابعة الشرح التقني السريع باللغة الإنجليزية مع نطق واضح لأسماء الأدوات والأوامر"
+  ],
+  "keyPhrases": [
+    {
+      "en": "open-source",
+      "ar": "مفتوح المصدر",
+      "note": "نظام أو برنامج تتاح شيفرته البرمجية للجميع للاطلاع والتطوير."
+    },
+    {
+      "en": "operating system",
+      "ar": "نظام تشغيل",
+      "note": "البرنامج الأساسي الذي يدير عتاد الحاسوب والذاكرة والتطبيقات."
+    },
+    {
+      "en": "kernel",
+      "ar": "النواة",
+      "note": "الجزء الجوهري في نظام التشغيل الذي يربط البرمجيات بالعتاد."
+    },
+    {
+      "en": "command line",
+      "ar": "سطر الأوامر",
+      "note": "واجهة نصية للتحكّم في النظام عبر كتابة أوامر مباشرة."
+    },
+    {
+      "en": "root user",
+      "ar": "المستخدم الجذر",
+      "note": "حساب المدير الأعلى الذي يمتلك كامل الصلاحيات في «Linux»."
+    },
+    {
+      "en": "file system",
+      "ar": "نظام الملفات",
+      "note": "البنية الهرمية التي تنظّم الملفات والمجلّدات داخل الجهاز."
+    },
+    {
+      "en": "elevated privileges",
+      "ar": "صلاحيات مرتفعة",
+      "note": "امتيازات إدارية أعلى لتنفيذ أوامر حسّاسة عبر «sudo»."
+    },
+    {
+      "en": "package manager",
+      "ar": "مدير حزم",
+      "note": "أداة لتنزيل البرامج وتثبيتها وتحديثها تلقائياً على «Linux»."
+    }
+  ],
+  "connected": [
+    {
+      "written": "just to name a few",
+      "spoken": "jus tə nay-mə fyoo",
+      "ar": "تخفيف «to» وربط «name» مع «a» المخفّفة في تدفّق سريع.",
+      "phonetic": "جَس تَ نَيمَ فيو"
+    },
+    {
+      "written": "fire up a Linux machine",
+      "spoken": "fy-ər u-pə li-niks mə-sheen",
+      "ar": "وصل نهاية «up» مع «a» المخفّفة لتُنطق «أَبَ» بسلاسة.",
+      "phonetic": "فايَر أَبَ لِنِكس مَشين"
+    },
+    {
+      "written": "at its core",
+      "spoken": "a-tits kor",
+      "ar": "ربط «at» مباشرةً مع «its» في مقطع سريع واحد.",
+      "phonetic": "أَتِتس كور"
+    },
+    {
+      "written": "in front of",
+      "spoken": "in frun-təv",
+      "ar": "دمج نهاية «front» مع «of» المخفّفة في النطق الطبيعي.",
+      "phonetic": "إِن فرَنتَڤ"
+    },
+    {
+      "written": "a bunch of commands",
+      "spoken": "ə bun-chəv kə-mandz",
+      "ar": "تخفيف «of» ووصلها مباشرةً بنهاية «bunch».",
+      "phonetic": "أَ بَنتشَڤ كَماندز"
+    }
+  ],
+  "tags": [
+    "linux",
+    "operating-systems",
+    "command-line",
+    "open-source",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Linux, an open-source operating system that makes it possible",
+      "ar": "«Linux»، نظام تشغيل مفتوح المصدر يجعل من الممكن",
+      "note": "«open-source» تعني مفتوح المصدر وقابل للتعديل والتطوير.",
+      "start": 0,
+      "end": 3.66,
+      "words": [
+        {
+          "en": "Linux",
+          "ar": "لينكس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِنِكس",
+          "note": "نواة نظام تشغيل مفتوحة المصدر تُستخدم في الخوادم والحواسيب والأجهزة الذكية."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "open-source",
+          "ar": "مفتوح المصدر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبِن سورس",
+          "note": "صفة تقنية تعني أن الشيفرة البرمجية متاحة للجميع للاطلاع عليها وتعديلها.",
+          "arMatch": "مفتوح المصدر"
+        },
+        {
+          "en": "operating system",
+          "ar": "نظام تشغيل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبَرَيتِنگ سِستِم",
+          "note": "البرنامج الأساسي الذي يدير عتاد الحاسوب ويشغّل التطبيقات.",
+          "arMatch": "نظام تشغيل"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكس",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "possible",
+          "ar": "من الممكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوسِبِل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "for humans to play with computers.",
+      "ar": "للبشر التفاعل مع الحواسيب.",
+      "note": "",
+      "start": 3.66,
+      "end": 5.58,
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "humans",
+          "ar": "البشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيومَنز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "play",
+          "ar": "التفاعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَي",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It was created in 1991 by University of Helsinki student Linus Torvalds.",
+      "ar": "أُنشئ عام 1991 على يد طالب جامعة هلسنكي المدعو «Linus Torvalds».",
+      "note": "",
+      "start": 5.58,
+      "end": 10.26,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "created",
+          "ar": "أُنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "1991",
+          "ar": "1991",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين ناينتي وَن",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "على يد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "University of Helsinki",
+          "ar": "جامعة هلسنكي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "يونِڤَرسِتي أَڤ هِلسِنكي",
+          "note": "جامعة هلسنكي في فنلندا حيث بدأ تطوير نواة «Linux»."
+        },
+        {
+          "en": "student",
+          "ar": "طالب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستودِنت",
+          "note": ""
+        },
+        {
+          "en": "Linus Torvalds",
+          "ar": "«Linus Torvalds»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لينَس تورڤالدز",
+          "note": "المبرمج الفنلندي الذي ابتكر نواة «Linux» عام 1991.",
+          "arMatch": "«Linus Torvalds»"
+        }
+      ]
+    },
+    {
+      "en": "His goal was to create a free version of the Minix operating system,",
+      "ar": "كان هدفه إنشاء نسخة مجانية من نظام تشغيل «Minix»،",
+      "note": "",
+      "start": 10.26,
+      "end": 13.62,
+      "words": [
+        {
+          "en": "His",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِز",
+          "note": ""
+        },
+        {
+          "en": "goal",
+          "ar": "هدفه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گول",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "free",
+          "ar": "مجانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فري",
+          "note": ""
+        },
+        {
+          "en": "version",
+          "ar": "نسخة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَيرجِن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Minix operating system",
+          "ar": "نظام تشغيل «Minix»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِنِكس أوبَرَيتِنگ سِستِم",
+          "note": "نظام تشغيل تعليمي شبيه بنظام «Unix» استلهم منه تورفالدز فكرة «Linux».",
+          "arMatch": "نظام تشغيل «Minix»"
+        }
+      ]
+    },
+    {
+      "en": "which itself was based on Unix.",
+      "ar": "الذي كان بدوره مبنياً على «Unix».",
+      "note": "",
+      "start": 13.62,
+      "end": 15.48,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "itself",
+          "ar": "بدوره",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتسِلف",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "based on",
+          "ar": "مبنياً على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَيست أون",
+          "note": "عبارة شائعة تعني الاستناد إلى تصميم أو نظام سابق."
+        },
+        {
+          "en": "Unix",
+          "ar": "يونكس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يونِكس",
+          "note": "نظام تشغيل تاريخي ومؤثر طُور في مختبرات بيل وأسهم في ولادة أنظمة حديثة عديدة."
+        }
+      ]
+    },
+    {
+      "en": "Today it's used everywhere, like the vast majority of web servers,",
+      "ar": "اليوم يُستخدم في كل مكان، مثل الغالبية العظمى من خوادم الويب،",
+      "note": "«the vast majority» تعبير رسمي شائع يعني الغالبية العظمى.",
+      "start": 15.48,
+      "end": 18.84,
+      "words": [
+        {
+          "en": "Today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَدَي",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "يُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "everywhere",
+          "ar": "في كل مكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤريوِير",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "vast majority",
+          "ar": "الغالبية العظمى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ڤاست مَجورِتي",
+          "note": "عبارة شائعة للتعبير عن نسبة ساحقة أو أكثرية كبيرة جداً.",
+          "arMatch": "الغالبية العظمى"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "web servers",
+          "ar": "خوادم الويب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وِب سَيرڤَرز",
+          "note": "الأجهزة والبرامج التي تستضيف المواقع وتستجيب لطلبات المستخدمين عبر الإنترنت.",
+          "arMatch": "خوادم الويب"
+        }
+      ]
+    },
+    {
+      "en": "embedded apps like your smart TV, mobile devices running Android,",
+      "ar": "والتطبيقات المدمجة مثل تلفازك الذكي، والأجهزة المحمولة العاملة بنظام «Android»،",
+      "note": "",
+      "start": 18.84,
+      "end": 22.2,
+      "words": [
+        {
+          "en": "embedded apps",
+          "ar": "التطبيقات المدمجة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِمبِدِد أَبس",
+          "note": "برامج مصمّمة للعمل داخل أجهزة متخصّصة كالتلفاز الذكي والسيارات.",
+          "arMatch": "التطبيقات المدمجة"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "smart TV",
+          "ar": "تلفازك الذكي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سمارت تي ڤي",
+          "note": "جهاز تلفاز متّصل بالإنترنت ويشغّل تطبيقات مدمجة."
+        },
+        {
+          "en": "mobile devices",
+          "ar": "الأجهزة المحمولة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "موبَيل دِڤايسِز",
+          "note": "مصطلح يشمل الهواتف الذكية والأجهزة اللوحية."
+        },
+        {
+          "en": "running",
+          "ar": "العاملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَنِنگ",
+          "note": ""
+        },
+        {
+          "en": "Android",
+          "ar": "أندرويد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندرويد",
+          "note": "نظام تشغيل مفتوح المصدر للهواتف الذكية والأجهزة اللوحية طورته شركة جوجل استناداً إلى نواة لينكس."
+        }
+      ]
+    },
+    {
+      "en": "and is by far the best choice for your personal computer,",
+      "ar": "وهو بلا منازع أفضل خيار لحاسوبك الشخصي،",
+      "note": "«by far» عبارة تفضيل قوية تعني بفارق كبير أو بلا منازع.",
+      "start": 22.2,
+      "end": 24.78,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "by far",
+          "ar": "بلا منازع",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "باي فار",
+          "note": "تعبير شائع يُستخدم لتأكيد التفوّق الكبير عند المقارنة.",
+          "arMatch": "بلا منازع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "best",
+          "ar": "أفضل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِست",
+          "note": ""
+        },
+        {
+          "en": "choice",
+          "ar": "خيار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشويس",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "personal computer",
+          "ar": "حاسوبك الشخصي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَيرسَنَل كَمبيوتَر",
+          "note": "الحاسوب المخصّص للاستخدام الفردي اليومي."
+        }
+      ]
+    },
+    {
+      "en": "with many different distros to choose from,",
+      "ar": "مع العديد من التوزيعات المختلفة للاختيار من بينها،",
+      "note": "«distros» اختصار تقني لكلمة «distributions» أي توزيعات «Linux».",
+      "start": 24.78,
+      "end": 26.82,
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "العديد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "المختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "distros",
+          "ar": "التوزيعات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِستروز",
+          "note": "اختصار شائع لكلمة «distributions» ويشير إلى نسخ «Linux» المختلفة.",
+          "arMatch": "التوزيعات"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "choose from",
+          "ar": "الاختيار من بينها",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تشوز فرَم",
+          "note": "عبارة فعلية تعني الانتقاء من ضمن مجموعة خيارات."
+        }
+      ]
+    },
+    {
+      "en": "like Debian, Arch, and Fedora, just to name a few.",
+      "ar": "مثل «Debian» و«Arch» و«Fedora»، على سبيل المثال لا الحصر.",
+      "note": "«just to name a few» تعبير شائع يعني على سبيل المثال لا الحصر.",
+      "start": 26.82,
+      "end": 29.58,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Debian",
+          "ar": "ديبيان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِبيَن",
+          "note": "إحدى أقدم وأشهر توزيعات نظام التشغيل لينكس وأكثرها استقراراً، وتعتمد عليها توزيعات أخرى كثيرة."
+        },
+        {
+          "en": "Arch",
+          "ar": "آرتش",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرتش",
+          "note": "توزيعة لينكس خفيفة الوزن ومرنة موجهة للمستخدمين المتقدمين تتيح بناء النظام وتخصيصه من الصفر."
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Fedora",
+          "ar": "فيدورا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِدورا",
+          "note": "توزيعة لينكس شائعة ومفتوحة المصدر مدعومة من شركة ريد هات وتُعرف بتبني أحدث التقنيات."
+        },
+        {
+          "en": "just to name a few",
+          "ar": "على سبيل المثال لا الحصر",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "جَست تو نَيم أَ فيو",
+          "note": "تعبير إنجليزي شائع يُختم به ذكر أمثلة قليلة من قائمة طويلة.",
+          "arMatch": "على سبيل المثال لا الحصر"
+        }
+      ]
+    },
+    {
+      "en": "Just like Windows or macOS, Linux is an operating system",
+      "ar": "تماماً مثل «Windows» أو «macOS»، فإن «Linux» نظام تشغيل",
+      "note": "",
+      "start": 29.58,
+      "end": 33.12,
+      "words": [
+        {
+          "en": "Just like",
+          "ar": "تماماً مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جَست لايك",
+          "note": "عبارة للتشبيه المباشر بين أنظمة أو أشياء متقاربة."
+        },
+        {
+          "en": "Windows",
+          "ar": "ويندوز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِندوز",
+          "note": "نظام تشغيل للحواسيب تطوره شركة مايكروسوفت."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "macOS",
+          "ar": "ماك أو إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماك أو إِس",
+          "note": "نظام التشغيل الرسمي لأجهزة حواسيب ماك التي تطورها شركة أبل."
+        },
+        {
+          "en": "Linux",
+          "ar": "لينكس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِنِكس",
+          "note": "نواة نظام تشغيل مفتوحة المصدر تُستخدم في الخوادم والحواسيب والأجهزة الذكية."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "operating system",
+          "ar": "نظام تشغيل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوبَرَيتِنگ سِستِم",
+          "note": "البرنامج الأساسي الذي يدير موارد الحاسوب وعملياته."
+        }
+      ]
+    },
+    {
+      "en": "that manages a computer's memory and processes,",
+      "ar": "يدير ذاكرة الحاسوب وعملياته،",
+      "note": "",
+      "start": 33.12,
+      "end": 35.82,
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "manages",
+          "ar": "يدير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِجِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "computer's",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "ذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "processes",
+          "ar": "عملياته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسِسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "allowing hardware to communicate with software.",
+      "ar": "مما يتيح للعتاد التواصل مع البرمجيات.",
+      "note": "",
+      "start": 35.82,
+      "end": 38.1,
+      "words": [
+        {
+          "en": "allowing",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوِنگ",
+          "note": ""
+        },
+        {
+          "en": "hardware",
+          "ar": "العتاد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاردوِير",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "communicate",
+          "ar": "التواصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَميونِكَيت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "software",
+          "ar": "البرمجيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوفتوِير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "When you fire up a Linux machine,",
+      "ar": "عندما تُشغّل جهاز «Linux»،",
+      "note": "«fire up» فعل مركّب محكي يعني تشغيل جهاز أو برنامج.",
+      "start": 38.1,
+      "end": 39.6,
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "fire up",
+          "ar": "تُشغّل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فايَر أَب",
+          "note": "فعل مركّب شائع بأسلوب حيوي يعني تشغيل حاسوب أو محرّك أو برنامج.",
+          "arMatch": "تُشغّل"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "Linux machine",
+          "ar": "جهاز «Linux»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لِنِكس مَشين",
+          "note": "حاسوب أو خادم يعمل بنظام التشغيل «Linux»."
+        }
+      ]
+    },
+    {
+      "en": "a bootloader will first put the system into memory.",
+      "ar": "يقوم محمّل الإقلاع أوّلاً بوضع النظام في الذاكرة.",
+      "note": "",
+      "start": 39.6,
+      "end": 42.6,
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "bootloader",
+          "ar": "محمّل الإقلاع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بوتلودَر",
+          "note": "برنامج صغير يعمل فور تشغيل الجهاز لتحميل نظام التشغيل إلى الذاكرة.",
+          "arMatch": "محمّل الإقلاع"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "أوّلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيرست",
+          "note": ""
+        },
+        {
+          "en": "put",
+          "ar": "يضع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستِم",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "At its core, we have the kernel, which is like a seed",
+      "ar": "في جوهره، لدينا النواة، وهي تشبه بذرة",
+      "note": "«kernel» هي النواة الأساسية التي تتحكّم بكل موارد النظام.",
+      "start": 42.6,
+      "end": 45.3,
+      "words": [
+        {
+          "en": "At its core",
+          "ar": "في جوهره",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَت إِتس كور",
+          "note": "تعبير مجازي يعني في الأساس أو في قلب الشيء ومركزه.",
+          "arMatch": "في جوهره"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "kernel",
+          "ar": "النواة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَيرنَل",
+          "note": "القلب الأساسي لنظام التشغيل الذي يدير العتاد والذاكرة والعمليات.",
+          "arMatch": "النواة"
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "seed",
+          "ar": "بذرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "from which the rest of the operating system grows.",
+      "ar": "ينمو منها بقيّة نظام التشغيل.",
+      "note": "",
+      "start": 45.3,
+      "end": 47.52,
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "rest",
+          "ar": "بقيّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِست",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "operating system",
+          "ar": "نظام التشغيل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوبَرَيتِنگ سِستِم",
+          "note": "المنظومة الكاملة التي تُبنى فوق النواة لتشغيل الجهاز."
+        },
+        {
+          "en": "grows",
+          "ar": "ينمو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گروز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It's divided into multiple smaller subsystems",
+      "ar": "وهي مقسّمة إلى عدّة أنظمة فرعية أصغر",
+      "note": "",
+      "start": 47.52,
+      "end": 50.22,
+      "words": [
+        {
+          "en": "It's",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "divided",
+          "ar": "مقسّمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤايدِد",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولَر",
+          "note": ""
+        },
+        {
+          "en": "subsystems",
+          "ar": "أنظمة فرعية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَبسِستِمز",
+          "note": "وحدات وظيفية متخصّصة داخل نظام أكبر يتولّى كلٌّ منها مهمّة محدّدة.",
+          "arMatch": "أنظمة فرعية"
+        }
+      ]
+    },
+    {
+      "en": "like a process scheduler, device drivers, and a memory manager.",
+      "ar": "مثل مجدول العمليات، وتعريفات الأجهزة، ومدير الذاكرة.",
+      "note": "",
+      "start": 50.22,
+      "end": 53.7,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "process scheduler",
+          "ar": "مجدول العمليات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بروسِس سكِدجولَر",
+          "note": "مكوّن في النواة ينظّم ترتيب تشغيل البرامج وتوزيع وقت المعالج بينها.",
+          "arMatch": "مجدول العمليات"
+        },
+        {
+          "en": "device drivers",
+          "ar": "تعريفات الأجهزة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دِڤايس درايڤَرز",
+          "note": "برامج وسيطة تمكّن نظام التشغيل من التواصل مع القطع المادّية كالطابعة والشاشة.",
+          "arMatch": "تعريفات الأجهزة"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "memory manager",
+          "ar": "مدير الذاكرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِمَري مانِجَر",
+          "note": "نظام فرعي يخصّص الذاكرة العشوائية للبرامج ويحرّرها عند الانتهاء.",
+          "arMatch": "مدير الذاكرة"
+        }
+      ]
+    },
+    {
+      "en": "They're exposed with a system call interface,",
+      "ar": "وهي متاحة عبر واجهة استدعاء النظام،",
+      "note": "«exposed» في البرمجة تعني إتاحة الوظائف عبر واجهة برمجية.",
+      "start": 53.7,
+      "end": 55.92,
+      "words": [
+        {
+          "en": "They're",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِير",
+          "note": ""
+        },
+        {
+          "en": "exposed",
+          "ar": "متاحة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبوزد",
+          "note": "في البرمجة تعني كشف الوظائف الداخلية وإتاحتها للاستخدام عبر واجهة منظّمة.",
+          "arMatch": "متاحة"
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "system call interface",
+          "ar": "واجهة استدعاء النظام",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِستِم كول إِنتَرفَيس",
+          "note": "طبقة برمجية تسمح للتطبيقات بطلب خدمات مباشرة من نواة النظام.",
+          "arMatch": "واجهة استدعاء النظام"
+        }
+      ]
+    },
+    {
+      "en": "which itself is wrapped with the C Standard Library,",
+      "ar": "التي تُغلَّف بدورها بمكتبة «C Standard Library»،",
+      "note": "",
+      "start": 55.92,
+      "end": 58.32,
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "itself",
+          "ar": "بدورها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتسِلف",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "wrapped",
+          "ar": "تُغلَّف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رابت",
+          "note": "في البرمجة تعني تغليف واجهة منخفضة المستوى بطبقة أسهل للاستخدام.",
+          "arMatch": "تُغلَّف"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "C Standard Library",
+          "ar": "مكتبة «C Standard Library»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سي ستاندَرد لايبرَري",
+          "note": "المكتبة القياسية للغة «C» التي توفّر دوال جاهزة للتعامل مع النظام.",
+          "arMatch": "مكتبة «C Standard Library»"
+        }
+      ]
+    },
+    {
+      "en": "which provides an API that user applications can interact with.",
+      "ar": "التي توفّر واجهة «API» يمكن لتطبيقات المستخدم التفاعل معها.",
+      "note": "",
+      "start": 58.32,
+      "end": 61.98,
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "provides",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤايدز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَي بي آي",
+          "note": "اختصار لواجهة برمجة التطبيقات التي تنظّم التواصل بين البرامج المختلفة.",
+          "arMatch": "واجهة «API»"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "user applications",
+          "ar": "تطبيقات المستخدم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "يوزَر أَبلِكَيشِنز",
+          "note": "البرامج التي يتعامل معها المستخدم مباشرةً كالمتصفّح ومحرّر النصوص."
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "interact",
+          "ar": "التفاعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتَراكت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now beyond the kernel, we have applications",
+      "ar": "الآن وما وراء النواة، لدينا تطبيقات",
+      "note": "",
+      "start": 61.98,
+      "end": 64.02,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "beyond",
+          "ar": "وراء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِيوند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "kernel",
+          "ar": "النواة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَيرنَل",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكَيشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that make the OS usable for humans,",
+      "ar": "تجعل نظام التشغيل قابلاً للاستخدام من قِبل البشر،",
+      "note": "",
+      "start": 64.02,
+      "end": 66.18,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "تجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "OS",
+          "ar": "نظام التشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أو إِس",
+          "note": ""
+        },
+        {
+          "en": "usable",
+          "ar": "قابلاً للاستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزَبِل",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "humans",
+          "ar": "البشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيومَنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which are provided primarily via the GNU project,",
+      "ar": "والتي تُوفَّر أساساً عبر مشروع «GNU»،",
+      "note": "",
+      "start": 66.18,
+      "end": 68.82,
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "provided",
+          "ar": "تُوفَّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤايدِد",
+          "note": ""
+        },
+        {
+          "en": "primarily",
+          "ar": "أساساً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برايمَيرِلي",
+          "note": ""
+        },
+        {
+          "en": "via",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايا",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "GNU project",
+          "ar": "مشروع «GNU»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گنو بروجِكت",
+          "note": "مشروع برمجيات حرّة يوفّر معظم الأدوات والمترجمات الأساسية في أنظمة «Linux».",
+          "arMatch": "مشروع «GNU»"
+        }
+      ]
+    },
+    {
+      "en": "like a shell to interact with the kernel from the command line,",
+      "ar": "مثل الصدفة للتفاعل مع النواة من سطر الأوامر،",
+      "note": "«shell» هي الصدفة التي تفسّر أوامر المستخدم في «command line».",
+      "start": 68.82,
+      "end": 71.7,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "shell",
+          "ar": "الصدفة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "شِل",
+          "note": "برنامج يقرأ الأوامر النصية من المستخدم وينفّذها بالتواصل مع النواة.",
+          "arMatch": "الصدفة"
+        },
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "interact",
+          "ar": "التفاعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتَراكت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "kernel",
+          "ar": "النواة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَيرنَل",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "command line",
+          "ar": "سطر الأوامر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَماند لاين",
+          "note": "واجهة نصية تتيح للمستخدم إدارة النظام بكتابة أوامر مباشرة.",
+          "arMatch": "سطر الأوامر"
+        }
+      ]
+    },
+    {
+      "en": "windowing systems on desktop, developer utilities, and countless other applications.",
+      "ar": "وأنظمة النوافذ على سطح المكتب، وأدوات المطوّرين، وتطبيقات أخرى لا تُحصى.",
+      "note": "",
+      "start": 71.7,
+      "end": 76.08,
+      "words": [
+        {
+          "en": "windowing systems",
+          "ar": "أنظمة النوافذ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وِندوِنگ سِستِمز",
+          "note": "البرمجيات المسؤولة عن رسم النوافذ والواجهة الرسومية على سطح المكتب.",
+          "arMatch": "أنظمة النوافذ"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "desktop",
+          "ar": "سطح المكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكتوب",
+          "note": ""
+        },
+        {
+          "en": "developer utilities",
+          "ar": "أدوات المطوّرين",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دِڤِلَبَر يوتِلِتيز",
+          "note": "برامج مساعدة يستخدمها المبرمجون لبناء الشيفرة وفحصها."
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "countless",
+          "ar": "لا تُحصى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاونتلِس",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "أخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكَيشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "To get started, install your favorite Linux distro,",
+      "ar": "للبدء، ثبّت توزيعة «Linux» المفضّلة لديك،",
+      "note": "",
+      "start": 76.08,
+      "end": 78.84,
+      "words": [
+        {
+          "en": "To",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "get started",
+          "ar": "البدء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گِت ستارتِد",
+          "note": "عبارة فعلية شائعة تعني الشروع في خطوات العمل الأولى."
+        },
+        {
+          "en": "install",
+          "ar": "ثبّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستول",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "favorite",
+          "ar": "المفضّلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيڤَرِت",
+          "note": ""
+        },
+        {
+          "en": "Linux distro",
+          "ar": "توزيعة «Linux»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لِنِكس دِسترو",
+          "note": "نسخة جاهزة من نظام «Linux» مزوّدة ببرامج وإعدادات متكاملة."
+        }
+      ]
+    },
+    {
+      "en": "open the terminal, and notice how we're logged in",
+      "ar": "افتح الطرفية، ولاحظ كيف أنّنا مسجّلو الدخول",
+      "note": "",
+      "start": 78.84,
+      "end": 81.12,
+      "words": [
+        {
+          "en": "open",
+          "ar": "افتح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "terminal",
+          "ar": "الطرفية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تَيرمِنَل",
+          "note": "النافذة النصية التي يُدخل فيها المستخدم أوامر النظام ويعرض نتائجها.",
+          "arMatch": "الطرفية"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "notice",
+          "ar": "لاحظ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوتِس",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "we're",
+          "ar": "أنّنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "logged in",
+          "ar": "مسجّلو الدخول",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوگد إِن",
+          "note": "عبارة تقنية تعني الدخول الفعّال إلى حساب مستخدم على النظام."
+        }
+      ]
+    },
+    {
+      "en": "as the root user on a specific Linux machine.",
+      "ar": "بصفتنا المستخدم الجذر على جهاز «Linux» محدّد.",
+      "note": "«root user» هو حساب المدير الأعلى الذي يملك كامل الصلاحيات.",
+      "start": 81.12,
+      "end": 83.58,
+      "words": [
+        {
+          "en": "as",
+          "ar": "بصفتنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "root user",
+          "ar": "المستخدم الجذر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "روت يوزَر",
+          "note": "المستخدم الإداري الأعلى في «Linux» ويمتلك صلاحيات كاملة على النظام.",
+          "arMatch": "المستخدم الجذر"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "specific",
+          "ar": "محدّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِسِفِك",
+          "note": ""
+        },
+        {
+          "en": "Linux machine",
+          "ar": "جهاز «Linux»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لِنِكس مَشين",
+          "note": "جهاز حاسوب أو خادم يعمل بنظام «Linux»."
+        }
+      ]
+    },
+    {
+      "en": "Currently we're in the home directory of the root user,",
+      "ar": "حالياً نحن في مجلّد المنزل الخاص بالمستخدم الجذر،",
+      "note": "",
+      "start": 83.58,
+      "end": 86.4,
+      "words": [
+        {
+          "en": "Currently",
+          "ar": "حالياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَرَنتلي",
+          "note": ""
+        },
+        {
+          "en": "we're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "home directory",
+          "ar": "مجلّد المنزل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هوم دَيرِكتَري",
+          "note": "المجلّد الشخصي الافتراضي الذي يضمّ ملفات وإعدادات كل مستخدم.",
+          "arMatch": "مجلّد المنزل"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "root user",
+          "ar": "المستخدم الجذر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "روت يوزَر",
+          "note": "حساب المدير الأعلى في نظام «Linux»."
+        }
+      ]
+    },
+    {
+      "en": "which is shortened to this tilde character.",
+      "ar": "الذي يُختصر إلى رمز المدّة هذا.",
+      "note": "الرمز «~» يُسمّى «tilde» ويشير دائماً إلى «home directory».",
+      "start": 86.4,
+      "end": 88.2,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "shortened",
+          "ar": "يُختصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شورتِند",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "tilde character",
+          "ar": "رمز المدّة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تِلدَ كارَكتَر",
+          "note": "الرمز «~» ويُستخدم في «Linux» كاختصار سريع لمسار مجلّد المنزل.",
+          "arMatch": "رمز المدّة"
+        }
+      ]
+    },
+    {
+      "en": "Show its full name with the print working directory command.",
+      "ar": "أظهر اسمه الكامل باستخدام أمر طباعة مجلّد العمل.",
+      "note": "الأمر «pwd» هو اختصار لعبارة «print working directory».",
+      "start": 88.2,
+      "end": 90.96,
+      "words": [
+        {
+          "en": "Show",
+          "ar": "أظهر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شو",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "full",
+          "ar": "الكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فول",
+          "note": ""
+        },
+        {
+          "en": "name",
+          "ar": "اسمه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَيم",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "print working directory",
+          "ar": "طباعة مجلّد العمل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "برِنت وَركِنگ دَيرِكتَري",
+          "note": "الأمر «pwd» الذي يعرض المسار الكامل للمجلّد المفتوح حالياً.",
+          "arMatch": "طباعة مجلّد العمل"
+        },
+        {
+          "en": "command",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَماند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now use change directories with a double period",
+      "ar": "الآن استخدم أمر تغيير المجلّدات مع نقطتين متتاليتين",
+      "note": "«cd ..» تعني الرجوع مستوى واحداً إلى المجلّد الأعلى.",
+      "start": 90.96,
+      "end": 93.12,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "change directories",
+          "ar": "تغيير المجلّدات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تشَينج دَيرِكتَريز",
+          "note": "الأمر «cd» للتنقل بين المجلّدات داخل سطر الأوامر.",
+          "arMatch": "تغيير المجلّدات"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "double period",
+          "ar": "نقطتين متتاليتين",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَبِل بيريَد",
+          "note": "الرمز «..» الذي يشير إلى المجلّد الأب الأعلى بدرجة واحدة.",
+          "arMatch": "نقطتين متتاليتين"
+        }
+      ]
+    },
+    {
+      "en": "to go to the root of the file system.",
+      "ar": "للانتقال إلى جذر نظام الملفات.",
+      "note": "",
+      "start": 93.12,
+      "end": 94.8,
+      "words": [
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "go",
+          "ar": "الانتقال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "root",
+          "ar": "جذر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "روت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "file system",
+          "ar": "نظام الملفات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فايل سِستِم",
+          "note": "البنية الهرمية التي ينظّم بها نظام التشغيل الملفات والمجلّدات ويخزّنها.",
+          "arMatch": "نظام الملفات"
+        }
+      ]
+    },
+    {
+      "en": "Use the ls command to print all the subdirectories here.",
+      "ar": "استخدم الأمر «ls» لطباعة جميع المجلّدات الفرعية هنا.",
+      "note": "",
+      "start": 94.8,
+      "end": 97.68,
+      "words": [
+        {
+          "en": "Use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ls command",
+          "ar": "الأمر «ls»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِل إِس كَماند",
+          "note": "أمر أساسي في «Linux» يعرض قائمة الملفات والمجلّدات داخل المسار الحالي.",
+          "arMatch": "الأمر «ls»"
+        },
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "print",
+          "ar": "طباعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِنت",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "subdirectories",
+          "ar": "المجلّدات الفرعية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَبدَيرِكتَريز",
+          "note": "المجلّدات الموجودة داخل مجلّد رئيسي ضمن بنية نظام الملفات.",
+          "arMatch": "المجلّدات الفرعية"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "These are your critical system files.",
+      "ar": "هذه هي ملفات النظام الحساسة لديك.",
+      "note": "",
+      "start": 97.68,
+      "end": 99.54,
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "critical",
+          "ar": "الحساسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كرِتِكَل",
+          "note": ""
+        },
+        {
+          "en": "system files",
+          "ar": "ملفات النظام",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سِستِم فايلز",
+          "note": "الملفات الجوهرية التي يعتمد عليها نظام التشغيل ليعمل بشكل سليم."
+        }
+      ]
+    },
+    {
+      "en": "Let's go back home with cd tilde.",
+      "ar": "دعنا نعد إلى مجلّد المنزل باستخدام «cd» مع رمز المدّة.",
+      "note": "",
+      "start": 99.54,
+      "end": 101.88,
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "go back",
+          "ar": "نعد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گو باك",
+          "note": "فعل مركّب شائع يعني الرجوع إلى موقع سابق."
+        },
+        {
+          "en": "home",
+          "ar": "مجلّد المنزل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوم",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "cd tilde",
+          "ar": "«cd» مع رمز المدّة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سي دي تِلدَ",
+          "note": "الأمر «cd ~» الذي يُعيدك فوراً إلى مجلّد المنزل من أي مسار."
+        }
+      ]
+    },
+    {
+      "en": "Now create a new file with touch,",
+      "ar": "الآن أنشئ ملفاً جديداً باستخدام الأمر «touch»،",
+      "note": "",
+      "start": 101.88,
+      "end": 103.44,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "أنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "ملفاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "touch",
+          "ar": "الأمر «touch»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تَتش",
+          "note": "أمر شائع في «Linux» لإنشاء ملف جديد فارغ أو تحديث تاريخ تعديله.",
+          "arMatch": "الأمر «touch»"
+        }
+      ]
+    },
+    {
+      "en": "then edit it from the terminal with a tool",
+      "ar": "ثم حرّره من الطرفية باستخدام أداة",
+      "note": "",
+      "start": 103.44,
+      "end": 105.6,
+      "words": [
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "edit",
+          "ar": "حرّره",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِدِت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "terminal",
+          "ar": "الطرفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيرمِنَل",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "like vi, Vim, Nano, or Emacs.",
+      "ar": "مثل «vi» أو «Vim» أو «Nano» أو «Emacs».",
+      "note": "",
+      "start": 105.6,
+      "end": 107.88,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "vi",
+          "ar": "في آي (vi)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤي آي",
+          "note": "محرر نصوص قديم وقوي يعمل عبر سطر الأوامر في أنظمة يونكس ولينكس."
+        },
+        {
+          "en": "Vim",
+          "ar": "فيم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِم",
+          "note": "محرر نصوص متقدم وخفيف الوزن يعمل غالباً داخل سطر الأوامر للمبرمجين."
+        },
+        {
+          "en": "Nano",
+          "ar": "نانو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نانو",
+          "note": "محرر نصوص بسيط وسهل الاستخدام يعمل في سطر الأوامر على أنظمة لينكس ويونكس."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "Emacs",
+          "ar": "إيماكس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيماكس",
+          "note": "محرر نصوص قابل للتخصيص والتوسيع بشكل كبير شائع بين المبرمجين في أنظمة لينكس ويونكس."
+        }
+      ]
+    },
+    {
+      "en": "In Vim, type I to insert, write your screenplay,",
+      "ar": "في «Vim»، اكتب «I» للإدراج، واكتب سيناريو فيلمك،",
+      "note": "في «Vim» يبدّل الحرف «I» إلى وضع الإدراج للكتابة داخل الملف.",
+      "start": 107.88,
+      "end": 110.22,
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "Vim",
+          "ar": "فيم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِم",
+          "note": "محرر نصوص متقدم وخفيف الوزن يعمل غالباً داخل سطر الأوامر للمبرمجين."
+        },
+        {
+          "en": "type",
+          "ar": "اكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "الحرف I",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": "أمر في محرر النصوص Vim (اختصار Insert) يُضغط للدخول إلى وضع الإدخال وكتابة النص."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "insert",
+          "ar": "الإدراج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنسَيرت",
+          "note": "وضع الكتابة في محرّر «Vim» الذي يسمح بإدخال النص وتعديله.",
+          "arMatch": "للإدراج"
+        },
+        {
+          "en": "write",
+          "ar": "اكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايت",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "screenplay",
+          "ar": "سيناريو فيلمك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكرينبلَي",
+          "note": "نص سينمائي مكتوب لفيلم، واستُخدم هنا كمثال طريف لنص طويل.",
+          "arMatch": "سيناريو فيلمك"
+        }
+      ]
+    },
+    {
+      "en": "hit Escape, then colon wq to write it to the file system.",
+      "ar": "اضغط «Escape»، ثم «:wq» لكتابته وحفظه في نظام الملفات.",
+      "note": "في «Vim» تعني «:wq» الحفظ «write» ثم الخروج «quit».",
+      "start": 110.22,
+      "end": 113.58,
+      "words": [
+        {
+          "en": "hit",
+          "ar": "اضغط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِت",
+          "note": ""
+        },
+        {
+          "en": "Escape",
+          "ar": "مفتاح الهروب (Escape)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِسكَيب",
+          "note": "مفتاح في لوحة المفاتيح يُستخدم في محرر Vim للخروج من وضع الإدخال والعودة إلى وضع الأوامر."
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "colon wq",
+          "ar": "«:wq»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كولَن دَبِليو كيو",
+          "note": "اختصار شهير في «Vim» يعني حفظ التعديلات ثم الخروج من المحرّر.",
+          "arMatch": "«:wq»"
+        },
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "write",
+          "ar": "كتابته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "file system",
+          "ar": "نظام الملفات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فايل سِستِم",
+          "note": "البنية التي تُحفظ فيها الملفات على القرص."
+        }
+      ]
+    },
+    {
+      "en": "Now use the cat command to read the file.",
+      "ar": "الآن استخدم الأمر «cat» لقراءة الملف.",
+      "note": "",
+      "start": 113.58,
+      "end": 115.74,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cat command",
+          "ar": "الأمر «cat»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كات كَماند",
+          "note": "أمر مختصر من «concatenate» يُستخدم لعرض محتوى الملفات النصية في الطرفية.",
+          "arMatch": "الأمر «cat»"
+        },
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "الملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "If it's really big, use grep to find all the lines",
+      "ar": "وإذا كان كبيراً جداً، استخدم «grep» للعثور على جميع الأسطر",
+      "note": "",
+      "start": 115.74,
+      "end": 118.62,
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "big",
+          "ar": "كبيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگ",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "grep",
+          "ar": "«grep»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گرِب",
+          "note": "أمر بحث نصي قوي في «Linux» يعثر على الأسطر المطابقة لكلمة أو نمط محدّد.",
+          "arMatch": "«grep»"
+        },
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "find",
+          "ar": "العثور على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايند",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "lines",
+          "ar": "الأسطر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاينز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "in that file that contain a search term or pattern.",
+      "ar": "في ذلك الملف التي تحتوي على عبارة بحث أو نمط معيّن.",
+      "note": "",
+      "start": 118.62,
+      "end": 121.56,
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "الملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "contain",
+          "ar": "تحتوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَين",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "search term",
+          "ar": "عبارة بحث",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَيرتش تَيرم",
+          "note": "الكلمة أو الجملة التي تبحث عنها داخل النص."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "pattern",
+          "ar": "نمط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باتَرن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "If we want to see how big that file is,",
+      "ar": "وإذا أردنا معرفة مدى كِبر حجم ذلك الملف،",
+      "note": "",
+      "start": 121.56,
+      "end": 123.18,
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "أردنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "معرفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "مدى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "big",
+          "ar": "كِبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "الملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "we can enter the disk usage command.",
+      "ar": "يمكننا إدخال أمر استهلاك القرص.",
+      "note": "الأمر «du» اختصار لعبارة «disk usage» لحساب حجم الملفات.",
+      "start": 123.18,
+      "end": 125.22,
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "enter",
+          "ar": "إدخال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "disk usage",
+          "ar": "استهلاك القرص",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دِسك يوسِج",
+          "note": "الأمر «du» الذي يقيس المساحة التخزينية التي تشغلها الملفات والمجلّدات.",
+          "arMatch": "استهلاك القرص"
+        },
+        {
+          "en": "command",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَماند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Every file has an owner and a set of permissions assigned to it.",
+      "ar": "كل ملف له مالك ومجموعة من الصلاحيات المُخصّصة له.",
+      "note": "",
+      "start": 125.22,
+      "end": 128.34,
+      "words": [
+        {
+          "en": "Every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "له",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "owner",
+          "ar": "مالك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونَر",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "set",
+          "ar": "مجموعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "permissions",
+          "ar": "الصلاحيات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَرمِشِنز",
+          "note": "الأذونات التي تحدّد من يحقّ له قراءة الملف أو تعديله أو تشغيله.",
+          "arMatch": "الصلاحيات"
+        },
+        {
+          "en": "assigned",
+          "ar": "المُخصّصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَسايند",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "We can change the owner with the chown command,",
+      "ar": "يمكننا تغيير المالك باستخدام الأمر «chown»،",
+      "note": "«chown» اختصار «change owner» لتغيير مالك الملف.",
+      "start": 128.34,
+      "end": 130.32,
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تغيير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "owner",
+          "ar": "المالك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونَر",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "chown command",
+          "ar": "الأمر «chown»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تشاون كَماند",
+          "note": "أمر في «Linux» مختصر من «change owner» لتغيير مالك ملف أو مجلّد.",
+          "arMatch": "الأمر «chown»"
+        }
+      ]
+    },
+    {
+      "en": "or its permissions with chmod.",
+      "ar": "أو صلاحياته باستخدام الأمر «chmod».",
+      "note": "«chmod» اختصار «change mode» لتعديل صلاحيات الملفات.",
+      "start": 130.32,
+      "end": 132.06,
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "permissions",
+          "ar": "صلاحياته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرمِشِنز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "chmod",
+          "ar": "الأمر «chmod»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تشمود",
+          "note": "أمر مختصر من «change mode» لتعديل أذونات القراءة والكتابة والتنفيذ.",
+          "arMatch": "الأمر «chmod»"
+        }
+      ]
+    },
+    {
+      "en": "Now if your current user doesn't have proper permissions,",
+      "ar": "الآن إذا لم يمتلك مستخدمك الحالي الصلاحيات المناسبة،",
+      "note": "",
+      "start": 132.06,
+      "end": 134.4,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "current",
+          "ar": "الحالي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَرَنت",
+          "note": ""
+        },
+        {
+          "en": "user",
+          "ar": "مستخدمك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزَر",
+          "note": ""
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزِنت",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "proper",
+          "ar": "المناسبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَر",
+          "note": ""
+        },
+        {
+          "en": "permissions",
+          "ar": "الصلاحيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرمِشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "you can put super user do in front of any command",
+      "ar": "يمكنك وضع «super user do» أمام أي أمر",
+      "note": "الأمر الشهير «sudo» هو اختصار لعبارة «super user do».",
+      "start": 134.4,
+      "end": 137.04,
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "put",
+          "ar": "وضع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوت",
+          "note": ""
+        },
+        {
+          "en": "super user do",
+          "ar": "«super user do»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سوبَر يوزَر دو",
+          "note": "الأصل الكامل للأمر «sudo» الذي ينفّذ الأوامر بصلاحيات المدير الأعلى.",
+          "arMatch": "«super user do»"
+        },
+        {
+          "en": "in front of",
+          "ar": "أمام",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن فرَنت أَڤ",
+          "note": "عبارة مكانية تعني قبل أو في مقدّمة الشيء."
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "command",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَماند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to run it with elevated privileges.",
+      "ar": "لتشغيله بصلاحيات مرتفعة.",
+      "note": "«elevated privileges» مصطلح أمني يعني صلاحيات إدارية أعلى.",
+      "start": 137.04,
+      "end": 138.84,
+      "words": [
+        {
+          "en": "to",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "elevated privileges",
+          "ar": "صلاحيات مرتفعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِلِڤَيتِد برِڤِلِجِز",
+          "note": "امتيازات إدارية أعلى تُمنح مؤقتاً لتنفيذ مهام حسّاسة في النظام.",
+          "arMatch": "صلاحيات مرتفعة"
+        }
+      ]
+    },
+    {
+      "en": "To install new software on this machine,",
+      "ar": "لتثبيت برمجيات جديدة على هذا الجهاز،",
+      "note": "",
+      "start": 138.84,
+      "end": 140.7,
+      "words": [
+        {
+          "en": "To",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "install",
+          "ar": "تثبيت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستول",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "software",
+          "ar": "برمجيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوفتوِير",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "machine",
+          "ar": "الجهاز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَشين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "we can use a package manager like Advanced Package Tool,",
+      "ar": "يمكننا استخدام مدير حزم مثل «Advanced Package Tool»،",
+      "note": "",
+      "start": 140.7,
+      "end": 143.88,
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "package manager",
+          "ar": "مدير حزم",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "باكِج مانِجَر",
+          "note": "أداة برمجية تتولّى تنزيل البرامج وتثبيتها وتحديثها وإزالتها تلقائياً.",
+          "arMatch": "مدير حزم"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Advanced Package Tool",
+          "ar": "«Advanced Package Tool»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَدڤانست باكِج تول",
+          "note": "مدير الحزم الشهير «apt» المستخدم في توزيعات «Debian» و«Ubuntu».",
+          "arMatch": "«Advanced Package Tool»"
+        }
+      ]
+    },
+    {
+      "en": "which will retrieve the code from the cloud",
+      "ar": "الذي سيجلب الشيفرة البرمجية من السحابة",
+      "note": "",
+      "start": 143.88,
+      "end": 145.38,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "retrieve",
+          "ar": "يجلب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِتريڤ",
+          "note": "فعل رسمي وتقني يعني استرجاع البيانات أو تنزيلها من مصدر بعيد.",
+          "arMatch": "يجلب"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة البرمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cloud",
+          "ar": "السحابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and place it in the proper location on your system.",
+      "ar": "ويضعها في المكان المناسب على نظامك.",
+      "note": "",
+      "start": 145.38,
+      "end": 147.66,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "place",
+          "ar": "يضع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَيس",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "proper",
+          "ar": "المناسب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَر",
+          "note": ""
+        },
+        {
+          "en": "location",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوكَايشِن",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "نظامك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "We just went through a bunch of commands.",
+      "ar": "لقد مررنا للتوّ بمجموعة من الأوامر.",
+      "note": "«went through» و«a bunch of» عبارتان محكيّتان شائعتان جداً.",
+      "start": 147.66,
+      "end": 149.52,
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "للتوّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "went through",
+          "ar": "مررنا",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وِنت ثرو",
+          "note": "فعل مركّب يعني استعراض عدّة نقاط أو خطوات على التوالي.",
+          "arMatch": "مررنا"
+        },
+        {
+          "en": "a bunch of",
+          "ar": "مجموعة من",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَ بَنتش أَڤ",
+          "note": "تعبير محكي شائع يعني عدد كبير أو مجموعة من الأشياء.",
+          "arMatch": "مجموعة من"
+        },
+        {
+          "en": "commands",
+          "ar": "الأوامر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَماندز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Let's recap everything with history.",
+      "ar": "دعنا نلخّص كل شيء باستخدام الأمر «history».",
+      "note": "",
+      "start": 149.52,
+      "end": 151.16,
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "recap",
+          "ar": "نلخّص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريكاب",
+          "note": "فعل شائع يعني تلخيص النقاط الرئيسية التي ذُكرت سابقاً باختصار.",
+          "arMatch": "نلخّص"
+        },
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤريثِنگ",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "history",
+          "ar": "الأمر «history»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِستَري",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

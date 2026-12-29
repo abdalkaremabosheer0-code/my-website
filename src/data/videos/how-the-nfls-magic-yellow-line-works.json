@@ -1,0 +1,6781 @@
+{
+  "id": "how-the-nfls-magic-yellow-line-works",
+  "order": 455,
+  "ytId": "1Oqm6eO6deU",
+  "title": "How the NFL's magic yellow line works",
+  "titleAr": "كيف يعمل الخط الأصفر السحري في دوري «NFL»؟",
+  "channel": "Vox",
+  "credit": "Vox",
+  "category": "sports",
+  "level": "medium",
+  "difficulty": "متوسط",
+  "duration": "4:36",
+  "durationSec": 276,
+  "description": "يشرح هذا التقرير من قناة «Vox» الهندسة الدقيقة وراء الخط الأصفر الافتراضي في بث مباريات دوري «NFL»، من المسح بالليزر والنماذج ثلاثية الأبعاد حتى تقنية الشاشة الخضراء التي تجعل الخط يبدو مرسوماً تحت أقدام اللاعبين.",
+  "summaryAr": "يتتبع الفيديو نشأة تقنية الخط الأصفر منذ تجربة «Glow Puck» في الهوكي وتأسيس شركة «Sportvision» عام 1998، ثم يشرح آلية رسمه لحظياً باستخدام نماذج ثلاثية الأبعاد للملاعب وبيانات حركة الكاميرات وعينات ألوان العشب والأزياء، مختتماً بقصة احتجاج المشجعين عام 2001 عندما حاولت «Fox Sports» إلغاءه لخفض التكاليف.",
+  "thumbnail": "https://i.ytimg.com/vi/1Oqm6eO6deU/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم الهندسة البصرية وراء تقنية «1st and Ten line» ومسح الملاعب بالليزر",
+    "إتقان مصطلحات البث والتصوير الرياضي مثل «wide shots» و«pan» و«tilt» و«green screen»",
+    "تعلّم مفردات كرة القدم الأمريكية الأساسية مثل «first down» و«line of scrimmage» و«yardage numbers»",
+    "تمييز الأفعال المركّبة والتعبيرات اليومية مثل «end up» و«set up» و«came up with»",
+    "التدرّب على التظليل الصوتي لإيقاع الشرح التقني السلس في تقارير «Vox»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "first down",
+      "ar": "محاولة أولى جديدة",
+      "note": "مصطلح في كرة القدم الأمريكية يعني كسب 10 ياردات لتجديد أربع محاولات هجومية."
+    },
+    {
+      "en": "broadcasting rights",
+      "ar": "حقوق البث",
+      "note": "الامتياز الحصري الممنوح لقناة أو شبكة لنقل المباريات تلفزيونياً."
+    },
+    {
+      "en": "wide shots",
+      "ar": "اللقطات الواسعة",
+      "note": "زوايا تصوير عريضة تُظهر مساحة كبيرة من الملعب وتوزيع اللاعبين."
+    },
+    {
+      "en": "mathematical model",
+      "ar": "نموذج رياضي",
+      "note": "تمثيل رقمي ثلاثي الأبعاد يحاكي أبعاد الملعب وانحناءاته بدقة عالية."
+    },
+    {
+      "en": "green screen",
+      "ar": "شاشة خضراء",
+      "note": "خلفية لونية موحّدة تُستبدل رقمياً برسوميات أو مشاهد أخرى في البث."
+    },
+    {
+      "en": "line of scrimmage",
+      "ar": "خط الاشتباك",
+      "note": "الخط الوهمي الذي تصطف عنده الفرق لتبدأ منه كل محاولة لعب."
+    },
+    {
+      "en": "cost cutting",
+      "ar": "خفض التكاليف",
+      "note": "مصطلح إداري يشير إلى تقليص النفقات التشغيلية لتوفير المال."
+    },
+    {
+      "en": "came up with",
+      "ar": "ابتكر",
+      "note": "فعل مركّب شائع يعني التوصل إلى فكرة ذكية أو اختراع مفيد."
+    }
+  ],
+  "connected": [
+    {
+      "written": "kind of magical",
+      "spoken": "KAIN-də MA-ji-kəl",
+      "ar": "تخفيف «kind of» سريعاً في الكلام اليومي قبل الصفة «magical».",
+      "phonetic": "كايندَ ماجِكَل"
+    },
+    {
+      "written": "a lot of different",
+      "spoken": "ə LA-də DI-frənt",
+      "ar": "دمج «a lot of» وتليين صوت «t» إلى نقرة خفيفة متصلة.",
+      "phonetic": "أَ لادَ دِفرَنت"
+    },
+    {
+      "written": "on the other hand",
+      "spoken": "on thee U-thər hand",
+      "ar": "وصل «the» بصوت مدّ خفيف قبل الحرف المتحرك في «other».",
+      "phonetic": "أون ذي أَذَر هاند"
+    },
+    {
+      "written": "cutting it out",
+      "spoken": "KU-ding-id out",
+      "ar": "تليين صوت «t» في «cutting» و«it» ووصل العبارة كوحدة واحدة.",
+      "phonetic": "كَدِنگِد آوت"
+    },
+    {
+      "written": "came up with",
+      "spoken": "kay-MUP with",
+      "ar": "وصل نهاية «came» ببداية «up» في مقطع إيقاعي متدفق.",
+      "phonetic": "كيمَب وِذ"
+    }
+  ],
+  "tags": [
+    "sports",
+    "nfl",
+    "football",
+    "engineering",
+    "broadcasting",
+    "vox"
+  ],
+  "lines": [
+    {
+      "en": "The virtual yellow line in NFL broadcast is great.",
+      "ar": "الخط الأصفر الافتراضي في بث دوري «NFL» رائع بحق.",
+      "note": "«virtual» تعني افتراضياً مرسوماً رقمياً على الشاشة.",
+      "start": 1.4,
+      "end": 4.32,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "virtual",
+          "ar": "الافتراضي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤِرتشوَل",
+          "note": "صفة تصف شيئاً رقمياً يُعرض على الشاشة دون وجود مادي له.",
+          "arMatch": "الافتراضي"
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "NFL",
+          "ar": "دوري «NFL»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن إِف إِل",
+          "note": ""
+        },
+        {
+          "en": "broadcast",
+          "ar": "بث",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برودكاست",
+          "note": "اسم يشير إلى البث التلفزيوني المباشر للمباريات والبرامج.",
+          "arMatch": "بث"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "great",
+          "ar": "رائع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گريت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It tells viewers how far the offense needs to advance",
+      "ar": "فهو يُظهر للمشاهدين كم المسافة التي يحتاج الهجوم للتقدم بها",
+      "note": "",
+      "start": 4.32,
+      "end": 7,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "tells",
+          "ar": "يُظهر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِلز",
+          "note": ""
+        },
+        {
+          "en": "viewers",
+          "ar": "المشاهدين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيوَرز",
+          "note": ""
+        },
+        {
+          "en": "how far",
+          "ar": "كم المسافة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاو فار",
+          "note": "عبارة استفهامية تُستخدم للسؤال عن مقدار المسافة المطلوبة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "offense",
+          "ar": "الهجوم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوفِنس",
+          "note": "مصطلح رياضي يشير إلى الفريق المهاجم الذي يمتلك الكرة.",
+          "arMatch": "الهجوم"
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "advance",
+          "ar": "للتقدم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَدڤانس",
+          "note": "فعل يعني التقدم للأمام نحو هدف أو خط محدد في الملعب.",
+          "arMatch": "للتقدم"
+        }
+      ]
+    },
+    {
+      "en": "for a first down. It looks really simple and elegant,",
+      "ar": "لتحقيق محاولة أولى جديدة. ويبدو الأمر بسيطاً وأنيقاً للغاية،",
+      "note": "«first down» مصطلح أساسي في كرة القدم الأمريكية لتقدم 10 ياردات.",
+      "start": 7,
+      "end": 10.64,
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "first down",
+          "ar": "محاولة أولى جديدة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فِرست داون",
+          "note": "مصطلح في كرة القدم الأمريكية يعني كسب 10 ياردات لتجديد أربع محاولات.",
+          "arMatch": "محاولة أولى جديدة"
+        },
+        {
+          "en": "It",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "looks",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوكس",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلي",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "elegant",
+          "ar": "أنيقاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِلِگَنت",
+          "note": "صفة تصف تصميماً بسيطاً ومتقناً يجمع بين الجمال والوضوح.",
+          "arMatch": "أنيقاً"
+        }
+      ]
+    },
+    {
+      "en": "but creating that line was a massive engineering challenge.",
+      "ar": "لكن ابتكار ذلك الخط كان تحدياً هندسياً هائلاً.",
+      "note": "",
+      "start": 10.64,
+      "end": 16.56,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "creating",
+          "ar": "ابتكار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريئيتِنگ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "massive",
+          "ar": "هائلاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماسِڤ",
+          "note": "صفة تعني ضخماً جداً أو بالغ الكبر والتعقيد.",
+          "arMatch": "هائلاً"
+        },
+        {
+          "en": "engineering",
+          "ar": "هندسياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنجِنيرِنگ",
+          "note": "صفة تتعلق بتصميم الأنظمة التقنية وحل المشكلات العلمية.",
+          "arMatch": "هندسياً"
+        },
+        {
+          "en": "challenge",
+          "ar": "تحدياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشالِنج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It started in the mid-90s when the Fox Sports Network",
+      "ar": "بدأت القصة في منتصف التسعينيات حين حاولت شبكة «Fox Sports Network»",
+      "note": "",
+      "start": 16.56,
+      "end": 19.36,
+      "words": [
+        {
+          "en": "It",
+          "ar": "القصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "started",
+          "ar": "بدأت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارتِد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "mid-90s",
+          "ar": "منتصف التسعينيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِد ناينتيز",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "حين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Fox Sports Network",
+          "ar": "شبكة «Fox Sports Network»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فوكس سبورتس نِتوِرك",
+          "note": "شبكة تلفزيونية رياضية أمريكية كبرى تنقل بطولات الهوكي وكرة القدم."
+        }
+      ]
+    },
+    {
+      "en": "tried to make hockey easier to watch.",
+      "ar": "أن تجعل مشاهدة رياضة الهوكي أكثر سهولة.",
+      "note": "",
+      "start": 19.36,
+      "end": 21.76,
+      "words": [
+        {
+          "en": "tried",
+          "ar": "حاولت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترايد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "تجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        },
+        {
+          "en": "hockey",
+          "ar": "الهوكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوكي",
+          "note": ""
+        },
+        {
+          "en": "easier",
+          "ar": "أكثر سهولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزيَر",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "watch",
+          "ar": "مشاهدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Scientists at Fox Sports Laboratories are working on new technology",
+      "ar": "يعمل العلماء في «Fox Sports Laboratories» على تقنية جديدة",
+      "note": "",
+      "start": 21.76,
+      "end": 28.28,
+      "words": [
+        {
+          "en": "Scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنتِستس",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "Fox Sports Laboratories",
+          "ar": "«Fox Sports Laboratories»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فوكس سبورتس لابرَتوريز",
+          "note": "مختبر التطوير التقني التابع لشبكة «Fox Sports» لابتكار تقنيات البث."
+        },
+        {
+          "en": "are",
+          "ar": "يكونون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "working on",
+          "ar": "يعملون على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِركِنگ أون",
+          "note": "فعل مركّب يعني الانشغال بتطوير مشروع أو فكرة جديدة."
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "technology",
+          "ar": "تقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكنولَجي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "you won't believe your eyes.",
+      "ar": "لن تصدّق عيناك ما سترى.",
+      "note": "«won't believe your eyes» تعبير شائع للدهشة الشديدة.",
+      "start": 28.28,
+      "end": 30.16,
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "won't",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "believe your eyes",
+          "ar": "تصدّق عيناك",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "بِليڤ يور آيز",
+          "note": "تعبير اصطلاحي يُقال عند رؤية شيء مدهش يفوق التوقع.",
+          "arMatch": "تصدّق عيناك"
+        }
+      ]
+    },
+    {
+      "en": "They embedded infrared transmitters inside the puck",
+      "ar": "لقد زرعوا أجهزة إرسال بالأشعة تحت الحمراء داخل قرص الهوكي",
+      "note": "«embedded» تعني دمج أو غرس مكوّن داخل جسم آخر.",
+      "start": 30.8,
+      "end": 33.44,
+      "words": [
+        {
+          "en": "They",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "embedded",
+          "ar": "زرعوا",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمبِدِد",
+          "note": "فعل يعني تثبيت أو غرس أداة إلكترونية بإحكام داخل جسم ما.",
+          "arMatch": "زرعوا"
+        },
+        {
+          "en": "infrared transmitters",
+          "ar": "أجهزة إرسال بالأشعة تحت الحمراء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنفرارِد ترانزمِتَرز",
+          "note": "مرسلات إلكترونية تبث إشارات غير مرئية لتتبع الموقع بدقة.",
+          "arMatch": "أجهزة إرسال بالأشعة تحت الحمراء"
+        },
+        {
+          "en": "inside",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسايد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "puck",
+          "ar": "قرص الهوكي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَك",
+          "note": "القرص المطاطي الصلب الذي يُلعب به في رياضة هوكي الجليد.",
+          "arMatch": "قرص الهوكي"
+        }
+      ]
+    },
+    {
+      "en": "and placed sensors around the rink,",
+      "ar": "ووضعوا مستشعرات حول حلبة الجليد،",
+      "note": "",
+      "start": 33.44,
+      "end": 35.32,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "placed",
+          "ar": "وضعوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بليست",
+          "note": ""
+        },
+        {
+          "en": "sensors",
+          "ar": "مستشعرات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِنسَرز",
+          "note": "أجهزة إلكترونية دقيقة تلتقط الإشارات أو الحركة في المحيط.",
+          "arMatch": "مستشعرات"
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَراوند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "rink",
+          "ar": "حلبة الجليد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِنگك",
+          "note": "ساحة الجليد المغلقة المخصصة لمباريات الهوكي والتزلج.",
+          "arMatch": "حلبة الجليد"
+        }
+      ]
+    },
+    {
+      "en": "so that live TV viewers saw a blue glow around the puck",
+      "ar": "بحيث يرى مشاهدو البث المباشر توهجاً أزرق حول القرص",
+      "note": "",
+      "start": 35.32,
+      "end": 38.36,
+      "words": [
+        {
+          "en": "so that",
+          "ar": "بحيث",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سو ذات",
+          "note": "أداة ربط توضّح الغاية أو النتيجة المرجوة من الفعل السابق."
+        },
+        {
+          "en": "live",
+          "ar": "المباشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايڤ",
+          "note": ""
+        },
+        {
+          "en": "TV",
+          "ar": "التلفاز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تي ڤي",
+          "note": ""
+        },
+        {
+          "en": "viewers",
+          "ar": "مشاهدو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيوَرز",
+          "note": ""
+        },
+        {
+          "en": "saw",
+          "ar": "يرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "blue",
+          "ar": "أزرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلو",
+          "note": ""
+        },
+        {
+          "en": "glow",
+          "ar": "توهجاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گلو",
+          "note": "اسم يشير إلى هالة ضوئية ناعمة تحيط بجسم ما.",
+          "arMatch": "توهجاً"
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَراوند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "puck",
+          "ar": "القرص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "at all times, and a red comet tail",
+      "ar": "طوال الوقت، وذيل مذنب أحمر",
+      "note": "",
+      "start": 38.36,
+      "end": 40.84,
+      "words": [
+        {
+          "en": "at all times",
+          "ar": "طوال الوقت",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آت أول تايمز",
+          "note": "عبارة زمنية تعني بشكل دائم ومستمر دون انقطاع."
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "red",
+          "ar": "أحمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِد",
+          "note": ""
+        },
+        {
+          "en": "comet tail",
+          "ar": "ذيل مذنب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كومِت تيل",
+          "note": "أثر ضوئي ممتد خلف القرص السريع يشبه ذيل المذنب في السماء.",
+          "arMatch": "ذيل مذنب"
+        }
+      ]
+    },
+    {
+      "en": "if it traveled over 70 mph.",
+      "ar": "إذا تجاوزت سرعته 70 ميلاً في الساعة.",
+      "note": "",
+      "start": 40.84,
+      "end": 44.4,
+      "words": [
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "traveled",
+          "ar": "تحرك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراڤَلد",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "أكثر من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "70",
+          "ar": "70",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِڤِنتي",
+          "note": ""
+        },
+        {
+          "en": "mph",
+          "ar": "ميلاً في الساعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايلز بَر آوَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Hockey fans didn't really embrace Glow Puck, as it came to be known,",
+      "ar": "لم يتقبّل مشجعو الهوكي تقنية «Glow Puck»، كما عُرفت لاحقاً،",
+      "note": "«embrace» هنا تعني الترحيب بفكرة جديدة وتبنّيها بحماس.",
+      "start": 44.4,
+      "end": 48.44,
+      "words": [
+        {
+          "en": "Hockey",
+          "ar": "الهوكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوكي",
+          "note": ""
+        },
+        {
+          "en": "fans",
+          "ar": "مشجعو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فانز",
+          "note": ""
+        },
+        {
+          "en": "didn't",
+          "ar": "لم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِدِنت",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلي",
+          "note": ""
+        },
+        {
+          "en": "embrace",
+          "ar": "يتقبّل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمبريس",
+          "note": "فعل يعني قبول فكرة أو تقنية جديدة بحماس وترحاب.",
+          "arMatch": "يتقبّل"
+        },
+        {
+          "en": "Glow Puck",
+          "ar": "«Glow Puck»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گلو بَك",
+          "note": "الاسم الشهير الذي أُطلق على تقنية القرص المتوهج في بث الهوكي."
+        },
+        {
+          "en": "as",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "came to be known",
+          "ar": "عُرفت لاحقاً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "كيم تو بي نون",
+          "note": "صيغة شائعة تشير إلى التسمية التي اشتهرت بها الفكرة مع الوقت."
+        }
+      ]
+    },
+    {
+      "en": "so the technology was retired when the broadcasting rights",
+      "ar": "لذا أُحيلت التقنية إلى التقاعد؛ إذ إن حقوق البث",
+      "note": "«was retired» تعبير مجازي يعني إيقاف استخدام التقنية.",
+      "start": 48.44,
+      "end": 51.08,
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "technology",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكنولَجي",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "retired",
+          "ar": "أُحيلت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِتايَرد",
+          "note": "فعل يُستخدم مجازياً للتقنيات بمعنى سحبها وإيقاف العمل بها.",
+          "arMatch": "أُحيلت"
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "broadcasting rights",
+          "ar": "حقوق البث",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "برودكاستِنگ رايتس",
+          "note": "مصطلح إعلامي يعني الامتياز القانوني لنقل المباريات تلفزيونياً.",
+          "arMatch": "حقوق البث"
+        }
+      ]
+    },
+    {
+      "en": "for hockey switched to ABC a few years later.",
+      "ar": "للهوكي انتقلت إلى شبكة «ABC» بعد بضع سنوات.",
+      "note": "",
+      "start": 51.08,
+      "end": 53.88,
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "hockey",
+          "ar": "الهوكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوكي",
+          "note": ""
+        },
+        {
+          "en": "switched",
+          "ar": "انتقلت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سوِتشت",
+          "note": "فعل يعني التحول أو الانتقال من جهة أو قناة إلى أخرى.",
+          "arMatch": "انتقلت"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "ABC",
+          "ar": "إيه بي سي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي بي سي",
+          "note": "شبكة تلفزيونية أمريكية كبرى للبث الرياضي والإخباري والترفيهي."
+        },
+        {
+          "en": "a few",
+          "ar": "بضع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ فيو",
+          "note": "عبارة كمية تدل على عدد قليل غير محدد بدقة."
+        },
+        {
+          "en": "years",
+          "ar": "سنوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ييرز",
+          "note": ""
+        },
+        {
+          "en": "later",
+          "ar": "لاحقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "But the team of engineers that they had assembled",
+      "ar": "لكن فريق المهندسين الذي كانوا قد شكّلوه",
+      "note": "«assembled» تعني جمع فريق متخصص للعمل على مشروع.",
+      "start": 53.88,
+      "end": 55.8,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "team",
+          "ar": "فريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيم",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "engineers",
+          "ar": "المهندسين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنجِنيرز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "had",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاد",
+          "note": ""
+        },
+        {
+          "en": "assembled",
+          "ar": "شكّلوه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَسِمبَلد",
+          "note": "فعل يعني جمع أشخاص ذوي مهارات محددة وتشكيل فريق منهم.",
+          "arMatch": "شكّلوه"
+        }
+      ]
+    },
+    {
+      "en": "for the project was just getting started.",
+      "ar": "للمشروع كان في بداية الطريق فحسب.",
+      "note": "«just getting started» تعني أن الأهم لم يأتِ بعد.",
+      "start": 55.8,
+      "end": 58,
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "project",
+          "ar": "المشروع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروجِكت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فحسب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "getting started",
+          "ar": "في بداية الطريق",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "گِتِنگ ستارتِد",
+          "note": "عبارة شائعة توحي بأن البداية لم تكن إلا تمهيداً لإنجازات أكبر.",
+          "arMatch": "في بداية الطريق"
+        }
+      ]
+    },
+    {
+      "en": "They left Fox Sports to create a new company called Sportvision,",
+      "ar": "غادروا «Fox Sports» ليؤسسوا شركةً جديدةً تُدعى «Sportvision»،",
+      "note": "",
+      "start": 58,
+      "end": 60.88,
+      "words": [
+        {
+          "en": "They",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "left",
+          "ar": "تركوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِفت",
+          "note": ""
+        },
+        {
+          "en": "Fox Sports",
+          "ar": "«Fox Sports»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فوكس سبورتس",
+          "note": "القسم الرياضي الشهير في شبكة «Fox» التلفزيونية الأمريكية."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "تأسيس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريئيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "company",
+          "ar": "شركةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبَني",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "تُدعى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "Sportvision",
+          "ar": "سبورتفيجن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبورتڤِجَن",
+          "note": "شركة تقنيات رياضية ابتكرت الخط الأصفر الافتراضي في بث مباريات كرة القدم الأمريكية."
+        }
+      ]
+    },
+    {
+      "en": "and in 1998, they debuted the 1st and Ten line on ESPN.",
+      "ar": "وفي عام 1998، أطلقوا خط «1st and Ten» لأول مرة على قناة «ESPN».",
+      "note": "الفعل «debuted» يعني الظهور أو الإطلاق الرسمي الأول.",
+      "start": 61.44,
+      "end": 65.8,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "1998",
+          "ar": "1998",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين ناينتي إيت",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "debuted",
+          "ar": "أطلقوا لأول مرة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديبيود",
+          "note": "فعل يعني تقديم منتج أو تقنية للجمهور للمرة الأولى رسمياً.",
+          "arMatch": "أطلقوا"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "1st and Ten line",
+          "ar": "خط «1st and Ten»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِرست آند تِن لاين",
+          "note": "الاسم الرسمي لتقنية الخط الأصفر الافتراضي لمسافة العشر ياردات."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "ESPN",
+          "ar": "إي إس بي إن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي إِس بي إِن",
+          "note": "شبكة تلفزيونية رياضية أمريكية شهيرة لبث المباريات والأخبار الرياضية."
+        }
+      ]
+    },
+    {
+      "en": "Until now, this marker was the only reference",
+      "ar": "وحتى ذلك الحين، كانت هذه العلامة المرجع الوحيد",
+      "note": "",
+      "start": 65.8,
+      "end": 68.36,
+      "words": [
+        {
+          "en": "Until now",
+          "ar": "حتى ذلك الحين",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَنتِل ناو",
+          "note": "عبارة زمنية تشير إلى الفترة السابقة لحدوث التغيير الجديد."
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "marker",
+          "ar": "العلامة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماركَر",
+          "note": "مؤشر مادي أو بصري يُستخدم لتحديد موقع معين على الملعب.",
+          "arMatch": "العلامة"
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "الوحيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "reference",
+          "ar": "المرجع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِفرَنس",
+          "note": "نقطة إرشاد بصرية يعتمد عليها المشاهد لتحديد المسافة.",
+          "arMatch": "المرجع"
+        }
+      ]
+    },
+    {
+      "en": "fans in the stadium and at home watching on TV",
+      "ar": "الذي يعتمد عليه المشجعون في الملعب والذين يشاهدون في المنزل عبر التلفاز",
+      "note": "",
+      "start": 68.36,
+      "end": 71.4,
+      "words": [
+        {
+          "en": "fans",
+          "ar": "المشجعون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فانز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "stadium",
+          "ar": "الملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيديَم",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "at home",
+          "ar": "في المنزل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آت هوم",
+          "note": "عبارة مكانية شائعة تشير إلى المشاهدين داخل بيوتهم."
+        },
+        {
+          "en": "watching",
+          "ar": "يشاهدون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووتشِنگ",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "TV",
+          "ar": "التلفاز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تي ڤي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "had for the first down.",
+      "ar": "لمعرفة موضع المحاولة الأولى.",
+      "note": "",
+      "start": 71.4,
+      "end": 73.12,
+      "words": [
+        {
+          "en": "had",
+          "ar": "امتلكوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاد",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "first down",
+          "ar": "المحاولة الأولى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِرست داون",
+          "note": "الخط الذي يجب على الهجوم تجاوزه لكسب أربع محاولات جديدة."
+        }
+      ]
+    },
+    {
+      "en": "The key challenge in making the yellow line",
+      "ar": "التحدي الأساسي في صناعة الخط الأصفر",
+      "note": "",
+      "start": 73.12,
+      "end": 75.36,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "key",
+          "ar": "الأساسي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي",
+          "note": ""
+        },
+        {
+          "en": "challenge",
+          "ar": "التحدي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشالِنج",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "making",
+          "ar": "صناعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميكِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "is that the scene is constantly changing,",
+      "ar": "هو أن المشهد يتغير باستمرار،",
+      "note": "",
+      "start": 75.36,
+      "end": 77.68,
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "scene",
+          "ar": "المشهد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سين",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "constantly",
+          "ar": "باستمرار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونستَنتلي",
+          "note": "ظرف يعني دون توقف أو بشكل متواصل طوال الوقت.",
+          "arMatch": "باستمرار"
+        },
+        {
+          "en": "changing",
+          "ar": "يتغير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينجِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which means that the yellow line has to constantly change.",
+      "ar": "مما يعني أن الخط الأصفر لا بد أن يتغير باستمرار أيضاً.",
+      "note": "",
+      "start": 77.68,
+      "end": 80.36,
+      "words": [
+        {
+          "en": "which",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "has to",
+          "ar": "لا بد أن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاز تو",
+          "note": "صيغة إلزام تعبّر عن ضرورة حتمية يفرضها الموقف."
+        },
+        {
+          "en": "constantly",
+          "ar": "باستمرار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونستَنتلي",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "يتغير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Not only are there three different cameras used for wide shots",
+      "ar": "فليس هناك ثلاث كاميرات مختلفة تُستخدم للقطات الواسعة فحسب،",
+      "note": "«Not only are there...» قلب نحوي للتأكيد في بداية الجملة.",
+      "start": 80.36,
+      "end": 83,
+      "words": [
+        {
+          "en": "Not only",
+          "ar": "ليس فحسب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نوت أونلي",
+          "note": "صيغة ربط وتأكيد تستدعي قلب الفعل والفاعل عندما تأتي في صدر الجملة."
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "ثلاث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "cameras",
+          "ar": "كاميرات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كامِراز",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "wide shots",
+          "ar": "اللقطات الواسعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وايد شوتس",
+          "note": "مصطلح تصويري يشير إلى اللقطة العريضة التي تُظهر مساحة كبيرة من الملعب.",
+          "arMatch": "للقطات الواسعة"
+        }
+      ]
+    },
+    {
+      "en": "of the field, each camera pans, tilts, and zooms",
+      "ar": "للملعب، بل إن كل كاميرا تستدير أفقياً وتميل عمودياً وتقرّب الصورة",
+      "note": "«pan, tilt, zoom» هي الحركات الثلاث الأساسية لعدسة الكاميرا.",
+      "start": 83,
+      "end": 86.44,
+      "words": [
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "الملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "camera",
+          "ar": "كاميرا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كامِرا",
+          "note": ""
+        },
+        {
+          "en": "pans",
+          "ar": "تستدير أفقياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بانز",
+          "note": "فعل تصويري يعني تحريك الكاميرا يميناً ويساراً بشكل أفقي.",
+          "arMatch": "تستدير أفقياً"
+        },
+        {
+          "en": "tilts",
+          "ar": "تميل عمودياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تِلتس",
+          "note": "فعل تصويري يعني إمالة الكاميرا للأعلى والأسفل عمودياً.",
+          "arMatch": "تميل عمودياً"
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "zooms",
+          "ar": "تقرّب الصورة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "زومز",
+          "note": "فعل تصويري يعني تكبير العدسة أو تصغيرها لتقريب المشهد.",
+          "arMatch": "تقرّب الصورة"
+        }
+      ]
+    },
+    {
+      "en": "to follow the action.",
+      "ar": "لمتابعة مجريات اللعب.",
+      "note": "",
+      "start": 86.44,
+      "end": 87.72,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "follow",
+          "ar": "متابعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "action",
+          "ar": "مجريات اللعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "So the first thing Sportvision does before the game",
+      "ar": "لذا فإن أول ما تفعله «Sportvision» قبل المباراة",
+      "note": "",
+      "start": 87.72,
+      "end": 90.56,
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "أول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِرست",
+          "note": ""
+        },
+        {
+          "en": "thing",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        },
+        {
+          "en": "Sportvision",
+          "ar": "سبورتفيجن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبورتڤِجَن",
+          "note": "شركة تقنيات رياضية ابتكرت الخط الأصفر الافتراضي في بث مباريات كرة القدم الأمريكية."
+        },
+        {
+          "en": "does",
+          "ar": "تفعله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "before",
+          "ar": "قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِفور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "game",
+          "ar": "المباراة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گيم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "is create a 3D mathematical model of each football field",
+      "ar": "هو إنشاء نموذج رياضي ثلاثي الأبعاد لكل ملعب كرة قدم",
+      "note": "",
+      "start": 90.56,
+      "end": 94,
+      "words": [
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريئيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "3D",
+          "ar": "ثلاثي الأبعاد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري دي",
+          "note": ""
+        },
+        {
+          "en": "mathematical model",
+          "ar": "نموذج رياضي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ماثَماتِكَل مودَل",
+          "note": "تمثيل هندسي رقمي يصف أبعاد الملعب وانحناءاته بدقة حسابية.",
+          "arMatch": "نموذج رياضي"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "football",
+          "ar": "كرة قدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فوتبول",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "ملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "using laser surveying tools.",
+      "ar": "باستخدام أدوات المسح بالليزر.",
+      "note": "«surveying tools» أدوات هندسية لقياس الأبعاد والارتفاعات بدقة.",
+      "start": 94,
+      "end": 95.88,
+      "words": [
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "laser surveying tools",
+          "ar": "أدوات المسح بالليزر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ليزَر سِرڤيئِنگ تولز",
+          "note": "معدات هندسية تقيس المسافات وتضاريس الملعب بأشعة الليزر.",
+          "arMatch": "أدوات المسح بالليزر"
+        }
+      ]
+    },
+    {
+      "en": "And during the game, they gather data from the cameras",
+      "ar": "وأثناء المباراة، يجمعون البيانات من الكاميرات",
+      "note": "",
+      "start": 95.88,
+      "end": 98.72,
+      "words": [
+        {
+          "en": "And",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "during",
+          "ar": "أثناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديورِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "game",
+          "ar": "المباراة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گيم",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "gather",
+          "ar": "يجمع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گاثَر",
+          "note": "فعل يعني تجميع البيانات أو المعلومات من مصادر متعددة.",
+          "arMatch": "يجمعون"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cameras",
+          "ar": "الكاميرات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كامِراز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "about their pan, tilt, and zoom positions for every single frame.",
+      "ar": "حول وضعيات الدوران والميل والتقريب الخاصة بها في كل إطار واحد.",
+      "note": "«every single frame» تؤكد دقة الحساب في كل لقطة منفردة.",
+      "start": 98.72,
+      "end": 102.68,
+      "words": [
+        {
+          "en": "about",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "pan",
+          "ar": "الدوران",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بان",
+          "note": ""
+        },
+        {
+          "en": "tilt",
+          "ar": "الميل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِلت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "zoom",
+          "ar": "التقريب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زوم",
+          "note": ""
+        },
+        {
+          "en": "positions",
+          "ar": "وضعيات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَزِشَنز",
+          "note": "اسم يشير إلى الإحداثيات والزوايا الدقيقة للكاميرا في لحظة معينة.",
+          "arMatch": "وضعيات"
+        },
+        {
+          "en": "for",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "every single",
+          "ar": "كل واحد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِڤري سِنگَل",
+          "note": "عبارة تأكيد تعني جميع الوحدات دون استثناء واحد."
+        },
+        {
+          "en": "frame",
+          "ar": "إطار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فريم",
+          "note": "الصورة المفردة التي يتألف منها الفيديو بمعدل عشرات الإطارات في الثانية.",
+          "arMatch": "إطار"
+        }
+      ]
+    },
+    {
+      "en": "So when the operator specifies that the first down",
+      "ar": "لذا عندما يحدد المشغّل أن خط المحاولة الأولى",
+      "note": "",
+      "start": 102.68,
+      "end": 105.16,
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "operator",
+          "ar": "المشغّل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبَريتَر",
+          "note": "الفني المسؤول عن تشغيل نظام الرسوميات وتحديث بياناته لحظياً.",
+          "arMatch": "المشغّل"
+        },
+        {
+          "en": "specifies",
+          "ar": "يحدد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبِسِفايز",
+          "note": "فعل يعني تعيين قيمة أو موقع معين بدقة واضحة.",
+          "arMatch": "يحدد"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "first down",
+          "ar": "المحاولة الأولى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِرست داون",
+          "note": "الخط المطلوب بلوغه في كرة القدم الأمريكية لتجديد المحاولات."
+        }
+      ]
+    },
+    {
+      "en": "is at the 43 yard line, for example,",
+      "ar": "يقع عند خط 43 ياردة، على سبيل المثال،",
+      "note": "",
+      "start": 105.16,
+      "end": 107.52,
+      "words": [
+        {
+          "en": "is",
+          "ar": "يقع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "43",
+          "ar": "43",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورتي ثري",
+          "note": ""
+        },
+        {
+          "en": "yard line",
+          "ar": "خط الياردة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "يارد لاين",
+          "note": "أحد الخطوط العرضية المرقّمة على أرضية ملعب كرة القدم الأمريكية.",
+          "arMatch": "ياردة"
+        },
+        {
+          "en": "for example",
+          "ar": "على سبيل المثال",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فور إِگزامبَل",
+          "note": "عبارة توضيحية شائعة تُستخدم لتقديم مثال عملي."
+        }
+      ]
+    },
+    {
+      "en": "the computers combine the camera data with their own model of the field",
+      "ar": "تدمج الحواسيب بيانات الكاميرا مع نموذجها الخاص للملعب",
+      "note": "",
+      "start": 107.52,
+      "end": 111.56,
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        },
+        {
+          "en": "combine",
+          "ar": "تدمج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمباين",
+          "note": "فعل يعني الجمع بين مجموعتين من البيانات لإنتاج نتيجة موحّدة.",
+          "arMatch": "تدمج"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "camera",
+          "ar": "الكاميرا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كامِرا",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "خاصتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "نموذجها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودَل",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "الملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to draw the yellow line in the proper perspective",
+      "ar": "لرسم الخط الأصفر بالمنظور الهندسي الصحيح",
+      "note": "«perspective» تعني المنظور البصري ثلاثي الأبعاد للخط.",
+      "start": 111.56,
+      "end": 114.32,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "draw",
+          "ar": "رسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "درو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "proper",
+          "ar": "الصحيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَر",
+          "note": ""
+        },
+        {
+          "en": "perspective",
+          "ar": "المنظور",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِرسبيكتِڤ",
+          "note": "مصطلح بصري يصف كيفية ظهور الأجسام والأبعاد وفق زاوية الرؤية.",
+          "arMatch": "بالمنظور"
+        }
+      ]
+    },
+    {
+      "en": "and to redraw it for every frame being broadcast to viewers.",
+      "ar": "وإعادة رسمه لكل إطار يُبث إلى المشاهدين.",
+      "note": "",
+      "start": 114.32,
+      "end": 118.44,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "redraw",
+          "ar": "إعادة رسم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريدرو",
+          "note": "فعل يعني رسم العنصر البصري مجدداً مع كل تحديث للصورة.",
+          "arMatch": "إعادة رسم"
+        },
+        {
+          "en": "it",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "frame",
+          "ar": "إطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فريم",
+          "note": ""
+        },
+        {
+          "en": "being",
+          "ar": "يجري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيئِنگ",
+          "note": ""
+        },
+        {
+          "en": "broadcast",
+          "ar": "بثه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برودكاست",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "viewers",
+          "ar": "المشاهدين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيوَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The final step is what makes the line kind of magical,",
+      "ar": "أما الخطوة الأخيرة فهي ما يجعل الخط يبدو سحرياً نوعاً ما،",
+      "note": "",
+      "start": 118.44,
+      "end": 120.88,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "final",
+          "ar": "الأخيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاينَل",
+          "note": ""
+        },
+        {
+          "en": "step",
+          "ar": "الخطوة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِب",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميكس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "kind of",
+          "ar": "نوعاً ما",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كايند أَڤ",
+          "note": "عبارة محكية تخفف حدة الوصف وتعني إلى حد ما."
+        },
+        {
+          "en": "magical",
+          "ar": "سحرياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماجِكَل",
+          "note": "صفة تصف تأثيراً بصرياً مذهلاً يبدو كأنه سحر لشدة إتقانه.",
+          "arMatch": "سحرياً"
+        }
+      ]
+    },
+    {
+      "en": "and that's removing any part of the line",
+      "ar": "وهي إزالة أي جزء من الخط",
+      "note": "",
+      "start": 120.88,
+      "end": 122.64,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "تلك هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "removing",
+          "ar": "إزالة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِموڤِنگ",
+          "note": "مصدر يعني حذف أو إخفاء جزء محدد من الصورة الرقمية.",
+          "arMatch": "إزالة"
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "part",
+          "ar": "جزء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that's obstructed by players, refs, or the ball,",
+      "ar": "يحجبه اللاعبون أو الحكام أو الكرة،",
+      "note": "«obstructed» تعني محجوباً أو مغطى بجسم يقف أمامه.",
+      "start": 122.64,
+      "end": 125.28,
+      "words": [
+        {
+          "en": "that's",
+          "ar": "الذي يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "obstructed",
+          "ar": "يحجبه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبسترَكتِد",
+          "note": "فعل مبني للمجهول يعني إعاقة الرؤية أو حجب جزء من المشهد.",
+          "arMatch": "يحجبه"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "players",
+          "ar": "اللاعبون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بليَرز",
+          "note": ""
+        },
+        {
+          "en": "refs",
+          "ar": "الحكام",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِفس",
+          "note": "اختصار شائع لكلمة «referees» ويعني حكام المباراة.",
+          "arMatch": "الحكام"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ball",
+          "ar": "الكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "so that the line looks like it's underneath them,",
+      "ar": "بحيث يبدو الخط وكأنه مرسوم تحتهم،",
+      "note": "",
+      "start": 125.28,
+      "end": 127.48,
+      "words": [
+        {
+          "en": "so that",
+          "ar": "بحيث",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سو ذات",
+          "note": "أداة ربط تعبّر عن النتيجة البصرية المقصودة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "looks like",
+          "ar": "يبدو وكأنه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوكس لايك",
+          "note": "عبارة وصفية تشير إلى المظهر الظاهري لشيء ما."
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "underneath",
+          "ar": "تحت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَندَرنيث",
+          "note": "حرف جر مكاني يعني أسفل الشيء ومغطى به مباشرة.",
+          "arMatch": "تحتهم"
+        },
+        {
+          "en": "them",
+          "ar": "إياهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "almost painted on the field.",
+      "ar": "وكأنه مطلي بالفعل على أرضية الملعب.",
+      "note": "",
+      "start": 127.48,
+      "end": 129.32,
+      "words": [
+        {
+          "en": "almost",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولموست",
+          "note": ""
+        },
+        {
+          "en": "painted",
+          "ar": "مطلي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بينتِد",
+          "note": "صفة تعني مدهوناً أو مرسوماً بالطلاء مباشرة على السطح.",
+          "arMatch": "مطلي"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "الملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The way the computers know which pixels to remove",
+      "ar": "الطريقة التي تعرف بها الحواسيب أي وحدات «pixels» تزيلها",
+      "note": "",
+      "start": 129.32,
+      "end": 131.88,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "الطريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَرز",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "pixels",
+          "ar": "وحدات «pixels»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِكسَلز",
+          "note": "أصغر نقاط لونية رقمية تتكوّن منها الصورة المعروضة على الشاشة.",
+          "arMatch": "وحدات «pixels»"
+        },
+        {
+          "en": "to",
+          "ar": "المصدرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "remove",
+          "ar": "تزيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِموڤ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "is by sampling the colors.",
+      "ar": "هي عبر أخذ عينات من الألوان.",
+      "note": "«sampling» في معالجة الصور تعني قراءة عينات لونية دقيقة.",
+      "start": 131.88,
+      "end": 133.52,
+      "words": [
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "sampling",
+          "ar": "أخذ عينات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سامبلِنگ",
+          "note": "مصطلح تقني يعني التقاط عينات رقمية من الألوان لتحليلها.",
+          "arMatch": "أخذ عينات"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "colors",
+          "ar": "الألوان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَلَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Think of the field as a giant green screen.",
+      "ar": "تخيّل الملعب كأنه شاشة خضراء عملاقة.",
+      "note": "«green screen» تقنية الخلفية الخضراء المستخدمة في الخدع البصرية.",
+      "start": 133.52,
+      "end": 135.8,
+      "words": [
+        {
+          "en": "Think of",
+          "ar": "تخيّل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ثِنگك أَڤ",
+          "note": "صيغة أمر ودية تدعو المستمع إلى تصور شيء بطريقة تشبيهية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "الملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "كأنه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "giant",
+          "ar": "عملاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جايَنت",
+          "note": ""
+        },
+        {
+          "en": "green screen",
+          "ar": "شاشة خضراء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گرين سكرين",
+          "note": "خلفية خضراء موحّدة تُستبدل رقمياً بصور أو رسوميات في الإنتاج المرئي.",
+          "arMatch": "شاشة خضراء"
+        }
+      ]
+    },
+    {
+      "en": "But anyone who has worked with green or blue screens knows",
+      "ar": "لكن أي شخص عمل مع الشاشات الخضراء أو الزرقاء يعرف",
+      "note": "",
+      "start": 135.8,
+      "end": 138.24,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "anyone",
+          "ar": "أي شخص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنيوَن",
+          "note": ""
+        },
+        {
+          "en": "who",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هو",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "worked",
+          "ar": "عمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِركت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "green",
+          "ar": "الخضراء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرين",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "blue",
+          "ar": "الزرقاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلو",
+          "note": ""
+        },
+        {
+          "en": "screens",
+          "ar": "الشاشات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكرينز",
+          "note": ""
+        },
+        {
+          "en": "knows",
+          "ar": "يعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that you need a really uniform and evenly lit background",
+      "ar": "أنك تحتاج إلى خلفية متجانسة تماماً ومضاءة بتساوٍ",
+      "note": "«uniform and evenly lit» تعني إضاءة متساوية بلا ظلال متباينة.",
+      "start": 138.24,
+      "end": 141.2,
+      "words": [
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلي",
+          "note": ""
+        },
+        {
+          "en": "uniform",
+          "ar": "متجانسة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "يونِفورم",
+          "note": "صفة تعني موحّداً ومتناسقاً في اللون أو الشكل دون تفاوت.",
+          "arMatch": "متجانسة"
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "evenly lit",
+          "ar": "مضاءة بتساوٍ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إيڤِنلي لِت",
+          "note": "عبارة تصويرية تصف سطحاً تتوزع عليه الإضاءة بالتساوي دون بقع داكنة.",
+          "arMatch": "مضاءة بتساوٍ"
+        },
+        {
+          "en": "background",
+          "ar": "خلفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكگراوند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "for it to work well.",
+      "ar": "كي تعمل التقنية بكفاءة.",
+      "note": "",
+      "start": 141.2,
+      "end": 142.48,
+      "words": [
+        {
+          "en": "for",
+          "ar": "كي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "المصدرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "work",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرك",
+          "note": ""
+        },
+        {
+          "en": "well",
+          "ar": "بكفاءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "So Sportvision identifies in advance which shades of green and brown",
+      "ar": "لذا تحدد «Sportvision» مسبقاً أي درجات من الأخضر والبني",
+      "note": "«in advance» تعني مسبقاً قبل بدء الحدث.",
+      "start": 142.48,
+      "end": 146.16,
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "Sportvision",
+          "ar": "سبورتفيجن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبورتڤِجَن",
+          "note": "شركة تقنيات رياضية ابتكرت الخط الأصفر الافتراضي في بث مباريات كرة القدم الأمريكية."
+        },
+        {
+          "en": "identifies",
+          "ar": "تحدد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آيدِنتِفايز",
+          "note": "فعل يعني التعرف الدقيق على عنصر معين وتمييزه عن غيره.",
+          "arMatch": "تحدد"
+        },
+        {
+          "en": "in advance",
+          "ar": "مسبقاً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن أَدڤانس",
+          "note": "عبارة ظرفية تعني إنجاز أمر ما قبل موعده بوقت كافٍ.",
+          "arMatch": "مسبقاً"
+        },
+        {
+          "en": "which",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "shades",
+          "ar": "درجات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "شيدز",
+          "note": "اسم يشير إلى التدرجات اللونية المختلفة للون الواحد.",
+          "arMatch": "درجات"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "green",
+          "ar": "الأخضر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرين",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "brown",
+          "ar": "البني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براون",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "are in the field given the lighting conditions of the day.",
+      "ar": "موجودة في الملعب بالنظر إلى ظروف الإضاءة في ذلك اليوم.",
+      "note": "«given» هنا حرف جر يعني بالنظر إلى أو في ضوء.",
+      "start": 146.16,
+      "end": 149,
+      "words": [
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "الملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        },
+        {
+          "en": "given",
+          "ar": "بالنظر إلى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گِڤِن",
+          "note": "أداة ربط رسمية تعني أخذاً في الاعتبار ظرفاً معيناً.",
+          "arMatch": "بالنظر إلى"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "lighting",
+          "ar": "الإضاءة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "لايتِنگ",
+          "note": "اسم يشير إلى طبيعة الضوء وتوزيعه في الملعب أو موقع التصوير.",
+          "arMatch": "الإضاءة"
+        },
+        {
+          "en": "conditions",
+          "ar": "ظروف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَندِشَنز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "day",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Those are the colors to be covered by the yellow line.",
+      "ar": "تلك هي الألوان التي سيغطيها الخط الأصفر.",
+      "note": "",
+      "start": 149,
+      "end": 151.48,
+      "words": [
+        {
+          "en": "Those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "colors",
+          "ar": "الألوان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَلَرز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "المصدرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "covered",
+          "ar": "مغطاة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَاڤَرد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And they identify which colors are in the player's uniforms",
+      "ar": "كما يحددون الألوان الموجودة في أزياء اللاعبين",
+      "note": "",
+      "start": 151.48,
+      "end": 153.96,
+      "words": [
+        {
+          "en": "And",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "identify",
+          "ar": "يحدد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيدِنتِفاي",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "colors",
+          "ar": "الألوان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَلَرز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "player's",
+          "ar": "اللاعبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بليَرز",
+          "note": ""
+        },
+        {
+          "en": "uniforms",
+          "ar": "أزياء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "يونِفورمز",
+          "note": "اسم يعني الملابس الرياضية الموحّدة التي يرتديها لاعبو كل فريق.",
+          "arMatch": "أزياء"
+        }
+      ]
+    },
+    {
+      "en": "and should never be covered by yellow.",
+      "ar": "والتي لا ينبغي أبداً أن يغطيها اللون الأصفر.",
+      "note": "",
+      "start": 153.96,
+      "end": 156.36,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شود",
+          "note": ""
+        },
+        {
+          "en": "never",
+          "ar": "أبداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِڤَر",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "covered",
+          "ar": "مغطاة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَاڤَرد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It works amazingly well.",
+      "ar": "وتعمل هذه الطريقة بكفاءة مذهلة.",
+      "note": "",
+      "start": 156.36,
+      "end": 157.8,
+      "words": [
+        {
+          "en": "It",
+          "ar": "الطريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "works",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِركس",
+          "note": ""
+        },
+        {
+          "en": "amazingly",
+          "ar": "مذهلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَميزِنگلي",
+          "note": "ظرف يعبّر عن درجة لافتة ومدهشة من الكفاءة أو الإتقان.",
+          "arMatch": "مذهلة"
+        },
+        {
+          "en": "well",
+          "ar": "بكفاءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Here's the Packers wearing green in the rain, no problem.",
+      "ar": "ها هو فريق «Packers» يرتدي الأخضر تحت المطر دون أي مشكلة.",
+      "note": "",
+      "start": 157.8,
+      "end": 161.72,
+      "words": [
+        {
+          "en": "Here's",
+          "ar": "ها هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Packers",
+          "ar": "باكرز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكَرز",
+          "note": "فريق غرين باي باكرز لكرة القدم الأمريكية."
+        },
+        {
+          "en": "wearing",
+          "ar": "يرتدي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويرِنگ",
+          "note": ""
+        },
+        {
+          "en": "green",
+          "ar": "الأخضر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرين",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "تحت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "rain",
+          "ar": "المطر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رين",
+          "note": ""
+        },
+        {
+          "en": "no problem",
+          "ar": "دون أي مشكلة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نو بروبلم",
+          "note": "عبارة محادثة خفيفة تعني أن الأمر يسير بسلاسة تامة."
+        }
+      ]
+    },
+    {
+      "en": "It only fails in the most extreme weather,",
+      "ar": "ولا تفشل التقنية إلا في أقسى الظروف الجوية،",
+      "note": "",
+      "start": 161.72,
+      "end": 163.56,
+      "words": [
+        {
+          "en": "It",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "fails",
+          "ar": "تفشل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "أقسى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "extreme",
+          "ar": "شديدة التطرف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكستريم",
+          "note": "صفة تصف طقساً أو ظرفاً بالغ الشدة وخارجاً عن المألوف.",
+          "arMatch": "أقسى"
+        },
+        {
+          "en": "weather",
+          "ar": "الظروف الجوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "like this 2013 game in Philly.",
+      "ar": "مثل مباراة عام 2013 هذه في «Philly».",
+      "note": "«Philly» اختصار محكي شهير لمدينة فيلادلفيا الأمريكية.",
+      "start": 163.56,
+      "end": 165.56,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "2013",
+          "ar": "2013",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توَنتي ثِرتين",
+          "note": ""
+        },
+        {
+          "en": "game",
+          "ar": "مباراة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گيم",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "Philly",
+          "ar": "فيلي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِلي",
+          "note": "لقب شائع ومختصر لمدينة فيلادلفيا في ولاية بنسلفانيا الأمريكية."
+        }
+      ]
+    },
+    {
+      "en": "The line ends up all over the players,",
+      "ar": "حيث ينتهي المطاف بالخط مرسوماً فوق اللاعبين أنفسهم،",
+      "note": "الفعل المركّب «end up» يشير إلى نتيجة غير متوقعة.",
+      "start": 165.56,
+      "end": 167.64,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "ends up",
+          "ar": "ينتهي المطاف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِندز أب",
+          "note": "فعل مركّب يعني آل الأمر أخيراً إلى وضع غير مقصود.",
+          "arMatch": "ينتهي المطاف"
+        },
+        {
+          "en": "all over",
+          "ar": "فوق بالكامل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أول أوڤَر",
+          "note": "عبارة مكانية تعني الانتشار العشوائي على كامل السطح."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "players",
+          "ar": "اللاعبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بليَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but on the other hand, the system was helpfully used",
+      "ar": "لكن من ناحية أخرى، استُخدم النظام بشكل مفيد",
+      "note": "«on the other hand» أداة ربط للمقارنة بجانب إيجابي مقابل.",
+      "start": 167.64,
+      "end": 169.84,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "on the other hand",
+          "ar": "من ناحية أخرى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أون ذي أَذَر هاند",
+          "note": "عبارة ربط شهيرة تُستخدم لعرض وجهة نظر أو نتيجة مقابلة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستَم",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "helpfully",
+          "ar": "بشكل مفيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلبفَلي",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "استُخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to insert the yardage numbers that had been covered up with snow.",
+      "ar": "لإدراج أرقام الياردات التي كانت قد غطتها الثلوج.",
+      "note": "«yardage numbers» الأرقام المرسومة على العشب لتحديد المسافة.",
+      "start": 169.84,
+      "end": 173.6,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "insert",
+          "ar": "إدراج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنسِرت",
+          "note": "فعل يعني إضافة عنصر رقمي أو بصري داخل المشهد.",
+          "arMatch": "لإدراج"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "yardage numbers",
+          "ar": "أرقام الياردات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ياردِج نَمبَرز",
+          "note": "الأرقام الكبيرة المطبوعة على أرضية الملعب لبيان المسافة بالياردات.",
+          "arMatch": "أرقام الياردات"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "had",
+          "ar": "كانت قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاد",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "أصبحت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "covered up",
+          "ar": "غطتها",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَاڤَرد أب",
+          "note": "فعل مركّب يعني التغطية الكاملة لشيء حتى يختفي عن الأنظار.",
+          "arMatch": "غطتها"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "snow",
+          "ar": "الثلوج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سنو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The whole yellow line process delays the live broadcast",
+      "ar": "وتؤخر عملية الخط الأصفر بأكملها البث المباشر",
+      "note": "",
+      "start": 173.6,
+      "end": 176.64,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "بأكملها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هول",
+          "note": ""
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "process",
+          "ar": "عملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسِس",
+          "note": ""
+        },
+        {
+          "en": "delays",
+          "ar": "تؤخر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِليز",
+          "note": "فعل يعني إحداث تأخير زمني طفيف قبل وصول الإشارة.",
+          "arMatch": "تؤخر"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "live",
+          "ar": "المباشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايڤ",
+          "note": ""
+        },
+        {
+          "en": "broadcast",
+          "ar": "البث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برودكاست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "by less than a second, and not surprisingly,",
+      "ar": "بأقل من ثانية واحدة، ولم يكن مفاجئاً",
+      "note": "",
+      "start": 176.64,
+      "end": 179.16,
+      "words": [
+        {
+          "en": "by",
+          "ar": "بمقدار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "less than",
+          "ar": "أقل من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لِس ذان",
+          "note": "عبارة مقارنة تدل على أن القيمة دون الحد المذكور."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "second",
+          "ar": "ثانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكَند",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "لم يكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "surprisingly",
+          "ar": "مفاجئاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَربرايزِنگلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "it was an immediate success.",
+      "ar": "أنها حققت نجاحاً فورياً.",
+      "note": "",
+      "start": 179.16,
+      "end": 180.64,
+      "words": [
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "immediate",
+          "ar": "فورياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِميديَت",
+          "note": "صفة تعني سريعاً ومباشراً دون أي انتظار.",
+          "arMatch": "فورياً"
+        },
+        {
+          "en": "success",
+          "ar": "نجاحاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَكسِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Sportvision won an Emmy for it and went on to make",
+      "ar": "فازت «Sportvision» بجائزة «Emmy» عنها ومضت لتصنع",
+      "note": "«went on to» تعني الانتقال إلى إنجاز خطوات أكبر لاحقاً.",
+      "start": 180.64,
+      "end": 183.28,
+      "words": [
+        {
+          "en": "Sportvision",
+          "ar": "سبورتفيجن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبورتڤِجَن",
+          "note": "شركة تقنيات رياضية ابتكرت الخط الأصفر الافتراضي في بث مباريات كرة القدم الأمريكية."
+        },
+        {
+          "en": "won",
+          "ar": "فازت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "Emmy",
+          "ar": "جائزة «Emmy»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمي",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "عنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "went on to",
+          "ar": "مضت لتصنع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وِنت أون تو",
+          "note": "فعل مركّب يصف مواصلة النجاح والانتقال إلى مشروعات تالية.",
+          "arMatch": "مضت لتصنع"
+        },
+        {
+          "en": "make",
+          "ar": "تصنع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "virtual visual aids for NASCAR, baseball, sailing, and the Olympics.",
+      "ar": "وسائل إيضاح بصرية افتراضية لسباقات «NASCAR» والبيسبول والإبحار والأولمبياد.",
+      "note": "«visual aids» تعني رسوميات توضيحية تساعد المشاهد على الفهم.",
+      "start": 183.28,
+      "end": 188.72,
+      "words": [
+        {
+          "en": "virtual",
+          "ar": "افتراضية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِرتشوَل",
+          "note": ""
+        },
+        {
+          "en": "visual aids",
+          "ar": "وسائل إيضاح بصرية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ڤِجوَل إيدز",
+          "note": "رسوميات أو مؤشرات مرئية مضافة لتبسيط متابعة المنافسة.",
+          "arMatch": "وسائل إيضاح بصرية"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "NASCAR",
+          "ar": "ناسكار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناسكار",
+          "note": "الاتحاد الوطني لسباقات السيارات القياسية في الولايات المتحدة الأمريكية."
+        },
+        {
+          "en": "baseball",
+          "ar": "البيسبول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيسبول",
+          "note": ""
+        },
+        {
+          "en": "sailing",
+          "ar": "الإبحار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيلِنگ",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Olympics",
+          "ar": "الأولمبياد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولِمبِكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And football broadcasts have since added more graphics,",
+      "ar": "ومنذ ذلك الحين أضافت نشرات كرة القدم مزيداً من الرسوميات،",
+      "note": "",
+      "start": 188.72,
+      "end": 191.56,
+      "words": [
+        {
+          "en": "And",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "football",
+          "ar": "كرة القدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فوتبول",
+          "note": ""
+        },
+        {
+          "en": "broadcasts",
+          "ar": "نشرات البث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برودكاستس",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "since",
+          "ar": "منذ ذلك الحين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "added",
+          "ar": "أضافت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آدِد",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "مزيداً من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "graphics",
+          "ar": "الرسوميات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گرافِكس",
+          "note": "اسم يشير إلى العناصر البصرية الرقمية المضافة فوق صورة البث.",
+          "arMatch": "الرسوميات"
+        }
+      ]
+    },
+    {
+      "en": "like the line of scrimmage and the perhaps unnecessary large arrows",
+      "ar": "مثل خط الاشتباك والأسهم الكبيرة التي ربما لا داعي لها",
+      "note": "«line of scrimmage» الخط الوهمي الذي تبدأ منه كل هجمة.",
+      "start": 191.56,
+      "end": 195.76,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line of scrimmage",
+          "ar": "خط الاشتباك",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لاين أَڤ سكرِمِج",
+          "note": "مصطلح في كرة القدم الأمريكية يشير إلى خط بداية كل محاولة لعب.",
+          "arMatch": "خط الاشتباك"
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "perhaps",
+          "ar": "ربما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِرهابس",
+          "note": ""
+        },
+        {
+          "en": "unnecessary",
+          "ar": "لا داعي لها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَننِسِسِري",
+          "note": "صفة تعني زائداً عن الحاجة ولا يضيف فائدة حقيقية.",
+          "arMatch": "لا داعي لها"
+        },
+        {
+          "en": "large",
+          "ar": "الكبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        },
+        {
+          "en": "arrows",
+          "ar": "الأسهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آروز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that show some of the same information that's in the score box.",
+      "ar": "والتي تعرض بعض المعلومات نفسها الموجودة في مربع النتيجة.",
+      "note": "",
+      "start": 195.76,
+      "end": 198.88,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "show",
+          "ar": "تعرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شو",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "information",
+          "ar": "المعلومات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرميشَن",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "الموجودة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "score box",
+          "ar": "مربع النتيجة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سكور بوكس",
+          "note": "اللوحة الرقمية الصغيرة على الشاشة التي تعرض النتيجة والوقت المتبقي.",
+          "arMatch": "مربع النتيجة"
+        }
+      ]
+    },
+    {
+      "en": "But if that's annoying, consider this:",
+      "ar": "ولكن إن كان ذلك مزعجاً، فتأمل هذا الأمر:",
+      "note": "",
+      "start": 198.88,
+      "end": 201.32,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "كان ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "annoying",
+          "ar": "مزعجاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَنويِنگ",
+          "note": "صفة تصف شيئاً يثير الضيق أو يشتت الانتباه.",
+          "arMatch": "مزعجاً"
+        },
+        {
+          "en": "consider",
+          "ar": "تأمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنسِدَر",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "this type of technology is being used to insert ads",
+      "ar": "يُستخدم هذا النوع من التقنيات لإدراج إعلانات",
+      "note": "",
+      "start": 201.32,
+      "end": 203.92,
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "technology",
+          "ar": "التقنيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكنولَجي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "being",
+          "ar": "يجري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيئِنگ",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "يُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "insert",
+          "ar": "إدراج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسِرت",
+          "note": ""
+        },
+        {
+          "en": "ads",
+          "ar": "إعلانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آدز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "into stadiums and onto fields for a lot of different sports broadcasts,",
+      "ar": "داخل الملاعب وعلى أرضياتها في كثير من عمليات البث الرياضية المختلفة،",
+      "note": "",
+      "start": 203.92,
+      "end": 208.08,
+      "words": [
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "stadiums",
+          "ar": "الملاعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيديَمز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "onto",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونتو",
+          "note": ""
+        },
+        {
+          "en": "fields",
+          "ar": "أرضياتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلدز",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "a lot of",
+          "ar": "كثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "عبارة كمية شائعة تعني عدداً كبيراً من الأشياء."
+        },
+        {
+          "en": "different",
+          "ar": "المختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "sports",
+          "ar": "الرياضية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبورتس",
+          "note": ""
+        },
+        {
+          "en": "broadcasts",
+          "ar": "البثوث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برودكاستس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but the NFL doesn't allow it.",
+      "ar": "لكن دوري «NFL» لا يسمح بذلك.",
+      "note": "",
+      "start": 208.08,
+      "end": 210.28,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "NFL",
+          "ar": "دوري «NFL»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن إِف إِل",
+          "note": ""
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزِنت",
+          "note": ""
+        },
+        {
+          "en": "allow",
+          "ar": "يسمح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "بذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "In the grand tradition of the yellow line,",
+      "ar": "وعلى النهج العريق للخط الأصفر،",
+      "note": "«in the grand tradition of» تعبير أنيق يعني على النهج الأصيل.",
+      "start": 210.28,
+      "end": 212.4,
+      "words": [
+        {
+          "en": "In the grand tradition of",
+          "ar": "على النهج العريق",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن ذَ گراند ترَدِشَن أَڤ",
+          "note": "تعبير رسمي يشير إلى الالتزام بتقليد نبيل أو معيار راسخ.",
+          "arMatch": "على النهج العريق"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "yellow",
+          "ar": "الأصفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يِلو",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "the graphics on the field are not there to sell you things,",
+      "ar": "فإن الرسوميات على أرض الملعب ليست موجودة لتبيع لك سلعاً،",
+      "note": "",
+      "start": 212.4,
+      "end": 215.56,
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "graphics",
+          "ar": "الرسوميات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرافِكس",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "أرض الملعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "موجودة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "sell",
+          "ar": "تبيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِل",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "سلعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but to help you follow the game.",
+      "ar": "بل لمساعدتك على متابعة المباراة.",
+      "note": "",
+      "start": 215.56,
+      "end": 219.16,
+      "words": [
+        {
+          "en": "but",
+          "ar": "بل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "help",
+          "ar": "مساعدتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلب",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "follow",
+          "ar": "متابعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "game",
+          "ar": "المباراة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گيم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Fox Sports is eliminating the computer generated first and 10 line",
+      "ar": "تستعد «Fox Sports» لإلغاء خط «first and 10» المُولّد حاسوبياً",
+      "note": "«eliminating» تعني الإزالة التامة أو الاستغناء الكامل عن خدمة.",
+      "start": 219.16,
+      "end": 222.92,
+      "words": [
+        {
+          "en": "Fox Sports",
+          "ar": "«Fox Sports»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فوكس سبورتس",
+          "note": "شبكة البث الرياضي الأمريكية المالكة لحقوق نقل مباريات «NFL»."
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "eliminating",
+          "ar": "إلغاء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِلِمِنيتِنگ",
+          "note": "فعل يعني التخلص من شيء أو إيقافه نهائياً.",
+          "arMatch": "لإلغاء"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "computer generated",
+          "ar": "المُولّد حاسوبياً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَمبيوتَر جِنَريتِد",
+          "note": "صفة مركّبة تصف رسوميات تُنشأ وتُعالج بالكامل عبر الحاسوب.",
+          "arMatch": "المُولّد حاسوبياً"
+        },
+        {
+          "en": "first and 10 line",
+          "ar": "خط «first and 10»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِرست آند تِن لاين",
+          "note": "الخط الأصفر الافتراضي الذي يحدد مسافة العشر ياردات في البث."
+        }
+      ]
+    },
+    {
+      "en": "from its NFL coverage as part of its cost cutting efforts.",
+      "ar": "من تغطيتها لدوري «NFL» ضمن جهودها لخفض التكاليف.",
+      "note": "«cost cutting» مصطلح مالي يعني تقليص النفقات.",
+      "start": 222.92,
+      "end": 227,
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "خاصتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "NFL",
+          "ar": "دوري «NFL»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن إِف إِل",
+          "note": ""
+        },
+        {
+          "en": "coverage",
+          "ar": "تغطيتها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَاڤرِج",
+          "note": "اسم إعلامي يشير إلى نقل الأحداث والمباريات وتغطيتها تلفزيونياً.",
+          "arMatch": "تغطيتها"
+        },
+        {
+          "en": "as part of",
+          "ar": "ضمن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آز بارت أَڤ",
+          "note": "عبارة ربط توضّح أن الإجراء يندرج تحت خطة أوسع."
+        },
+        {
+          "en": "its",
+          "ar": "خاصتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "cost cutting",
+          "ar": "خفض التكاليف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوست كَتِنگ",
+          "note": "مصطلح إداري يشير إلى إجراءات تقليل المصروفات المالية.",
+          "arMatch": "خفض التكاليف"
+        },
+        {
+          "en": "efforts",
+          "ar": "جهودها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِفَرتس",
+          "note": "اسم يشير إلى المساعي والإجراءات المنظمة لتحقيق هدف معين.",
+          "arMatch": "جهودها"
+        }
+      ]
+    },
+    {
+      "en": "This is a news report from September 2001, 15 years ago.",
+      "ar": "هذا تقرير إخباري من سبتمبر 2001، أي قبل 15 عاماً.",
+      "note": "",
+      "start": 227,
+      "end": 231.2,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "news report",
+          "ar": "تقرير إخباري",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نيوز رِبورت",
+          "note": "مادة صحفية أو تلفزيونية تنقل خبراً محدداً للجمهور."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "September",
+          "ar": "سبتمبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِبتِمبَر",
+          "note": ""
+        },
+        {
+          "en": "2001",
+          "ar": "2001",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو ثاوزَند آند وَن",
+          "note": ""
+        },
+        {
+          "en": "15",
+          "ar": "15",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِفتين",
+          "note": ""
+        },
+        {
+          "en": "years",
+          "ar": "عاماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ييرز",
+          "note": ""
+        },
+        {
+          "en": "ago",
+          "ar": "مضت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَگو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The line at that time cost $25,000 per game to make,",
+      "ar": "كان إنتاج الخط في ذلك الوقت يكلّف 25,000 دولار لكل مباراة،",
+      "note": "",
+      "start": 231.2,
+      "end": 236.24,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "at that time",
+          "ar": "في ذلك الوقت",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آت ذات تايم",
+          "note": "عبارة زمنية تشير إلى الحقبة الماضية المذكورة في السياق."
+        },
+        {
+          "en": "cost",
+          "ar": "يكلّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوست",
+          "note": ""
+        },
+        {
+          "en": "$25,000 per game",
+          "ar": "25,000 دولار لكل مباراة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توَنتي فايڤ ثاوزَند دولَرز بَر گيم",
+          "note": "تكلفة تشغيلية مرتفعة كانت تُنفق لإنتاج الخط في المباراة الواحدة."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "إنتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and so Fox Sports thought it could save some money",
+      "ar": "لذلك ظنت «Fox Sports» أنها تستطيع توفير بعض المال",
+      "note": "",
+      "start": 236.24,
+      "end": 238.6,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "Fox Sports",
+          "ar": "«Fox Sports»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فوكس سبورتس",
+          "note": "الشبكة التلفزيونية الرياضية التي فكرت في إلغاء الخط الأصفر."
+        },
+        {
+          "en": "thought",
+          "ar": "ظنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثوت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "أنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "save",
+          "ar": "توفير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيڤ",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "money",
+          "ar": "المال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَني",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "by cutting it out.",
+      "ar": "عبر الاستغناء عنه.",
+      "note": "",
+      "start": 238.6,
+      "end": 239.48,
+      "words": [
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "cutting it out",
+          "ar": "الاستغناء عنه",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَتِنگ إِت آوت",
+          "note": "فعل مركّب يعني حذف عنصر أو إيقاف خدمة لتقليل النفقات.",
+          "arMatch": "الاستغناء عنه"
+        }
+      ]
+    },
+    {
+      "en": "But there was a bit of an outcry from fans.",
+      "ar": "لكن ذلك أثار موجة استياء من المشجعين.",
+      "note": "«outcry» تعني موجة احتجاج وغضب جماهيري واسعة.",
+      "start": 239.48,
+      "end": 242.56,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "a bit of",
+          "ar": "قدر من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ بِت أَڤ",
+          "note": "عبارة تخفيف محكية تعني قدراً ملحوظاً من الشيء."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "outcry",
+          "ar": "موجة استياء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آوتكراي",
+          "note": "اسم يصف رد فعل جماهيري غاضباً ومعترضاً بقوة على قرار ما.",
+          "arMatch": "موجة استياء"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "fans",
+          "ar": "المشجعين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فانز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Sportvision set up this website, Love the Line,",
+      "ar": "أنشأت «Sportvision» هذا الموقع الإلكتروني «Love the Line»،",
+      "note": "الفعل المركّب «set up» يعني تأسيس أو إطلاق موقع أو نظام.",
+      "start": 242.56,
+      "end": 245.68,
+      "words": [
+        {
+          "en": "Sportvision",
+          "ar": "سبورتفيجن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبورتڤِجَن",
+          "note": "شركة تقنيات رياضية ابتكرت الخط الأصفر الافتراضي في بث مباريات كرة القدم الأمريكية."
+        },
+        {
+          "en": "set up",
+          "ar": "أنشأت",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِت أب",
+          "note": "فعل مركّب شائع يعني تأسيس موقع إلكتروني أو إعداد مشروع.",
+          "arMatch": "أنشأت"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "website",
+          "ar": "الموقع الإلكتروني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِبسايت",
+          "note": ""
+        },
+        {
+          "en": "Love the Line",
+          "ar": "«Love the Line»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لَڤ ذَ لاين",
+          "note": "اسم الحملة والموقع الذي أطلقته الشركة لجمع آراء المشجعين."
+        }
+      ]
+    },
+    {
+      "en": "and gathered comments from viewers. There's a couple good ones here.",
+      "ar": "وجمعت تعليقات المشاهدين. وهناك تعليقان رائعان هنا.",
+      "note": "",
+      "start": 245.68,
+      "end": 249.56,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "gathered",
+          "ar": "جمعت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گاثَرد",
+          "note": "فعل يعني جمع التعليقات أو الآراء من عدد كبير من الأشخاص.",
+          "arMatch": "وجمعت"
+        },
+        {
+          "en": "comments",
+          "ar": "تعليقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومِنتس",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "viewers",
+          "ar": "المشاهدين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيوَرز",
+          "note": ""
+        },
+        {
+          "en": "There's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a couple",
+          "ar": "اثنان",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ كَبَل",
+          "note": "عبارة محكية تعني اثنين أو بضعة أمثلة مختارة."
+        },
+        {
+          "en": "good",
+          "ar": "رائعان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گود",
+          "note": ""
+        },
+        {
+          "en": "ones",
+          "ar": "تعليقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَنز",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Anonymous says, quote: \"I need the line. Everyone needs the line.\"",
+      "ar": "يقول مجهول حرفياً: «أحتاج إلى الخط، فالجميع يحتاج إلى الخط».",
+      "note": "«Anonymous» تُستخدم للإشارة إلى صاحب تعليق لم يذكر اسمه.",
+      "start": 249.56,
+      "end": 254.76,
+      "words": [
+        {
+          "en": "Anonymous",
+          "ar": "مجهول",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَنونِمَس",
+          "note": "صفة أو اسم يشير إلى شخص لم يُفصح عن هويته.",
+          "arMatch": "مجهول"
+        },
+        {
+          "en": "says",
+          "ar": "يقول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِز",
+          "note": ""
+        },
+        {
+          "en": "quote",
+          "ar": "حرفياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كووت",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "أحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "Everyone",
+          "ar": "الجميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤريوَن",
+          "note": ""
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And here's the one from Bob Burns: \"I'm a 75-year-old fan of football,",
+      "ar": "وهذا تعليق من «Bob Burns»: «أنا مشجع لكرة القدم في الخامسة والسبعين من عمري،",
+      "note": "",
+      "start": 254.76,
+      "end": 260.72,
+      "words": [
+        {
+          "en": "And",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "here's",
+          "ar": "هذا هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "تعليق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "Bob Burns",
+          "ar": "«Bob Burns»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بوب بِرنز",
+          "note": "اسم مشجع مسن أرسل تعليقاً مؤيداً للخط الأصفر."
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "75-year-old",
+          "ar": "في الخامسة والسبعين من عمري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِڤِنتي فايڤ يير أولد",
+          "note": ""
+        },
+        {
+          "en": "fan",
+          "ar": "مشجع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فان",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "football",
+          "ar": "كرة القدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فوتبول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and the line is the best thing",
+      "ar": "والخط هو أفضل شيء",
+      "note": "",
+      "start": 260.72,
+      "end": 261.88,
+      "words": [
+        {
+          "en": "and",
+          "ar": "الربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "الخط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "best",
+          "ar": "أفضل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِست",
+          "note": ""
+        },
+        {
+          "en": "thing",
+          "ar": "شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "you came up with since color TV.\"",
+      "ar": "ابتكرتموه منذ اختراع التلفاز الملون».",
+      "note": "«came up with» فعل مركّب يعني التوصل إلى فكرة أو ابتكار.",
+      "start": 261.88,
+      "end": 264.4,
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنتم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "came up with",
+          "ar": "ابتكرتموه",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كيم أب وِذ",
+          "note": "فعل مركّب شائع يعني ابتكار فكرة ذكية أو حل جديد.",
+          "arMatch": "ابتكرتموه"
+        },
+        {
+          "en": "since",
+          "ar": "منذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "color TV",
+          "ar": "التلفاز الملون",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كَلَر تي ڤي",
+          "note": "البث التلفزيوني بالألوان الذي مثّل نقلة كبرى في تاريخ الشاشات."
+        }
+      ]
+    },
+    {
+      "en": "So this is a news report from just about a month later.",
+      "ar": "إذن، هذا تقرير إخباري صدر بعد نحو شهر واحد فقط.",
+      "note": "",
+      "start": 264.4,
+      "end": 269.13,
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "news report",
+          "ar": "تقرير إخباري",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نيوز رِبورت",
+          "note": "مادة إخبارية تلفزيونية ترصد تراجع الشبكة عن قرارها."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "just about",
+          "ar": "نحو",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جَست أَباوت",
+          "note": "عبارة تقريبية محكية تعني تقريباً أو قرابة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "month",
+          "ar": "شهر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَنث",
+          "note": ""
+        },
+        {
+          "en": "later",
+          "ar": "لاحقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليتَر",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

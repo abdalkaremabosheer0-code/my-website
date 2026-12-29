@@ -1,0 +1,3430 @@
+{
+  "id": "graphql-explained-in-100-seconds",
+  "order": 417,
+  "ytId": "eIQh02xuVw4",
+  "title": "GraphQL Explained in 100 Seconds",
+  "titleAr": "شرح «GraphQL» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:07",
+  "durationSec": 127,
+  "description": "يشرح هذا الدرس السريع من قناة «Fireship» لغة الاستعلام «GraphQL» وكيف تعالج مشكلتَي جلب البيانات الناقص والزائد في «REST»، مع توضيح المخطط ونظام الأنواع ونوعَي «query» و«mutation».",
+  "summaryAr": "يقدّم الدرس مقارنة واضحة بين «REST» و«GraphQL»، مستعرضاً مفهوم نقطة الدخول الواحدة وبناء المخطط والأنواع والعلاقات بين الكيانات، وصولاً إلى الإكمال التلقائي في محرّر الشيفرة.",
+  "thumbnail": "https://i.ytimg.com/vi/eIQh02xuVw4/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم الفرق بين «REST» و«GraphQL» في جلب البيانات وتعديلها عبر واجهات «APIs»",
+    "إتقان مصطلحات أساسية مثل «query language» و«type system» و«entry point» و«data payload»",
+    "استيعاب مشكلتَي «under-fetching» و«over-fetching» وكيف تحلّهما «GraphQL»",
+    "تمييز دور «query type» لقراءة البيانات و«mutation type» لتعديلها في المخطط",
+    "التعرّف على بناء العلاقات بين الأنواع واستخدام الإكمال التلقائي في محرّر الشيفرة"
+  ],
+  "keyPhrases": [
+    {
+      "en": "query language",
+      "ar": "لغة استعلام",
+      "note": "لغة مخصّصة لقراءة البيانات وتعديلها عبر واجهات «APIs» أو قواعد البيانات."
+    },
+    {
+      "en": "type system",
+      "ar": "نظام أنواع",
+      "note": "آلية في «GraphQL» تحدّد بنية البيانات والحقول المسموح بها داخل المخطط."
+    },
+    {
+      "en": "data payload",
+      "ar": "حمولة البيانات",
+      "note": "المحتوى الفعلي من البيانات المُرسَل ضمن استجابة «API»."
+    },
+    {
+      "en": "entry point",
+      "ar": "نقطة دخول",
+      "note": "العنوان الواحد الذي يستقبل جميع طلبات «GraphQL» بدلاً من عدّة روابط."
+    },
+    {
+      "en": "unique ID",
+      "ar": "معرّف فريد",
+      "note": "قيمة لا تتكرر تميّز كل سجلّ أو كيان داخل النظام."
+    },
+    {
+      "en": "query type",
+      "ar": "نوع استعلام",
+      "note": "النوع الرئيسي الذي يعرّف عمليات قراءة البيانات في واجهة «GraphQL API»."
+    },
+    {
+      "en": "mutation type",
+      "ar": "نوع تعديل",
+      "note": "النوع الرئيسي الذي يعرّف كيفية تغيير البيانات أو إضافتها أو حذفها."
+    },
+    {
+      "en": "on the flip side",
+      "ar": "على الجانب الآخر",
+      "note": "تعبير مجازي شائع يُستخدم للانتقال إلى الوجه المقابل من الفكرة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "a bunch of",
+      "spoken": "ə bənch əv",
+      "ar": "تخفيف «a» و«of» ووصلهما بكلمة «bunch» بسرعة في الكلام اليومي.",
+      "phonetic": "أَ بَنتشَڤ"
+    },
+    {
+      "written": "in which case",
+      "spoken": "in wich kayss",
+      "ar": "ربط الكلمات الثلاث بانسيابية لتقديم نتيجة مباشرة لشرط سابق.",
+      "phonetic": "إِن وِتش كَيس"
+    },
+    {
+      "written": "at one time",
+      "spoken": "ət wən taim",
+      "ar": "تخفيف «at» ووصلها بسرعة بعبارة «one time» دون توقّف.",
+      "phonetic": "أَت وَن تايم"
+    },
+    {
+      "written": "on the flip side",
+      "spoken": "awn thə flip said",
+      "ar": "تخفيف «the» ووصل العبارة كاملة كمقطع نطقي واحد سلس.",
+      "phonetic": "أون ذَ فلِب سايد"
+    },
+    {
+      "written": "type it out",
+      "spoken": "tai-pi-daut",
+      "ar": "وصل «type» و«it» و«out» مع تليين صوت «t» بين حروف العلّة.",
+      "phonetic": "تايبِدآوت"
+    }
+  ],
+  "tags": [
+    "graphql",
+    "apis",
+    "rest",
+    "backend",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "GraphQL, a query language for reading and mutating data in APIs.",
+      "ar": "«GraphQL»، لغة استعلام لقراءة البيانات وتعديلها في واجهات «APIs».",
+      "note": "«mutating data» تعني تعديل البيانات، لا مجرد قراءتها.",
+      "start": 0.64,
+      "end": 5.76,
+      "words": [
+        {
+          "en": "GraphQL",
+          "ar": "غراف كيو إل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرَاف كيو إِل",
+          "note": "لغة استعلام مفتوحة المصدر لواجهات برمجة التطبيقات تتيح طلب البيانات المطلوبة فقط."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "query language",
+          "ar": "لغة استعلام",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كويري لَنگوِج",
+          "note": "لغة مخصّصة لطلب البيانات وتعديلها من الخادم أو قاعدة البيانات.",
+          "arMatch": "لغة استعلام"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "reading",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريدِنگ",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "mutating",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ميوتَيتِنگ",
+          "note": "في «GraphQL»، تشير إلى تغيير البيانات أو تحديثها على الخادم.",
+          "arMatch": "تعديلها"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "APIs",
+          "ar": "واجهات «APIs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آيز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "As a back-end developer, GraphQL provides a type system",
+      "ar": "بصفتك مطوّر واجهة خلفية، توفّر «GraphQL» نظام أنواع",
+      "note": "",
+      "start": 5.76,
+      "end": 9.12,
+      "words": [
+        {
+          "en": "As",
+          "ar": "بصفتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "back-end developer",
+          "ar": "مطوّر واجهة خلفية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بَاك إِند دِڤِلَبَر",
+          "note": "مطوّر يعمل على الخوادم وقواعد البيانات ومنطق التطبيق الداخلي.",
+          "arMatch": "مطوّر واجهة خلفية"
+        },
+        {
+          "en": "GraphQL",
+          "ar": "غراف كيو إل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرَاف كيو إِل",
+          "note": "لغة استعلام مفتوحة المصدر لواجهات برمجة التطبيقات تتيح طلب البيانات المطلوبة فقط."
+        },
+        {
+          "en": "provides",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤَايدز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "type system",
+          "ar": "نظام أنواع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تايب سِستَم",
+          "note": "مجموعة قواعد تحدّد أشكال البيانات والحقول المسموح بها في النظام.",
+          "arMatch": "نظام أنواع"
+        }
+      ]
+    },
+    {
+      "en": "where you can describe a schema for your data.",
+      "ar": "حيث يمكنك وصف مخطط لبياناتك.",
+      "note": "",
+      "start": 9.12,
+      "end": 11.76,
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِير",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "describe",
+          "ar": "وصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكرَايب",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "schema",
+          "ar": "مخطط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكيمَ",
+          "note": "الهيكل الرسمي الذي يحدّد أنواع البيانات والعلاقات المتاحة في «API».",
+          "arMatch": "مخطط"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "بياناتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "In turn, this gives front-end consumers of the API",
+      "ar": "وبدورها، يمنح هذا مستهلكي الواجهة الأمامية لواجهة «API»",
+      "note": "«In turn» تربط السبب بالنتيجة المترتّبة عليه مباشرة.",
+      "start": 11.76,
+      "end": 14.8,
+      "words": [
+        {
+          "en": "In turn",
+          "ar": "وبدورها",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن تِرن",
+          "note": "عبارة انتقالية تعني أن ذلك يؤدّي كنتيجة طبيعية إلى خطوة تالية."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "gives",
+          "ar": "يمنح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤز",
+          "note": ""
+        },
+        {
+          "en": "front-end consumers",
+          "ar": "مستهلكي الواجهة الأمامية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فرَنت إِند كَنسومَرز",
+          "note": "المطوّرون أو التطبيقات التي تطلب البيانات لعرضها للمستخدم.",
+          "arMatch": "مستهلكي الواجهة الأمامية"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "the power to explore and request the exact data they need.",
+      "ar": "القدرة على استكشاف البيانات التي يحتاجونها بالضبط وطلبها.",
+      "note": "",
+      "start": 14.8,
+      "end": 18.48,
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "power",
+          "ar": "القدرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَاوَر",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "explore",
+          "ar": "استكشاف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبلور",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "request",
+          "ar": "طلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوِست",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "exact",
+          "ar": "بالضبط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزَاكت",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "يحتاجونها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Traditionally, web developers have consumed APIs using REST,",
+      "ar": "تقليدياً، اعتاد مطوّرو الويب استهلاك واجهات «APIs» باستخدام «REST»،",
+      "note": "",
+      "start": 18.48,
+      "end": 22,
+      "words": [
+        {
+          "en": "Traditionally",
+          "ar": "تقليدياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترَدِشَنَلي",
+          "note": "بحسب الأسلوب المعتاد أو الشائع سابقاً قبل ظهور بديل أحدث.",
+          "arMatch": "تقليدياً"
+        },
+        {
+          "en": "web developers",
+          "ar": "مطوّرو الويب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِب دِڤِلَبَرز",
+          "note": "المبرمجون المختصّون ببناء المواقع وتطبيقات الإنترنت."
+        },
+        {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاڤ",
+          "note": ""
+        },
+        {
+          "en": "consumed",
+          "ar": "استهلكوا",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنسومد",
+          "note": "في البرمجة، تعني استخدام واجهة «API» وجلب البيانات منها.",
+          "arMatch": "استهلاك"
+        },
+        {
+          "en": "APIs",
+          "ar": "واجهات «APIs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آيز",
+          "note": ""
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "REST",
+          "ar": "ريست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِست",
+          "note": "نمط معماري شائع لتصميم واجهات برمجة التطبيقات عبر الإنترنت باستخدام بروتوكول إتش تي تي بي."
+        }
+      ]
+    },
+    {
+      "en": "where data entities live on a bunch of URLs on a server.",
+      "ar": "حيث توجد كيانات البيانات على مجموعة من روابط «URLs» على خادم.",
+      "note": "«a bunch of» تعبير محكي شائع يعني مجموعة من.",
+      "start": 22,
+      "end": 25.28,
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِير",
+          "note": ""
+        },
+        {
+          "en": "data entities",
+          "ar": "كيانات البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَيتَ إِنتِتيز",
+          "note": "الوحدات أو العناصر المنفصلة التي تمثّل بيانات مثل مستخدم أو فيديو.",
+          "arMatch": "كيانات البيانات"
+        },
+        {
+          "en": "live",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِڤ",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a bunch of",
+          "ar": "مجموعة من",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَ بَنتش أَڤ",
+          "note": "تعبير غير رسمي شائع يعني عدداً كبيراً أو مجموعة متنوّعة من الأشياء."
+        },
+        {
+          "en": "URLs",
+          "ar": "روابط «URLs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو آر إِلز",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "server",
+          "ar": "خادم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِيرڤَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "When a request is received, the API responds",
+      "ar": "عندما يُستقبَل طلب، تستجيب واجهة «API»",
+      "note": "",
+      "start": 25.28,
+      "end": 27.76,
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "request",
+          "ar": "طلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوِست",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "received",
+          "ar": "يُستقبَل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسيڤد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آي",
+          "note": ""
+        },
+        {
+          "en": "responds",
+          "ar": "تستجيب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسبوندز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "with the full data payload of that entity.",
+      "ar": "بحمولة البيانات الكاملة لذلك الكيان.",
+      "note": "",
+      "start": 27.76,
+      "end": 30,
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "full",
+          "ar": "الكاملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فُل",
+          "note": ""
+        },
+        {
+          "en": "data payload",
+          "ar": "حمولة البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَيتَ بَيلود",
+          "note": "البيانات الفعلية المُرسَلة أو المُستقبَلة داخل استجابة «API».",
+          "arMatch": "حمولة البيانات"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "entity",
+          "ar": "الكيان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتِتي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "That sounds simple enough, but there are two potential drawbacks here.",
+      "ar": "يبدو ذلك بسيطاً بما يكفي، لكن هناك عيبين محتملين هنا.",
+      "note": "«drawbacks» كلمة تقنية شائعة لوصف العيوب أو السلبيات.",
+      "start": 30,
+      "end": 33.44,
+      "words": [
+        {
+          "en": "That",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "sounds",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ساوندز",
+          "note": ""
+        },
+        {
+          "en": "simple enough",
+          "ar": "بسيطاً بما يكفي",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "سِمبَل إِنَف",
+          "note": "عبارة تُستخدم لتأكيد أن الفكرة تبدو سهلة ومفهومة مبدئياً."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "there are",
+          "ar": "هناك",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "ذِير آر",
+          "note": "تعبير وجودي شائع في الإنجليزية لتقديم معلومات أو نقاط جديدة."
+        },
+        {
+          "en": "two",
+          "ar": "عيبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "potential",
+          "ar": "محتملين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَتِنشَل",
+          "note": "أمر قد يحدث أو يظهر كعيب عند تطبيق نهج معيّن.",
+          "arMatch": "محتملين"
+        },
+        {
+          "en": "drawbacks",
+          "ar": "عيبين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دروبَاكس",
+          "note": "سلبيات أو نقاط ضعف قد تظهر عند استخدام أسلوب معيّن.",
+          "arMatch": "عيبين"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "We may need multiple entities at one time,",
+      "ar": "قد نحتاج إلى كيانات متعدّدة في وقت واحد،",
+      "note": "",
+      "start": 33.44,
+      "end": 35.68,
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيه",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "متعدّدة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَلتِبَل",
+          "note": "أكثر من عنصر أو كيان واحد في الوقت نفسه.",
+          "arMatch": "متعدّدة"
+        },
+        {
+          "en": "entities",
+          "ar": "كيانات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتِتيز",
+          "note": "وحدات بيانات مستقلّة يمثّل كل منها عنصراً مثل مستخدم أو فيديو.",
+          "arMatch": "كيانات"
+        },
+        {
+          "en": "at one time",
+          "ar": "في وقت واحد",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آت وَن تايم",
+          "note": "تعبير يعني إنجاز أو طلب عدة أشياء معاً في اللحظة نفسها."
+        }
+      ]
+    },
+    {
+      "en": "in which case each request is under-fetching the actual data we want.",
+      "ar": "وفي هذه الحالة يجلب كل طلب بيانات أقل من البيانات الفعلية المطلوبة.",
+      "note": "«under-fetching» عكسها «over-fetching» في تصميم «APIs».",
+      "start": 35.68,
+      "end": 39.76,
+      "words": [
+        {
+          "en": "in which case",
+          "ar": "وفي هذه الحالة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن وِتش كَيس",
+          "note": "عبارة رسمية تربط موقفاً افتراضياً بالنتيجة المترتّبة عليه."
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "request",
+          "ar": "طلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوِست",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "under-fetching",
+          "ar": "يجلب بيانات أقل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَندَر فِتشِنگ",
+          "note": "مشكلة يجلب فيها الطلب بيانات أقل من المطلوب فتضطر لإرسال طلبات إضافية.",
+          "arMatch": "يجلب كل طلب بيانات أقل"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "actual",
+          "ar": "الفعلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتشوَل",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "نريدها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "In other cases, we may only want a small subset",
+      "ar": "في حالات أخرى، قد نريد فقط مجموعة فرعية صغيرة",
+      "note": "",
+      "start": 39.76,
+      "end": 42.56,
+      "words": [
+        {
+          "en": "In other cases",
+          "ar": "في حالات أخرى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أَذَر كَيسِز",
+          "note": "عبارة انتقالية لعرض سيناريو أو مثال مقابل للسابق."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيه",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "نريد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "small",
+          "ar": "صغيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمول",
+          "note": ""
+        },
+        {
+          "en": "subset",
+          "ar": "مجموعة فرعية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَبسِت",
+          "note": "جزء أصغر محدّد مأخوذ من مجموعة بيانات أكبر.",
+          "arMatch": "مجموعة فرعية"
+        }
+      ]
+    },
+    {
+      "en": "of a data entity,",
+      "ar": "من كيان بيانات،",
+      "note": "",
+      "start": 42.56,
+      "end": 43.76,
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "data entity",
+          "ar": "كيان بيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دَيتَ إِنتِتي",
+          "note": "وحدة بيانات مستقلّة مثل سجلّ مستخدم أو منتج أو فيديو."
+        }
+      ]
+    },
+    {
+      "en": "in which case we need to over-fetch from the API.",
+      "ar": "وفي هذه الحالة نضطر لجلب بيانات زائدة من «API».",
+      "note": "«over-fetch» تعني جلب حقول إضافية غير مطلوبة.",
+      "start": 43.76,
+      "end": 46.56,
+      "words": [
+        {
+          "en": "in which case",
+          "ar": "وفي هذه الحالة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن وِتش كَيس",
+          "note": "عبارة ربط تُظهر ما يحدث عند تحقّق الشرط السابق."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "over-fetch",
+          "ar": "جلب بيانات زائدة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوڤَر فِتش",
+          "note": "استرجاع حقول وبيانات إضافية غير لازمة من «API».",
+          "arMatch": "لجلب بيانات زائدة"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And that, of course, is bad for the environment. How dare you!",
+      "ar": "وهذا، بالطبع، سيّئ للبيئة. كيف تجرؤ!",
+      "note": "«How dare you!» تُقال هنا بأسلوب ساخر خفيف.",
+      "start": 46.56,
+      "end": 50.08,
+      "words": [
+        {
+          "en": "And",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "of course",
+          "ar": "بالطبع",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَڤ كورس",
+          "note": "تعبير اعتراضي يعني من البديهي أو كما هو متوقّع."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "bad",
+          "ar": "سيّئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَاد",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "environment",
+          "ar": "البيئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنڤَايرَنمِنت",
+          "note": ""
+        },
+        {
+          "en": "How dare you",
+          "ar": "كيف تجرؤ",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "هاو دِير يو",
+          "note": "عبارة ساخرة هنا تشير إلى استنكار مبالَغ فيه على سبيل المزاح."
+        }
+      ]
+    },
+    {
+      "en": "Instead of multiple URLs, a GraphQL API has a single entry point.",
+      "ar": "بدلاً من عدّة روابط «URLs»، تمتلك واجهة «GraphQL API» نقطة دخول واحدة.",
+      "note": "في «GraphQL»، تُرسَل جميع الاستعلامات إلى رابط واحد.",
+      "start": 50.08,
+      "end": 54.48,
+      "words": [
+        {
+          "en": "Instead of",
+          "ar": "بدلاً من",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِنستِد أَڤ",
+          "note": "تعبير مقارنة يبيّن استبدال خيار بآخر."
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبَل",
+          "note": ""
+        },
+        {
+          "en": "URLs",
+          "ar": "روابط «URLs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو آر إِلز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "GraphQL API",
+          "ar": "واجهة «GraphQL API»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گرَاف كيو إِل إِيه بي آي",
+          "note": "واجهة برمجية مبنية على «GraphQL» لاستقبال الاستعلامات."
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگَل",
+          "note": ""
+        },
+        {
+          "en": "entry point",
+          "ar": "نقطة دخول",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنتري بوينت",
+          "note": "العنوان الموحّد الوحيد الذي تُرسَل إليه جميع طلبات «GraphQL».",
+          "arMatch": "نقطة دخول"
+        }
+      ]
+    },
+    {
+      "en": "Data is queried or fetched by describing it",
+      "ar": "تُستعلَم البيانات أو تُجلَب من خلال وصفها",
+      "note": "",
+      "start": 54.48,
+      "end": 57.12,
+      "words": [
+        {
+          "en": "Data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "queried",
+          "ar": "تُستعلَم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كويريد",
+          "note": "يُطلب استرجاعها عبر صياغة استعلام محدّدة من الخادم.",
+          "arMatch": "تُستعلَم"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "fetched",
+          "ar": "تُجلَب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فِتشد",
+          "note": "يتم إحضارها أو تحميلها من الخادم أو قاعدة البيانات.",
+          "arMatch": "تُجلَب"
+        },
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "describing",
+          "ar": "وصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكرَايبِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "with a syntax that mirrors its return shape in JSON.",
+      "ar": "بصياغة تحاكي شكل الإرجاع الخاص بها بصيغة «JSON».",
+      "note": "«mirrors» هنا مجاز أنيق يعني يطابق الشكل بدقة.",
+      "start": 57.12,
+      "end": 60.64,
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "syntax",
+          "ar": "صياغة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِنتَاكس",
+          "note": "القواعد والتركيب اللغوي الذي تُكتَب به الأوامر أو الاستعلامات.",
+          "arMatch": "صياغة"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "mirrors",
+          "ar": "تحاكي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِرَرز",
+          "note": "تعكس بدقّة أو تطابق شكلاً أو بنية أخرى مثل المرآة.",
+          "arMatch": "تحاكي"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "return shape",
+          "ar": "شكل الإرجاع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِتِرن شَيب",
+          "note": "بنية الحقول والقيم التي سيعيدها الخادم استجابةً للطلب.",
+          "arMatch": "شكل الإرجاع"
+        },
+        {
+          "en": "in",
+          "ar": "بصيغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "JSON",
+          "ar": "جيسون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَيسون",
+          "note": "صيغة نصية خفيفة ومنظمة لتبادل البيانات وتخزينها بين الأنظمة وتطبيقات الويب."
+        }
+      ]
+    },
+    {
+      "en": "The front-end developer describes the data they want,",
+      "ar": "يصف مطوّر الواجهة الأمامية البيانات التي يريدها،",
+      "note": "",
+      "start": 60.64,
+      "end": 62.96,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "front-end developer",
+          "ar": "مطوّر الواجهة الأمامية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فرَنت إِند دِڤِلَبَر",
+          "note": "مطوّر يبني الجزء المرئي الذي يتفاعل معه المستخدم مباشرة."
+        },
+        {
+          "en": "describes",
+          "ar": "يصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكرَايبز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "يريدونها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "while the back-end developer writes code to resolve the request.",
+      "ar": "بينما يكتب مطوّر الواجهة الخلفية شيفرة لمعالجة الطلب.",
+      "note": "",
+      "start": 62.96,
+      "end": 66.4,
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "back-end developer",
+          "ar": "مطوّر الواجهة الخلفية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَاك إِند دِڤِلَبَر",
+          "note": "مطوّر مسؤول عن الخوادم وقواعد البيانات وتنفيذ منطق الطلبات."
+        },
+        {
+          "en": "writes",
+          "ar": "يكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايتس",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "resolve",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِزولڤ",
+          "note": "في «GraphQL»، تعني جلب البيانات المطلوبة فعلياً وإرجاعها للاستعلام.",
+          "arMatch": "معالجة"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "request",
+          "ar": "الطلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوِست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And it all happens in a syntax that can work",
+      "ar": "وكل ذلك يحدث بصياغة يمكنها العمل",
+      "note": "",
+      "start": 66.4,
+      "end": 68.48,
+      "words": [
+        {
+          "en": "And",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَابِنز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "syntax",
+          "ar": "صياغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنتَاكس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "work",
+          "ar": "العمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "with any programming language.",
+      "ar": "مع أي لغة برمجة.",
+      "note": "",
+      "start": 68.48,
+      "end": 69.92,
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "programming language",
+          "ar": "لغة برمجة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بروگرَامِنگ لَنگوِج",
+          "note": "لغة رسمية تُستخدم لكتابة البرامج والتطبيقات مثل «Python» أو «JavaScript»."
+        }
+      ]
+    },
+    {
+      "en": "We can start defining a schema with our own custom objects",
+      "ar": "يمكننا البدء بتعريف مخطط باستخدام كائناتنا المخصّصة",
+      "note": "",
+      "start": 69.92,
+      "end": 72.96,
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "start",
+          "ar": "البدء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارت",
+          "note": ""
+        },
+        {
+          "en": "defining",
+          "ar": "تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفاينِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "schema",
+          "ar": "مخطط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكيمَ",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "custom objects",
+          "ar": "كائنات مخصّصة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَستَم أوبجِكتس",
+          "note": "أنواع بيانات يعرّفها المطوّر بنفسه لتلائم احتياجات تطبيقه.",
+          "arMatch": "كائناتنا المخصّصة"
+        }
+      ]
+    },
+    {
+      "en": "using the type keyword.",
+      "ar": "باستخدام الكلمة المفتاحية «type».",
+      "note": "",
+      "start": 72.96,
+      "end": 74.32,
+      "words": [
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": "كلمة مفتاحية في لغة غراف كيو إل تُستخدم لتعريف أنواع البيانات والكائنات."
+        },
+        {
+          "en": "keyword",
+          "ar": "الكلمة المفتاحية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي وِرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "A type can have multiple fields, like a unique ID,",
+      "ar": "يمكن للنوع أن يضمّ عدّة حقول، مثل معرّف فريد «ID»،",
+      "note": "",
+      "start": 74.32,
+      "end": 77.52,
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يضمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاڤ",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبَل",
+          "note": ""
+        },
+        {
+          "en": "fields",
+          "ar": "حقول",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فيلدز",
+          "note": "الخصائص أو الأعمدة التي يتكوّن منها نوع البيانات في المخطط.",
+          "arMatch": "حقول"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "unique ID",
+          "ar": "معرّف فريد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "يونيك آي دي",
+          "note": "قيمة مميّزة لا تتكرر تُستخدم لتحديد كل سجلّ بدقة.",
+          "arMatch": "معرّف فريد"
+        }
+      ]
+    },
+    {
+      "en": "and we'll make that required with a bang.",
+      "ar": "وسنجعل ذلك إلزامياً باستخدام علامة التعجّب.",
+      "note": "في البرمجة، تُسمّى علامة التعجّب «!» اختصاراً «bang».",
+      "start": 77.52,
+      "end": 79.36,
+      "words": [
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "we'll",
+          "ar": "سوف نقوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويل",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "نجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيك",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "required",
+          "ar": "إلزامياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِكوايَرد",
+          "note": "حقل لا يجوز أن يكون فارغاً ويجب توفير قيمته دائماً.",
+          "arMatch": "إلزامياً"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "bang",
+          "ar": "علامة تعجّب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَانگ",
+          "note": "مصطلح دارج بين المبرمجين يعني علامة التعجّب «!» التي تجعل الحقل إجبارياً.",
+          "arMatch": "علامة التعجّب"
+        }
+      ]
+    },
+    {
+      "en": "Let's also give it integer and string values,",
+      "ar": "لنمنحه أيضاً قيماً صحيحة ونصّية،",
+      "note": "",
+      "start": 79.36,
+      "end": 81.68,
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "give",
+          "ar": "نمنحه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إياه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "integer",
+          "ar": "صحيحة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتِجَر",
+          "note": "نوع بيانات رقمي يمثّل الأعداد الصحيحة دون كسور عشرية.",
+          "arMatch": "صحيحة"
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "string",
+          "ar": "نصّية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سترِنگ",
+          "note": ""
+        },
+        {
+          "en": "values",
+          "ar": "قيماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "then create a relationship with another type.",
+      "ar": "ثم ننشئ علاقة مع نوع آخر.",
+      "note": "",
+      "start": 81.68,
+      "end": 84.16,
+      "words": [
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "ننشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "relationship",
+          "ar": "علاقة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِلَيشِنشِب",
+          "note": "رابط يحدّد كيف يتّصل نوع بيانات بآخر داخل المخطط.",
+          "arMatch": "علاقة"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "another",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنَذَر",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "A creator can have many videos,",
+      "ar": "يمكن للمنشئ أن يمتلك العديد من مقاطع الفيديو،",
+      "note": "",
+      "start": 84.16,
+      "end": 86.08,
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "creator",
+          "ar": "منشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتَر",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاڤ",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "العديد من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "videos",
+          "ar": "مقاطع الفيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which we can represent by wrapping the type in brackets.",
+      "ar": "وهو ما يمكننا تمثيله بوضع النوع داخل أقواس مربّعة.",
+      "note": "وضع النوع داخل «[]» يمثّل قائمة من العناصر.",
+      "start": 86.08,
+      "end": 88.96,
+      "words": [
+        {
+          "en": "which",
+          "ar": "وهو ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "represent",
+          "ar": "تمثيله",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِبرِزِنت",
+          "note": "التعبير عن مفهوم أو علاقة باستخدام صياغة برمجية محدّدة.",
+          "arMatch": "تمثيله"
+        },
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "wrapping",
+          "ar": "وضع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رَابِنگ",
+          "note": "تغليف النوع أو العنصر داخل أقواس للدلالة على قائمة في المخطط.",
+          "arMatch": "بوضع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "brackets",
+          "ar": "أقواس مربّعة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برَاكِتس",
+          "note": "الأقواس «[]» المستخدمة للدلالة على قائمة من العناصر في «GraphQL».",
+          "arMatch": "أقواس مربّعة"
+        }
+      ]
+    },
+    {
+      "en": "On the flip side, a video belongs to a creator.",
+      "ar": "على الجانب الآخر، ينتمي الفيديو إلى منشئ.",
+      "note": "«On the flip side» عبارة طبيعية لتقديم الاتجاه المعاكس.",
+      "start": 88.96,
+      "end": 92.16,
+      "words": [
+        {
+          "en": "On the flip side",
+          "ar": "على الجانب الآخر",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أون ذَ فلِب سايد",
+          "note": "تعبير مجازي يعني من الناحية المقابلة أو بالنظر إلى العكس."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "video",
+          "ar": "فيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديو",
+          "note": ""
+        },
+        {
+          "en": "belongs to",
+          "ar": "ينتمي إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِلونگز تو",
+          "note": "فعل مركّب يعني أن عنصراً ما يعود أو يتبع لعنصر آخر."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "creator",
+          "ar": "منشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now, every GraphQL API has a query type,",
+      "ar": "الآن، تحتوي كل واجهة «GraphQL API» على نوع استعلام،",
+      "note": "",
+      "start": 92.16,
+      "end": 94.96,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "GraphQL API",
+          "ar": "واجهة «GraphQL API»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گرَاف كيو إِل إِيه بي آي",
+          "note": "واجهة برمجية تعتمد على «GraphQL» لتبادل البيانات."
+        },
+        {
+          "en": "has",
+          "ar": "تحتوي على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "query type",
+          "ar": "نوع استعلام",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كويري تايب",
+          "note": "النوع الجذري في المخطط الذي يحدّد كل عمليات قراءة البيانات المتاحة.",
+          "arMatch": "نوع استعلام"
+        }
+      ]
+    },
+    {
+      "en": "which is the main entry point for a consumer of the API.",
+      "ar": "وهو نقطة الدخول الرئيسية لمستهلك واجهة «API».",
+      "note": "",
+      "start": 94.96,
+      "end": 98.08,
+      "words": [
+        {
+          "en": "which",
+          "ar": "وهو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "main",
+          "ar": "الرئيسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَين",
+          "note": ""
+        },
+        {
+          "en": "entry point",
+          "ar": "نقطة الدخول",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِنتري بوينت",
+          "note": "المدخل الأساسي الذي يبدأ منه المستخدم بطلب البيانات."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "consumer",
+          "ar": "مستهلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنسومَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "We can query a list of videos or an individual user",
+      "ar": "يمكننا الاستعلام عن قائمة مقاطع فيديو أو مستخدم فردي",
+      "note": "",
+      "start": 98.08,
+      "end": 101.04,
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "query",
+          "ar": "الاستعلام عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كويري",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "list",
+          "ar": "قائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِست",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "videos",
+          "ar": "مقاطع فيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديوز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "individual",
+          "ar": "فردي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِندِڤِجوَل",
+          "note": "مستخدم أو عنصر واحد محدّد بعينه بدلاً من قائمة كاملة.",
+          "arMatch": "فردي"
+        },
+        {
+          "en": "user",
+          "ar": "مستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "based on their ID.",
+      "ar": "بناءً على معرّفه «ID».",
+      "note": "",
+      "start": 101.04,
+      "end": 102.16,
+      "words": [
+        {
+          "en": "based on",
+          "ar": "بناءً على",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "بَيسد أون",
+          "note": "تعبير ربط شائع يعني بالاعتماد على قيمة أو معيار معيّن."
+        },
+        {
+          "en": "their",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِير",
+          "note": ""
+        },
+        {
+          "en": "ID",
+          "ar": "معرّفه «ID»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي دي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "That's how a consumer reads data,",
+      "ar": "هكذا يقرأ المستهلك البيانات،",
+      "note": "",
+      "start": 102.16,
+      "end": 103.68,
+      "words": [
+        {
+          "en": "That's",
+          "ar": "تلك هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَاتس",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "الطريقة التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "consumer",
+          "ar": "المستهلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنسومَر",
+          "note": ""
+        },
+        {
+          "en": "reads",
+          "ar": "يقرأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريدز",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but they may also want to mutate data,",
+      "ar": "لكنه قد يرغب أيضاً في تعديل البيانات،",
+      "note": "",
+      "start": 103.68,
+      "end": 106,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيه",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "يرغب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "mutate",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميوتَيت",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "in which case we implement a mutation type",
+      "ar": "وفي هذه الحالة ننفّذ نوع تعديل",
+      "note": "«mutation type» يختصّ بالكتابة والتعديل والحذف.",
+      "start": 106,
+      "end": 108.4,
+      "words": [
+        {
+          "en": "in which case",
+          "ar": "وفي هذه الحالة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن وِتش كَيس",
+          "note": "عبارة شرطية تربط بين رغبة المستخدم والإجراء المقابل."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "implement",
+          "ar": "ننفّذ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمبلِمِنت",
+          "note": "تطبيق أو برمجة تعريف معيّن فعلياً داخل النظام.",
+          "arMatch": "ننفّذ"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "mutation type",
+          "ar": "نوع تعديل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ميوتَيشِن تايب",
+          "note": "نوع جذري في «GraphQL» يحدّد عمليات إنشاء البيانات أو تحديثها أو حذفها.",
+          "arMatch": "نوع تعديل"
+        }
+      ]
+    },
+    {
+      "en": "that defines how data can be modified on the API.",
+      "ar": "يحدّد كيفية تعديل البيانات على واجهة «API».",
+      "note": "",
+      "start": 108.4,
+      "end": 111.36,
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "defines",
+          "ar": "يحدّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفاينز",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "modified",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مودِفايد",
+          "note": "تغيير أو تحديث قيمة البيانات المخزّنة عبر واجهة «API».",
+          "arMatch": "تعديل"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "From there, we can define code to resolve this data",
+      "ar": "ومن هناك، يمكننا تعريف شيفرة لمعالجة هذه البيانات",
+      "note": "",
+      "start": 111.36,
+      "end": 113.76,
+      "words": [
+        {
+          "en": "From there",
+          "ar": "ومن هناك",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فرَم ذِير",
+          "note": "عبارة انتقالية تعني متابعة العمل بناءً على الخطوة السابقة."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "define",
+          "ar": "تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفاين",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "resolve",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِزولڤ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "in any programming language.",
+      "ar": "بأي لغة برمجة.",
+      "note": "",
+      "start": 113.76,
+      "end": 115.28,
+      "words": [
+        {
+          "en": "in",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "programming language",
+          "ar": "لغة برمجة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بروگرَامِنگ لَنگوِج",
+          "note": "أي لغة برمجية يدعمها الخادم لتنفيذ منطق الحلّ."
+        }
+      ]
+    },
+    {
+      "en": "Once deployed, any developer consuming this API",
+      "ar": "بمجرد النشر، فإن أي مطوّر يستهلك واجهة «API» هذه",
+      "note": "«Once deployed» تعني حالما يُرفع المشروع للعمل الفعلي.",
+      "start": 115.28,
+      "end": 118,
+      "words": [
+        {
+          "en": "Once",
+          "ar": "بمجرد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَنس",
+          "note": ""
+        },
+        {
+          "en": "deployed",
+          "ar": "النشر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِبلويد",
+          "note": "رفع التطبيق أو «API» إلى الخادم ليصبح متاحاً للاستخدام الفعلي.",
+          "arMatch": "النشر"
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "developer",
+          "ar": "مطوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤِلَبَر",
+          "note": ""
+        },
+        {
+          "en": "consuming",
+          "ar": "يستهلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنسومِنگ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِيه بي آي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "will be able to explore it with a complete understanding",
+      "ar": "سيتمكّن من استكشافها بفهم كامل",
+      "note": "",
+      "start": 118,
+      "end": 120.72,
+      "words": [
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "be able to",
+          "ar": "يتمكّن من",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "بي إَيبَل تو",
+          "note": "صيغة شائعة للتعبير عن القدرة في الزمن المستقبل."
+        },
+        {
+          "en": "explore",
+          "ar": "استكشافها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبلور",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "complete",
+          "ar": "كامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبليت",
+          "note": ""
+        },
+        {
+          "en": "understanding",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستَاندِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "of all possible queries and data entities,",
+      "ar": "لجميع الاستعلامات وكيانات البيانات الممكنة،",
+      "note": "",
+      "start": 120.72,
+      "end": 123.12,
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "possible",
+          "ar": "الممكنة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوسِبَل",
+          "note": ""
+        },
+        {
+          "en": "queries",
+          "ar": "الاستعلامات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كويريز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "data entities",
+          "ar": "كيانات البيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دَيتَ إِنتِتيز",
+          "note": "الوحدات أو الأنواع المختلفة المتاحة للطلب من الواجهة."
+        }
+      ]
+    },
+    {
+      "en": "which means the tooling can autocomplete your query",
+      "ar": "مما يعني أن الأدوات يمكنها إكمال استعلامك تلقائياً",
+      "note": "«autocomplete» من أبرز مزايا وجود مخطط واضح.",
+      "start": 123.12,
+      "end": 125.52,
+      "words": [
+        {
+          "en": "which means",
+          "ar": "مما يعني",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "وِتش مينز",
+          "note": "عبارة توضّح النتيجة المباشرة للفكرة التي ذُكرت للتو."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "tooling",
+          "ar": "الأدوات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تولِنگ",
+          "note": "مجموعة البرامج والمساعدات التي تسهل التطوير وكتابة الاستعلامات.",
+          "arMatch": "الأدوات"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "autocomplete",
+          "ar": "إكمال تلقائياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوتوكَمبليت",
+          "note": "ميزة في المحرّرات تقترح وتكمل الأسماء والحقول أثناء الكتابة.",
+          "arMatch": "إكمال استعلامك تلقائياً"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "query",
+          "ar": "استعلامك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كويري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "as you type it out in your editor.",
+      "ar": "أثناء كتابته في محرّر الشيفرة الخاص بك.",
+      "note": "",
+      "start": 125.52,
+      "end": 127,
+      "words": [
+        {
+          "en": "as",
+          "ar": "أثناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "type it out",
+          "ar": "كتابته",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تايب إِت آوت",
+          "note": "فعل مركّب يعني كتابة نص أو شيفرة كاملة على لوحة المفاتيح."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "editor",
+          "ar": "محرّر الشيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِدِتَر",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

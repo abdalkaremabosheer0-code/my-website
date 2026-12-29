@@ -1,11 +1,15 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
+import sayitDataIndexPlugin from './scripts/sayitDataIndex.js'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), sayitDataIndexPlugin()],
   server: {
     allowedHosts: ['.trycloudflare.com'],
+    watch: {
+      ignored: ['**/_backups/**'],
+    },
   },
   build: {
     rolldownOptions: {
@@ -19,18 +23,6 @@ export default defineConfig({
             {
               name: 'vendor-supabase',
               test: /[\\/]node_modules[\\/]@supabase[\\/]/,
-            },
-            {
-              name: 'data-reading-1',
-              test: /[\\/]src[\\/]data[\\/]reading[\\/]sherlock-scandal-p[1-5]\.json$/,
-            },
-            {
-              name: 'data-reading-2',
-              test: /[\\/]src[\\/]data[\\/]reading[\\/]sherlock-scandal-p([6-9]|10)\.json$/,
-            },
-            {
-              name: 'data-reading-3',
-              test: /[\\/]src[\\/]data[\\/]reading[\\/](?!sherlock-scandal-p).*\.json$/,
             },
             {
               name: 'data-vocab-basic',

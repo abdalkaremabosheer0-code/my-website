@@ -1,0 +1,5744 @@
+{
+  "id": "how-large-language-models-work",
+  "order": 415,
+  "ytId": "5sLYAQS9sWQ",
+  "title": "How Large Language Models Work",
+  "titleAr": "كيف تعمل النماذج اللغوية الكبيرة «LLMs»",
+  "channel": "IBM Technology",
+  "credit": "IBM Technology",
+  "category": "technology",
+  "level": "متقدم",
+  "difficulty": "متقدم",
+  "duration": "5:14",
+  "durationSec": 314,
+  "description": "يشرح هذا الدرس من قناة «IBM Technology» مفهوم النماذج اللغوية الكبيرة «LLMs» وعلاقتها بالنماذج الأساسية، ويستعرض مكوّناتها الثلاثة وهي البيانات ومعمارية المحوّل «Transformer» والتدريب والضبط الدقيق، ثم يعرض أبرز تطبيقاتها في خدمة العملاء وصناعة المحتوى وتطوير البرمجيات.",
+  "summaryAr": "يقدّم الدرس رحلة منهجية عبر ثلاثة محاور: تعريف النماذج اللغوية الكبيرة وضخامة بياناتها ومُعامِلاتها مثل «GPT-3»، وشرح آلية عملها القائمة على الشبكات العصبية ومعمارية المحوّل والتنبّؤ بالكلمة التالية والضبط الدقيق، ثم استعراض تطبيقاتها العملية في الأعمال الحديثة.",
+  "thumbnail": "https://i.ytimg.com/vi/5sLYAQS9sWQ/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان المصطلحات التأسيسية للذكاء الاصطناعي التوليدي مثل «foundation model» و«parameter count» و«corpus»",
+    "فهم بنية النماذج ومراحل تدريبها عبر مصطلحات «Transformer architecture» و«iteration» و«fine-tuning»",
+    "التعبير عن الموثوقية والتماسك اللغوي بدقّة باستخدام «generalizable» و«adaptable» و«reliably» و«coherent»",
+    "توظيف التعابير الاصطلاحية المتقدّمة في العروض التقنية مثل «put that into perspective» و«scratching the surface» و«enamored with»",
+    "استخدام لغة تطبيقات الأعمال والبرمجيات مثل «customer queries» و«freeing up» و«content creation» و«software development»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "Generative Pre-trained Transformer",
+      "ar": "المحوّل التوليدي المدرَّب مسبقاً",
+      "note": "الاسم الكامل لاختصار «GPT» الذي يحدّد معمارية النموذج وطريقة تدريبه."
+    },
+    {
+      "en": "foundation model",
+      "ar": "نموذج أساسي",
+      "note": "نموذج ذكاء اصطناعي واسع يُدرَّب على بيانات ضخمة ويمكن تكييفه لمهام كثيرة."
+    },
+    {
+      "en": "parameter count",
+      "ar": "عدد المُعامِلات",
+      "note": "إجمالي القيم الداخلية القابلة للتعديل التي تحدّد قدرة النموذج وتعقيده."
+    },
+    {
+      "en": "Transformer architecture",
+      "ar": "معمارية المحوّل",
+      "note": "البنية العصبية التي تفهم سياق كلّ كلمة عبر علاقتها ببقية كلمات الجملة."
+    },
+    {
+      "en": "put that into perspective",
+      "ar": "نضع ذلك في سياقه",
+      "note": "تعبير اصطلاحي يعني تقريب رقم أو مفهوم ضخم بمثال ملموس يسهل تصوّره."
+    },
+    {
+      "en": "fine-tuning",
+      "ar": "الضبط الدقيق",
+      "note": "إعادة تدريب النموذج العامّ على بيانات أصغر وأكثر تخصّصاً لإتقان مهمّة محدّدة."
+    },
+    {
+      "en": "scratching the surface",
+      "ar": "مجرّد خدش السطح",
+      "note": "تعبير اصطلاحي يعني أنّ ما طُرح لا يتجاوز البداية أمام إمكانات أوسع بكثير."
+    },
+    {
+      "en": "enamored with",
+      "ar": "مفتون للغاية",
+      "note": "تعبير متقدّم يعبّر عن الإعجاب الشديد والانبهار بفكرة أو تقنية ما."
+    }
+  ],
+  "connected": [
+    {
+      "written": "put that into perspective",
+      "spoken": "poot-tha-tin-tə-pər-spek-tiv",
+      "ar": "تليين نهاية «that» ووصلها مباشرة ببداية «into» بإيقاع سريع متّصل.",
+      "phonetic": "بوت ذاتِنتَ بَرسبِكتِڤ"
+    },
+    {
+      "written": "when it comes to",
+      "spoken": "we-nit-kuhmz-tə",
+      "ar": "ربط «when» بكلمة «it» وتخفيف «to» في نهاية العبارة.",
+      "phonetic": "وِنِت كَمزتَ"
+    },
+    {
+      "written": "think of it",
+      "spoken": "thing-kə-vit",
+      "ar": "وصل صوت «k» في «think» بكلمة «of» ثم ربط صوت «v» بكلمة «it».",
+      "phonetic": "ثِنكِڤِت"
+    },
+    {
+      "written": "starts off",
+      "spoken": "start-sof",
+      "ar": "نقل صوت «s» من نهاية «starts» ليفتتح كلمة «off» بسلاسة.",
+      "phonetic": "ستارتسوف"
+    },
+    {
+      "written": "figure out",
+      "spoken": "fi-gyər-owt",
+      "ar": "ربط صوت «r» في نهاية «figure» مباشرة ببداية «out» كمقطع واحد.",
+      "phonetic": "فِگيَراوت"
+    },
+    {
+      "written": "freeing up",
+      "spoken": "free-ying-uhp",
+      "ar": "وصل نهاية «freeing» بسلاسة مع «up» دون وقفة فاصلة.",
+      "phonetic": "فريِنگَب"
+    }
+  ],
+  "tags": [
+    "technology",
+    "llm",
+    "ai",
+    "gpt",
+    "transformer",
+    "machine-learning"
+  ],
+  "lines": [
+    {
+      "start": 0.19,
+      "end": 3.13,
+      "en": "GPT, or Generative Pre-trained Transformer,",
+      "ar": "يُعدّ «GPT»، أو المحوّل التوليدي المدرَّب مسبقاً،",
+      "note": "«GPT» اختصار يصف طبيعة النموذج ومعماريته وتدريبه.",
+      "words": [
+        {
+          "en": "GPT",
+          "ar": "نموذج «GPT»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جي بي تي",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "Generative Pre-trained Transformer",
+          "ar": "المحوّل التوليدي المدرَّب مسبقاً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "جِنَرَتِڤ بري تريند ترانسفورمَر",
+          "note": "الاسم الكامل لاختصار «GPT» الذي يصف معمارية وتدريب النموذج.",
+          "arMatch": "المحوّل التوليدي المدرَّب مسبقاً"
+        }
+      ]
+    },
+    {
+      "start": 3.13,
+      "end": 10.78,
+      "en": "is a large language model, or an LLM, that can generate human-like text.",
+      "ar": "نموذجاً لغوياً كبيراً، أو «LLM»، يستطيع توليد نص شبيه بالبشر.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "large language model",
+          "ar": "نموذج لغوي كبير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لارج لانگويج مودِل",
+          "note": "نموذج ذكاء اصطناعي مدرَّب على نصوص ضخمة لفهم اللغة وتوليدها.",
+          "arMatch": "نموذجاً لغوياً كبيراً"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "نموذج لغوي كبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": "نوع من أنظمة الذكاء الاصطناعي المدرّب على كميات ضخمة من النصوص لفهم اللغة وتوليدها."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "generate",
+          "ar": "توليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جِنَريت",
+          "note": ""
+        },
+        {
+          "en": "human-like",
+          "ar": "شبيه بالبشر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هيومَن لايك",
+          "note": "صفة مركّبة تعني يشبه أسلوب البشر الطبيعي في الكتابة والتعبير.",
+          "arMatch": "شبيه بالبشر"
+        },
+        {
+          "en": "text",
+          "ar": "نص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 10.78,
+      "end": 15.01,
+      "en": "And I've been using GPT in its various forms for years.",
+      "ar": "وقد كنت أستخدم «GPT» بأشكاله المتعدّدة منذ سنوات.",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "I've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيڤ",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "كنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "using",
+          "ar": "أستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "GPT",
+          "ar": "جي بي تي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جي بي تي",
+          "note": "عائلة من النماذج اللغوية التوليدية الكبيرة طورتها شركة أوبن إيه آي."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "various",
+          "ar": "المتعدّدة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤيريَس",
+          "note": "صفة رسمية تعني متنوّع أو متعدّد الأشكال والإصدارات.",
+          "arMatch": "المتعدّدة"
+        },
+        {
+          "en": "forms",
+          "ar": "أشكاله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورمز",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "منذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "years",
+          "ar": "سنوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ييرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 15.12,
+      "end": 18.95,
+      "en": "In this video, we are going to, number one,",
+      "ar": "في هذا الفيديو، سوف نقوم أولاً",
+      "note": "",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِديو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "نكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوينگ تو",
+          "note": "صيغة مستقبلية شائعة لعرض خطوات أو محاور الدرس."
+        },
+        {
+          "en": "number one",
+          "ar": "أولاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نَمبَر وَن",
+          "note": "عبارة ترقيم شائعة لتقديم النقطة الأولى في الشرح."
+        }
+      ]
+    },
+    {
+      "start": 18.95,
+      "end": 22.43,
+      "en": "ask what is an LLM.",
+      "ar": "بالسؤال: ما هو النموذج اللغوي الكبير «LLM»؟",
+      "note": "",
+      "words": [
+        {
+          "en": "ask",
+          "ar": "نسأل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آسك",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "نموذج لغوي كبير «LLM»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 22.54,
+      "end": 26.72,
+      "en": "Number two, we are going to describe how they work.",
+      "ar": "ثانياً، سوف نصف كيف تعمل هذه النماذج.",
+      "note": "لاحظ أنّ «they» تعود هنا على النماذج غير العاقلة فتُترجم «هي».",
+      "words": [
+        {
+          "en": "Number two",
+          "ar": "ثانياً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نَمبَر تو",
+          "note": "عبارة ترقيم شائعة للانتقال إلى المحور الثاني."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "نكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوينگ تو",
+          "note": "صيغة مستقبلية شائعة لعرض خطوات أو محاور الدرس."
+        },
+        {
+          "en": "describe",
+          "ar": "نصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكرايب",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "work",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 26.79,
+      "end": 29.67,
+      "en": "And then number three, we're going to ask",
+      "ar": "وثالثاً، سوف نسأل",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "number three",
+          "ar": "ثالثاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نَمبَر ثري",
+          "note": "عبارة ترقيم شائعة لتقديم المحور الثالث والأخير."
+        },
+        {
+          "en": "we're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوينگ تو",
+          "note": "صيغة مستقبلية شائعة لعرض خطوات أو محاور الدرس."
+        },
+        {
+          "en": "ask",
+          "ar": "نسأل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آسك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 29.67,
+      "end": 32.31,
+      "en": "what are the business applications of LLMs.",
+      "ar": "ما هي تطبيقات الأعمال للنماذج اللغوية الكبيرة «LLMs»؟",
+      "note": "",
+      "words": [
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "business applications",
+          "ar": "تطبيقات الأعمال",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بِزنِس آبلِكيشِنز",
+          "note": "الاستخدامات العملية للتقنية داخل الشركات والمؤسّسات.",
+          "arMatch": "تطبيقات الأعمال"
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة «LLMs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 32.31,
+      "end": 36.42,
+      "en": "So let's start with number one: what is a large language model?",
+      "ar": "لذا دعنا نبدأ بالنقطة الأولى: ما هو النموذج اللغوي الكبير؟",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "start with",
+          "ar": "نبدأ بالمحور الأول",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ستارت وِذ",
+          "note": "فعل مركّب شائع لافتتاح الشرح بأول موضوع."
+        },
+        {
+          "en": "number one",
+          "ar": "أولاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نَمبَر وَن",
+          "note": "عبارة ترقيم شائعة لتقديم النقطة الأولى في الشرح."
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "large language model",
+          "ar": "نموذج لغوي كبير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لارج لانگويج مودِل",
+          "note": "نموذج ذكاء اصطناعي مدرَّب على نصوص ضخمة لفهم اللغة وتوليدها."
+        }
+      ]
+    },
+    {
+      "start": 36.51,
+      "end": 44.31,
+      "en": "Well, a large language model is an instance of something else",
+      "ar": "حسناً، النموذج اللغوي الكبير هو مثال من شيء آخر",
+      "note": "«instance» مصطلح تقني يعني حالة أو نموذجاً فرعياً من فئة أوسع.",
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "large language model",
+          "ar": "نموذج لغوي كبير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لارج لانگويج مودِل",
+          "note": "نموذج ذكاء اصطناعي مدرَّب على نصوص ضخمة لفهم اللغة وتوليدها."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "instance",
+          "ar": "مثال",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنستَنس",
+          "note": "مصطلح تقني يُقصد به حالة فردية أو تطبيق خاصّ ينتمي إلى فئة أعمّ.",
+          "arMatch": "مثال"
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        },
+        {
+          "en": "else",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 44.31,
+      "end": 47.25,
+      "en": "called a foundation model.",
+      "ar": "يُسمّى النموذج الأساسي.",
+      "note": "",
+      "words": [
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "foundation model",
+          "ar": "نموذج أساسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فاونديشِن مودِل",
+          "note": "نموذج ذكاء اصطناعي عامّ يُدرَّب على بيانات ضخمة ليُكيَّف لاحقاً لمهام متعدّدة.",
+          "arMatch": "النموذج الأساسي"
+        }
+      ]
+    },
+    {
+      "start": 49.2,
+      "end": 52.97,
+      "en": "Now, foundation models are pre-trained on large amounts",
+      "ar": "الآن، النماذج الأساسية مدرَّبة مسبقاً على كميات ضخمة",
+      "note": "«pre-trained» تعني أنّ النموذج دُرّب مسبقاً على بيانات واسعة.",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "foundation models",
+          "ar": "النماذج الأساسية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فاونديشِن مودِلز",
+          "note": "نماذج ذكاء اصطناعي واسعة النطاق تشكّل أساساً لتطبيقات متنوّعة."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "pre-trained",
+          "ar": "مدرَّبة مسبقاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بري تريند",
+          "note": "صفة تقنية تعني أنّ النموذج دُرّب مسبقاً على بيانات عامة هائلة.",
+          "arMatch": "مدرَّبة مسبقاً"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "large",
+          "ar": "ضخمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        },
+        {
+          "en": "amounts",
+          "ar": "كميات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَماونتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 52.97,
+      "end": 55.54,
+      "en": "of unlabeled and self-supervised data,",
+      "ar": "من البيانات غير المُصنَّفة وذاتية الإشراف،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "unlabeled",
+          "ar": "غير مُصنَّفة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَنليبِلد",
+          "note": "بيانات خام لا تحمل وسوماً أو إجابات أعدّها البشر مسبقاً.",
+          "arMatch": "غير المُصنَّفة"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "self-supervised data",
+          "ar": "بيانات ذاتية الإشراف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِلف سوبَرڤايزد ديتا",
+          "note": "بيانات يتعلّم منها النموذج تلقائياً دون الحاجة لتصنيف بشري يدوي.",
+          "arMatch": "ذاتية الإشراف"
+        }
+      ]
+    },
+    {
+      "start": 55.54,
+      "end": 58.52,
+      "en": "meaning the model learns from patterns in the data",
+      "ar": "ما يعني أنّ النموذج يتعلّم من الأنماط الموجودة في البيانات",
+      "note": "",
+      "words": [
+        {
+          "en": "meaning",
+          "ar": "ما يعني أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "learns",
+          "ar": "يتعلّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليرنز",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "patterns",
+          "ar": "الأنماط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "باتَرنز",
+          "note": "التكرارات والعلاقات الإحصائية التي يستخلصها النموذج من النصوص.",
+          "arMatch": "الأنماط"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 58.52,
+      "end": 61.49,
+      "en": "in a way that produces generalizable and adaptable output.",
+      "ar": "بطريقة تنتج مخرجات قابلة للتعميم وقابلة للتكيّف.",
+      "note": "«generalizable» و«adaptable» تصفان مرونة النموذج مع مهام جديدة.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "produces",
+          "ar": "تنتج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَديوسِز",
+          "note": ""
+        },
+        {
+          "en": "generalizable",
+          "ar": "قابلة للتعميم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "جِنَرَلايزَبِل",
+          "note": "صفة تعني إمكانية تطبيق المعرفة المكتسبة على حالات جديدة لم يرها النموذج.",
+          "arMatch": "قابلة للتعميم"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "adaptable",
+          "ar": "قابلة للتكيّف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَدابتَبِل",
+          "note": "صفة تعني القدرة على التعديل والملاءمة لمهام وسياقات مختلفة.",
+          "arMatch": "قابلة للتكيّف"
+        },
+        {
+          "en": "output",
+          "ar": "مخرجات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوتبوت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 61.49,
+      "end": 65.59,
+      "en": "And large language models are instances of foundation models",
+      "ar": "والنماذج اللغوية الكبيرة هي أمثلة من النماذج الأساسية",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "large language models",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لارج لانگويج مودِلز",
+          "note": "نماذج ذكاء اصطناعي ضخمة متخصّصة في معالجة النصوص وتوليدها."
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "instances",
+          "ar": "أمثلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستَنسِز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "foundation models",
+          "ar": "النماذج الأساسية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فاونديشِن مودِلز",
+          "note": "نماذج ذكاء اصطناعي واسعة النطاق تشكّل أساساً لتطبيقات متنوّعة."
+        }
+      ]
+    },
+    {
+      "start": 65.59,
+      "end": 69.31,
+      "en": "applied specifically to text and text like things.",
+      "ar": "مطبَّقة تحديداً على النصوص والأشياء الشبيهة بالنصوص.",
+      "note": "",
+      "words": [
+        {
+          "en": "applied",
+          "ar": "مطبَّقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلايد",
+          "note": ""
+        },
+        {
+          "en": "specifically",
+          "ar": "تحديداً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبِسِفِكلي",
+          "note": "ظرف يُستخدم لتضييق النطاق وتحديد المجال المقصود بدقّة.",
+          "arMatch": "تحديداً"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "text",
+          "ar": "النصوص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكست",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "text like things",
+          "ar": "أشياء شبيهة بالنصوص",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِكست لايك ثِنگز",
+          "note": "عبارة وصفية تشير لأنماط نصّية أخرى مثل الشيفرات البرمجية."
+        }
+      ]
+    },
+    {
+      "start": 69.38,
+      "end": 71.39,
+      "en": "I'm talking about things like code.",
+      "ar": "أنا أتحدّث عن أشياء مثل الشيفرة البرمجية.",
+      "note": "",
+      "words": [
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيم",
+          "note": ""
+        },
+        {
+          "en": "talking",
+          "ar": "أتحدّث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توكِنگ",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "أشياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة البرمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 71.84,
+      "end": 76.33,
+      "en": "Now, large language models are trained on large data sets of texts,",
+      "ar": "والآن، تُدرَّب النماذج اللغوية الكبيرة على مجموعات بيانات ضخمة من النصوص،",
+      "note": "",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "large language models",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لارج لانگويج مودِلز",
+          "note": "نماذج ذكاء اصطناعي ضخمة متخصّصة في معالجة النصوص وتوليدها."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "trained",
+          "ar": "مدرَّبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تريند",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "large",
+          "ar": "ضخمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        },
+        {
+          "en": "data sets",
+          "ar": "مجموعات بيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديتا سِتس",
+          "note": "مجموعات منظّمة من النصوص أو السجلات تُستخدم لتدريب النماذج.",
+          "arMatch": "مجموعات بيانات"
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "texts",
+          "ar": "النصوص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكستس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 76.33,
+      "end": 78.77,
+      "en": "such as books, articles, and conversations.",
+      "ar": "مثل الكتب، والمقالات، والمحادثات.",
+      "note": "",
+      "words": [
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "عبارة ربط شائعة لتقديم أمثلة توضيحية داخل الجملة."
+        },
+        {
+          "en": "books",
+          "ar": "الكتب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوكس",
+          "note": ""
+        },
+        {
+          "en": "articles",
+          "ar": "المقالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرتِكِلز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "conversations",
+          "ar": "المحادثات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونڤَرسَيشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 78.77,
+      "end": 81.6,
+      "en": "And look, when we say large,",
+      "ar": "وانظر، عندما نقول كبيرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "look",
+          "ar": "انظر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوك",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "say",
+          "ar": "نقول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "large",
+          "ar": "كبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 81.6,
+      "end": 84.94,
+      "en": "these models can be tens of gigabytes in size",
+      "ar": "يمكن أن تبلغ هذه النماذج عشرات الغيغابايتات من حيث الحجم",
+      "note": "",
+      "words": [
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تبلغ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "tens of gigabytes",
+          "ar": "عشرات الغيغابايتات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تِنز أَڤ گِگَبايتس",
+          "note": "مقياس يوضّح الحجم التخزيني الكبير لملفات النموذج نفسه.",
+          "arMatch": "عشرات الغيغابايتات"
+        },
+        {
+          "en": "in size",
+          "ar": "من حيث الحجم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن سايز",
+          "note": "عبارة تُستخدم لتحديد السعة التخزينية أو الأبعاد الرقمية."
+        }
+      ]
+    },
+    {
+      "start": 84.94,
+      "end": 87.95,
+      "en": "and trained on enormous amounts of text data.",
+      "ar": "وتُدرَّب على كميات هائلة من البيانات النصّية.",
+      "note": "«enormous» صفة قوية تبرز الضخامة الاستثنائية لحجم البيانات.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "trained",
+          "ar": "مدرَّبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تريند",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "enormous",
+          "ar": "هائلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنورمَس",
+          "note": "صفة قوية تُستخدم لوصف حجم أو مقدار ضخم يفوق المعتاد بكثير.",
+          "arMatch": "هائلة"
+        },
+        {
+          "en": "amounts",
+          "ar": "كميات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَماونتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "text data",
+          "ar": "بيانات نصّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِكست ديتا",
+          "note": "نصوص مكتوبة ومجموعات لغوية تُستخدم في تدريب النماذج."
+        }
+      ]
+    },
+    {
+      "start": 87.95,
+      "end": 90.99,
+      "en": "We're talking potentially petabytes of data here.",
+      "ar": "نحن نتحدّث ربّما عن بيتابايتات من البيانات هنا.",
+      "note": "",
+      "words": [
+        {
+          "en": "We're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "talking",
+          "ar": "نتحدّث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توكِنگ",
+          "note": ""
+        },
+        {
+          "en": "potentially",
+          "ar": "ربّما",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَوتِنشَلي",
+          "note": "ظرف رسمي يعني على نحو محتمل أو قد يصل إلى هذا الحدّ.",
+          "arMatch": "ربّما"
+        },
+        {
+          "en": "petabytes",
+          "ar": "بيتابايتات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِتَبايتس",
+          "note": "وحدة قياس تخزينية هائلة تساوي نحو مليون غيغابايت.",
+          "arMatch": "بيتابايتات"
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 91.17,
+      "end": 96.67,
+      "en": "So to put that into perspective, a text file that is, let's say,",
+      "ar": "لذا لكي نضع ذلك في سياقه، فإنّ ملفاً نصّياً بحجم، لنقل،",
+      "note": "«put that into perspective» تعبير رائع لتبسيط الأرقام الضخمة.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "put that into perspective",
+          "ar": "نضع ذلك في سياقه",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "بوت ذات إِنتو بَرسبِكتِڤ",
+          "note": "تعبير اصطلاحي يعني تقريب رقم ضخم بمثال ملموس لتسهيل تصوّره.",
+          "arMatch": "نضع ذلك في سياقه"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "text file",
+          "ar": "ملف نصّي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِكست فايل",
+          "note": "ملف حاسوبي يحتوي على نصوص مكتوبة فقط دون وسائط ثقيلة."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "let's say",
+          "ar": "لنقل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "لِتس سي",
+          "note": "تعبير محادثة شائع لتقديم رقم أو مثال افتراضي للتقريب."
+        }
+      ]
+    },
+    {
+      "start": 96.67,
+      "end": 104.64,
+      "en": "one gigabyte in size, that can store about 178 million words.",
+      "ar": "غيغابايت واحد، يمكنه تخزين نحو 178 مليون كلمة.",
+      "note": "",
+      "words": [
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "gigabyte",
+          "ar": "غيغابايت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِگَبايت",
+          "note": ""
+        },
+        {
+          "en": "in size",
+          "ar": "من حيث الحجم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن سايز",
+          "note": "عبارة تُستخدم لتحديد السعة التخزينية أو الأبعاد الرقمية."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "store",
+          "ar": "تخزين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستور",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "178",
+          "ar": "178",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن هَندرِد سِڤِنتي إيت",
+          "note": ""
+        },
+        {
+          "en": "million",
+          "ar": "مليون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِليَن",
+          "note": ""
+        },
+        {
+          "en": "words",
+          "ar": "كلمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِردز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 104.85,
+      "end": 107.31,
+      "en": "A lot of words just in one GB.",
+      "ar": "الكثير من الكلمات في غيغابايت «GB» واحد فقط.",
+      "note": "",
+      "words": [
+        {
+          "en": "A lot of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "عبارة شائعة للتعبير عن كمية أو عدد كبير جداً."
+        },
+        {
+          "en": "words",
+          "ar": "الكلمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِردز",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "GB",
+          "ar": "غيغابايت «GB»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جي بي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 107.34,
+      "end": 111.16,
+      "en": "And how many gigabytes are in a petabyte?",
+      "ar": "وكم غيغابايت يوجد في البيتابايت الواحد؟",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "كم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "gigabytes",
+          "ar": "غيغابايت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِگَبايتس",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "petabyte",
+          "ar": "بيتابايت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتَبايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 111.81,
+      "end": 116.61,
+      "en": "Well, it's about 1 million.",
+      "ar": "حسناً، إنّه نحو 1 مليون.",
+      "note": "",
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "1",
+          "ar": "1",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "million",
+          "ar": "مليون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِليَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 117.57,
+      "end": 119.4,
+      "en": "Yeah, that's truly a lot of text.",
+      "ar": "نعم، ذلك حقّاً الكثير من النصوص.",
+      "note": "",
+      "words": [
+        {
+          "en": "Yeah",
+          "ar": "نعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يا",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "truly",
+          "ar": "حقّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترولي",
+          "note": ""
+        },
+        {
+          "en": "a lot of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت أَڤ",
+          "note": "عبارة شائعة للتعبير عن كمية أو عدد كبير جداً."
+        },
+        {
+          "en": "text",
+          "ar": "النصوص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 119.4,
+      "end": 122.18,
+      "en": "So LLMs are also among the biggest models",
+      "ar": "لذا تُعدّ النماذج اللغوية الكبيرة «LLMs» أيضاً من بين أكبر النماذج",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة «LLMs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "among",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَمَنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "biggest",
+          "ar": "أكبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگِست",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 122.18,
+      "end": 124.13,
+      "en": "when it comes to parameter count.",
+      "ar": "عندما يتعلّق الأمر بعدد المُعامِلات.",
+      "note": "«when it comes to» من أكثر عبارات الانتقال شيوعاً في الإنجليزية.",
+      "words": [
+        {
+          "en": "when it comes to",
+          "ar": "عندما يتعلّق الأمر بمسألة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "وِن إِت كَمز تو",
+          "note": "تعبير شائع لتوجيه الحديث نحو جانب محدّد من الموضوع.",
+          "arMatch": "عندما يتعلّق الأمر"
+        },
+        {
+          "en": "parameter count",
+          "ar": "عدد المُعامِلات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بَرامِتَر كاونت",
+          "note": "إجمالي الأوزان والقيم الداخلية التي تحدّد قدرة النموذج وتعقيده.",
+          "arMatch": "عدد المُعامِلات"
+        }
+      ]
+    },
+    {
+      "start": 124.54,
+      "end": 128.32,
+      "en": "A parameter is a value the model can change independently as it learns,",
+      "ar": "فالمُعامِل هو قيمة يمكن للنموذج تغييرها بشكل مستقلّ بينما يتعلّم،",
+      "note": "«independently» تشير إلى تعديل الأوزان تلقائياً دون تدخّل بشري.",
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "parameter",
+          "ar": "مُعامِل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرامِتَر",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤاليو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تغييرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينج",
+          "note": ""
+        },
+        {
+          "en": "independently",
+          "ar": "بشكل مستقلّ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِندِبِندَنتلي",
+          "note": "ظرف يعني ذاتياً وبمعزل عن التدخّل اليدوي المباشر.",
+          "arMatch": "بشكل مستقلّ"
+        },
+        {
+          "en": "as",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "learns",
+          "ar": "يتعلّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليرنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 128.35,
+      "end": 131.41,
+      "en": "and the more parameters the model has, the more complex it can be.",
+      "ar": "وكلّما امتلك النموذج مُعامِلات أكثر، زاد التعقيد الذي يمكنه بلوغه.",
+      "note": "تركيب «the more ..., the more ...» يعبّر عن العلاقة الطردية.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "parameters",
+          "ar": "المُعامِلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرامِتَرز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "الأكثر تعقيداً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كومبلِكس",
+          "note": "صفة تشير إلى قدرة النموذج على استيعاب علاقات لغوية دقيقة ومتشابكة.",
+          "arMatch": "التعقيد"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 131.41,
+      "end": 137.06,
+      "en": "GPT-3, for example, is pre-trained on a corpus",
+      "ar": "فعلى سبيل المثال، نموذج «GPT-3» مدرَّب مسبقاً على مجموعة نصوص",
+      "note": "«corpus» كلمة أكاديمية ولغوية تعني مدوّنة أو مجموعة نصوص ضخمة.",
+      "words": [
+        {
+          "en": "GPT-3",
+          "ar": "نموذج «GPT-3»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جي بي تي ثري",
+          "note": ""
+        },
+        {
+          "en": "for example",
+          "ar": "على سبيل المثال",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فور إِگزامبِل",
+          "note": "عبارة ربط لتقديم حالة عملية توضّح الفكرة النظرية."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "pre-trained",
+          "ar": "مدرَّبة مسبقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بري تريند",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "corpus",
+          "ar": "مجموعة نصوص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوربَس",
+          "note": "مصطلح لغوي وحاسوبي يعني مدوّنة نصّية ضخمة تُستخدم للتحليل أو التدريب.",
+          "arMatch": "مجموعة نصوص"
+        }
+      ]
+    },
+    {
+      "start": 137.06,
+      "end": 140.54,
+      "en": "of actually 45 terabytes of data,",
+      "ar": "تبلغ فعلياً 45 تيرابايت من البيانات،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتشوالي",
+          "note": ""
+        },
+        {
+          "en": "45",
+          "ar": "45",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورتي فايف",
+          "note": ""
+        },
+        {
+          "en": "terabytes",
+          "ar": "تيرابايت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِرَبايتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 140.6,
+      "end": 145.12,
+      "en": "and it uses 175 billion ML parameters.",
+      "ar": "ويستخدم 175 مليار مُعامِل تعلّم آلي.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": ""
+        },
+        {
+          "en": "175",
+          "ar": "175",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن هَندرِد سِڤِنتي فايف",
+          "note": ""
+        },
+        {
+          "en": "billion",
+          "ar": "مليار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِليَن",
+          "note": ""
+        },
+        {
+          "en": "ML parameters",
+          "ar": "مُعامِل تعلّم آلي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِم إِل بَرامِتَرز",
+          "note": "المُعامِلات الرقمية الداخلية المستخدمة في نماذج التعلّم الآلي.",
+          "arMatch": "مُعامِل تعلّم آلي"
+        }
+      ]
+    },
+    {
+      "start": 145.33,
+      "end": 148.3,
+      "en": "All right, so how do they work?",
+      "ar": "حسناً، إذاً كيف تعمل هذه النماذج؟",
+      "note": "",
+      "words": [
+        {
+          "en": "All right",
+          "ar": "حسناً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أول رايت",
+          "note": "عبارة انتقالية طبيعية للانتقال من محور إلى آخر في الشرح."
+        },
+        {
+          "en": "so",
+          "ar": "إذاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "work",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 148.3,
+      "end": 154.37,
+      "en": "Well, we can think of it like this: LLM equals three things:",
+      "ar": "حسناً، يمكننا التفكير في الأمر هكذا: النموذج اللغوي الكبير «LLM» يساوي ثلاثة أشياء:",
+      "note": "",
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "think of",
+          "ar": "نفكّر في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ثِنك أَڤ",
+          "note": "فعل مركّب يعني تصوّر مفهوم معقّد بصورة مبسّطة."
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "نموذج لغوي كبير «LLM»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        },
+        {
+          "en": "equals",
+          "ar": "يساوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيكوَلز",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "أشياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 154.37,
+      "end": 164.25,
+      "en": "data, architecture, and lastly, we can think of it as training.",
+      "ar": "البيانات، والمعمارية، وأخيراً، يمكننا التفكير في العنصر الثالث كالتدريب.",
+      "note": "",
+      "words": [
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "architecture",
+          "ar": "المعمارية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آركِتِكتشَر",
+          "note": "البنية الهندسية الداخلية التي تحدّد كيف يعالج النموذج البيانات.",
+          "arMatch": "المعمارية"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "lastly",
+          "ar": "أخيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاستلي",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "think of",
+          "ar": "نفكّر في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ثِنك أَڤ",
+          "note": "فعل مركّب يعني تصوّر مفهوم معقّد بصورة مبسّطة."
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بصفته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "training",
+          "ar": "التدريب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 164.25,
+      "end": 167.81,
+      "en": "Those three things are really the components of an LLM.",
+      "ar": "تلك الأشياء الثلاثة هي حقّاً مكوّنات النموذج اللغوي الكبير «LLM».",
+      "note": "",
+      "words": [
+        {
+          "en": "Those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "أشياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "components",
+          "ar": "مكوّنات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبونِنتس",
+          "note": "العناصر الأساسية التي يتشكّل منها النظام المتكامل.",
+          "arMatch": "مكوّنات"
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "نموذج لغوي كبير «LLM»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 167.85,
+      "end": 171.63,
+      "en": "Now, we've already discussed the enormous amounts of text data",
+      "ar": "والآن، لقد ناقشنا بالفعل الكميات الهائلة من البيانات النصّية",
+      "note": "",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "already",
+          "ar": "بالفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولرِدي",
+          "note": ""
+        },
+        {
+          "en": "discussed",
+          "ar": "ناقشنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكَست",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "enormous",
+          "ar": "هائلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنورمَس",
+          "note": ""
+        },
+        {
+          "en": "amounts",
+          "ar": "كميات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَماونتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "text data",
+          "ar": "بيانات نصّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِكست ديتا",
+          "note": "نصوص مكتوبة ومجموعات لغوية تُستخدم في تدريب النماذج."
+        }
+      ]
+    },
+    {
+      "start": 171.63,
+      "end": 173.6,
+      "en": "that goes into these things.",
+      "ar": "التي تدخل في بناء هذه النماذج.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "goes",
+          "ar": "تدخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گوز",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "أشياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 173.85,
+      "end": 178.07,
+      "en": "As for the architecture, this is a neural network,",
+      "ar": "أمّا بالنسبة إلى المعمارية، فهذه شبكة عصبية،",
+      "note": "«As for» أداة انتقال أنيقة لفتح محور جديد في العرض.",
+      "words": [
+        {
+          "en": "As for",
+          "ar": "أمّا بالنسبة إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "آز فور",
+          "note": "عبارة انتقالية تُستخدم للانتقال إلى العنصر التالي في التعداد.",
+          "arMatch": "أمّا بالنسبة إلى"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "architecture",
+          "ar": "المعمارية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آركِتِكتشَر",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "neural network",
+          "ar": "شبكة عصبية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نيورَل نِتوِرك",
+          "note": "بنية حاسوبية مستوحاة من الدماغ تعالج البيانات عبر طبقات مترابطة.",
+          "arMatch": "شبكة عصبية"
+        }
+      ]
+    },
+    {
+      "start": 178.07,
+      "end": 181.89,
+      "en": "and for GPT, that is a Transformer.",
+      "ar": "وبالنسبة إلى نموذج «GPT»، فهي محوّل «Transformer».",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "بالنسبة إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "GPT",
+          "ar": "جي بي تي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جي بي تي",
+          "note": "عائلة من النماذج اللغوية التوليدية الكبيرة طورتها شركة أوبن إيه آي."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "Transformer",
+          "ar": "محوّل «Transformer»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترانسفورمَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 183.75,
+      "end": 187.76,
+      "en": "And the Transformer architecture enables the model to handle sequences of data",
+      "ar": "وتمكّن معمارية المحوّل النموذج من التعامل مع تسلسلات البيانات",
+      "note": "«sequences of data» تعني بيانات مرتّبة تسلسلياً كالكلمات والأسطر.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Transformer architecture",
+          "ar": "معمارية المحوّل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ترانسفورمَر آركِتِكتشَر",
+          "note": "البنية الهندسية الثورية التي تعتمد على آلية الانتباه لفهم التسلسلات.",
+          "arMatch": "معمارية المحوّل"
+        },
+        {
+          "en": "enables",
+          "ar": "تمكّن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنيبِلز",
+          "note": "فعل رسمي يعني يمنح القدرة أو يتيح للنظام أداء وظيفة معيّنة.",
+          "arMatch": "تمكّن"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "handle",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندِل",
+          "note": ""
+        },
+        {
+          "en": "sequences",
+          "ar": "تسلسلات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سيكوَنسِز",
+          "note": "سلاسل مرتّبة من العناصر حيث يؤثّر ترتيب كلّ عنصر في المعنى.",
+          "arMatch": "تسلسلات"
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 187.76,
+      "end": 189.91,
+      "en": "like sentences or lines of code.",
+      "ar": "مثل الجمل أو أسطر الشيفرة البرمجية.",
+      "note": "",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "sentences",
+          "ar": "الجمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنتِنسِز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "lines of code",
+          "ar": "أسطر الشيفرة البرمجية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لاينز أَڤ كود",
+          "note": "التعليمات البرمجية المكتوبة سطراً تلو الآخر داخل البرامج."
+        }
+      ]
+    },
+    {
+      "start": 189.91,
+      "end": 191.54,
+      "en": "And Transformers are designed to understand",
+      "ar": "والمحوّلات مصمَّمة لفهم",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "Transformers",
+          "ar": "المحوّلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترانسفورمَرز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "designed",
+          "ar": "مصمَّمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِزايند",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "understand",
+          "ar": "لفهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 191.54,
+      "end": 193.71,
+      "en": "the context of each word in a sentence",
+      "ar": "سياق كلّ كلمة في الجملة",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "context",
+          "ar": "سياق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونتِكست",
+          "note": "المعنى المحيط بالكلمة اعتماداً على الكلمات التي تسبقها وتليها.",
+          "arMatch": "سياق"
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "word",
+          "ar": "كلمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "sentence",
+          "ar": "جملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنتِنس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 193.71,
+      "end": 197.49,
+      "en": "by considering it in relation to every other word.",
+      "ar": "عبر النظر إليها بالنسبة إلى كلّ كلمة أخرى.",
+      "note": "",
+      "words": [
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "considering",
+          "ar": "النظر إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِنسِدَرِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "in relation to",
+          "ar": "بالنسبة إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن رِليشِن تو",
+          "note": "عبارة رسمية توضّح العلاقة أو الارتباط بين عنصر وآخر.",
+          "arMatch": "بالنسبة إلى"
+        },
+        {
+          "en": "every",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "أخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "word",
+          "ar": "كلمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 197.68,
+      "end": 200.09,
+      "en": "This allows the model to build a comprehensive understanding",
+      "ar": "وهذا يتيح للنموذج بناء فهم شامل",
+      "note": "«comprehensive» كلمة أكاديمية شائعة تعني شامل ومستوعب للتفاصيل.",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "allows",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "comprehensive",
+          "ar": "شامل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كومبرِهَنسِڤ",
+          "note": "صفة رسمية تعني واسع ومكتمل يغطّي جميع الجوانب المهمّة.",
+          "arMatch": "شامل"
+        },
+        {
+          "en": "understanding",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاندِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 200.09,
+      "end": 202.62,
+      "en": "of the sentence structure and the meaning of the words within it.",
+      "ar": "لبنية الجملة ومعنى الكلمات بداخلها.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "sentence structure",
+          "ar": "بنية الجملة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِنتِنس سترَكتشَر",
+          "note": "الترتيب النحوي والمنطقي الذي تترابط به الكلمات لتكوين معنى.",
+          "arMatch": "بنية الجملة"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "meaning",
+          "ar": "معنى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينِنگ",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "words",
+          "ar": "الكلمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِردز",
+          "note": ""
+        },
+        {
+          "en": "within",
+          "ar": "بداخلها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذِن",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 203.07,
+      "end": 205.84,
+      "en": "And then this architecture is trained",
+      "ar": "وبعد ذلك تُدرَّب هذه المعمارية",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "architecture",
+          "ar": "المعمارية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آركِتِكتشَر",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "trained",
+          "ar": "تُدرَّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تريند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 205.84,
+      "end": 209.09,
+      "en": "on all of this large amount of data.",
+      "ar": "على كلّ هذه الكمية الضخمة من البيانات.",
+      "note": "",
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "large",
+          "ar": "ضخمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارج",
+          "note": ""
+        },
+        {
+          "en": "amount",
+          "ar": "الكمية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَماونت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 209.47,
+      "end": 211.21,
+      "en": "Now, during training, the model learns",
+      "ar": "والآن، أثناء التدريب، يتعلّم النموذج",
+      "note": "",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "during",
+          "ar": "أثناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديورِنگ",
+          "note": ""
+        },
+        {
+          "en": "training",
+          "ar": "التدريب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "learns",
+          "ar": "يتعلّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليرنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 211.21,
+      "end": 213.53,
+      "en": "to predict the next word in a sentence.",
+      "ar": "توقّع الكلمة التالية في الجملة.",
+      "note": "«predict the next word» هي الآلية الجوهرية لتعلّم النماذج.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "predict",
+          "ar": "توقّع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برِدِكت",
+          "note": "فعل يعني التنبّؤ بالكلمة أو النتيجة الأرجح بناءً على السياق السابق.",
+          "arMatch": "توقّع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "next",
+          "ar": "التالية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِكست",
+          "note": ""
+        },
+        {
+          "en": "word",
+          "ar": "كلمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "sentence",
+          "ar": "جملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنتِنس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 213.53,
+      "end": 216.58,
+      "en": "So, the sky is... it starts off",
+      "ar": "مثلاً، السماء تكون... يبدأ النموذج",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "مثلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "sky",
+          "ar": "السماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكاي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "starts off",
+          "ar": "يبدأ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستارتس أوف",
+          "note": "فعل مركّب يعني ينطلق في البداية من حالة أولية بسيطة.",
+          "arMatch": "يبدأ"
+        }
+      ]
+    },
+    {
+      "start": 216.58,
+      "end": 220.96,
+      "en": "with a, with a random guess: the sky is bug.",
+      "ar": "بتخمين عشوائي: السماء تكون حشرة.",
+      "note": "كرّر المتحدّث «with a» بشكل عفوي طبيعي أثناء التفكير في المثال.",
+      "words": [
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "random guess",
+          "ar": "تخمين عشوائي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "راندَم گِس",
+          "note": "اختيار غير مبني على خبرة قبل أن يتعلّم النموذج الأنماط الصحيحة.",
+          "arMatch": "بتخمين عشوائي"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "sky",
+          "ar": "السماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكاي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "bug",
+          "ar": "حشرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 220.96,
+      "end": 225.57,
+      "en": "Um, but with each iteration, the model adjusts its internal parameters",
+      "ar": "أمم، لكن مع كلّ تكرار، يعدّل النموذج مُعامِلاته الداخلية",
+      "note": "«iteration» مصطلح تقني أساسي يعني دورة أو محاولة متكرّرة للتحسين.",
+      "words": [
+        {
+          "en": "Um",
+          "ar": "أمم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَم",
+          "note": ""
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "iteration",
+          "ar": "تكرار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِتَريشِن",
+          "note": "دورة تدريبية متكرّرة يختبر فيها النموذج توقّعه ويصحّح خطأه.",
+          "arMatch": "تكرار"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "adjusts",
+          "ar": "يعدّل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَجَستس",
+          "note": "فعل يعني يضبط أو يغيّر القيم بدقّة لتحسين الأداء.",
+          "arMatch": "يعدّل"
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "internal parameters",
+          "ar": "مُعامِلاته الداخلية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنتيرنَل بَرامِتَرز",
+          "note": "الأوزان الرقمية داخل النموذج التي تُعدَّل باستمرار أثناء التدريب.",
+          "arMatch": "مُعامِلاته الداخلية"
+        }
+      ]
+    },
+    {
+      "start": 225.57,
+      "end": 230.24,
+      "en": "to reduce the difference between its predictions and the actual outcomes.",
+      "ar": "لتقليل الفرق بين توقّعاته والنتائج الفعلية.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "reduce",
+          "ar": "لتقليل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِديوس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "difference",
+          "ar": "الفرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنس",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "predictions",
+          "ar": "توقّعاته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِدِكشِنز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "actual outcomes",
+          "ar": "النتائج الفعلية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "آكتشوال آوتكَمز",
+          "note": "الكلمات أو القيم الحقيقية التي يُقارَن بها توقّع النموذج.",
+          "arMatch": "النتائج الفعلية"
+        }
+      ]
+    },
+    {
+      "start": 230.48,
+      "end": 233.76,
+      "en": "The model keeps doing this, gradually improving its word predictions",
+      "ar": "ويستمرّ النموذج بفعل ذلك، محسّناً توقّعات الكلمات تدريجياً",
+      "note": "«gradually» تعني بالتدريج خطوة بعد خطوة عبر ملايين التكرارات.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "keeps",
+          "ar": "يستمرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيبس",
+          "note": ""
+        },
+        {
+          "en": "doing",
+          "ar": "بفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دوِنگ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "gradually",
+          "ar": "تدريجياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گراجوالي",
+          "note": "ظرف يعني على مراحل متدرّجة وليس دفعةً واحدة.",
+          "arMatch": "تدريجياً"
+        },
+        {
+          "en": "improving",
+          "ar": "بتحسين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبروڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "word predictions",
+          "ar": "توقّعات الكلمات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِرد برِدِكشِنز",
+          "note": "الكلمات التي يخمنها النموذج كأفضل تكملة للسياق الحالي."
+        }
+      ]
+    },
+    {
+      "start": 233.87,
+      "end": 237.89,
+      "en": "until it can reliably generate coherent sentences.",
+      "ar": "حتى يستطيع توليد جمل متماسكة بموثوقية.",
+      "note": "«coherent» صفة متقدّمة تعني مترابط المعنى ومنطقي الصياغة.",
+      "words": [
+        {
+          "en": "until",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنتِل",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "reliably",
+          "ar": "بموثوقية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِلايَبلي",
+          "note": "ظرف يعني بثبات ودقّة يمكن الاعتماد عليهما باستمرار.",
+          "arMatch": "بموثوقية"
+        },
+        {
+          "en": "generate",
+          "ar": "توليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جِنَريت",
+          "note": ""
+        },
+        {
+          "en": "coherent",
+          "ar": "متماسكة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوهيرَنت",
+          "note": "صفة تصف النص الواضح المترابط الذي تتسق أفكاره وكلماته.",
+          "arMatch": "متماسكة"
+        },
+        {
+          "en": "sentences",
+          "ar": "جمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنتِنسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 237.91,
+      "end": 242.64,
+      "en": "Forget about bug, it can figure out it's blue.",
+      "ar": "انسَ أمر الحشرة، إذ يمكنه أن يستنتج أنها زرقاء.",
+      "note": "«figure out» فعل مركّب يومي وعملي يعني يكتشف أو يستنتج.",
+      "words": [
+        {
+          "en": "Forget about",
+          "ar": "انسَ أمر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فورگِت أَباوت",
+          "note": "فعل مركّب يُستخدم بأسلوب حيوي لاستبعاد مثال خاطئ سابق."
+        },
+        {
+          "en": "bug",
+          "ar": "حشرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "figure out",
+          "ar": "يستنتج",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فِگيَر آوت",
+          "note": "فعل مركّب شائع يعني يكتشف الحلّ أو يصل إلى الإجابة الصحيحة.",
+          "arMatch": "يستنتج"
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "blue",
+          "ar": "زرقاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 242.67,
+      "end": 247.49,
+      "en": "Now, the model can be fine-tuned on a smaller, more specific data set.",
+      "ar": "والآن، يمكن ضبط النموذج بدقّة على مجموعة بيانات أصغر وأكثر تحديداً.",
+      "note": "«fine-tuned» مصطلح جوهري لتخصيص نموذج عامّ في مجال محدّد.",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "fine-tuned",
+          "ar": "ضبطه بدقّة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فاين تيوند",
+          "note": "تدريب إضافي مركّز على بيانات متخصّصة لتحسين أداء النموذج في مهمّة معيّنة.",
+          "arMatch": "ضبط"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولَر",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "specific",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِسِفِك",
+          "note": ""
+        },
+        {
+          "en": "data set",
+          "ar": "مجموعة بيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ديتا سِت",
+          "note": "مجموعة محدّدة من الأمثلة تُستخدم لتدريب النموذج أو ضبطه."
+        }
+      ]
+    },
+    {
+      "start": 247.49,
+      "end": 249.59,
+      "en": "Here, the model refines its understanding",
+      "ar": "وهنا يصقل النموذج فهمه",
+      "note": "«refines» فعل متقدّم يعني يهذّب ويحسّن التفاصيل الدقيقة.",
+      "words": [
+        {
+          "en": "Here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "refines",
+          "ar": "يصقل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِفاينز",
+          "note": "فعل رسمي يعني يحسّن ويهذّب الفهم أو الأداء ليصبح أدقّ.",
+          "arMatch": "يصقل"
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "understanding",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاندِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 249.59,
+      "end": 253.18,
+      "en": "to be able to perform the specific task more accurately.",
+      "ar": "ليكون قادراً على تنفيذ المهمّة المحدّدة بدقّة أكبر.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "be able to",
+          "ar": "يكون قادراً على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بي إيبِل تو",
+          "note": "عبارة تعبّر عن القدرة على أداء مهمّة محدّدة بنجاح."
+        },
+        {
+          "en": "perform",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرفورم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "specific",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِسِفِك",
+          "note": ""
+        },
+        {
+          "en": "task",
+          "ar": "المهمّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تاسك",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "accurately",
+          "ar": "بدقّة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آكيورَتلي",
+          "note": "ظرف يعني بإتقان وصواب عالٍ دون أخطاء.",
+          "arMatch": "بدقّة"
+        }
+      ]
+    },
+    {
+      "start": 253.28,
+      "end": 256.41,
+      "en": "Fine-tuning is what allows a general language model",
+      "ar": "فالضبط الدقيق هو ما يتيح لنموذج لغوي عامّ",
+      "note": "",
+      "words": [
+        {
+          "en": "Fine-tuning",
+          "ar": "الضبط الدقيق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فاين تيونِنگ",
+          "note": "عملية إعادة تدريب النموذج العامّ على بيانات متخصّصة لإتقان مهمّة محدّدة.",
+          "arMatch": "الضبط الدقيق"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "allows",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "general",
+          "ar": "عامّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جِنَرَل",
+          "note": ""
+        },
+        {
+          "en": "language model",
+          "ar": "نموذج لغوي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لانگويج مودِل",
+          "note": "نظام ذكاء اصطناعي يتعامل مع فهم اللغة البشرية وتوليدها."
+        }
+      ]
+    },
+    {
+      "start": 256.41,
+      "end": 258.59,
+      "en": "to become an expert at a specific task.",
+      "ar": "أن يصبح خبيراً في مهمّة محدّدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "become",
+          "ar": "يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكَم",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "expert",
+          "ar": "خبيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبيرت",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "specific",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِسِفِك",
+          "note": ""
+        },
+        {
+          "en": "task",
+          "ar": "المهمّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تاسك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 258.59,
+      "end": 262.79,
+      "en": "Okay, so how does this all fit into number three: business applications?",
+      "ar": "حسناً، كيف يندرج كلّ هذا ضمن المحور الثالث: تطبيقات الأعمال؟",
+      "note": "",
+      "words": [
+        {
+          "en": "Okay",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوكي",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "does",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "fit into",
+          "ar": "يندرج ضمن",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فِت إِنتو",
+          "note": "فعل مركّب يعني يرتبط بسياق أكبر أو يجد مكانه في الصورة الكاملة.",
+          "arMatch": "يندرج"
+        },
+        {
+          "en": "number three",
+          "ar": "ثالثاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نَمبَر ثري",
+          "note": "عبارة ترقيم شائعة لتقديم المحور الثالث والأخير."
+        },
+        {
+          "en": "business applications",
+          "ar": "تطبيقات الأعمال",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِزنِس آبلِكيشِنز",
+          "note": "الاستخدامات العملية للتقنية داخل الشركات والمؤسّسات."
+        }
+      ]
+    },
+    {
+      "start": 263.62,
+      "end": 267.43,
+      "en": "Well, for customer service applications,",
+      "ar": "حسناً، في تطبيقات خدمة العملاء،",
+      "note": "",
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "customer service",
+          "ar": "خدمة العملاء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كاستَمَر سيرڤِس",
+          "note": "القسم المعني بالردّ على استفسارات الزبائن وحلّ مشكلاتهم.",
+          "arMatch": "خدمة العملاء"
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبلِكيشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 267.47,
+      "end": 270.14,
+      "en": "businesses can use LLMs to create intelligent chatbots",
+      "ar": "تستطيع الشركات استخدام النماذج اللغوية الكبيرة «LLMs» لإنشاء روبوتات محادثة ذكية",
+      "note": "",
+      "words": [
+        {
+          "en": "businesses",
+          "ar": "الشركات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِزنِسِز",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة «LLMs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كرييت",
+          "note": ""
+        },
+        {
+          "en": "intelligent chatbots",
+          "ar": "روبوتات محادثة ذكية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنتِلِجَنت تشاتبوتس",
+          "note": "برامج محادثة متقدّمة تفهم أسئلة العملاء وتجيب عليها تلقائياً.",
+          "arMatch": "روبوتات محادثة ذكية"
+        }
+      ]
+    },
+    {
+      "start": 270.14,
+      "end": 272.9,
+      "en": "that can handle a variety of customer queries,",
+      "ar": "يمكنها التعامل مع مجموعة متنوّعة من استفسارات العملاء،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "handle",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندِل",
+          "note": ""
+        },
+        {
+          "en": "a variety of",
+          "ar": "مجموعة متنوّعة من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ ڤَرايَتي أَڤ",
+          "note": "عبارة شائعة تعني عدداً مختلفاً ومتنوّعاً من العناصر."
+        },
+        {
+          "en": "customer queries",
+          "ar": "استفسارات العملاء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كاستَمَر كويريز",
+          "note": "الأسئلة والطلبات التي يطرحها الزبائن على فرق الدعم.",
+          "arMatch": "استفسارات العملاء"
+        }
+      ]
+    },
+    {
+      "start": 273,
+      "end": 276.89,
+      "en": "freeing up human agents for more complex issues.",
+      "ar": "مما يحرّر الموظّفين البشريين للقضايا الأكثر تعقيداً.",
+      "note": "«freeing up» فعل مركّب عملي جداً في سياق الأتمتة والأعمال.",
+      "words": [
+        {
+          "en": "freeing up",
+          "ar": "تحرير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فريِنگ أَب",
+          "note": "فعل مركّب يعني إتاحة وقت الموظفين للتركيز على مهام أهمّ.",
+          "arMatch": "يحرّر"
+        },
+        {
+          "en": "human agents",
+          "ar": "الموظّفين البشريين",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هيومَن إيجِنتس",
+          "note": "ممثّلو خدمة العملاء من البشر في مقابل الروبوتات الذكية.",
+          "arMatch": "الموظّفين البشريين"
+        },
+        {
+          "en": "for",
+          "ar": "لمدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "الأكثر تعقيداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكس",
+          "note": ""
+        },
+        {
+          "en": "issues",
+          "ar": "القضايا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِشوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 277.01,
+      "end": 280.74,
+      "en": "Another good field: content creation.",
+      "ar": "ومجال جيّد آخر: صناعة المحتوى.",
+      "note": "",
+      "words": [
+        {
+          "en": "Another",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنَذَر",
+          "note": ""
+        },
+        {
+          "en": "good",
+          "ar": "جيّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گود",
+          "note": ""
+        },
+        {
+          "en": "field",
+          "ar": "مجال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلد",
+          "note": ""
+        },
+        {
+          "en": "content creation",
+          "ar": "صناعة المحتوى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كونتِنت كرييشِن",
+          "note": "كتابة وإنتاج المقالات والمنشورات والنصوص التسويقية والإبداعية.",
+          "arMatch": "صناعة المحتوى"
+        }
+      ]
+    },
+    {
+      "start": 280.93,
+      "end": 285.16,
+      "en": "That can benefit from LLMs, which can help generate articles, emails,",
+      "ar": "فذلك يمكن أن يستفيد من النماذج اللغوية الكبيرة «LLMs»، التي تساعد في توليد المقالات، ورسائل البريد الإلكتروني،",
+      "note": "",
+      "words": [
+        {
+          "en": "That",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "benefit from",
+          "ar": "يستفيد من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بِنِفِت فرَم",
+          "note": "فعل مركّب يعني يحقّق فائدة أو ميزة عملية من شيء ما.",
+          "arMatch": "يستفيد من"
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة «LLMs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "help",
+          "ar": "تساعد في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلب",
+          "note": ""
+        },
+        {
+          "en": "generate",
+          "ar": "توليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جِنَريت",
+          "note": ""
+        },
+        {
+          "en": "articles",
+          "ar": "المقالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرتِكِلز",
+          "note": ""
+        },
+        {
+          "en": "emails",
+          "ar": "رسائل البريد الإلكتروني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيميلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 285.16,
+      "end": 289.11,
+      "en": "social media posts, and even YouTube video scripts.",
+      "ar": "ومنشورات وسائل التواصل، وحتى نصوص فيديوهات «YouTube».",
+      "note": "",
+      "words": [
+        {
+          "en": "social media posts",
+          "ar": "منشورات وسائل التواصل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سوشَل ميديا بوستس",
+          "note": "المحتوى المكتوب الذي يُنشر على منصّات التواصل الاجتماعي."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "YouTube video scripts",
+          "ar": "نصوص فيديوهات «YouTube»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "يوتيوب ڤِديو سكرِبتس",
+          "note": "السيناريو المكتوب مسبقاً الذي يقرؤه أو يقدّمه صانع المحتوى."
+        }
+      ]
+    },
+    {
+      "start": 289.64,
+      "end": 296.44,
+      "en": "Hmm, there's an idea. Now, LLMs can even contribute to software development,",
+      "ar": "همم، تلك فكرة. والآن، يمكن للنماذج اللغوية الكبيرة «LLMs» المساهمة حتى في تطوير البرمجيات،",
+      "note": "«contribute to» فعل رسمي شائع بمعنى يساهم في تحقيق نتيجة.",
+      "words": [
+        {
+          "en": "Hmm",
+          "ar": "همم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "همم",
+          "note": ""
+        },
+        {
+          "en": "there's",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "idea",
+          "ar": "فكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيديا",
+          "note": ""
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "LLMs",
+          "ar": "النماذج اللغوية الكبيرة «LLMs»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِمز",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "contribute",
+          "ar": "تساهم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كِنتريبيوت",
+          "note": "فعل رسمي يعني الإسهام الفاعل في إنجاز عمل أو تطوير مجال.",
+          "arMatch": "المساهمة"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "software development",
+          "ar": "تطوير البرمجيات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سوفتوير دِڤِلوبمِنت",
+          "note": "عملية تصميم وكتابة ومراجعة البرامج والتطبيقات الحاسوبية.",
+          "arMatch": "تطوير البرمجيات"
+        }
+      ]
+    },
+    {
+      "start": 297.1,
+      "end": 300.59,
+      "en": "and they can do that by helping to generate and review code.",
+      "ar": "ويمكنها فعل ذلك عبر المساعدة في توليد الشيفرة البرمجية ومراجعتها.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "do that",
+          "ar": "فعل ذلك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دو ذات",
+          "note": "عبارة إشارة مختصرة تحيل إلى الفعل المذكور في الجملة السابقة."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "helping",
+          "ar": "المساعدة في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلبِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "generate",
+          "ar": "توليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جِنَريت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "review",
+          "ar": "مراجعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِڤيو",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة البرمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 300.59,
+      "end": 303.16,
+      "en": "And look, that's just scratching the surface.",
+      "ar": "وانظر، هذا مجرّد خدش للسطح.",
+      "note": "«scratching the surface» تعبير اصطلاحي يعني لم نذكر سوى البداية.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "look",
+          "ar": "انظر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوك",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "scratching the surface",
+          "ar": "مجرّد خدش السطح",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "سكراتشِنگ ذَ سيرفِس",
+          "note": "تعبير اصطلاحي يعني أنّ ما ذُكر لا يمثّل سوى جزء يسير من الإمكانات.",
+          "arMatch": "مجرّد خدش للسطح"
+        }
+      ]
+    },
+    {
+      "start": 303.16,
+      "end": 305.18,
+      "en": "As large language models continue to evolve,",
+      "ar": "ومع استمرار تطوّر النماذج اللغوية الكبيرة،",
+      "note": "",
+      "words": [
+        {
+          "en": "As",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "large language models",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لارج لانگويج مودِلز",
+          "note": "نماذج ذكاء اصطناعي ضخمة متخصّصة في معالجة النصوص وتوليدها."
+        },
+        {
+          "en": "continue",
+          "ar": "تواصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِنتِنيو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "evolve",
+          "ar": "التطوّر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِڤولڤ",
+          "note": "فعل يعني يتطوّر ويتقدّم تدريجياً نحو قدرات أعلى.",
+          "arMatch": "تطوّر"
+        }
+      ]
+    },
+    {
+      "start": 305.18,
+      "end": 308.7,
+      "en": "we're bound to discover more innovative applications.",
+      "ar": "لا بدّ أن نكتشف تطبيقات أكثر ابتكاراً.",
+      "note": "«bound to» تعبير قوي يعبّر عن توقّع شبه مؤكد في المستقبل.",
+      "words": [
+        {
+          "en": "we're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "bound to",
+          "ar": "لا بدّ أن",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "باوند تو",
+          "note": "تعبير قوي يدلّ على شبه اليقين بحدوث أمر ما مستقبلاً.",
+          "arMatch": "لا بدّ أن"
+        },
+        {
+          "en": "discover",
+          "ar": "نكتشف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكَڤَر",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "innovative",
+          "ar": "مبتكرة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنَڤيتِڤ",
+          "note": "صفة تعني إبداعي ومبتكر يقدّم حلولاً جديدة غير تقليدية.",
+          "arMatch": "ابتكاراً"
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبلِكيشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 309,
+      "end": 313.61,
+      "en": "And that's why I'm so enamored with large language models.",
+      "ar": "وهذا هو السبب في أنني مفتون جداً بالنماذج اللغوية الكبيرة.",
+      "note": "«enamored with» تعبير راقٍ ومتقدّم يعني شديد الإعجاب والانبهار.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "السبب في أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيم",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "enamored with",
+          "ar": "مفتون للغاية",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِنامَرد وِذ",
+          "note": "تعبير أدبي متقدّم يعني شديد الإعجاب والانبهار بشيء ما.",
+          "arMatch": "مفتون"
+        },
+        {
+          "en": "large language models",
+          "ar": "النماذج اللغوية الكبيرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لارج لانگويج مودِلز",
+          "note": "نماذج ذكاء اصطناعي ضخمة متخصّصة في معالجة النصوص وتوليدها."
+        }
+      ]
+    }
+  ]
+}

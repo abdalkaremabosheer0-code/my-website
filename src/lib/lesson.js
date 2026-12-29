@@ -16,7 +16,7 @@ export const FUNCTION_WORDS = new Set([
 // قطع عربية لا تصلح كمعنى مستقل (لواحق الضمائر وحروف الجر)
 const AR_BOUND = new Set(['ي', 'ه', 'ها', 'هم', 'هن', 'ك', 'كم', 'ني', 'نا', 'ت', 'وا', 'ون', 'ين', 'ان', 'ة', 'ا', 'ب', 'ل', 'ف', 'و', 'في', 'من', 'على', 'عن', 'إلى', 'مع'])
 
-const IN_WORD = /[A-Za-z0-9'’]/
+const ALNUM = /[A-Za-z0-9]/
 const AR_RE = /[\u0600-\u06FF]/
 const stripMarks = (s) => String(s || '').replace(/[\u064B-\u0652\u0640]/g, '')
 const norm = (s) => String(s || '').replace(/[’]/g, "'").replace(/\s+/g, ' ').trim()
@@ -200,8 +200,8 @@ function locate(text, needle) {
     const i = lower.indexOf(n, from)
     if (i === -1) return -1
     const j = i + n.length
-    const before = i === 0 || !IN_WORD.test(lower[i - 1])
-    const after = j >= lower.length || !IN_WORD.test(lower[j])
+    const before = i === 0 || !ALNUM.test(lower[i - 1])
+    const after = j >= lower.length || !ALNUM.test(lower[j])
     if (before && after) return i
     from = i + 1
   }
@@ -222,9 +222,9 @@ export function enrichVideo(v) {
   const durationSec = lines.length ? lines[lines.length - 1].end - lines[0].start : 0
   const wpm = speakingSec > 0 ? Math.round(words / (speakingSec / 60)) : 0
   const hardPerLine = lines.length ? hardWords / lines.length : 0
-  let d = hardPerLine < 0.8 ? 0 : hardPerLine < 1.6 ? 1 : 2
-  if (wpm > 170) d = Math.min(2, d + 1)
-  if (wpm < 110) d = Math.max(0, d - 1)
+  let d = hardPerLine < 1.15 ? 0 : hardPerLine < 1.75 ? 1 : 2
+  if (wpm > 200) d = Math.min(2, d + 1)
+  if (wpm < 130) d = Math.max(0, d - 1)
   return {
     ...v,
     stats: {
@@ -235,7 +235,7 @@ export function enrichVideo(v) {
       wpm,
       speed: wpm < 110 ? 'slow' : wpm <= 160 ? 'normal' : 'fast',
       difficulty: ['easy', 'medium', 'hard'][d],
-      length: durationSec < 90 ? 'short' : durationSec <= 180 ? 'medium' : 'long',
+      length: durationSec < 90 ? 'short' : durationSec <= 180 ? 'medium' : durationSec <= 900 ? 'long' : 'too-long',
     },
   }
 }
@@ -342,16 +342,16 @@ function processLines(blocks, lesson, errors, warnings, fixes, { warnOnUnused = 
         hard: raw.hard === true,
         kind: raw.kind === 'slang' ? 'slang' : 'word',
       }
+      const wordNote = String(raw.note || raw.explain || '').trim()
+      if (wordNote && AR_RE.test(wordNote)) w.note = wordNote
+      const phonetic = String(raw.phonetic || '').trim()
+      if (phonetic) w.phonetic = phonetic
       let m = raw.arMatch != null ? raw.arMatch : raw.ar_match
       m = m ? String(m).trim() : ''
       if (!w.en) return
       const key = w.en.toLowerCase()
-      if (!/\s/.test(w.en) && FUNCTION_WORDS.has(key)) {
-        dropped++
-        return
-      }
       const gloss = stripMarks(w.ar).trim()
-      if (!AR_RE.test(gloss) || gloss.length <= 1 || AR_BOUND.has(gloss) || /^\u0640|\u0640$/.test(w.ar)) {
+      if (!AR_RE.test(gloss) || !gloss || /^\u0640|\u0640$/.test(w.ar)) {
         dropped++
         return
       }
@@ -405,7 +405,7 @@ function processLines(blocks, lesson, errors, warnings, fixes, { warnOnUnused = 
       }
       words.push(w)
     })
-    if (dropped) fixes.push(`${label}: removed ${dropped} entr${dropped === 1 ? 'y' : 'ies'} (function words or meaningless fragments)`)
+    if (dropped) fixes.push(`${label}: removed ${dropped} entr${dropped === 1 ? 'y' : 'ies'} (empty or non-Arabic meaning)`)
     const hardN = words.filter((w) => w.hard).length
     if (hardN > 4) warnings.push(`${label}: ${hardN} hard words (more than 4)`)
 

@@ -1,0 +1,5990 @@
+{
+  "id": "what-is-entropy",
+  "order": 393,
+  "ytId": "YM-uykVfq_E",
+  "title": "What is entropy? - Jeff Phillips",
+  "titleAr": "ما هي الإنتروبيا؟",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "physics",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "4:55",
+  "durationSec": 295,
+  "description": "يشرح هذا الدرس من قناة «TED-Ed» مفهوم الإنتروبيا بوصفه مقياساً لانتشار الطاقة واحتمالية توزّعها بين الحالات المجهرية بدلاً من الصورة المضلّلة للفوضى، ويوضّح لماذا تذوب مكعّبات الثلج وتبرد الأجسام الساخنة ولماذا تُسمّى الإنتروبيا سهم الزمن.",
+  "summaryAr": "يعيد الدرس تعريف الإنتروبيا من منظور الاحتمالات عبر نموذج بسيط لجسمين صلبين وكمّات الطاقة، موضّحاً كيف يؤدّي العدد الهائل من الحالات المجهرية في الأنظمة الواقعية إلى انتشار الطاقة تلقائياً في اتجاه واحد.",
+  "thumbnail": "https://i.ytimg.com/vi/YM-uykVfq_E/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم مصطلحات الفيزياء الحرارية مثل «entropy» و«microstate» و«quanta» و«time's arrow»",
+    "استخدام الأفعال المركّبة الشائعة في الشرح العلمي مثل «spread out» و«cool down» و«warm up» و«turns out»",
+    "إتقان تعبيرات إنجليزية طبيعية مثل «wrap our heads around» و«stay put» و«in a general sense»",
+    "توظيف لغة الاحتمالات والمقارنة لتفسير الظواهر التلقائية مثل «spontaneous processes» و«statistically»",
+    "التدرّب على إيقاع الشرح العلمي الواضح والمتدرّج من المثال البسيط إلى القاعدة العامّة"
+  ],
+  "keyPhrases": [
+    {
+      "en": "wrap our heads around",
+      "ar": "نستوعب بسهولة",
+      "note": "تعبير مجازي شائع يعني بذل جهد ذهني لفهم فكرة علمية أو مجرّدة معقّدة."
+    },
+    {
+      "en": "atomic bonds",
+      "ar": "الروابط الذرّية",
+      "note": "مصطلح فيزيائي يصف القوى التي تربط الذرّات معاً داخل المادة الصلبة."
+    },
+    {
+      "en": "spread out",
+      "ar": "تنتشر وتتوزّع",
+      "note": "فعل مركّب شائع يعني توسّع الطاقة أو المادة بدلاً من تجمّعها في مكان واحد."
+    },
+    {
+      "en": "in a general sense",
+      "ar": "بمعنى عامّ",
+      "note": "عبارة تمهيدية تُستخدم لتقديم تعريف مبسّط وشامل لمفهوم علمي."
+    },
+    {
+      "en": "dynamic system",
+      "ar": "نظام ديناميكي",
+      "note": "مصطلح علمي يصف نظاماً تتغيّر حالته وتتحرّك فيه الطاقة باستمرار."
+    },
+    {
+      "en": "stay put",
+      "ar": "تبقى ساكنة",
+      "note": "تعبير يومي يعني البقاء في الموضع نفسه من دون تحرّك أو انتقال."
+    },
+    {
+      "en": "cool down",
+      "ar": "تبرد تدريجياً",
+      "note": "فعل مركّب يعني انخفاض درجة حرارة الجسم الساخن نحو التوازن الحراري."
+    },
+    {
+      "en": "time's arrow",
+      "ar": "سهم الزمن",
+      "note": "مصطلح فيزيائي شهير يعبّر عن سير الزمن في اتجاه واحد نحو زيادة الإنتروبيا."
+    }
+  ],
+  "connected": [
+    {
+      "written": "leaks out",
+      "spoken": "leek-sowt",
+      "ar": "ربط صوت «s» في نهاية «leaks» مباشرة ببداية «out».",
+      "phonetic": "ليكسَاوْت"
+    },
+    {
+      "written": "turns out",
+      "spoken": "tern-zowt",
+      "ar": "وصل صوت «z» في نهاية «turns» مباشرة ببداية «out».",
+      "phonetic": "تيرنزاوْت"
+    },
+    {
+      "written": "spread out",
+      "spoken": "spre-dowt",
+      "ar": "دمج صوت «d» في نهاية «spread» ببداية «out» كمقطع متّصل.",
+      "phonetic": "سبريدَاوْت"
+    },
+    {
+      "written": "warm up",
+      "spoken": "wor-mup",
+      "ar": "وصل صوت «m» في نهاية «warm» مباشرة ببداية «up».",
+      "phonetic": "وورمَب"
+    },
+    {
+      "written": "mixes in",
+      "spoken": "mik-si-zin",
+      "ar": "ربط نهاية «mixes» بكلمة «in» بانسيابية في النطق المتّصل.",
+      "phonetic": "مِكسِزِن"
+    }
+  ],
+  "tags": [
+    "entropy",
+    "physics",
+    "thermodynamics",
+    "probability",
+    "energy",
+    "times-arrow"
+  ],
+  "lines": [
+    {
+      "start": 6.88,
+      "end": 10.45,
+      "en": "There's a concept that's crucial to chemistry and physics.",
+      "ar": "هناك مفهوم جوهري في الكيمياء والفيزياء.",
+      "note": "«crucial to» تعني جوهري وحاسم بالنسبة إلى أمر ما.",
+      "words": [
+        {
+          "en": "There's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "concept",
+          "ar": "مفهوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونسِبت",
+          "note": ""
+        },
+        {
+          "en": "that's",
+          "ar": "ذلك هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "crucial",
+          "ar": "جوهري",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كروشَل",
+          "note": "صفة تعني بالغ الأهمية وحاسماً لفهم مجال ما.",
+          "arMatch": "جوهري"
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "chemistry",
+          "ar": "الكيمياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيمِستري",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 10.45,
+      "end": 13.8,
+      "en": "It helps explain why physical processes go one way",
+      "ar": "يساعد في تفسير سبب سير العمليات الفيزيائية في اتجاه واحد",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "helps",
+          "ar": "يساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيلبس",
+          "note": ""
+        },
+        {
+          "en": "explain",
+          "ar": "تفسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبلين",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "physical",
+          "ar": "الفيزيائية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكَل",
+          "note": ""
+        },
+        {
+          "en": "processes",
+          "ar": "العمليات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بروسيسِز",
+          "note": "جمع «process»، وتُشير هنا إلى التحوّلات الفيزيائية الطبيعية.",
+          "arMatch": "العمليات"
+        },
+        {
+          "en": "go",
+          "ar": "تسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گو",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "اتجاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 13.8,
+      "end": 16.85,
+      "en": "and not the other, why ice melts,",
+      "ar": "وليس في الاتجاه الآخر، ولماذا يذوب الجليد،",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الآخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "ice",
+          "ar": "الجليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيس",
+          "note": ""
+        },
+        {
+          "en": "melts",
+          "ar": "يذوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميلتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 16.85,
+      "end": 20.9,
+      "en": "why cream spreads in coffee, why air leaks out",
+      "ar": "ولماذا تنتشر الكريمة في القهوة، ولماذا يتسرّب الهواء",
+      "note": "«leaks out» فعل مركّب يعني يتسرّب إلى الخارج.",
+      "words": [
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "cream",
+          "ar": "الكريمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريم",
+          "note": ""
+        },
+        {
+          "en": "spreads",
+          "ar": "تنتشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبريدز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "coffee",
+          "ar": "القهوة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوفي",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إير",
+          "note": ""
+        },
+        {
+          "en": "leaks out",
+          "ar": "يتسرّب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ليكس آوت",
+          "note": "فعل مركّب يعني تسرّب الغاز أو السائل تدريجياً إلى الخارج.",
+          "arMatch": "يتسرّب"
+        }
+      ]
+    },
+    {
+      "start": 20.9,
+      "end": 23.35,
+      "en": "of a punctured tire. It's entropy,",
+      "ar": "من إطار مثقوب. إنّها الإنتروبيا،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "punctured",
+          "ar": "مثقوب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَنكتشَرد",
+          "note": "صفة تصف جسماً تعرّض لثقب صغير يسمح بتسرّب الهواء.",
+          "arMatch": "مثقوب"
+        },
+        {
+          "en": "tire",
+          "ar": "إطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايَر",
+          "note": ""
+        },
+        {
+          "en": "It's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إينتروبي",
+          "note": "مفهوم فيزيائي يقيس مدى انتشار الطاقة واحتمالية توزّعها في النظام.",
+          "arMatch": "الإنتروبيا"
+        }
+      ]
+    },
+    {
+      "start": 23.35,
+      "end": 27.04,
+      "en": "and it's notoriously difficult to wrap our heads around.",
+      "ar": "ومن الصعب للغاية استيعابها بسهولة.",
+      "note": "«wrap our heads around» تعبير يعني يستوعب فكرة معقّدة.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "notoriously",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نوتوريَسلي",
+          "note": "ظرف يعني بشكل معروف ومشهور، وغالباً ما يرتبط بالصعوبة.",
+          "arMatch": "للغاية"
+        },
+        {
+          "en": "difficult",
+          "ar": "صعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفِكَلت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "wrap our heads around",
+          "ar": "استيعابها",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "راب آوَر هيدز أَراوند",
+          "note": "تعبير مجازي شائع يعني بذل جهد ذهني لفهم فكرة معقّدة.",
+          "arMatch": "استيعابها"
+        }
+      ]
+    },
+    {
+      "start": 27.04,
+      "end": 31.88,
+      "en": "Entropy is often described as a measure of disorder.",
+      "ar": "غالباً ما تُوصف الإنتروبيا بأنّها مقياس للفوضى.",
+      "note": "",
+      "words": [
+        {
+          "en": "Entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفِن",
+          "note": ""
+        },
+        {
+          "en": "described",
+          "ar": "تُوصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسكرايبد",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بأنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "measure",
+          "ar": "مقياس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميجَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "disorder",
+          "ar": "الفوضى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسوردَر",
+          "note": "اسم يعني غياب النظام أو الترتيب المنتظم.",
+          "arMatch": "للفوضى"
+        }
+      ]
+    },
+    {
+      "start": 31.88,
+      "end": 35.74,
+      "en": "That's a convenient image, but it's unfortunately misleading.",
+      "ar": "تلك صورة مريحة، لكنّها مضلّلة للأسف.",
+      "note": "«misleading» صفة تعني مضلّلاً ويعطي انطباعاً خاطئاً.",
+      "words": [
+        {
+          "en": "That's",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "convenient",
+          "ar": "مريحة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنڤينيَنت",
+          "note": "صفة تعني سهلة وملائمة للتصوّر السريع لكنّها ليست دقيقة دائماً.",
+          "arMatch": "مريحة"
+        },
+        {
+          "en": "image",
+          "ar": "صورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمِج",
+          "note": ""
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "unfortunately",
+          "ar": "للأسف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنفورتشَنَتلي",
+          "note": ""
+        },
+        {
+          "en": "misleading",
+          "ar": "مضلّلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِسليدِنگ",
+          "note": "صفة تصف فكرة أو صورة تُعطي انطباعاً غير دقيق عن الحقيقة.",
+          "arMatch": "مضلّلة"
+        }
+      ]
+    },
+    {
+      "start": 35.74,
+      "end": 38.51,
+      "en": "For example, which is more disordered:",
+      "ar": "على سبيل المثال، أيّهما أكثر فوضى:",
+      "note": "",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبِل",
+          "note": "عبارة شائعة تُستخدم لتقديم مثال يوضّح الفكرة السابقة."
+        },
+        {
+          "en": "which",
+          "ar": "أيّهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "disordered",
+          "ar": "فوضى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسوردَرد",
+          "note": "صفة تعني غير مرتّب أو مفتقر إلى الانتظام.",
+          "arMatch": "فوضى"
+        }
+      ]
+    },
+    {
+      "start": 38.51,
+      "end": 43.47,
+      "en": "a cup of crushed ice or a glass of room temperature water?",
+      "ar": "كوب من الثلج المجروش أم كأس من ماء بدرجة حرارة الغرفة؟",
+      "note": "«room temperature» مصطلح يعني درجة حرارة الغرفة.",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "cup",
+          "ar": "كوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَب",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "crushed",
+          "ar": "المجروش",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كرَشت",
+          "note": "صفة تصف الثلج المكسّر إلى قطع صغيرة غير منتظمة.",
+          "arMatch": "المجروش"
+        },
+        {
+          "en": "ice",
+          "ar": "الجليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيس",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "glass",
+          "ar": "كأس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گلاس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "room temperature",
+          "ar": "درجة حرارة الغرفة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "روم تيمبرَتشَر",
+          "note": "مصطلح علمي ويومي يشير إلى الحرارة المعتدلة داخل الأماكن المغلقة.",
+          "arMatch": "درجة حرارة الغرفة"
+        },
+        {
+          "en": "water",
+          "ar": "ماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 43.47,
+      "end": 49.07,
+      "en": "Most people would say the ice, but that actually has lower entropy.",
+      "ar": "سيقول معظم الناس الثلج، لكنّه في الواقع يمتلك إنتروبيا أقلّ.",
+      "note": "",
+      "words": [
+        {
+          "en": "Most",
+          "ar": "معظم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "people",
+          "ar": "الناس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبِل",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "say",
+          "ar": "يقول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ice",
+          "ar": "الجليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيس",
+          "note": ""
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "في الواقع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آكتشوَلي",
+          "note": "ظرف يُستخدم لتصحيح افتراض شائع وتقديم الحقيقة الفعلية.",
+          "arMatch": "في الواقع"
+        },
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "lower",
+          "ar": "أقلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوَر",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 49.07,
+      "end": 52.9,
+      "en": "So here's another way of thinking about it: through probability.",
+      "ar": "لذا إليك طريقة أخرى للتفكير فيها: عبر الاحتمالات.",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "here's",
+          "ar": "إليك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرز",
+          "note": ""
+        },
+        {
+          "en": "another",
+          "ar": "أخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَناذَر",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "thinking",
+          "ar": "التفكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنكِنگ",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثرو",
+          "note": ""
+        },
+        {
+          "en": "probability",
+          "ar": "الاحتمالات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بروبَبِلِتي",
+          "note": "مفهوم رياضي وفيزيائي يقيس مدى إمكانية حدوث حالة معيّنة.",
+          "arMatch": "الاحتمالات"
+        }
+      ]
+    },
+    {
+      "start": 52.9,
+      "end": 54.93,
+      "en": "This may be trickier to understand,",
+      "ar": "قد يكون هذا أصعب في الفهم،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مي",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "trickier",
+          "ar": "أصعب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترِكيَر",
+          "note": "صيغة مقارنة من «tricky»، وتعني أكثر تعقيداً أو دقّة.",
+          "arMatch": "أصعب"
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "understand",
+          "ar": "الفهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 54.93,
+      "end": 57.29,
+      "en": "but take the time to internalize it,",
+      "ar": "لكن خذ وقتك لاستيعابه بعمق،",
+      "note": "«internalize» تعني يستوعب فكرة بعمق حتّى تصبح بديهية.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "take",
+          "ar": "خذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "internalize",
+          "ar": "لاستيعابه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتيرنَلايز",
+          "note": "فعل يعني هضم الفكرة وفهمها بعمق حتّى تصبح راسخة في الذهن.",
+          "arMatch": "لاستيعابه"
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 57.29,
+      "end": 61.26,
+      "en": "and you'll have a much better understanding of entropy.",
+      "ar": "وستحصل على فهم أفضل بكثير للإنتروبيا.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "ثمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يول",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تحصل على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "better",
+          "ar": "أفضل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيتَر",
+          "note": ""
+        },
+        {
+          "en": "understanding",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَندَرستاندِنگ",
+          "note": "اسم يعني إدراكاً عميقاً وواضحاً لمبدأ علمي أو فكرة.",
+          "arMatch": "فهم"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 61.26,
+      "end": 67.54,
+      "en": "Consider two small solids which are comprised of six atomic bonds each.",
+      "ar": "تأمّل جسمين صلبين صغيرين يتكوّن كلّ منهما من ستّ روابط ذرّية.",
+      "note": "«comprised of» تعبير علمي رسمي يعني يتكوّن من.",
+      "words": [
+        {
+          "en": "Consider",
+          "ar": "تأمّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنسِدَر",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "small",
+          "ar": "صغير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمول",
+          "note": ""
+        },
+        {
+          "en": "solids",
+          "ar": "جسمين صلبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِدز",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "اللذين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "يكونان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "comprised of",
+          "ar": "يتكوّن من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَمبرايزد أَڤ",
+          "note": "عبارة علمية رسمية تعني يشتمل على أو يتألّف من مكوّنات محدّدة.",
+          "arMatch": "يتكوّن"
+        },
+        {
+          "en": "six",
+          "ar": "ستّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكس",
+          "note": ""
+        },
+        {
+          "en": "atomic bonds",
+          "ar": "روابط ذرّية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَتومِك بوندز",
+          "note": "مصطلح فيزيائي يشير إلى الروابط التي تجمع الذرّات معاً داخل المادة الصلبة.",
+          "arMatch": "روابط ذرّية"
+        },
+        {
+          "en": "each",
+          "ar": "كلّ منهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 67.54,
+      "end": 72.78,
+      "en": "In this model, the energy in each solid is stored in the bonds.",
+      "ar": "في هذا النموذج، تُخزَّن الطاقة في كلّ جسم صلب داخل الروابط.",
+      "note": "",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "solid",
+          "ar": "جسم صلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِد",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "stored",
+          "ar": "مُخزّنة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستورد",
+          "note": "تصريف ثالث من «store» يعني محفوظة ومخزّنة داخل حيّز محدّد.",
+          "arMatch": "تُخزَّن"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "bonds",
+          "ar": "الروابط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوندز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 72.78,
+      "end": 75.29,
+      "en": "Those can be thought of as simple containers",
+      "ar": "يمكن النظر إليها بوصفها حاويات بسيطة",
+      "note": "",
+      "words": [
+        {
+          "en": "Those",
+          "ar": "تلك الروابط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "thought of",
+          "ar": "اعتبارها",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ثوت أَڤ",
+          "note": "تعبير يُستخدم مع «as» بمعنى النظر إلى شيء أو تصوّره بصورة معيّنة."
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبِل",
+          "note": ""
+        },
+        {
+          "en": "containers",
+          "ar": "حاويات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنتينَرز",
+          "note": "جمع «container»، وتُستخدم هنا مجازاً لوصف الروابط التي تحفظ الطاقة.",
+          "arMatch": "حاويات"
+        }
+      ]
+    },
+    {
+      "start": 75.29,
+      "end": 80.07,
+      "en": "which can hold indivisible units of energy known as quanta.",
+      "ar": "تستطيع احتواء وحدات طاقة غير قابلة للتجزئة تُعرف بالكمّات.",
+      "note": "«quanta» جمع «quantum»، وهي أصغر حزم الطاقة المنفصلة.",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "hold",
+          "ar": "احتواء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هولد",
+          "note": ""
+        },
+        {
+          "en": "indivisible",
+          "ar": "غير قابلة للتجزئة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِندِڤِزَبِل",
+          "note": "صفة تعني أنّه لا يمكن تقسيم الشيء إلى أجزاء أصغر.",
+          "arMatch": "غير قابلة للتجزئة"
+        },
+        {
+          "en": "units",
+          "ar": "وحدات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يونِتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "known",
+          "ar": "تُعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نون",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "باسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "quanta",
+          "ar": "الكمّات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوانتا",
+          "note": "جمع «quantum»، وهي وحدات طاقة منفصلة لا تتجزّأ في فيزياء الكمّ.",
+          "arMatch": "بالكمّات"
+        }
+      ]
+    },
+    {
+      "start": 80.07,
+      "end": 84.6,
+      "en": "The more energy a solid has, the hotter it is.",
+      "ar": "كلّما زادت طاقة الجسم الصلب، زادت سخونته.",
+      "note": "صيغة «The more ..., the ...» تُستخدم للتناسب الطردي.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "solid",
+          "ar": "جسم صلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِد",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "hotter",
+          "ar": "أكثر سخونة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوتَر",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 84.6,
+      "end": 87.14,
+      "en": "It turns out that there are numerous ways",
+      "ar": "يتّضح أنّ هناك طرقاً عديدة",
+      "note": "«turns out» فعل مركّب يعني يتّضح أو يتبيّن في النتيجة.",
+      "words": [
+        {
+          "en": "It",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "turns out",
+          "ar": "يتّضح",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تيرنز آوت",
+          "note": "فعل مركّب شائع يُستخدم للكشف عن نتيجة أو حقيقة تتبيّن بعد الفحص.",
+          "arMatch": "يتّضح"
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "numerous",
+          "ar": "عديدة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نومَرَس",
+          "note": "صفة رسمية تعني كثيرة العدد ومتعدّدة.",
+          "arMatch": "عديدة"
+        },
+        {
+          "en": "ways",
+          "ar": "طرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 87.14,
+      "end": 90.55,
+      "en": "that the energy can be distributed in the two solids",
+      "ar": "يمكن من خلالها توزيع الطاقة في الجسمين الصلبين",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "distributed",
+          "ar": "توزيع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسترِبيوتِد",
+          "note": "تصريف ثالث من «distribute» يعني موزّعة أو مقسّمة بين عدّة مواضع.",
+          "arMatch": "توزيع"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "solids",
+          "ar": "جسمين صلبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِدز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 90.55,
+      "end": 94.59,
+      "en": "and still have the same total energy in each.",
+      "ar": "مع بقاء الطاقة الإجمالية نفسها في كلّ منهما.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "still",
+          "ar": "لا تزال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِل",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "total energy",
+          "ar": "الطاقة الإجمالية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "توتَل إينَرجي",
+          "note": "مصطلح فيزيائي يعني مجموع الطاقة المخزّنة في جميع أجزاء النظام.",
+          "arMatch": "الطاقة الإجمالية"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ منهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 94.59,
+      "end": 98.5,
+      "en": "Each of these options is called a microstate.",
+      "ar": "يُسمّى كلّ خيار من هذه الخيارات حالةً مجهرية.",
+      "note": "«microstate» مصطلح فيزيائي يعني حالة مجهرية لتوزّع الطاقة.",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "options",
+          "ar": "الخيارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبشَنز",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "مُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "microstate",
+          "ar": "حالة مجهرية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مايكروستيت",
+          "note": "مصطلح فيزيائي يصف ترتيباً محدّداً ودقيقاً لتوزّع الطاقة على المستوى الذرّي.",
+          "arMatch": "حالةً مجهرية"
+        }
+      ]
+    },
+    {
+      "start": 98.5,
+      "end": 103.34,
+      "en": "For six quanta of energy in solid A and two in solid B,",
+      "ar": "بالنسبة إلى ستّ كمّات من الطاقة في الجسم «A» وكمّتين في الجسم «B»،",
+      "note": "",
+      "words": [
+        {
+          "en": "For",
+          "ar": "بالنسبة إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "six",
+          "ar": "ستّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكس",
+          "note": ""
+        },
+        {
+          "en": "quanta",
+          "ar": "الكمّات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوانتا",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "solid",
+          "ar": "جسم صلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِد",
+          "note": ""
+        },
+        {
+          "en": "A",
+          "ar": "الحدث A",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الأول."
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "solid",
+          "ar": "جسم صلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِد",
+          "note": ""
+        },
+        {
+          "en": "B",
+          "ar": "الحدث B",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الثاني."
+        }
+      ]
+    },
+    {
+      "start": 103.34,
+      "end": 107.83,
+      "en": "there are 972 microstates.",
+      "ar": "توجد 972 حالة مجهرية.",
+      "note": "",
+      "words": [
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "972",
+          "ar": "972",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناين هَندرِد سِڤِنتي تو",
+          "note": ""
+        },
+        {
+          "en": "microstates",
+          "ar": "حالات مجهرية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مايكروستيتس",
+          "note": "جمع «microstate»، وهي الترتيبات الدقيقة الممكنة لتوزّع الطاقة.",
+          "arMatch": "حالة مجهرية"
+        }
+      ]
+    },
+    {
+      "start": 107.83,
+      "end": 109.99,
+      "en": "Of course, there are other ways",
+      "ar": "بالطبع، هناك طرق أخرى",
+      "note": "",
+      "words": [
+        {
+          "en": "Of course",
+          "ar": "بالطبع",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَڤ كورس",
+          "note": "تعبير شائع يُستخدم لتأكيد فكرة بديهية أو متوقّعة."
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "أخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "ways",
+          "ar": "طرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 109.99,
+      "end": 112.86,
+      "en": "our eight quanta of energy can be arranged.",
+      "ar": "يمكن بها ترتيب كمّات الطاقة الثماني لدينا.",
+      "note": "",
+      "words": [
+        {
+          "en": "our",
+          "ar": "الخاصّة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "eight",
+          "ar": "ثماني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيت",
+          "note": ""
+        },
+        {
+          "en": "quanta",
+          "ar": "الكمّات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوانتا",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "arranged",
+          "ar": "مرتّبة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَرينجد",
+          "note": "تصريف ثالث من «arrange» يعني منظّمة أو موزّعة وفق نسق محدّد.",
+          "arMatch": "ترتيب"
+        }
+      ]
+    },
+    {
+      "start": 112.86,
+      "end": 116.51,
+      "en": "For example, all of the energy could be in solid A",
+      "ar": "على سبيل المثال، قد تكون الطاقة كلّها في الجسم «A»",
+      "note": "",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبِل",
+          "note": "عبارة شائعة تُستخدم لتقديم مثال يوضّح الفكرة السابقة."
+        },
+        {
+          "en": "all",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "solid",
+          "ar": "جسم صلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِد",
+          "note": ""
+        },
+        {
+          "en": "A",
+          "ar": "الحدث A",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الأول."
+        }
+      ]
+    },
+    {
+      "start": 116.51,
+      "end": 120.87,
+      "en": "and none in B, or half in A and half in B.",
+      "ar": "ولا شيء في «B»، أو نصفها في «A» ونصفها في «B».",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "none",
+          "ar": "لا شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَن",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "B",
+          "ar": "الحدث B",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الثاني."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "half",
+          "ar": "نصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاف",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "A",
+          "ar": "الحدث A",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الأول."
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "half",
+          "ar": "نصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاف",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "B",
+          "ar": "الحدث B",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الثاني."
+        }
+      ]
+    },
+    {
+      "start": 120.87,
+      "end": 124.15,
+      "en": "If we assume that each microstate is equally likely,",
+      "ar": "إذا افترضنا أنّ كلّ حالة مجهرية متساوية في الاحتمال،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "assume",
+          "ar": "افترضنا",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَسوم",
+          "note": "فعل علمي يعني اعتبار شيء صحيحاً مؤقّتاً لبناء تحليل منطقي.",
+          "arMatch": "افترضنا"
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "microstate",
+          "ar": "حالة مجهرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايكروستيت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "equally",
+          "ar": "بالتساوي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيكوَلي",
+          "note": "ظرف يعني بالدرجة نفسها من دون أرجحية لطرف على آخر.",
+          "arMatch": "متساوية"
+        },
+        {
+          "en": "likely",
+          "ar": "احتمالاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايكلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 124.15,
+      "end": 126.79,
+      "en": "we can see that some of the energy configurations",
+      "ar": "نرى أنّ بعض تشكيلات الطاقة",
+      "note": "",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy configurations",
+          "ar": "تشكيلات الطاقة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إينَرجي كَنفِگيوريشَنز",
+          "note": "مصطلح يصف الكيفية الإجمالية التي تتوزّع بها الطاقة بين أجزاء النظام.",
+          "arMatch": "تشكيلات الطاقة"
+        }
+      ]
+    },
+    {
+      "start": 126.79,
+      "end": 130.54,
+      "en": "have a higher probability of occurring than others.",
+      "ar": "لها احتمالية حدوث أعلى من غيرها.",
+      "note": "",
+      "words": [
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "higher",
+          "ar": "أعلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايَر",
+          "note": ""
+        },
+        {
+          "en": "probability",
+          "ar": "الاحتمالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَبِلِتي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "occurring",
+          "ar": "حدوث",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَكيرِنگ",
+          "note": "صيغة اسمية من «occur» تعني الوقوع أو التحقّق الفعلي.",
+          "arMatch": "حدوث"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "others",
+          "ar": "غيرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 130.54,
+      "end": 134.18,
+      "en": "That's due to their greater number of microstates.",
+      "ar": "وذلك بسبب عددها الأكبر من الحالات المجهرية.",
+      "note": "",
+      "words": [
+        {
+          "en": "That's",
+          "ar": "وذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "due to",
+          "ar": "بسبب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديو تو",
+          "note": "عبارة ربط رسمية توضّح السبب المباشر لنتيجة معيّنة.",
+          "arMatch": "بسبب"
+        },
+        {
+          "en": "their",
+          "ar": "الخاصّ بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "greater",
+          "ar": "الأكبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گريتَر",
+          "note": ""
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَمبَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "microstates",
+          "ar": "حالات مجهرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايكروستيتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 134.18,
+      "end": 140.14,
+      "en": "Entropy is a direct measure of each energy configuration's probability.",
+      "ar": "الإنتروبيا مقياس مباشر لاحتمالية كلّ تشكيل للطاقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "Entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "direct",
+          "ar": "مباشر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دَيريكت",
+          "note": "صفة تعني متّصلاً بالنتيجة فوراً من دون وسطاء إضافيين.",
+          "arMatch": "مباشر"
+        },
+        {
+          "en": "measure",
+          "ar": "مقياس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميجَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "energy configuration's",
+          "ar": "تشكيل الطاقة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إينَرجي كَنفِگيوريشَنز",
+          "note": "الطريقة التي تتوزّع بها وحدات الطاقة بين جزيئات النظام."
+        },
+        {
+          "en": "probability",
+          "ar": "الاحتمالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَبِلِتي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 140.14,
+      "end": 143.19,
+      "en": "What we see is that the energy configuration",
+      "ar": "ما نراه هو أنّ تشكيل الطاقة",
+      "note": "",
+      "words": [
+        {
+          "en": "What",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy configuration",
+          "ar": "تشكيل الطاقة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إينَرجي كَنفِگيوريشَن",
+          "note": "مصطلح يصف كيفية توزّع الطاقة بين أجزاء النظام في لحظة معيّنة.",
+          "arMatch": "تشكيل الطاقة"
+        }
+      ]
+    },
+    {
+      "start": 143.19,
+      "end": 146.84,
+      "en": "in which the energy is most spread out between the solids",
+      "ar": "الذي تكون فيه الطاقة أكثر انتشاراً بين الجسمين الصلبين",
+      "note": "«spread out» فعل مركّب يعني منتشر أو موزّع على نطاق واسع.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "معظم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "spread out",
+          "ar": "انتشاراً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبريد آوت",
+          "note": "عبارة وصفية وفعل مركّب يعني التوزّع والانتشار بدلاً من التجمّع في موضع واحد.",
+          "arMatch": "انتشاراً"
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "solids",
+          "ar": "جسمين صلبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِدز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 146.84,
+      "end": 150.47,
+      "en": "has the highest entropy. So in a general sense,",
+      "ar": "يمتلك أعلى إنتروبيا. لذا وبمعنى عامّ،",
+      "note": "«in a general sense» تعبير يعني بمعنى عامّ أو بصورة عامة.",
+      "words": [
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "highest",
+          "ar": "أعلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايِست",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "So",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "in a general sense",
+          "ar": "بمعنى عامّ",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن أَ جينَرَل سينس",
+          "note": "تعبير تمهيدي يُستخدم لتقديم تعريف مبسّط وشامل لمفهوم علمي.",
+          "arMatch": "بمعنى عامّ"
+        }
+      ]
+    },
+    {
+      "start": 150.47,
+      "end": 154.85,
+      "en": "entropy can be thought of as a measurement of this energy spread.",
+      "ar": "يمكن اعتبار الإنتروبيا قياساً لمدى انتشار الطاقة هذا.",
+      "note": "",
+      "words": [
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "thought of",
+          "ar": "اعتبارها",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ثوت أَڤ",
+          "note": "تعبير يُستخدم مع «as» بمعنى النظر إلى شيء أو تصوّره بصورة معيّنة."
+        },
+        {
+          "en": "as",
+          "ar": "بصفتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "measurement",
+          "ar": "قياساً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ميجَرمِنت",
+          "note": "اسم مشتقّ من «measure» يعني تقديراً كمّياً لخاصية فيزيائية.",
+          "arMatch": "قياساً"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "spread",
+          "ar": "انتشار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبريد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 154.85,
+      "end": 157.89,
+      "en": "Low entropy means the energy is concentrated;",
+      "ar": "الإنتروبيا المنخفضة تعني أنّ الطاقة مركّزة؛",
+      "note": "",
+      "words": [
+        {
+          "en": "Low",
+          "ar": "منخفضة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لو",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "concentrated",
+          "ar": "مركّزة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونسِنتريتِد",
+          "note": "صفة تصف الطاقة عندما تكون متجمّعة في حيّز محدود بدلاً من انتشارها.",
+          "arMatch": "مركّزة"
+        }
+      ]
+    },
+    {
+      "start": 157.89,
+      "end": 161.62,
+      "en": "high entropy means it's spread out.",
+      "ar": "والإنتروبيا العالية تعني أنّها منتشرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "high",
+          "ar": "عالية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاي",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "spread out",
+          "ar": "منتشرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبريد آوت",
+          "note": "عبارة وصفية وفعل مركّب يعني التوزّع والانتشار بدلاً من التجمّع في موضع واحد."
+        }
+      ]
+    },
+    {
+      "start": 161.62,
+      "end": 165.76,
+      "en": "To see why entropy is useful for explaining spontaneous processes",
+      "ar": "ولنرى سبب فائدة الإنتروبيا في تفسير العمليات التلقائية",
+      "note": "«spontaneous processes» تعني العمليات التلقائية التي تحدث وحدها.",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "useful",
+          "ar": "مفيدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوسفُل",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "explaining",
+          "ar": "تفسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسبلينِنگ",
+          "note": ""
+        },
+        {
+          "en": "spontaneous processes",
+          "ar": "العمليات التلقائية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سبونتينِيَس بروسيسِز",
+          "note": "مصطلح فيزيائي يصف تحوّلات تحدث من تلقاء نفسها دون تدخّل خارجي.",
+          "arMatch": "العمليات التلقائية"
+        }
+      ]
+    },
+    {
+      "start": 165.76,
+      "end": 170.98,
+      "en": "like hot objects cooling down, we need to look at a dynamic system",
+      "ar": "مثل برودة الأجسام الساخنة، نحتاج إلى النظر في نظام ديناميكي",
+      "note": "«cooling down» يعني يبرد تدريجياً، و«dynamic system» نظام متحرّك.",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "hot",
+          "ar": "ساخن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوت",
+          "note": ""
+        },
+        {
+          "en": "objects",
+          "ar": "الأجسام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "cooling down",
+          "ar": "برودة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كولِنگ داون",
+          "note": "فعل مركّب يعني انخفاض درجة الحرارة تدريجياً حتّى تتعادل مع المحيط.",
+          "arMatch": "برودة"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "look",
+          "ar": "النظر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوك",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "dynamic system",
+          "ar": "نظام ديناميكي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "داينامِك سِستَم",
+          "note": "مصطلح علمي يصف نظاماً تتغيّر حالته وتتحرّك فيه الطاقة باستمرار.",
+          "arMatch": "نظام ديناميكي"
+        }
+      ]
+    },
+    {
+      "start": 170.98,
+      "end": 174.94,
+      "en": "where the energy moves. In reality, energy doesn't stay put.",
+      "ar": "تتحرّك فيه الطاقة. في الواقع، لا تبقى الطاقة ساكنة في مكانها.",
+      "note": "«stay put» تعبير يومي يعني يبقى ثابتاً دون حركة.",
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "moves",
+          "ar": "تتحرّك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤز",
+          "note": ""
+        },
+        {
+          "en": "In reality",
+          "ar": "في الواقع",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن ريآلِتي",
+          "note": "عبارة تُستخدم للانتقال من النموذج النظري إلى ما يحدث فعلياً."
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزَنت",
+          "note": ""
+        },
+        {
+          "en": "stay put",
+          "ar": "تبقى ساكنة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "ستي بوت",
+          "note": "تعبير إنجليزي شائع يعني البقاء في الموضع نفسه دون تحرّك أو انتقال.",
+          "arMatch": "تبقى الطاقة ساكنة"
+        }
+      ]
+    },
+    {
+      "start": 174.94,
+      "end": 178.06,
+      "en": "It continuously moves between neighboring bonds.",
+      "ar": "بل تنتقل باستمرار بين الروابط المجاورة.",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "continuously",
+          "ar": "باستمرار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنتِنيوَسلي",
+          "note": "ظرف يعني بشكل متواصل ومن دون انقطاع.",
+          "arMatch": "باستمرار"
+        },
+        {
+          "en": "moves",
+          "ar": "تتحرّك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤز",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "neighboring",
+          "ar": "المجاورة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نيبَرِنگ",
+          "note": "صفة تصف العناصر القريبة والملاصقة لبعضها في البنية.",
+          "arMatch": "المجاورة"
+        },
+        {
+          "en": "bonds",
+          "ar": "الروابط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوندز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 178.06,
+      "end": 182.96,
+      "en": "As the energy moves, the energy configuration can change.",
+      "ar": "ومع تحرّك الطاقة، يمكن أن يتغيّر تشكيل الطاقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "As",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "moves",
+          "ar": "تتحرّك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موڤز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy configuration",
+          "ar": "تشكيل الطاقة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إينَرجي كَنفِگيوريشَن",
+          "note": "مصطلح يصف كيفية توزّع الطاقة بين أجزاء النظام في لحظة معيّنة."
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "يتغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 182.96,
+      "end": 185.09,
+      "en": "Because of the distribution of microstates,",
+      "ar": "وبسبب توزيع الحالات المجهرية،",
+      "note": "",
+      "words": [
+        {
+          "en": "Because of",
+          "ar": "بسبب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِكوز أَڤ",
+          "note": "عبارة سببية تعني نتيجةً لشيء أو بسببه."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "distribution",
+          "ar": "توزيع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسترِبيوشَن",
+          "note": "اسم يعني كيفية انتشار العناصر أو الحالات عبر نطاق معيّن.",
+          "arMatch": "توزيع"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "microstates",
+          "ar": "حالات مجهرية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايكروستيتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 185.09,
+      "end": 189.84,
+      "en": "there's a 21% chance that the system will later be in the configuration",
+      "ar": "هناك احتمال بنسبة 21% أن يصبح النظام لاحقاً في التشكيل",
+      "note": "",
+      "words": [
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "21",
+          "ar": "21 في المئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توينتي وَن",
+          "note": ""
+        },
+        {
+          "en": "chance",
+          "ar": "احتمال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشانس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستَم",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "later",
+          "ar": "لاحقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليتَر",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "configuration",
+          "ar": "التشكيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنفِگيوريشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 189.84,
+      "end": 193.59,
+      "en": "in which the energy is maximally spread out.",
+      "ar": "الذي تكون فيه الطاقة منتشرة بأقصى قدر ممكن.",
+      "note": "«maximally» ظرف يعني بأقصى درجة ممكنة.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "maximally",
+          "ar": "بأقصى قدر ممكن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماكسِمَلي",
+          "note": "ظرف علمي يعني الوصول إلى الحدّ الأقصى الممكن من الانتشار أو القيمة.",
+          "arMatch": "بأقصى قدر ممكن"
+        },
+        {
+          "en": "spread out",
+          "ar": "منتشرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبريد آوت",
+          "note": "عبارة وصفية وفعل مركّب يعني التوزّع والانتشار بدلاً من التجمّع في موضع واحد."
+        }
+      ]
+    },
+    {
+      "start": 193.59,
+      "end": 197.36,
+      "en": "There's a 13% chance that it'll return to its starting point,",
+      "ar": "وهناك احتمال بنسبة 13% أن يعود إلى نقطة بدايته،",
+      "note": "",
+      "words": [
+        {
+          "en": "There's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "13",
+          "ar": "13 في المئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثيرتين",
+          "note": ""
+        },
+        {
+          "en": "chance",
+          "ar": "احتمال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشانس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "it'll",
+          "ar": "سوف يعود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتِل",
+          "note": ""
+        },
+        {
+          "en": "return",
+          "ar": "يعود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِتيرن",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "starting point",
+          "ar": "نقطة البداية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستارتِنگ بوينت",
+          "note": "عبارة تعني الحالة أو الموضع الابتدائي الذي انطلقت منه التجربة.",
+          "arMatch": "نقطة بدايته"
+        }
+      ]
+    },
+    {
+      "start": 197.36,
+      "end": 202.86,
+      "en": "and an 8% chance that A will actually gain energy.",
+      "ar": "واحتمال بنسبة 8% أن يكتسب الجسم «A» طاقة إضافية بالفعل.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "8",
+          "ar": "8 في المئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيت",
+          "note": ""
+        },
+        {
+          "en": "chance",
+          "ar": "احتمال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشانس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "A",
+          "ar": "الحدث A",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الأول."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "في الواقع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتشوَلي",
+          "note": ""
+        },
+        {
+          "en": "gain",
+          "ar": "يكتسب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گين",
+          "note": "فعل يعني الحصول على كمّية إضافية من الطاقة أو غيرها.",
+          "arMatch": "يكتسب"
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 202.86,
+      "end": 205.68,
+      "en": "Again, we see that because there are more ways",
+      "ar": "مرّة أخرى، نرى أنّه نظراً لوجود طرق أكثر",
+      "note": "",
+      "words": [
+        {
+          "en": "Again",
+          "ar": "مجدّداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَگين",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "ways",
+          "ar": "طرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 205.68,
+      "end": 210.03,
+      "en": "to have dispersed energy and high entropy than concentrated energy,",
+      "ar": "للحصول على طاقة مشتّتة وإنتروبيا عالية مقارنة بالطاقة المركّزة،",
+      "note": "«dispersed» تعني مشتّتة ومنتشرة في أرجاء النظام.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "امتلاك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "dispersed",
+          "ar": "مشتّتة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسبيرست",
+          "note": "صفة تصف الطاقة أو الجسيمات عندما تتفرّق وتنتشر في مساحة أوسع.",
+          "arMatch": "مشتّتة"
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "high",
+          "ar": "عالية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاي",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "concentrated",
+          "ar": "مركّزة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونسِنتريتِد",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 210.03,
+      "end": 212.56,
+      "en": "the energy tends to spread out.",
+      "ar": "تميل الطاقة إلى الانتشار.",
+      "note": "«tends to» تعني يميل عادةً إلى سلوك معيّن.",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "tends to",
+          "ar": "تميل إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تيندز تو",
+          "note": "تعبير شائع في الشرح العلمي يصف الاتجاه الغالب لسلوك نظام ما.",
+          "arMatch": "تميل"
+        },
+        {
+          "en": "spread out",
+          "ar": "الانتشار",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبريد آوت",
+          "note": "عبارة وصفية وفعل مركّب يعني التوزّع والانتشار بدلاً من التجمّع في موضع واحد."
+        }
+      ]
+    },
+    {
+      "start": 212.56,
+      "end": 215.51,
+      "en": "That's why if you put a hot object next to a cold one,",
+      "ar": "لذلك إذا وضعت جسماً ساخناً بجانب جسم بارد،",
+      "note": "",
+      "words": [
+        {
+          "en": "That's",
+          "ar": "ذلك هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "put",
+          "ar": "وضعت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hot",
+          "ar": "ساخن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوت",
+          "note": ""
+        },
+        {
+          "en": "object",
+          "ar": "جسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكت",
+          "note": ""
+        },
+        {
+          "en": "next to",
+          "ar": "بجانب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نيكست تو",
+          "note": "عبارة مكانية تعني بجوار جسم آخر أو ملاصقاً له."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "cold",
+          "ar": "بارد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "جسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 215.51,
+      "end": 220.42,
+      "en": "the cold one will warm up and the hot one will cool down.",
+      "ar": "فإنّ البارد سيسخن والساخن سيبرد.",
+      "note": "«warm up» و«cool down» فعلان مركّبان متقابلان للحرارة.",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cold",
+          "ar": "بارد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "warm up",
+          "ar": "سيسخن",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وورم أَب",
+          "note": "فعل مركّب يعني ارتفاع درجة حرارة الجسم تدريجياً.",
+          "arMatch": "سيسخن"
+        },
+        {
+          "en": "and",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "hot",
+          "ar": "ساخن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوت",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "cool down",
+          "ar": "سيبرد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كول داون",
+          "note": "فعل مركّب يعني انخفاض درجة حرارة الجسم تدريجياً.",
+          "arMatch": "سيبرد"
+        }
+      ]
+    },
+    {
+      "start": 220.42,
+      "end": 224.05,
+      "en": "But even in that example, there is an 8% chance",
+      "ar": "لكن حتّى في ذلك المثال، هناك احتمال بنسبة 8%",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "example",
+          "ar": "مثال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزامبِل",
+          "note": ""
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "8",
+          "ar": "8 في المئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيت",
+          "note": ""
+        },
+        {
+          "en": "chance",
+          "ar": "احتمال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشانس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 224.05,
+      "end": 227.12,
+      "en": "that the hot object would get hotter.",
+      "ar": "أن يزداد الجسم الساخن سخونة.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "hot",
+          "ar": "ساخن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوت",
+          "note": ""
+        },
+        {
+          "en": "object",
+          "ar": "جسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكت",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "hotter",
+          "ar": "أكثر سخونة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 227.12,
+      "end": 231.43,
+      "en": "Why doesn't this ever happen in real life?",
+      "ar": "لماذا لا يحدث هذا أبداً في الحياة الواقعية؟",
+      "note": "",
+      "words": [
+        {
+          "en": "Why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزَنت",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "ever",
+          "ar": "أبداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَر",
+          "note": ""
+        },
+        {
+          "en": "happen",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابِن",
+          "note": ""
+        },
+        {
+          "en": "in real life",
+          "ar": "في الحياة الواقعية",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن ريل لايف",
+          "note": "تعبير شائع يُستخدم للمقارنة بين النماذج النظرية والواقع العملي.",
+          "arMatch": "في الحياة الواقعية"
+        }
+      ]
+    },
+    {
+      "start": 231.43,
+      "end": 234.18,
+      "en": "It's all about the size of the system.",
+      "ar": "الأمر كلّه يتعلّق بحجم النظام.",
+      "note": "",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "متعلّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "size",
+          "ar": "حجم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 234.18,
+      "end": 238.06,
+      "en": "Our hypothetical solids only had six bonds each.",
+      "ar": "لم يكن لجسمينا الصلبين الافتراضيين سوى ستّ روابط لكلّ منهما.",
+      "note": "«hypothetical» صفة تعني افتراضي غير حقيقي لغرض الشرح.",
+      "words": [
+        {
+          "en": "Our",
+          "ar": "الخاصّان بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "hypothetical",
+          "ar": "الافتراضيين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هايبَثيتِكَل",
+          "note": "صفة علمية تصف نموذجاً أو مثالاً يُفترض نظرياً لتبسيط الشرح.",
+          "arMatch": "الافتراضيين"
+        },
+        {
+          "en": "solids",
+          "ar": "جسمين صلبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِدز",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "had",
+          "ar": "كان لديه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاد",
+          "note": ""
+        },
+        {
+          "en": "six",
+          "ar": "ستّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكس",
+          "note": ""
+        },
+        {
+          "en": "bonds",
+          "ar": "الروابط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوندز",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ منهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 238.06,
+      "end": 241.59,
+      "en": "Let's scale the solids up to 6,000 bonds",
+      "ar": "دعنا نوسّع الجسمين الصلبين إلى 6,000 رابطة",
+      "note": "«scale ... up» فعل مركّب يعني تكبير الحجم أو النطاق.",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليتس",
+          "note": ""
+        },
+        {
+          "en": "scale",
+          "ar": "نوسّع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكيل",
+          "note": "فعل يُستخدم هنا مع «up» بمعنى مضاعفة حجم النظام أو نطاقه.",
+          "arMatch": "نوسّع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "solids",
+          "ar": "جسمين صلبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولِدز",
+          "note": ""
+        },
+        {
+          "en": "up",
+          "ar": "نحو الأعلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَب",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "6,000 bonds",
+          "ar": "6,000 رابطة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سِكس ثاوزَند بوندز",
+          "note": "تعبير عددي يشير إلى ستّة آلاف رابطة ذرّية لتوضيح أثر كبر النظام."
+        }
+      ]
+    },
+    {
+      "start": 241.59,
+      "end": 245.32,
+      "en": "and 8,000 units of energy, and again start the system",
+      "ar": "و8,000 وحدة طاقة، ونبدأ النظام مجدّداً",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "8,000 units",
+          "ar": "8,000 وحدة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيت ثاوزَند يونِتس",
+          "note": "تعبير عددي يشير إلى ثمانية آلاف وحدة طاقة في النموذج الموسّع."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "again",
+          "ar": "مجدّداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَگين",
+          "note": ""
+        },
+        {
+          "en": "start",
+          "ar": "نبدأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 245.32,
+      "end": 250.13,
+      "en": "with three quarters of the energy in A and one quarter in B.",
+      "ar": "بثلاثة أرباع الطاقة في «A» وربع واحد في «B».",
+      "note": "",
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "three quarters",
+          "ar": "ثلاثة أرباع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ثري كوورتَرز",
+          "note": "تعبير عددي يشير إلى نسبة 75% من الكمّية الإجمالية.",
+          "arMatch": "بثلاثة أرباع"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "A",
+          "ar": "الحدث A",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الأول."
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "one quarter",
+          "ar": "ربع واحد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وَن كوورتَر",
+          "note": "تعبير عددي يشير إلى نسبة الربع، أي 25% من الكمّية.",
+          "arMatch": "وربع واحد"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "B",
+          "ar": "الحدث B",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الثاني."
+        }
+      ]
+    },
+    {
+      "start": 250.13,
+      "end": 253.57,
+      "en": "Now we find that the chance of A spontaneously acquiring",
+      "ar": "الآن نجد أنّ احتمال اكتساب «A» تلقائياً",
+      "note": "",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "find",
+          "ar": "نجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايند",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "chance",
+          "ar": "احتمال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشانس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "A",
+          "ar": "الحدث A",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إي",
+          "note": "رمز يُستخدم في المنطق والاحتمالات لتمثيل الحدث الأول."
+        },
+        {
+          "en": "spontaneously",
+          "ar": "تلقائياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبونتينِيَسلي",
+          "note": "ظرف يعني حدوث الفعل من تلقاء نفسه وبصورة طبيعية فورية.",
+          "arMatch": "تلقائياً"
+        },
+        {
+          "en": "acquiring",
+          "ar": "اكتساب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَكوايَرِنگ",
+          "note": "صيغة اسمية من «acquire» تعني الحصول على طاقة أو صفة جديدة.",
+          "arMatch": "اكتساب"
+        }
+      ]
+    },
+    {
+      "start": 253.57,
+      "end": 257.25,
+      "en": "more energy is this tiny number.",
+      "ar": "لمزيد من الطاقة هو هذا الرقم الضئيل للغاية.",
+      "note": "",
+      "words": [
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "tiny",
+          "ar": "ضئيل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تايني",
+          "note": "صفة تعني صغيراً جدّاً إلى درجة شبه معدومة.",
+          "arMatch": "الضئيل"
+        },
+        {
+          "en": "number",
+          "ar": "رقم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَمبَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 257.25,
+      "end": 260.47,
+      "en": "Familiar everyday objects have many, many times",
+      "ar": "الأجسام اليومية المألوفة تحتوي على أضعاف مضاعفة",
+      "note": "",
+      "words": [
+        {
+          "en": "Familiar",
+          "ar": "المألوفة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فَمِليَر",
+          "note": "صفة تصف الأشياء التي نعرفها ونراها باستمرار في حياتنا اليومية.",
+          "arMatch": "المألوفة"
+        },
+        {
+          "en": "everyday",
+          "ar": "اليومية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤريدي",
+          "note": ""
+        },
+        {
+          "en": "objects",
+          "ar": "الأجسام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تحتوي على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "كثيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميني",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "كثيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميني",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "أضعاف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 260.47,
+      "end": 264.11,
+      "en": "more particles than this. The chance of a hot object",
+      "ar": "من الجسيمات أكثر من ذلك. فاحتمال أن يصبح جسم ساخن",
+      "note": "",
+      "words": [
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "particles",
+          "ar": "الجسيمات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بارتِكَلز",
+          "note": "جمع «particle»، وهي الوحدات المجهرية الدقيقة التي تتكوّن منها المادة.",
+          "arMatch": "الجسيمات"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "chance",
+          "ar": "احتمال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشانس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hot",
+          "ar": "ساخن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوت",
+          "note": ""
+        },
+        {
+          "en": "object",
+          "ar": "جسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 264.11,
+      "end": 268.01,
+      "en": "in the real world getting hotter is so absurdly small",
+      "ar": "في العالم الحقيقي أكثر سخونة ضئيل بشكل عبثي للغاية",
+      "note": "«absurdly small» تعني ضئيلاً إلى حدّ غير معقول.",
+      "words": [
+        {
+          "en": "in the real world",
+          "ar": "في العالم الحقيقي",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن ذَ ريل وورلد",
+          "note": "تعبير يعني في الحياة العملية الواقعية خارج الأمثلة المبسّطة.",
+          "arMatch": "في العالم الحقيقي"
+        },
+        {
+          "en": "getting",
+          "ar": "يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِتِنگ",
+          "note": ""
+        },
+        {
+          "en": "hotter",
+          "ar": "أكثر سخونة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوتَر",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "so",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "absurdly",
+          "ar": "بشكل عبثي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبسيردلي",
+          "note": "ظرف يعني بدرجة مبالغ فيها إلى حدّ يبدو غير معقول إطلاقاً.",
+          "arMatch": "بشكل عبثي"
+        },
+        {
+          "en": "small",
+          "ar": "صغير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 268.01,
+      "end": 270.41,
+      "en": "it just never happens.",
+      "ar": "بحيث لا يحدث ذلك أبداً.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "never",
+          "ar": "أبداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيڤَر",
+          "note": ""
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 270.41,
+      "end": 274.68,
+      "en": "Ice melts, cream mixes in, and tires deflate",
+      "ar": "يذوب الجليد، وتختلط الكريمة، وتفرغ الإطارات من الهواء",
+      "note": "«mixes in» فعل مركّب يعني يختلط ويندمج داخل سائل.",
+      "words": [
+        {
+          "en": "Ice",
+          "ar": "الجليد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيس",
+          "note": ""
+        },
+        {
+          "en": "melts",
+          "ar": "يذوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميلتس",
+          "note": ""
+        },
+        {
+          "en": "cream",
+          "ar": "الكريمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريم",
+          "note": ""
+        },
+        {
+          "en": "mixes in",
+          "ar": "تختلط",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِكسِز إِن",
+          "note": "فعل مركّب يعني امتزاج مادّة داخل أخرى حتّى تتوزّع بالتساوي.",
+          "arMatch": "تختلط"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "tires",
+          "ar": "الإطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايَرز",
+          "note": ""
+        },
+        {
+          "en": "deflate",
+          "ar": "تفرغ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِفليت",
+          "note": "فعل يعني خروج الهواء من إطار أو بالون حتّى ينكمش.",
+          "arMatch": "تفرغ"
+        }
+      ]
+    },
+    {
+      "start": 274.68,
+      "end": 279.94,
+      "en": "because these states have more dispersed energy than the originals.",
+      "ar": "لأنّ هذه الحالات تمتلك طاقة أكثر تشتّتاً من حالاتها الأصلية.",
+      "note": "",
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "states",
+          "ar": "الحالات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستيتس",
+          "note": "جمع «state»، وتُشير في الفيزياء إلى الوضع الذي يكون عليه النظام.",
+          "arMatch": "الحالات"
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "dispersed",
+          "ar": "مشتّتة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسبيرست",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "originals",
+          "ar": "حالاتها الأصلية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَرِجِنَلز",
+          "note": "جمع «original»، وتشير هنا إلى الحالات الابتدائية قبل انتشار الطاقة.",
+          "arMatch": "حالاتها الأصلية"
+        }
+      ]
+    },
+    {
+      "start": 279.94,
+      "end": 283.63,
+      "en": "There's no mysterious force nudging the system towards higher entropy.",
+      "ar": "لا توجد قوّة غامضة تدفع النظام نحو إنتروبيا أعلى.",
+      "note": "«nudging» تعني الدفع اللطيف أو التوجيه التدريجي.",
+      "words": [
+        {
+          "en": "There's",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيرز",
+          "note": ""
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "mysterious",
+          "ar": "غامضة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِستيريَس",
+          "note": "صفة تصف أمراً غير مفهوم أو يبدو خفيّ الأسباب.",
+          "arMatch": "غامضة"
+        },
+        {
+          "en": "force",
+          "ar": "قوّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورس",
+          "note": ""
+        },
+        {
+          "en": "nudging",
+          "ar": "تدفع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نَجِنگ",
+          "note": "صيغة من «nudge» تعني دفعاً خفيفاً وتوجيه شيء تدريجياً نحو مسار معيّن.",
+          "arMatch": "تدفع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستَم",
+          "note": ""
+        },
+        {
+          "en": "towards",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَووردز",
+          "note": ""
+        },
+        {
+          "en": "higher",
+          "ar": "أعلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايَر",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 283.63,
+      "end": 288.93,
+      "en": "It's just that higher entropy is always statistically more likely.",
+      "ar": "بل إنّ الإنتروبيا الأعلى تكون دائماً أكثر احتمالاً من الناحية الإحصائية.",
+      "note": "«statistically» ظرف يعني إحصائياً وفق قوانين الاحتمالات.",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "higher",
+          "ar": "أعلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايَر",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولويز",
+          "note": ""
+        },
+        {
+          "en": "statistically",
+          "ar": "من الناحية الإحصائية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستَتِستِكلي",
+          "note": "ظرف يشير إلى الحسابات القائمة على الإحصاء والاحتمالات الرياضية.",
+          "arMatch": "من الناحية الإحصائية"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "likely",
+          "ar": "احتمالاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايكلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 288.93,
+      "end": 292.48,
+      "en": "That's why entropy has been called time's arrow.",
+      "ar": "لهذا السبب أُطلق على الإنتروبيا اسم سهم الزمن.",
+      "note": "«time's arrow» مصطلح فيزيائي يصف اتجاه الزمن نحو المستقبل.",
+      "words": [
+        {
+          "en": "That's",
+          "ar": "ذلك هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "entropy",
+          "ar": "الإنتروبيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينتروبي",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "أصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "time's arrow",
+          "ar": "سهم الزمن",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تايمز آرو",
+          "note": "مصطلح فيزيائي شهير يعبّر عن سير الزمن في اتجاه واحد نحو ازدياد الإنتروبيا.",
+          "arMatch": "سهم الزمن"
+        }
+      ]
+    },
+    {
+      "start": 292.48,
+      "end": 295,
+      "en": "If energy has the opportunity to spread out, it will.",
+      "ar": "إذا سنحت للطاقة الفرصة للانتشار، فإنّها ستنتشر.",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إينَرجي",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "تملك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "opportunity",
+          "ar": "الفرصة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبَرتونِتي",
+          "note": "اسم يعني إمكانية متاحة لحدوث أمر ما عند توافر الظروف.",
+          "arMatch": "الفرصة"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "spread out",
+          "ar": "الانتشار",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبريد آوت",
+          "note": "عبارة وصفية وفعل مركّب يعني التوزّع والانتشار بدلاً من التجمّع في موضع واحد."
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "ستفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

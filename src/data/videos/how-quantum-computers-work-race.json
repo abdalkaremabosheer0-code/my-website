@@ -1,0 +1,6247 @@
+{
+  "id": "how-quantum-computers-work-race",
+  "order": 407,
+  "ytId": "r_t96FqWE4M",
+  "title": "The high-stakes race to make quantum computers work - Chiara Decaroli",
+  "titleAr": "السباق المحموم لجعل الحواسيب الكمّية تعمل",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "technology",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "5:03",
+  "durationSec": 303,
+  "description": "يستكشف هذا الدرس من قناة «TED-Ed» آلية عمل الحواسيب الكمّية ومفهوم الكيوبت والتراكب الكمّي، مقارناً بين أبرز نهجين لبنائها: الأيونات المحبوسة والدوائر فائقة التوصيل، مع إبراز التحدّيات الهندسية والبيئية الصارمة.",
+  "summaryAr": "يشرح الفيديو كيف تتفوّق الحواسيب الكمّية نظرياً على الحواسيب التقليدية بفضل التراكب الكمّي، ثم يقارن بدقّة بين تقنيتي الأيونات المحبوسة والكيوبتات فائقة التوصيل من حيث الدقّة والسرعة وقابلية التوسّع والهشاشة.",
+  "thumbnail": "https://i.ytimg.com/vi/r_t96FqWE4M/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات الحوسبة الكمّية مثل «quantum computer» و«qubit» و«superposition» و«quantum states»",
+    "المقارنة بين نهجي «trapped ions» و«superconducting qubits» وفهم مزايا وعيوب كلّ منهما",
+    "استخدام أفعال مركّبة تقنية وعلمية مثل «guard against» و«resolves into» و«result from» و«scale up»",
+    "توظيف تعابير الربط والاستدراك مثل «in theory» و«devoid of» و«subject to» و«in spite of»",
+    "تطوير مهارة التظليل الصوتي مع نصوص علمية متماسكة ذات إيقاع واضح ومنظّم"
+  ],
+  "keyPhrases": [
+    {
+      "en": "vacuum chamber",
+      "ar": "غرفة تفريغ هوائي",
+      "note": "حجرة معزولة يُسحب منها الهواء والغازات تماماً لحماية الجسيمات."
+    },
+    {
+      "en": "devoid of",
+      "ar": "خالية تماماً من",
+      "note": "تعبير رسمي يُستخدم لوصف الانعدام التامّ لمادّة أو عنصر ما."
+    },
+    {
+      "en": "worth the effort",
+      "ar": "تستحقّ هذا الجهد",
+      "note": "تعبير اصطلاحي يعني أنّ العائد يبرّر العناء المبذول."
+    },
+    {
+      "en": "resolves into",
+      "ar": "يستقرّ على",
+      "note": "فعل مركّب علمي يصف تحوّل حالة التراكب الكمّي إلى نتيجة محدّدة."
+    },
+    {
+      "en": "trapped ions",
+      "ar": "الأيونات المحبوسة",
+      "note": "نهج حوسبة كمّية يعتمد على حجز ذرّات مشحونة بمجالات كهربائية."
+    },
+    {
+      "en": "superconducting qubits",
+      "ar": "الكيوبتات فائقة التوصيل",
+      "note": "وحدات كمّية مبنية على دوائر كهربائية مبردة فائقة التوصيل."
+    },
+    {
+      "en": "prime factors",
+      "ar": "العوامل الأوّلية",
+      "note": "الأعداد الأوّلية التي ينتج عن ضربها معاً العدد الأصلي."
+    },
+    {
+      "en": "scale up",
+      "ar": "توسيع نطاق",
+      "note": "فعل مركّب هندسي يعني زيادة عدد الوحدات أو حجم النظام بكفاءة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "make up",
+      "spoken": "may-kup",
+      "ar": "ربط صوت «k» في نهاية «make» مباشرة ببداية «up».",
+      "phonetic": "ميكَب"
+    },
+    {
+      "written": "depends on",
+      "spoken": "di-pen-zon",
+      "ar": "وصل صوت «z» في نهاية «depends» مباشرة ببداية «on».",
+      "phonetic": "دِبِنزون"
+    },
+    {
+      "written": "devoid of",
+      "spoken": "di-voi-dəv",
+      "ar": "ربط نهاية «devoid» بحرف الجرّ المخفّف «of» كمقطع متّصل.",
+      "phonetic": "دِڤويدَڤ"
+    },
+    {
+      "written": "scale up",
+      "spoken": "skay-lup",
+      "ar": "وصل صوت «l» في نهاية «scale» مباشرة ببداية «up».",
+      "phonetic": "سكيلَب"
+    },
+    {
+      "written": "in spite of",
+      "spoken": "in-spy-dəv",
+      "ar": "تخفيف «t» في «spite» ووصلها سريعاً بكلمة «of» المخفّفة.",
+      "phonetic": "إِنسبايدَڤ"
+    }
+  ],
+  "tags": [
+    "quantum-computing",
+    "qubits",
+    "superposition",
+    "trapped-ions",
+    "superconducting-qubits",
+    "technology"
+  ],
+  "lines": [
+    {
+      "start": 6.09,
+      "end": 10.03,
+      "en": "The contents of this metal cylinder could either revolutionize",
+      "ar": "محتويات هذه الأسطوانة المعدنية قد تُحدث ثورةً في",
+      "note": "لاحظ بنية «either ... or» للمقارنة بين نتيجتين متقابلتين.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "contents",
+          "ar": "محتويات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونتِنتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "metal cylinder",
+          "ar": "أسطوانة معدنية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مِتَل سِلِندَر",
+          "note": "حاوية أسطوانية معدنية تُستخدم لعزل المكونات الحساسة."
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُد",
+          "note": ""
+        },
+        {
+          "en": "either",
+          "ar": "إمّا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيذَر",
+          "note": ""
+        },
+        {
+          "en": "revolutionize",
+          "ar": "تُحدث ثورة في",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تُحدث ثورةً في",
+          "phonetic": "رِڤَلوشَنايز",
+          "note": "فعل يعني إحداث تحوّل جذري وشامل في مجال ما."
+        }
+      ]
+    },
+    {
+      "start": 10.03,
+      "end": 12.13,
+      "en": "technology or be completely useless.",
+      "ar": "التكنولوجيا أو تكون عديمة الجدوى تماماً.",
+      "note": "",
+      "words": [
+        {
+          "en": "technology",
+          "ar": "التكنولوجيا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكنولَجي",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "completely useless",
+          "ar": "عديمة الجدوى تماماً",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "عديمة الجدوى تماماً",
+          "phonetic": "كَمبليتلي يوسلِس",
+          "note": "عبارة وصفية قوية تعني انعدام الفائدة العملية بالكامل."
+        }
+      ]
+    },
+    {
+      "start": 12.13,
+      "end": 15.7,
+      "en": "It all depends on whether we can harness the strange physics",
+      "ar": "يعتمد الأمر كلّه على ما إذا كان بوسعنا تسخير الفيزياء الغريبة",
+      "note": "الفعل «harness» شائع في السياقات العلمية بمعنى التسخير.",
+      "words": [
+        {
+          "en": "It",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "depends on",
+          "ar": "يعتمد على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دِبِندز أون",
+          "note": "فعل مركّب شائع يعني التوقّف على شرط أو عامل محدّد."
+        },
+        {
+          "en": "whether",
+          "ar": "ما إذا كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذَر",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "harness",
+          "ar": "تسخير",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تسخير",
+          "phonetic": "هارنِس",
+          "note": "فعل يعني استغلال قوّة أو ظاهرة طبيعية وتوجيهها عملياً."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "strange physics",
+          "ar": "الفيزياء الغريبة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سترينج فِزِكس",
+          "note": "تشير إلى سلوك المادة غير المألوف على المستوى الكمّي."
+        }
+      ]
+    },
+    {
+      "start": 15.7,
+      "end": 18.22,
+      "en": "of matter at very, very small scales.",
+      "ar": "للمادّة عند مقاييس بالغة الصغر.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "matter",
+          "ar": "المادّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماتَر",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "small scales",
+          "ar": "مقاييس بالغة الصغر",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "مقاييس بالغة الصغر",
+          "phonetic": "سمول سكيلز",
+          "note": "تشير إلى الأبعاد الذرّية ودون الذرّية متناهية الصغر."
+        }
+      ]
+    },
+    {
+      "start": 18.22,
+      "end": 20.53,
+      "en": "To even have a chance of doing so,",
+      "ar": "ولكي نحظى حتّى بفرصة القيام بذلك،",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "have a chance",
+          "ar": "نحظى بفرصة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "هاڤ أَ تشانس",
+          "note": "تعبير شائع يعني امتلاك إمكانية حقيقية لتحقيق أمر ما."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "doing so",
+          "ar": "القيام بذلك",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "القيام بذلك",
+          "phonetic": "دوئِنگ سو",
+          "note": "عبارة إحالية رسمية تشير إلى الفعل المذكور في الجملة السابقة."
+        }
+      ]
+    },
+    {
+      "start": 20.53,
+      "end": 22.81,
+      "en": "we have to control the environment precisely.",
+      "ar": "يتعيّن علينا أن نتحكّم في البيئة المحيطة بدقّة.",
+      "note": "",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have to",
+          "ar": "يتعيّن علينا",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاڤ تو",
+          "note": "عبارة تفيد الضرورة أو الإلزام العملي."
+        },
+        {
+          "en": "control",
+          "ar": "نتحكّم في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتْرول",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "environment",
+          "ar": "البيئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنڤايرَنمِنت",
+          "note": ""
+        },
+        {
+          "en": "precisely",
+          "ar": "بدقّة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بدقّة",
+          "phonetic": "برِسايسلي",
+          "note": "ظرف يعني بأعلى درجات الضبط والإحكام دون انحراف."
+        }
+      ]
+    },
+    {
+      "start": 22.81,
+      "end": 26.05,
+      "en": "The thick tabletop and legs guard against vibrations",
+      "ar": "يحمي سطح الطاولة السميك والأرجل من الاهتزازات",
+      "note": "الفعل المركّب «guard against» يعني الوقاية من مؤثّر خارجي.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "thick",
+          "ar": "السميكة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِك",
+          "note": ""
+        },
+        {
+          "en": "tabletop",
+          "ar": "سطح الطاولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيبَلتوب",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "legs",
+          "ar": "الأرجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِگز",
+          "note": ""
+        },
+        {
+          "en": "guard against",
+          "ar": "تحمي من",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "يحمي",
+          "phonetic": "گارد أَگِنست",
+          "note": "فعل مركّب يعني توفير حماية مستمرّة ضد خطر أو تشويش."
+        },
+        {
+          "en": "vibrations",
+          "ar": "الاهتزازات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الاهتزازات",
+          "phonetic": "ڤايبريشِنز",
+          "note": "حركات تذبذبية دقيقة قد تُفسد استقرار الأجهزة الحسّاسة."
+        }
+      ]
+    },
+    {
+      "start": 26.05,
+      "end": 29.71,
+      "en": "from footsteps, nearby elevators, and opening or closing doors.",
+      "ar": "الناتجة عن وقع الأقدام والمصاعد المجاورة وفتح الأبواب أو إغلاقها.",
+      "note": "",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "footsteps",
+          "ar": "وقع الأقدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فُتستِبس",
+          "note": ""
+        },
+        {
+          "en": "nearby",
+          "ar": "المجاورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيرباي",
+          "note": ""
+        },
+        {
+          "en": "elevators",
+          "ar": "المصاعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِڤيتَرز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "opening",
+          "ar": "فتح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبِنِنگ",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "closing",
+          "ar": "إغلاق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "doors",
+          "ar": "الأبواب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دورز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 29.71,
+      "end": 33.79,
+      "en": "The cylinder is a vacuum chamber devoid of all the gases",
+      "ar": "الأسطوانة عبارة عن غرفة تفريغ هوائي خالية تماماً من جميع الغازات",
+      "note": "التعبير «devoid of» رسمي ودقيق للتعبير عن الخلوّ التامّ.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cylinder",
+          "ar": "الأسطوانة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِلِندَر",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "vacuum chamber",
+          "ar": "غرفة تفريغ هوائي",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "غرفة تفريغ هوائي",
+          "phonetic": "ڤاكيوم تشيمبَر",
+          "note": "حجرة معزولة يُفرّغ منها الهواء والغازات لتجنّب التشويش."
+        },
+        {
+          "en": "devoid of",
+          "ar": "خالية تماماً من",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "خالية تماماً من",
+          "phonetic": "دِڤويد أَڤ",
+          "note": "تعبير رسمي يعني الانعدام التامّ لمادّة أو صفة معيّنة."
+        },
+        {
+          "en": "all",
+          "ar": "كلّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "gases",
+          "ar": "الغازات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گاسِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 33.79,
+      "end": 36.73,
+      "en": "in the air. Inside the vacuum chamber is a smaller,",
+      "ar": "في الهواء، وداخل غرفة التفريغ الهوائي جزء أصغر،",
+      "note": "",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إير",
+          "note": ""
+        },
+        {
+          "en": "Inside",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسايد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "vacuum chamber",
+          "ar": "غرفة تفريغ هوائي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤاكيوم تشيمبَر",
+          "note": "حجرة مغلقة يُسحب منها الهواء والغازات تماماً."
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 36.73,
+      "end": 40.36,
+      "en": "extremely cold compartment reachable by tiny laser beams.",
+      "ar": "حجرة باردة للغاية يمكن الوصول إليها بواسطة أشعّة ليزر دقيقة.",
+      "note": "",
+      "words": [
+        {
+          "en": "extremely",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكستريملي",
+          "note": ""
+        },
+        {
+          "en": "cold",
+          "ar": "باردة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "compartment",
+          "ar": "حجرة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حجرة",
+          "phonetic": "كَمبارتمِنت",
+          "note": "قسم مغلق ومعزول داخل جهاز أو بنية أكبر."
+        },
+        {
+          "en": "reachable",
+          "ar": "يمكن الوصول إليها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريتشَبَل",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "tiny",
+          "ar": "دقيقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايني",
+          "note": ""
+        },
+        {
+          "en": "laser beams",
+          "ar": "أشعّة الليزر",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "أشعّة ليزر",
+          "phonetic": "ليزَر بيمز",
+          "note": "حُزم ضوئية مركّزة ودقيقة تُستخدم للتحكّم في الجسيمات."
+        }
+      ]
+    },
+    {
+      "start": 40.36,
+      "end": 45.09,
+      "en": "Inside are ultra-sensitive particles that make up a quantum computer.",
+      "ar": "وبداخلها جسيمات فائقة الحساسية تُكوّن الحاسوب الكمّي.",
+      "note": "تُستخدم «make up» هنا بمعنى تشكّل مكوّنات النظام.",
+      "words": [
+        {
+          "en": "Inside",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسايد",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "ultra-sensitive",
+          "ar": "فائقة الحساسية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "فائقة الحساسية",
+          "phonetic": "أَلترا سِنسِتِڤ",
+          "note": "صفة مركّبة تصف جسيمات تتأثّر بأدنى مؤثّر خارجي."
+        },
+        {
+          "en": "particles",
+          "ar": "جسيمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتِكَلز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "make up",
+          "ar": "تُكوّن",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تُكوّن",
+          "phonetic": "ميك أَب",
+          "note": "فعل مركّب يعني تشكّل أجزاءَ كيانٍ أو نظامٍ متكامل."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "quantum computer",
+          "ar": "حاسوب كمّي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَر",
+          "note": "حاسوب يعتمد على ميكانيكا الكمّ لمعالجة المعلومات."
+        }
+      ]
+    },
+    {
+      "start": 45.09,
+      "end": 48.25,
+      "en": "So what makes these particles worth the effort?",
+      "ar": "إذن ما الذي يجعل هذه الجسيمات تستحقّ كلّ هذا الجهد؟",
+      "note": "العبارة «worth the effort» شائعة لتقييم جدوى العمل.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميكس",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "particles",
+          "ar": "جسيمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتِكَلز",
+          "note": ""
+        },
+        {
+          "en": "worth the effort",
+          "ar": "تستحقّ هذا الجهد",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "تستحقّ كلّ هذا الجهد",
+          "phonetic": "وُرث ذي إِفَرت",
+          "note": "تعبير اصطلاحي يعني أنّ النتيجة تبرّر العناء المبذول."
+        }
+      ]
+    },
+    {
+      "start": 48.25,
+      "end": 52.9,
+      "en": "In theory, quantum computers could outstrip the computational limits",
+      "ar": "نظرياً، يمكن للحواسيب الكمّية أن تتجاوز الحدود الحسابية",
+      "note": "الفعل «outstrip» أقوى من «exceed» ويعني التفوّق بفارق واسع.",
+      "words": [
+        {
+          "en": "In theory",
+          "ar": "نظرياً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ثيري",
+          "note": "عبارة تميّز الإمكانية النظرية عمّا تحقّق عملياً."
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "حواسيب تستثمر الخصائص الكمّية للجسيمات في الحساب."
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُد",
+          "note": ""
+        },
+        {
+          "en": "outstrip",
+          "ar": "تتجاوز",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تتجاوز",
+          "phonetic": "آوتسترِب",
+          "note": "فعل متقدّم يعني التفوّق على حدّ أو منافس بفارق واضح."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "computational limits",
+          "ar": "الحدود الحسابية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الحدود الحسابية",
+          "phonetic": "كومبيوتيشِنَل لِمِتس",
+          "note": "السقف الأقصى لقدرة الحاسوب على المعالجة وحلّ المسائل."
+        }
+      ]
+    },
+    {
+      "start": 52.9,
+      "end": 58.06,
+      "en": "of classical computers. Classical computers process data in the form of bits.",
+      "ar": "للحواسيب التقليدية، فالحواسيب التقليدية تعالج البيانات على هيئة بتّات.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "classical computers",
+          "ar": "الحواسيب التقليدية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "للحواسيب التقليدية",
+          "phonetic": "كلاسِكَل كَمبيوتَرز",
+          "note": "الحواسيب الاعتيادية التي تعمل بنظام البتّات الثنائية."
+        },
+        {
+          "en": "Classical computers",
+          "ar": "الحواسيب التقليدية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كلاسِكَل كَمبيوتَرز",
+          "note": "الحواسيب العادية التي تعتمد على البتّات الثنائية."
+        },
+        {
+          "en": "process",
+          "ar": "تعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسِس",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتا",
+          "note": ""
+        },
+        {
+          "en": "in the form of",
+          "ar": "على هيئة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذَ فورم أَڤ",
+          "note": "عبارة رابطة توضّح الشكل أو الصيغة التي يظهر بها الشيء."
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 58.06,
+      "end": 62.74,
+      "en": "Each bit can switch between two states labeled 0 and 1.",
+      "ar": "وكلّ بتّ يمكنه التبديل بين حالتين تُرمّزان بالصفر والواحد.",
+      "note": "",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "bit",
+          "ar": "بتّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "switch between",
+          "ar": "التبديل بين",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سوِتش بِتوين",
+          "note": "فعل مركّب يعني الانتقال المتكرّر بين حالتين أو خيارين."
+        },
+        {
+          "en": "two",
+          "ar": "حالتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "states",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيتس",
+          "note": ""
+        },
+        {
+          "en": "labeled",
+          "ar": "تُرمّزان",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تُرمّزان",
+          "phonetic": "ليبَلد",
+          "note": "صفة مشتقّة تعني مُعنونة أو مُشار إليها برمز محدّد."
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيرو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 62.74,
+      "end": 66.19,
+      "en": "A quantum computer uses something called a qubit,",
+      "ar": "أمّا الحاسوب الكمّي فيستخدم وحدةً تُسمّى الكيوبت،",
+      "note": "«qubit» اختصار لمصطلح «quantum bit» في الحوسبة الكمّية.",
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "quantum computer",
+          "ar": "حاسوب كمّي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَر",
+          "note": "حاسوب يعتمد على ميكانيكا الكمّ لمعالجة المعلومات."
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "شيئاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الكيوبت",
+          "phonetic": "كيوبِت",
+          "note": "الوحدة الأساسية للمعلومات في الحوسبة الكمّية."
+        }
+      ]
+    },
+    {
+      "start": 66.19,
+      "end": 70.33,
+      "en": "which can switch between 0, 1, and what's called a superposition.",
+      "ar": "والتي يمكنها التبديل بين الصفر والواحد وما يُعرف بالتراكب الكمّي.",
+      "note": "مصطلح «superposition» محوري في ميكانيكا الكمّ.",
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "switch between",
+          "ar": "التبديل بين",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سوِتش بِتوين",
+          "note": "فعل مركّب يعني الانتقال المتكرّر بين حالتين أو خيارين."
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيرو",
+          "note": ""
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "what's",
+          "ar": "ما يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واتس",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "superposition",
+          "ar": "التراكب الكمّي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بالتراكب الكمّي",
+          "phonetic": "سوبَربَزِشَن",
+          "note": "حالة كمّية تجمع فيها الوحدة أكثر من وضع في اللحظة نفسها."
+        }
+      ]
+    },
+    {
+      "start": 70.9,
+      "end": 72.88,
+      "en": "While the qubit is in its superposition,",
+      "ar": "وبينما يكون الكيوبت في حالة التراكب الكمّي الخاصّة به،",
+      "note": "",
+      "words": [
+        {
+          "en": "While",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "superposition",
+          "ar": "التراكب الكمّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوبَربَزِشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 73.27,
+      "end": 76.51,
+      "en": "it has a lot more information than 1 or 0.",
+      "ar": "يحمل قدراً أكبر بكثير من المعلومات مقارنةً بالواحد أو الصفر.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يحمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "a lot more",
+          "ar": "قدراً أكبر بكثير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لوت مور",
+          "note": "عبارة مقارنة تفيد الزيادة الكبيرة في الكمّ أو المقدار."
+        },
+        {
+          "en": "information",
+          "ar": "معلومات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفَرميشَن",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيرو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 76.51,
+      "end": 79.39,
+      "en": "You can think of these positions as points on a sphere.",
+      "ar": "يمكنك تصوّر هذه المواضع بوصفها نقاطاً على سطح كرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "think of",
+          "ar": "تتصوّر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ثِنك أَڤ",
+          "note": "فعل مركّب يُستخدم هنا لتقريب فكرة معقّدة بمثال ذهني."
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "positions",
+          "ar": "المواضع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَزِشِنز",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "points",
+          "ar": "نقاطاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوينتس",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "sphere",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "كرة",
+          "phonetic": "سفير",
+          "note": "شكل هندسي ثلاثي الأبعاد يُستخدم لتمثيل حالات الكيوبت."
+        }
+      ]
+    },
+    {
+      "start": 79.39,
+      "end": 83.26,
+      "en": "The North and South Poles of the sphere represent 1 and 0.",
+      "ar": "يمثّل القطبان الشمالي والجنوبي للكرة الرقمين واحداً وصفراً.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "North and South Poles",
+          "ar": "القطبان الشمالي والجنوبي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نورث آند ساوث بولز",
+          "note": "نقطتا الطرفين المتقابلين على الكرة التمثيلية للبتّ."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "sphere",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سفير",
+          "note": ""
+        },
+        {
+          "en": "represent",
+          "ar": "يمثّلان",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يمثّل",
+          "phonetic": "رِبرِزِنت",
+          "note": "فعل علمي يعني التعبير عن قيمة أو مفهوم برمز أو موضع."
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيرو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 83.26,
+      "end": 86.53,
+      "en": "A bit can only switch between these two poles,",
+      "ar": "لا يستطيع البتّ التبديل إلّا بين هذين القطبين فقط،",
+      "note": "",
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "bit",
+          "ar": "بتّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "switch between",
+          "ar": "التبديل بين",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سوِتش بِتوين",
+          "note": "فعل مركّب يعني الانتقال المتكرّر بين حالتين أو خيارين."
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "حالتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "poles",
+          "ar": "القطبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بولز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 86.53,
+      "end": 89.29,
+      "en": "but when a qubit is in its superposition,",
+      "ar": "لكن عندما يكون الكيوبت في حالة تراكبه الكمّي،",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "superposition",
+          "ar": "التراكب الكمّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوبَربَزِشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 89.29,
+      "end": 91.21,
+      "en": "it can be at any point on the sphere.",
+      "ar": "يمكنه أن يوجد عند أيّ نقطة على سطح الكرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "at any point",
+          "ar": "عند أيّ نقطة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آت إِني بوينت",
+          "note": "عبارة مكانية تعني إمكانية الوجود في أيّ موضع على السطح."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "sphere",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سفير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 91.21,
+      "end": 94.84,
+      "en": "We can't locate it exactly. The moment we read it,",
+      "ar": "ولا نستطيع تحديد موضعه بدقّة، وفي اللحظة التي نقرأه فيها،",
+      "note": "",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can't",
+          "ar": "لا نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كانت",
+          "note": ""
+        },
+        {
+          "en": "locate",
+          "ar": "تحديد موضع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تحديد موضعه",
+          "phonetic": "لوكيت",
+          "note": "فعل يعني تعيين المكان الدقيق لشيء أو جسيم ما."
+        },
+        {
+          "en": "it",
+          "ar": "إيّاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "exactly",
+          "ar": "بدقّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزاكتلي",
+          "note": ""
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "moment",
+          "ar": "لحظة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مومِنت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "نقرأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إيّاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 94.84,
+      "end": 97.41,
+      "en": "the qubit resolves into a 0 or a 1.",
+      "ar": "فإنّ الكيوبت يستقرّ على صفر أو واحد.",
+      "note": "الفعل «resolves into» يعني انهيار التراكب إلى قيمة محدّدة.",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِت",
+          "note": ""
+        },
+        {
+          "en": "resolves into",
+          "ar": "يستقرّ على",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "يستقرّ على",
+          "phonetic": "رِزولڤز إِنتو",
+          "note": "فعل مركّب علمي يعني تحوّل الحالة الكمّية إلى نتيجة نهائية محدّدة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زيرو",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 97.41,
+      "end": 101.5,
+      "en": "But even though we can't observe the qubit in its superposition,",
+      "ar": "ولكن على الرغم من أننا لا نستطيع رصد الكيوبت في تراكبه الكمّي،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "even though",
+          "ar": "على الرغم من أننا",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيڤِن ذو",
+          "note": "أداة ربط استدراكية تُقدّم حقيقة لا تمنع حدوث النتيجة."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can't",
+          "ar": "لا نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كانت",
+          "note": ""
+        },
+        {
+          "en": "observe",
+          "ar": "نرصد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "رصد",
+          "phonetic": "أَبزَرڤ",
+          "note": "فعل علمي يعني قياس حالة جسيم أو مراقبتها مباشرة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "superposition",
+          "ar": "التراكب الكمّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوبَربَزِشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 101.5,
+      "end": 104.86,
+      "en": "we can manipulate it to perform particular operations",
+      "ar": "بوسعنا تطويعه لإجراء عمليات حسابية محدّدة",
+      "note": "الفعل «manipulate» يعني هنا التحكّم العلمي الدقيق لا التلاعب.",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "manipulate",
+          "ar": "نُطوّع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تطويعه",
+          "phonetic": "مَنِبيوليت",
+          "note": "فعل يعني التحكّم الدقيق في جسم أو حالة فيزيائية."
+        },
+        {
+          "en": "it",
+          "ar": "إيّاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "perform particular operations",
+          "ar": "إجراء عمليات محدّدة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَرفورم بارتِكيولَر أوبَريشِنز",
+          "note": "تنفيذ خطوات حسابية مقصودة ومضبوطة بدقّة."
+        }
+      ]
+    },
+    {
+      "start": 104.86,
+      "end": 109.27,
+      "en": "while in this state. So as a problem grows more complicated,",
+      "ar": "وهو في هذه الحالة؛ فكلّما ازدادت المسألة تعقيداً،",
+      "note": "",
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيت",
+          "note": ""
+        },
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "problem",
+          "ar": "المسألة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلَم",
+          "note": ""
+        },
+        {
+          "en": "grows",
+          "ar": "تزداد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گروز",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "complicated",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تعقيداً",
+          "phonetic": "كومبلِكيتِد",
+          "note": "صفة تصف مسألة متشابكة تحتوي على تفاصيل ومتغيّرات كثيرة."
+        }
+      ]
+    },
+    {
+      "start": 109.27,
+      "end": 113.44,
+      "en": "a classical computer needs correspondingly more bits to solve it,",
+      "ar": "يحتاج الحاسوب التقليدي إلى بتّات أكثر بشكل متناسب لحلّها،",
+      "note": "الظرف «correspondingly» يربط الزيادة بنسبة طردية واضحة.",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "classical computer",
+          "ar": "حاسوب تقليدي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كلاسِكَل كَمبيوتَر",
+          "note": "حاسوب اعتيادي يعالج البيانات عبر حالتي الصفر والواحد."
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "correspondingly",
+          "ar": "بشكل متناسب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بشكل متناسب",
+          "phonetic": "كورِسبوندِنگلي",
+          "note": "ظرف يعني بقدر مماثل أو بنسبة توازي التغيّر الحاصل."
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "solve",
+          "ar": "حلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سولڤ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 113.44,
+      "end": 117.19,
+      "en": "while a quantum computer will theoretically be able to handle",
+      "ar": "بينما سيكون الحاسوب الكمّي نظرياً قادراً على التعامل مع",
+      "note": "",
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "quantum computer",
+          "ar": "حاسوب كمّي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَر",
+          "note": "حاسوب يعتمد على ميكانيكا الكمّ لمعالجة المعلومات."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "theoretically",
+          "ar": "نظرياً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نظرياً",
+          "phonetic": "ثيرِتِكَلي",
+          "note": "ظرف يعني وفق الحسابات والنماذج النظرية لا التجربة الكاملة."
+        },
+        {
+          "en": "be able to",
+          "ar": "يكون قادراً على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بي إيبَل تو",
+          "note": "تركيب فعلي يدلّ على القدرة والإمكانية العملية."
+        },
+        {
+          "en": "handle",
+          "ar": "التعامل مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 117.19,
+      "end": 119.74,
+      "en": "more and more complicated problems without requiring",
+      "ar": "مسائل أكثر فأكثر تعقيداً دون الحاجة إلى",
+      "note": "",
+      "words": [
+        {
+          "en": "more and more",
+          "ar": "أكثر فأكثر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مور آند مور",
+          "note": "تعبير يدلّ على التزايد التدريجي المستمرّ."
+        },
+        {
+          "en": "complicated",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلِكيتِد",
+          "note": ""
+        },
+        {
+          "en": "problems",
+          "ar": "المسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلَمز",
+          "note": ""
+        },
+        {
+          "en": "without",
+          "ar": "دون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذاوت",
+          "note": ""
+        },
+        {
+          "en": "requiring",
+          "ar": "الحاجة إلى",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الحاجة إلى",
+          "phonetic": "رِكوايَرِنگ",
+          "note": "اسم فاعل يعني استلزام أو تطلّب شرط أو مورد محدّد."
+        }
+      ]
+    },
+    {
+      "start": 119.74,
+      "end": 123.72,
+      "en": "as many more qubits as a classical computer would need bits.",
+      "ar": "الزيادة نفسها في الكيوبتات التي يحتاجها الحاسوب التقليدي من البتّات.",
+      "note": "",
+      "words": [
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "العديد من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "qubits",
+          "ar": "الكيوبتات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِتس",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "classical computer",
+          "ar": "حاسوب تقليدي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كلاسِكَل كَمبيوتَر",
+          "note": "حاسوب اعتيادي يعالج البيانات عبر حالتي الصفر والواحد."
+        },
+        {
+          "en": "would",
+          "ar": "سيحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُد",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "يحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 123.72,
+      "end": 126.73,
+      "en": "The unique properties of quantum computers",
+      "ar": "إنّ الخصائص الفريدة للحواسيب الكمّية",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "unique",
+          "ar": "الفريدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يونيك",
+          "note": ""
+        },
+        {
+          "en": "properties",
+          "ar": "الخصائص",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الخصائص",
+          "phonetic": "بروبَرتيز",
+          "note": "السمات والصفات الفيزيائية المميّزة لنظام أو مادّة."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "حواسيب تستثمر الخصائص الكمّية للجسيمات في الحساب."
+        }
+      ]
+    },
+    {
+      "start": 126.73,
+      "end": 130.36,
+      "en": "result from the behavior of atomic and subatomic particles.",
+      "ar": "تنتج عن سلوك الجسيمات الذرّية ودون الذرّية.",
+      "note": "",
+      "words": [
+        {
+          "en": "result from",
+          "ar": "تنتج عن",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تنتج عن",
+          "phonetic": "رِزَلت فرَم",
+          "note": "فعل مركّب يربط الظاهرة أو النتيجة بسببها الفيزيائي المباشر."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "behavior",
+          "ar": "سلوك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِهيڤيَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "atomic",
+          "ar": "الذرّية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَتومِك",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "subatomic particles",
+          "ar": "الجسيمات دون الذرّية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "ودون الذرّية",
+          "phonetic": "سَبأتومِك بارتِكَلز",
+          "note": "جسيمات أصغر من الذرّة تحكمها قوانين ميكانيكا الكمّ."
+        }
+      ]
+    },
+    {
+      "start": 130.36,
+      "end": 132.64,
+      "en": "These particles have quantum states,",
+      "ar": "تمتلك هذه الجسيمات حالات كمّية،",
+      "note": "",
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "particles",
+          "ar": "جسيمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتِكَلز",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "quantum states",
+          "ar": "حالات كمّية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "حالات كمّية",
+          "phonetic": "كوانتَم ستيتس",
+          "note": "الأوضاع الفيزيائية الدقيقة التي تصف حالة الجسيم الكمّي."
+        }
+      ]
+    },
+    {
+      "start": 132.64,
+      "end": 135.16,
+      "en": "which correspond to the state of the qubit.",
+      "ar": "تقابل حالة الكيوبت داخل الحاسوب.",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "correspond to",
+          "ar": "تقابل",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تقابل",
+          "phonetic": "كورِسبوند تو",
+          "note": "فعل مركّب يعني التطابق المباشر مع عنصر أو حالة أخرى."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 135.16,
+      "end": 137.44,
+      "en": "Quantum states are incredibly fragile,",
+      "ar": "والحالات الكمّية هشّة بشكل مذهل،",
+      "note": "الصفة «fragile» تصف سهولة انهيار الحالة الكمّية بأقل مؤثّر.",
+      "words": [
+        {
+          "en": "Quantum states",
+          "ar": "حالات كمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم ستيتس",
+          "note": "الأوضاع الفيزيائية الدقيقة التي تصف حالة الجسيم الكمّي."
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "incredibly",
+          "ar": "بشكل مذهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِدَبلي",
+          "note": ""
+        },
+        {
+          "en": "fragile",
+          "ar": "هشّة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "هشّة",
+          "phonetic": "فراجَل",
+          "note": "صفة تعني سريعة التلف أو الانهيار عند أدنى اضطراب."
+        }
+      ]
+    },
+    {
+      "start": 137.44,
+      "end": 141.07,
+      "en": "easily destroyed by temperature and pressure fluctuations,",
+      "ar": "إذ تتلف بسهولة بسبب تقلّبات درجة الحرارة والضغط،",
+      "note": "",
+      "words": [
+        {
+          "en": "easily",
+          "ar": "بسهولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزِلي",
+          "note": ""
+        },
+        {
+          "en": "destroyed",
+          "ar": "تتلف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسترويد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "temperature",
+          "ar": "درجة الحرارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِمبرَتشَر",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "pressure",
+          "ar": "الضغط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِشَر",
+          "note": ""
+        },
+        {
+          "en": "fluctuations",
+          "ar": "تقلّبات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تقلّبات",
+          "phonetic": "فلَكتشويشِنز",
+          "note": "تغيّرات غير منتظمة صعوداً وهبوطاً في مقدار فيزيائي."
+        }
+      ]
+    },
+    {
+      "start": 141.07,
+      "end": 145.42,
+      "en": "stray electromagnetic fields, and collisions with nearby particles.",
+      "ar": "والمجالات الكهرومغناطيسية الشاردة والتصادمات مع الجسيمات المجاورة.",
+      "note": "الصفة «stray» تعني هنا مجالات عارضة غير مرغوب فيها.",
+      "words": [
+        {
+          "en": "stray",
+          "ar": "شاردة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الشاردة",
+          "phonetic": "ستري",
+          "note": "صفة علمية تصف إشارات أو مجالات غير مقصودة تتسرّب للنظام."
+        },
+        {
+          "en": "electromagnetic fields",
+          "ar": "المجالات الكهرومغناطيسية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "والمجالات الكهرومغناطيسية",
+          "phonetic": "إِلِكتروماگنِتِك فيلدز",
+          "note": "حقول قوى كهربائية ومغناطيسية قد تشوّش على الحالة الكمّية."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "collisions",
+          "ar": "التصادمات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "والتصادمات",
+          "phonetic": "كَلِجِنز",
+          "note": "ارتطام جسيمات ببعضها ممّا يُفسد اتّزان الحالة الكمّية."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "nearby",
+          "ar": "المجاورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيرباي",
+          "note": ""
+        },
+        {
+          "en": "particles",
+          "ar": "جسيمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتِكَلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 145.42,
+      "end": 149.2,
+      "en": "That's why quantum computers need such an elaborate setup.",
+      "ar": "ولهذا السبب تحتاج الحواسيب الكمّية إلى مثل هذا التجهيز المعقّد والمتقن.",
+      "note": "الصفة «elaborate» تدلّ على تفاصيل هندسية دقيقة ومعقّدة.",
+      "words": [
+        {
+          "en": "That's",
+          "ar": "هذا هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "السبب في أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "حواسيب تستثمر الخصائص الكمّية للجسيمات في الحساب."
+        },
+        {
+          "en": "need",
+          "ar": "يحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "such",
+          "ar": "مثل هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَتش",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "elaborate",
+          "ar": "المعقّد والمتقن",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المعقّد والمتقن",
+          "phonetic": "إِلابَرِت",
+          "note": "صفة تصف تصميماً أو إعداداً غنياً بالتفاصيل الدقيقة."
+        },
+        {
+          "en": "setup",
+          "ar": "التجهيز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِتأب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 149.2,
+      "end": 153.31,
+      "en": "It's also why, for now, the power of quantum computers",
+      "ar": "وهذا أيضاً سبب بقاء قدرة الحواسيب الكمّية في الوقت الراهن",
+      "note": "",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "السبب في أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "for now",
+          "ar": "في الوقت الراهن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فور ناو",
+          "note": "عبارة زمنية تشير إلى الوضع الحالي المؤقّت."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "power",
+          "ar": "قدرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "حواسيب تستثمر الخصائص الكمّية للجسيمات في الحساب."
+        }
+      ]
+    },
+    {
+      "start": 153.31,
+      "end": 157.75,
+      "en": "remains largely theoretical. So far, we can only control",
+      "ar": "نظريةً إلى حدّ كبير؛ فحتّى الآن لا نستطيع التحكّم إلّا في",
+      "note": "",
+      "words": [
+        {
+          "en": "remains",
+          "ar": "تظلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِمينز",
+          "note": ""
+        },
+        {
+          "en": "largely",
+          "ar": "إلى حدّ كبير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارجلي",
+          "note": ""
+        },
+        {
+          "en": "theoretical",
+          "ar": "نظرية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نظريةً",
+          "phonetic": "ثيرِتِكَل",
+          "note": "صفة تعني أنّ الفكرة لم تتحقّق بعد على نطاق عملي واسع."
+        },
+        {
+          "en": "So far",
+          "ar": "حتّى الآن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سو فار",
+          "note": "عبارة زمنية تعني ما تحقّق من تقدّم حتّى اللحظة."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "control",
+          "ar": "نتحكّم في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتْرول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 157.75,
+      "end": 160.98,
+      "en": "a few qubits in the same place at the same time.",
+      "ar": "بضعة كيوبتات فقط في المكان نفسه وفي الوقت نفسه.",
+      "note": "",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "few",
+          "ar": "بضعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيو",
+          "note": ""
+        },
+        {
+          "en": "qubits",
+          "ar": "الكيوبتات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِتس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "place",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بليس",
+          "note": ""
+        },
+        {
+          "en": "at the same time",
+          "ar": "في الوقت نفسه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آت ذَ سيم تايم",
+          "note": "عبارة زمنية تفيد التزامن بين فعلين أو حالتين."
+        }
+      ]
+    },
+    {
+      "start": 160.98,
+      "end": 164.38,
+      "en": "There are two key components involved in managing",
+      "ar": "يوجد عنصران أساسيان معنيان بإدارة",
+      "note": "",
+      "words": [
+        {
+          "en": "There",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "حالتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "key components",
+          "ar": "عنصران أساسيان",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "عنصران أساسيان",
+          "phonetic": "كي كَمبونَنتس",
+          "note": "المكوّنات المحورية التي يقوم عليها تشغيل أيّ نظام تقني."
+        },
+        {
+          "en": "involved",
+          "ar": "معنيان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنڤولڤد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "managing",
+          "ar": "إدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِجِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 164.38,
+      "end": 166.33,
+      "en": "these fickle quantum states effectively:",
+      "ar": "هذه الحالات الكمّية المتقلّبة بفعالية:",
+      "note": "الصفة «fickle» تُضفي طابعاً حياً على سرعة تغيّر الحالة الكمّية.",
+      "words": [
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "fickle",
+          "ar": "متقلّبة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المتقلّبة",
+          "phonetic": "فِكَل",
+          "note": "صفة تصف ما يتغيّر بسرعة ويصعب تثبيته على حال واحدة."
+        },
+        {
+          "en": "quantum states",
+          "ar": "حالات كمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم ستيتس",
+          "note": "الأوضاع الفيزيائية الدقيقة التي تصف حالة الجسيم الكمّي."
+        },
+        {
+          "en": "effectively",
+          "ar": "بفعالية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بفعالية",
+          "phonetic": "إِفِكتِڤلي",
+          "note": "ظرف يعني بكفاءة عالية تُحقّق الغاية المرجوّة."
+        }
+      ]
+    },
+    {
+      "start": 166.33,
+      "end": 169.36,
+      "en": "the types of particles a quantum computer uses",
+      "ar": "أنواع الجسيمات التي يستخدمها الحاسوب الكمّي",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "types",
+          "ar": "أنواع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايبس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "particles",
+          "ar": "جسيمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتِكَلز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "quantum computer",
+          "ar": "حاسوب كمّي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَر",
+          "note": "حاسوب يعتمد على ميكانيكا الكمّ لمعالجة المعلومات."
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 169.36,
+      "end": 171.73,
+      "en": "and how it manipulates those particles.",
+      "ar": "وكيف يتحكّم في تلك الجسيمات.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "manipulates",
+          "ar": "يتحكّم في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَنِبيوليتس",
+          "note": ""
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "particles",
+          "ar": "جسيمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتِكَلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 171.73,
+      "end": 174.79,
+      "en": "For now, there are two leading approaches:",
+      "ar": "في الوقت الراهن، يوجد نهجان رائدان:",
+      "note": "",
+      "words": [
+        {
+          "en": "For now",
+          "ar": "في الوقت الراهن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فور ناو",
+          "note": "عبارة زمنية تشير إلى الوضع الحالي المؤقّت."
+        },
+        {
+          "en": "there",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "حالتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "leading approaches",
+          "ar": "نهجان رائدان",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "نهجان رائدان",
+          "phonetic": "ليدِنگ أَبروتشِز",
+          "note": "أبرز الطرائق التكنولوجية المتقدّمة في سباق الحوسبة الكمّية."
+        }
+      ]
+    },
+    {
+      "start": 174.79,
+      "end": 178.0,
+      "en": "trapped ions and superconducting qubits.",
+      "ar": "الأيونات المحبوسة والكيوبتات فائقة التوصيل.",
+      "note": "هذان هما النهجان الرئيسيان لبناء الحواسيب الكمّية اليوم.",
+      "words": [
+        {
+          "en": "trapped ions",
+          "ar": "الأيونات المحبوسة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الأيونات المحبوسة",
+          "phonetic": "ترابت آيونز",
+          "note": "تقنية كمّية تعتمد على حجز ذرّات مشحونة داخل مصائد كهربائية."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "superconducting qubits",
+          "ar": "الكيوبتات فائقة التوصيل",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "والكيوبتات فائقة التوصيل",
+          "phonetic": "سوبَركَندَكتِنگ كيوبِتس",
+          "note": "وحدات كمّية تُصنع من دوائر كهربائية مبردة فائقة التوصيل."
+        }
+      ]
+    },
+    {
+      "start": 178.0,
+      "end": 182.83,
+      "en": "A trapped ion quantum computer uses ions as its particles",
+      "ar": "يستخدم حاسوب الأيونات المحبوسة الكمّي الأيونات بوصفها جسيماته",
+      "note": "",
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "trapped ion",
+          "ar": "الأيونات المحبوسة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ترابت آيون",
+          "note": "تقنية حوسبة كمّية تعتمد على احتجاز أيونات مشحونة."
+        },
+        {
+          "en": "quantum computer",
+          "ar": "حاسوب كمّي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَر",
+          "note": "حاسوب يعتمد على ميكانيكا الكمّ لمعالجة المعلومات."
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاصّة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "particles",
+          "ar": "جسيمات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتِكَلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 182.83,
+      "end": 184.78,
+      "en": "and manipulates them with lasers.",
+      "ar": "ويتحكّم فيها باستخدام أشعّة الليزر.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "manipulates",
+          "ar": "يتحكّم في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَنِبيوليتس",
+          "note": ""
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "lasers",
+          "ar": "أشعّة الليزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليزَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 184.78,
+      "end": 189.07,
+      "en": "The ions are housed in a trap made of electrical fields.",
+      "ar": "وتُحتجز الأيونات داخل مصيدة مصنوعة من مجالات كهربائية.",
+      "note": "الفعل «housed in» يُستخدم تقنياً بمعنى تُحتجز أو تُوضع داخل.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "housed",
+          "ar": "محتجزة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "وتُحتجز",
+          "phonetic": "هاوزد",
+          "note": "فعل يعني إبقاء العنصر محفوظاً ومثبّتاً داخل حاوية أو مصيدة."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "trap",
+          "ar": "مصيدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراب",
+          "note": ""
+        },
+        {
+          "en": "made",
+          "ar": "مصنوعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميد",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "electrical fields",
+          "ar": "مجالات كهربائية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "مجالات كهربائية",
+          "phonetic": "إِلِكترِكَل فيلدز",
+          "note": "حقول قوى كهربائية تُستخدم لتثبيت الأيونات المشحونة في مكانها."
+        }
+      ]
+    },
+    {
+      "start": 189.07,
+      "end": 192.85,
+      "en": "Inputs from the lasers tell the ions what operation to make",
+      "ar": "توجّه المدخلات الصادرة عن الليزر الأيونات لتنفيذ العملية المطلوبة",
+      "note": "",
+      "words": [
+        {
+          "en": "Inputs",
+          "ar": "المدخلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنبُتس",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "lasers",
+          "ar": "أشعّة الليزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليزَرز",
+          "note": ""
+        },
+        {
+          "en": "tell",
+          "ar": "توجّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "أيّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "operation",
+          "ar": "العملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبَريشَن",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "تنفيذها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 192.85,
+      "end": 196.06,
+      "en": "by causing the qubit state to rotate on the sphere.",
+      "ar": "عبر جعل حالة الكيوبت تدور على سطح الكرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "causing",
+          "ar": "عبر جعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubit state",
+          "ar": "حالة الكيوبت",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كيوبِت ستيت",
+          "note": "الوضع الكمّي الحالي لوحدة المعلومات الكمّية."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "rotate",
+          "ar": "تدور",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تدور",
+          "phonetic": "روتيت",
+          "note": "فعل يعني الالتفاف حول محور أو التحرّك على سطح الكرة التمثيلية."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "sphere",
+          "ar": "كرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سفير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 196.06,
+      "end": 199.63,
+      "en": "To use a simplified example, the lasers could input",
+      "ar": "ولتقديم مثال مبسّط، يمكن لأشعّة الليزر إدخال",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "نستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "simplified example",
+          "ar": "مثال مبسّط",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "مثال مبسّط",
+          "phonetic": "سِمبلفايد إِگْزامبَل",
+          "note": "نموذج توضيحي مختصر لتقريب فكرة علمية معقّدة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "lasers",
+          "ar": "أشعّة الليزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليزَرز",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُد",
+          "note": ""
+        },
+        {
+          "en": "input",
+          "ar": "تُدخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنبُت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 199.63,
+      "end": 202.48,
+      "en": "the question, \"What are the prime factors of 15?\"",
+      "ar": "السؤال: «ما العوامل الأوّلية للعدد 15؟»",
+      "note": "تحليل الأعداد إلى «prime factors» من أشهر تطبيقات الكمّ.",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "question",
+          "ar": "السؤال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِستشَن",
+          "note": ""
+        },
+        {
+          "en": "What",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "prime factors",
+          "ar": "العوامل الأوّلية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "العوامل الأوّلية",
+          "phonetic": "برايم فاكتَرز",
+          "note": "الأعداد الأوّلية التي يساوي حاصل ضربها العدد المعطى."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "15",
+          "ar": "خمسة عشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِفتين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 202.48,
+      "end": 205.87,
+      "en": "In response, the ions may release photons.",
+      "ar": "واستجابةً لذلك، قد تطلق الأيونات فوتونات ضوئية.",
+      "note": "",
+      "words": [
+        {
+          "en": "In response",
+          "ar": "استجابةً لذلك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن رِسبونس",
+          "note": "عبارة رابطة تشير إلى ردّ الفعل الناتج عن مؤثّر سابق."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مي",
+          "note": ""
+        },
+        {
+          "en": "release",
+          "ar": "تطلق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِليس",
+          "note": ""
+        },
+        {
+          "en": "photons",
+          "ar": "فوتونات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "فوتونات",
+          "phonetic": "فوتونز",
+          "note": "جسيمات أوّلية تشكّل وحدات الضوء والطاقة الكهرومغناطيسية."
+        }
+      ]
+    },
+    {
+      "start": 205.87,
+      "end": 209.47,
+      "en": "The state of the qubit determines whether the ion emits photons",
+      "ar": "تحدّد حالة الكيوبت ما إذا كان الأيون يبعث فوتونات",
+      "note": "الفعل «emits» دقيق علمياً لوصف انبعاث الضوء أو الإشعاع.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِت",
+          "note": ""
+        },
+        {
+          "en": "determines",
+          "ar": "تحدّد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تحدّد",
+          "phonetic": "دِتَرمِنز",
+          "note": "فعل علمي يعني الحسم أو تقرير النتيجة بناءً على معطى محدّد."
+        },
+        {
+          "en": "whether",
+          "ar": "ما إذا كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ion",
+          "ar": "الأيون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيون",
+          "note": ""
+        },
+        {
+          "en": "emits",
+          "ar": "يبعث",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يبعث",
+          "phonetic": "إِمِتس",
+          "note": "فعل علمي يعني إطلاق الضوء أو الحرارة أو الجسيمات."
+        },
+        {
+          "en": "photons",
+          "ar": "فوتونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فوتونز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 209.47,
+      "end": 211.9,
+      "en": "and how many photons it emits.",
+      "ar": "وكم عدد الفوتونات التي يبعثها.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "how many",
+          "ar": "كم عدد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاو مِني",
+          "note": "أداة استفهام تسأل عن العدد أو الكمّية المعدودة."
+        },
+        {
+          "en": "photons",
+          "ar": "فوتونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فوتونز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "emits",
+          "ar": "يبعث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمِتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 211.9,
+      "end": 215.92,
+      "en": "An imaging system collects these photons and processes them",
+      "ar": "يلتقط نظام تصوير هذه الفوتونات ويعالجها",
+      "note": "",
+      "words": [
+        {
+          "en": "An",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "imaging system",
+          "ar": "نظام تصوير",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "نظام تصوير",
+          "phonetic": "إِمِجِنگ سِستَم",
+          "note": "منظومة بصرية تلتقط الإشارات الضوئية وتحلّلها رقمياً."
+        },
+        {
+          "en": "collects",
+          "ar": "يجمع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَلِكتس",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "photons",
+          "ar": "فوتونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فوتونز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "processes",
+          "ar": "يعالج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسِسِز",
+          "note": ""
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 215.92,
+      "end": 219.39,
+      "en": "to reveal the answer: three and five.",
+      "ar": "ليكشف الإجابة: ثلاثة وخمسة.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "reveal",
+          "ar": "يكشف",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ليكشف",
+          "phonetic": "رِڤيل",
+          "note": "فعل يعني إظهار نتيجة مخفية أو الإعلان عنها بوضوح."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "answer",
+          "ar": "الإجابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آنسَر",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "five",
+          "ar": "خمسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايڤ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 219.57,
+      "end": 222.79,
+      "en": "Superconducting qubit quantum computers do the same thing",
+      "ar": "تقوم حواسيب الكيوبتات فائقة التوصيل بالأمر نفسه",
+      "note": "",
+      "words": [
+        {
+          "en": "Superconducting qubit",
+          "ar": "الكيوبت فائق التوصيل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سوبَركَندَكتِنگ كيوبِت",
+          "note": "وحدة كمّية مبنية على دائرة فائقة التوصيل."
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "حواسيب تستثمر الخصائص الكمّية للجسيمات في الحساب."
+        },
+        {
+          "en": "do",
+          "ar": "تؤدّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "the same thing",
+          "ar": "الأمر نفسه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ذَ سيم ثِنگ",
+          "note": "عبارة تشير إلى تطابق الفعل أو النتيجة."
+        }
+      ]
+    },
+    {
+      "start": 222.79,
+      "end": 225.73,
+      "en": "in a different way, using a chip with electrical circuits",
+      "ar": "بطريقة مختلفة، باستخدام شريحة مزوّدة بدوائر كهربائية",
+      "note": "",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a different way",
+          "ar": "طريقة مختلفة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ دِفرَنت وي",
+          "note": "عبارة تشير إلى أسلوب بديل لتنفيذ العمل."
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "chip",
+          "ar": "شريحة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشِب",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "electrical circuits",
+          "ar": "دوائر كهربائية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "بدوائر كهربائية",
+          "phonetic": "إِلِكترِكَل سَركِتس",
+          "note": "مسارات إلكترونية دقيقة تنقل الإشارات داخل الشريحة."
+        }
+      ]
+    },
+    {
+      "start": 225.73,
+      "end": 229.63,
+      "en": "instead of an ion trap. The states of each electrical circuit",
+      "ar": "بدلاً من مصيدة الأيونات، وتُترجَم حالات كلّ دائرة كهربائية",
+      "note": "",
+      "words": [
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِنستِد أَڤ",
+          "note": "عبارة مقارنة تدلّ على استبدال خيار بآخر."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "ion trap",
+          "ar": "مصيدة أيونات",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "مصيدة الأيونات",
+          "phonetic": "آيون تراب",
+          "note": "جهاز يحجز الأيونات المشحونة باستخدام مجالات كهربائية دقيقة."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "states",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيتس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "electrical circuit",
+          "ar": "دائرة كهربائية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِلِكترِكَل سَركِت",
+          "note": "مسار كهربائي مغلق ينقل الإشارات داخل الشريحة."
+        }
+      ]
+    },
+    {
+      "start": 229.63,
+      "end": 231.43,
+      "en": "translate to the state of the qubit.",
+      "ar": "إلى حالة الكيوبت المقابلة لها.",
+      "note": "",
+      "words": [
+        {
+          "en": "translate to",
+          "ar": "تُترجَم إلى",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "إلى حالة",
+          "phonetic": "ترانزليت تو",
+          "note": "فعل مركّب يعني التحوّل أو التمثيل المكافئ في صورة أخرى."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubit",
+          "ar": "كيوبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 231.43,
+      "end": 234.19,
+      "en": "They can be manipulated with electrical inputs",
+      "ar": "ويمكن التحكّم بها عبر مدخلات كهربائية",
+      "note": "",
+      "words": [
+        {
+          "en": "They",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "manipulated",
+          "ar": "التحكّم بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَنِبيوليتِد",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "electrical inputs",
+          "ar": "مدخلات كهربائية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "مدخلات كهربائية",
+          "phonetic": "إِلِكترِكَل إِنبُتس",
+          "note": "إشارات كهربائية تُرسل إلى الدائرة لضبط حالتها."
+        }
+      ]
+    },
+    {
+      "start": 234.19,
+      "end": 236.25,
+      "en": "in the form of microwaves.",
+      "ar": "على هيئة موجات ميكروية.",
+      "note": "",
+      "words": [
+        {
+          "en": "in the form of",
+          "ar": "على هيئة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذَ فورم أَڤ",
+          "note": "عبارة رابطة توضّح الشكل أو الصيغة التي يظهر بها الشيء."
+        },
+        {
+          "en": "microwaves",
+          "ar": "الموجات الميكروية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "موجات ميكروية",
+          "phonetic": "مايكروويڤز",
+          "note": "موجات كهرومغناطيسية دقيقة تُستخدم لضبط حالات الدوائر الكمّية."
+        }
+      ]
+    },
+    {
+      "start": 236.25,
+      "end": 240.64,
+      "en": "So the qubits come from either ions or electrical circuits",
+      "ar": "وهكذا تأتي الكيوبتات إمّا من أيونات أو دوائر كهربائية",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "qubits",
+          "ar": "الكيوبتات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوبِتس",
+          "note": ""
+        },
+        {
+          "en": "come from",
+          "ar": "تأتي من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كَم فرَم",
+          "note": "فعل مركّب يشير إلى المصدر أو الأصل."
+        },
+        {
+          "en": "either",
+          "ar": "إمّا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيذَر",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "electrical circuits",
+          "ar": "دوائر كهربائية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِلِكترِكَل سَركِتس",
+          "note": "مسارات موصلة يتدفّق عبرها التيار الكهربائي لتنفيذ العمليات."
+        }
+      ]
+    },
+    {
+      "start": 240.64,
+      "end": 243.61,
+      "en": "acted on by either lasers or microwaves.",
+      "ar": "تؤثّر فيها إمّا أشعّة الليزر أو الموجات الميكروية.",
+      "note": "تعبير «acted on by» مبنيّ للمجهول لوصف المؤثّر الفيزيائي.",
+      "words": [
+        {
+          "en": "acted on",
+          "ar": "تؤثّر فيها",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تؤثّر فيها",
+          "phonetic": "آكتِد أون",
+          "note": "فعل مركّب علمي يعني تعرّض الجسم لتأثير قوّة أو إشارة خارجية."
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "either",
+          "ar": "إمّا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيذَر",
+          "note": ""
+        },
+        {
+          "en": "lasers",
+          "ar": "أشعّة الليزر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليزَرز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "microwaves",
+          "ar": "الموجات الميكروية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايكروويڤز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 243.61,
+      "end": 246.76,
+      "en": "Each approach has advantages and disadvantages.",
+      "ar": "ولكلّ نهج مزاياه وعيوبه الخاصّة.",
+      "note": "",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "approach",
+          "ar": "نهج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبروتش",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "advantages",
+          "ar": "مزايا",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مزاياه",
+          "phonetic": "أَدڤانتِجِز",
+          "note": "نقاط القوّة والفوائد التي يتميّز بها خيار أو نهج ما."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "disadvantages",
+          "ar": "عيوب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "وعيوبه",
+          "phonetic": "دِسأدڤانتِجِز",
+          "note": "نقاط الضعف أو القيود المصاحبة لخيار معيّن."
+        }
+      ]
+    },
+    {
+      "start": 246.76,
+      "end": 251.44,
+      "en": "Ions can be manipulated very precisely, and they last a long time.",
+      "ar": "يمكن التحكّم في الأيونات بدقّة بالغة، كما أنّها تدوم وقتاً طويلاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "Ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "manipulated",
+          "ar": "التحكّم بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَنِبيوليتِد",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "precisely",
+          "ar": "بدقّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِسايسلي",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "last",
+          "ar": "تدوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاست",
+          "note": ""
+        },
+        {
+          "en": "a long time",
+          "ar": "وقتاً طويلاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ لونگ تايم",
+          "note": "عبارة زمنية تعبّر عن استمرار الحالة لمدّة مديدة."
+        }
+      ]
+    },
+    {
+      "start": 251.44,
+      "end": 255.28,
+      "en": "But as more ions are added to a trap, it becomes increasingly difficult",
+      "ar": "ولكن كلّما أُضيفت أيونات أكثر إلى المصيدة، يصبح من الصعب على نحو متزايد",
+      "note": "العبارة «increasingly difficult» شائعة للتدرّج في الصعوبة.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "added",
+          "ar": "تُضاف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آدِد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "trap",
+          "ar": "مصيدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراب",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "becomes",
+          "ar": "يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكَمز",
+          "note": ""
+        },
+        {
+          "en": "increasingly",
+          "ar": "بشكل متزايد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "على نحو متزايد",
+          "phonetic": "إِنكريسِنگلي",
+          "note": "ظرف يعني التنامي المستمرّ في الدرجة أو الشدّة بمرور الوقت."
+        },
+        {
+          "en": "difficult",
+          "ar": "صعباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفِكَلت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 255.28,
+      "end": 259.21,
+      "en": "to control each with precision. We can't currently contain",
+      "ar": "التحكّم في كلّ منها بدقّة، ولا نستطيع حالياً احتواء",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "control",
+          "ar": "نتحكّم في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتْرول",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "precision",
+          "ar": "دقّة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بدقّة",
+          "phonetic": "برِسِجَن",
+          "note": "اسم يعني الإتقان التامّ والضبط المتناهي في التنفيذ."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can't",
+          "ar": "لا نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كانت",
+          "note": ""
+        },
+        {
+          "en": "currently",
+          "ar": "حالياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَرَنتلي",
+          "note": ""
+        },
+        {
+          "en": "contain",
+          "ar": "نحتوي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "احتواء",
+          "phonetic": "كَنتين",
+          "note": "فعل يعني حصر عدد من الجسيمات أو العناصر داخل حيّز محدّد."
+        }
+      ]
+    },
+    {
+      "start": 259.21,
+      "end": 262.57,
+      "en": "enough ions in a trap to make advanced computations.",
+      "ar": "عدد كافٍ من الأيونات في مصيدة واحدة لإجراء عمليات حسابية متقدّمة.",
+      "note": "",
+      "words": [
+        {
+          "en": "enough",
+          "ar": "ما يكفي من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَف",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "trap",
+          "ar": "مصيدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراب",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "إجراء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        },
+        {
+          "en": "advanced",
+          "ar": "متقدّمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَدڤانست",
+          "note": ""
+        },
+        {
+          "en": "computations",
+          "ar": "عمليات حسابية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "عمليات حسابية",
+          "phonetic": "كومبيوتيشِنز",
+          "note": "معالجات رياضية ومنطقية معقّدة ينفّذها الحاسوب."
+        }
+      ]
+    },
+    {
+      "start": 262.57,
+      "end": 266.8,
+      "en": "But one possible solution might be to connect many smaller traps",
+      "ar": "إلّا أنّ أحد الحلول الممكنة قد يكون ربط مصائد أصغر عديدة",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "أحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "possible",
+          "ar": "الممكنة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوسَبَل",
+          "note": ""
+        },
+        {
+          "en": "solution",
+          "ar": "الحلول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَلوشَن",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "ربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "العديد من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "smaller",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولَر",
+          "note": ""
+        },
+        {
+          "en": "traps",
+          "ar": "مصائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترابس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 266.8,
+      "end": 269.41,
+      "en": "that communicate with each other via photons,",
+      "ar": "تتواصل فيما بينها عبر الفوتونات،",
+      "note": "حرف الجرّ «via» يعني عبر أو بواسطة بأسلوب تقني موجز.",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "communicate",
+          "ar": "تتواصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَميونِكيت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "each other",
+          "ar": "بعضها بعضاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيتش أَذَر",
+          "note": "ضمير تبادلي يعبر عن التفاعل المتبادل بين العناصر."
+        },
+        {
+          "en": "via",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "عبر",
+          "phonetic": "ڤايا",
+          "note": "حرف جرّ رسمي يعني من خلال وسيلة أو قناة نقل محدّدة."
+        },
+        {
+          "en": "photons",
+          "ar": "فوتونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فوتونز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 269.41,
+      "end": 272.92,
+      "en": "rather than trying to create one big trap.",
+      "ar": "بدلاً من محاولة بناء مصيدة واحدة كبيرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "rather than",
+          "ar": "بدلاً من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "راذَر ذان",
+          "note": "أداة تفضيل واستبعاد تقارن بين خيارين."
+        },
+        {
+          "en": "trying",
+          "ar": "محاولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترايِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كرييت",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "أحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "big",
+          "ar": "كبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگ",
+          "note": ""
+        },
+        {
+          "en": "trap",
+          "ar": "مصيدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 272.92,
+      "end": 276.61,
+      "en": "Superconducting circuits, meanwhile, make operations much faster",
+      "ar": "في المقابل، تجعل الدوائر فائقة التوصيل العمليات أسرع بكثير",
+      "note": "الظرف «meanwhile» ينقل المقارنة بسلاسة إلى الطرف الآخر.",
+      "words": [
+        {
+          "en": "Superconducting circuits",
+          "ar": "الدوائر فائقة التوصيل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سوبَركَندَكتِنگ سَركِتس",
+          "note": "دوائر تنعدم فيها المقاومة الكهربائية عند تبريدها بشدّة."
+        },
+        {
+          "en": "meanwhile",
+          "ar": "في المقابل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "في المقابل",
+          "phonetic": "مينوايل",
+          "note": "ظرف رابط يُستخدم للمقابلة بين نهجين أو مسارين متوازيين."
+        },
+        {
+          "en": "make",
+          "ar": "تجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        },
+        {
+          "en": "operations",
+          "ar": "العمليات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبَريشِنز",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 276.61,
+      "end": 279.67,
+      "en": "than trapped ions, and it's easier to scale up the number",
+      "ar": "من الأيونات المحبوسة، كما يسهل توسيع نطاق عدد",
+      "note": "الفعل المركّب «scale up» أساسي في عالم التقنية والهندسة.",
+      "words": [
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "trapped ions",
+          "ar": "الأيونات المحبوسة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ترابت آيونز",
+          "note": "ذرّات مشحونة تُحتجز وتُضبط باستخدام مجالات كهربائية."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "easier",
+          "ar": "أسهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزيَر",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "scale up",
+          "ar": "توسيع نطاق",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "توسيع نطاق",
+          "phonetic": "سكيل أَب",
+          "note": "فعل مركّب تقني يعني مضاعفة حجم النظام أو قدراته بكفاءة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَمبَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 279.67,
+      "end": 282.25,
+      "en": "of circuits in a computer than the number of ions.",
+      "ar": "الدوائر داخل الحاسوب مقارنةً بعدد الأيونات.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "circuits",
+          "ar": "الدوائر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَركِتس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "حاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَمبَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "ions",
+          "ar": "الأيونات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيونز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 282.25,
+      "end": 286.9,
+      "en": "But the circuits are also more fragile and have a shorter overall lifespan.",
+      "ar": "لكن هذه الدوائر أكثر هشاشةً أيضاً ولها عمر تشغيلي إجمالي أقصر.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "circuits",
+          "ar": "الدوائر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَركِتس",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "fragile",
+          "ar": "هشّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فراجَل",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "shorter",
+          "ar": "أقصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شورتَر",
+          "note": ""
+        },
+        {
+          "en": "overall lifespan",
+          "ar": "العمر التشغيلي الإجمالي",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "عمر تشغيلي إجمالي",
+          "phonetic": "أوڤَرول لايفسبان",
+          "note": "المدّة الزمنية الكلّية التي يعمل خلالها المكوّن قبل فقدان حالته."
+        }
+      ]
+    },
+    {
+      "start": 286.9,
+      "end": 289.6,
+      "en": "And as quantum computers advance,",
+      "ar": "ومع تقدّم الحواسيب الكمّية،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم كَمبيوتَرز",
+          "note": "حواسيب تستثمر الخصائص الكمّية للجسيمات في الحساب."
+        },
+        {
+          "en": "advance",
+          "ar": "تتقدّم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تقدّم",
+          "phonetic": "أَدڤانس",
+          "note": "فعل يعني التطوّر التقني والمضيّ قُدماً نحو مستويات أعلى."
+        }
+      ]
+    },
+    {
+      "start": 289.6,
+      "end": 292.39,
+      "en": "they will still be subject to the environmental constraints",
+      "ar": "ستظلّ خاضعةً للقيود البيئية الصارمة",
+      "note": "العبارة «subject to» تعني الخضوع الحتمي لشروط أو قيود.",
+      "words": [
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "still",
+          "ar": "لا تزال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِل",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "subject to",
+          "ar": "خاضعة للقيود",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "خاضعةً",
+          "phonetic": "سَبجِكت تو",
+          "note": "تعبير رسمي يعني التقيّد بشروط أو عوامل خارجية لا مفرّ منها."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "environmental constraints",
+          "ar": "القيود البيئية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "للقيود البيئية",
+          "phonetic": "إِنڤايرَنمِنتَل كَنسترينتس",
+          "note": "الشروط المحيطة الصارمة التي يجب ضبطها لحماية الجسيمات."
+        }
+      ]
+    },
+    {
+      "start": 292.39,
+      "end": 294.67,
+      "en": "needed to preserve quantum states.",
+      "ar": "اللازمة للحفاظ على الحالات الكمّية.",
+      "note": "",
+      "words": [
+        {
+          "en": "needed",
+          "ar": "اللازمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدِد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "preserve",
+          "ar": "الحفاظ على",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "للحفاظ على",
+          "phonetic": "برِزَرڤ",
+          "note": "فعل يعني صون حالة دقيقة وحمايتها من التدهور."
+        },
+        {
+          "en": "quantum states",
+          "ar": "حالات كمّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوانتَم ستيتس",
+          "note": "الأوضاع الفيزيائية الدقيقة التي تصف حالة الجسيم الكمّي."
+        }
+      ]
+    },
+    {
+      "start": 294.67,
+      "end": 298.42,
+      "en": "But in spite of all of these obstacles, we've already succeeded",
+      "ar": "ولكن على الرغم من كلّ هذه العقبات، فقد نجحنا بالفعل",
+      "note": "العبارة «in spite of» تؤكّد تحقّق الإنجاز رغم الصعوبات.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "in spite of",
+          "ar": "على الرغم من",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "على الرغم من",
+          "phonetic": "إِن سبايت أَڤ",
+          "note": "عبارة استدراكية تفيد تحقّق النتيجة برغم وجود عقبات."
+        },
+        {
+          "en": "all",
+          "ar": "كلّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "obstacles",
+          "ar": "العقبات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "العقبات",
+          "phonetic": "أوبستَكَلز",
+          "note": "الصعوبات والحواجز التقنية التي تعترض طريق التقدّم."
+        },
+        {
+          "en": "we've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "already",
+          "ar": "بالفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولرِدي",
+          "note": ""
+        },
+        {
+          "en": "succeeded",
+          "ar": "نجحنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَكسيدِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 298.42,
+      "end": 303.0,
+      "en": "in making computations in a realm we can't enter or even observe.",
+      "ar": "في إجراء عمليات حسابية في عالم لا نستطيع دخوله أو حتّى رصده.",
+      "note": "كلمة «realm» تضفي طابعاً أدبياً على العالم الكمّي الخفي.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "making",
+          "ar": "إجراء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميكِنگ",
+          "note": ""
+        },
+        {
+          "en": "computations",
+          "ar": "عمليات حسابية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبيوتيشِنز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "realm",
+          "ar": "عالم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "عالم",
+          "phonetic": "رِلم",
+          "note": "اسم رسمي يعني مجالاً أو عالماً مستقلاً له قوانينه الخاصّة."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can't",
+          "ar": "لا نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كانت",
+          "note": ""
+        },
+        {
+          "en": "enter",
+          "ar": "ندخله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتَر",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "observe",
+          "ar": "نرصد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبزَرڤ",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

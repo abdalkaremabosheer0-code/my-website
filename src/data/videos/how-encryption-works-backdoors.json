@@ -1,0 +1,3802 @@
+{
+  "id": "how-encryption-works-backdoors",
+  "order": 420,
+  "ytId": "TImdsUglGv4",
+  "title": "How Encryption Works - and How It Can Be Bypassed",
+  "titleAr": "كيف يعمل التشفير وكيف يمكن تجاوزه؟",
+  "channel": "The Wall Street Journal",
+  "credit": "The Wall Street Journal",
+  "category": "technology",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "2:48",
+  "durationSec": 168,
+  "description": "يشرح هذا التقرير من صحيفة «The Wall Street Journal» آلية عمل التشفير من طرف إلى طرف باستخدام المفاتيح العامة والخاصة والمشتركة، ثم يستعرض نوعَي المنافذ الخلفية ومخاطرهما الأمنية في قلب الجدل بين الخصوصية الشخصية والأمن القومي.",
+  "summaryAr": "يبسّط الفيديو كيفية حماية الرسائل النصّية عبر مثال «Alice» و«Bob»، ويوضّح لماذا ترى شركات التقنية أنّ إنشاء منفذ خلفي أو إضعاف معادلة التشفير يفتح الباب أمام المخترقين.",
+  "thumbnail": "https://i.ytimg.com/vi/TImdsUglGv4/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم آلية «end-to-end encryption» والفرق بين «public key» و«private key» و«shared key»",
+    "استيعاب دور بروتوكول التشفير في حماية الرسائل أثناء انتقالها عبر الشبكة",
+    "التعرّف على نوعَي «backdoor access» والمخاطر الأمنية المترتّبة على كلٍّ منهما",
+    "إتقان تعابير النقاش التقني والقانوني مثل «up for grabs» و«on a case-by-case basis» و«law enforcement»",
+    "متابعة الربط الصوتي السريع في المصطلحات الأمنية والعبارات التوضيحية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "end-to-end encryption",
+      "ar": "التشفير من طرف إلى طرف",
+      "note": "آلية حماية تتيح للمرسِل والمستقبِل وحدهما قراءة محتوى الرسائل."
+    },
+    {
+      "en": "public key",
+      "ar": "المفتاح العام",
+      "note": "مفتاح تشفير رقمي يُشارَك مع الآخرين لبدء تواصل آمن."
+    },
+    {
+      "en": "private key",
+      "ar": "المفتاح الخاص",
+      "note": "مفتاح سري يبقى على جهاز المستخدم وحده ولا يُشارَك أبداً."
+    },
+    {
+      "en": "shared key",
+      "ar": "المفتاح المشترك",
+      "note": "مفتاح مؤقّت ينشئه الطرفان لتشفير رسائل جلسة المحادثة الحالية."
+    },
+    {
+      "en": "backdoor access",
+      "ar": "منفذ خلفي للوصول",
+      "note": "طريقة التفافية مدمجة تسمح بتجاوز التشفير والوصول للبيانات سرّاً."
+    },
+    {
+      "en": "up for grabs",
+      "ar": "متاح للجميع",
+      "note": "تعبير اصطلاحي يعني أنّ الشيء أصبح مكشوفاً وسهل الاستيلاء عليه."
+    },
+    {
+      "en": "law enforcement",
+      "ar": "جهات إنفاذ القانون",
+      "note": "الشرطة والهيئات الرسمية المسؤولة عن تطبيق القانون والتحقيق."
+    },
+    {
+      "en": "case-by-case basis",
+      "ar": "أساس كل حالة على حدة",
+      "note": "دراسة كل طلب أو قضية بصورة منفصلة تبعاً لظروفها الخاصة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "what's called end-to-end encryption",
+      "spoken": "wuts kawld end-tə-end en-krip-shən",
+      "ar": "تخفيف «to» في «end-to-end» ودمجها بسلاسة في وتيرة سريعة.",
+      "phonetic": "وَتس كولد إِند تَ إِند إِنكرِبشِن"
+    },
+    {
+      "written": "part of the encryption protocol",
+      "spoken": "par-təv thee en-krip-shən proh-tə-kol",
+      "ar": "وصل نهاية «part» مع «of» المخفّفة قبل «thee».",
+      "phonetic": "بارتَڤ ذي إِنكرِبشِن بروتُكول"
+    },
+    {
+      "written": "up for grabs",
+      "spoken": "up fər grabz",
+      "ar": "تخفيف «for» إلى مقطع قصير جداً ورفع النبر على «grabs».",
+      "phonetic": "أَب فَر گرابز"
+    },
+    {
+      "written": "on a case-by-case basis",
+      "spoken": "o-nə kays-by-kays bay-sis",
+      "ar": "دمج «on» و«a» معاً في بداية التعبير لتسريع الإيقاع.",
+      "phonetic": "أونَ كَيس باي كَيس بَيسِس"
+    },
+    {
+      "written": "at the core of this whole debate",
+      "spoken": "at thə ko-rəv this hohl di-bayt",
+      "ar": "وصل نهاية «core» مع «of» المخفّفة دون توقّف بينهما.",
+      "phonetic": "أَت ذَ كورَڤ ذِس هول دِبَيت"
+    }
+  ],
+  "tags": [
+    "encryption",
+    "cybersecurity",
+    "privacy",
+    "national-security",
+    "technology",
+    "wsj"
+  ],
+  "lines": [
+    {
+      "en": "Keeping your text messages protected from hackers",
+      "ar": "أصبح إبقاء رسائلك النصّية محميّة من المخترقين",
+      "note": "",
+      "start": 0.64,
+      "end": 2.88,
+      "words": [
+        {
+          "en": "Keeping",
+          "ar": "إبقاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيبِنگ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "text messages",
+          "ar": "رسائلك النصّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِكست مِسِجِز",
+          "note": "الرسائل المكتوبة المتبادلة عبر الهواتف وتطبيقات المراسلة."
+        },
+        {
+          "en": "protected",
+          "ar": "محميّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برُتِكتِد",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "hackers",
+          "ar": "المخترقين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاكَرز",
+          "note": "أشخاص يحاولون الوصول غير المصرّح به إلى الأنظمة أو البيانات.",
+          "arMatch": "المخترقين"
+        }
+      ]
+    },
+    {
+      "en": "and eavesdroppers has become a major issue.",
+      "ar": "والمتطفّلين قضية كبرى.",
+      "note": "كلمة «eavesdropper» تعني من يتنصّت سرّاً على المحادثات.",
+      "start": 2.88,
+      "end": 5.64,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "eavesdroppers",
+          "ar": "المتطفّلين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيڤزدروبَرز",
+          "note": "أشخاص يتنصّتون سرّاً على محادثات أو بيانات لا تخصّهم.",
+          "arMatch": "والمتطفّلين"
+        },
+        {
+          "en": "has",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "become",
+          "ar": "أصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكَم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "major issue",
+          "ar": "قضية كبرى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مَيجَر إِشو",
+          "note": "مشكلة بارزة تشغل الرأي العام وتحتاج إلى حل متوازن.",
+          "arMatch": "قضية كبرى"
+        }
+      ]
+    },
+    {
+      "en": "The government says it occasionally needs access",
+      "ar": "تقول الحكومة إنّها تحتاج أحياناً إلى الوصول",
+      "note": "",
+      "start": 5.64,
+      "end": 8.04,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "government",
+          "ar": "الحكومة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گَڤَرنمِنت",
+          "note": ""
+        },
+        {
+          "en": "says",
+          "ar": "تقول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "occasionally",
+          "ar": "أحياناً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَكَيجَنَلي",
+          "note": "من حين إلى آخر وليس بصورة مستمرة أو دائمة.",
+          "arMatch": "أحياناً"
+        },
+        {
+          "en": "needs",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "access",
+          "ar": "الوصول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكسِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to some of these messages to investigate criminals",
+      "ar": "إلى بعض هذه الرسائل للتحقيق مع المجرمين",
+      "note": "",
+      "start": 8.04,
+      "end": 10.64,
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "investigate",
+          "ar": "التحقيق مع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنڤِستِگَيت",
+          "note": "جمع الأدلة وفحص المعلومات رسمياً حول جريمة أو قضية.",
+          "arMatch": "للتحقيق مع"
+        },
+        {
+          "en": "criminals",
+          "ar": "المجرمين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كرِمِنَلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and terrorists, but tech companies see that",
+      "ar": "والإرهابيين، لكنّ شركات التقنية ترى ذلك",
+      "note": "",
+      "start": 10.64,
+      "end": 13.24,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "terrorists",
+          "ar": "الإرهابيين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تِرَرِستس",
+          "note": "أفراد أو جماعات تستخدم العنف لتحقيق أهداف سياسية أو فكرية.",
+          "arMatch": "والإرهابيين"
+        },
+        {
+          "en": "but",
+          "ar": "لكنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "tech companies",
+          "ar": "شركات التقنية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِك كَمبَنيز",
+          "note": "الشركات المطوّرة للهواتف وتطبيقات المراسلة والخدمات الرقمية."
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "as a potential violation of privacy.",
+      "ar": "انتهاكاً محتملاً للخصوصية.",
+      "note": "عبارة «violation of privacy» مصطلح قانوني وأمني شائع.",
+      "start": 13.24,
+      "end": 15.76,
+      "words": [
+        {
+          "en": "as",
+          "ar": "بوصفه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "potential",
+          "ar": "محتملاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بُتِنشَل",
+          "note": "أمراً ممكناً قد يقع مستقبلاً وإن لم يحدث بعد.",
+          "arMatch": "محتملاً"
+        },
+        {
+          "en": "violation",
+          "ar": "انتهاكاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤايولَيشِن",
+          "note": "تجاوز أو خرق لحقٍّ أو قانون أو معيار حماية.",
+          "arMatch": "انتهاكاً"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "privacy",
+          "ar": "الخصوصية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برايڤَسي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 15.76,
+      "end": 20.92,
+      "en": "Your text messages are protected using what's called end-to-end encryption.",
+      "ar": "تُحمى رسائلك النصّية باستخدام ما يُسمّى التشفير من طرف إلى طرف.",
+      "note": "التشفير التام يمنع أي جهة وسيطة من قراءة محتوى الرسالة.",
+      "words": [
+        {
+          "en": "Your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "text messages",
+          "ar": "رسائلك النصّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِكست مِسِجِز",
+          "note": "الرسائل المتبادلة بين الهواتف عبر تطبيقات التراسل."
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "protected",
+          "ar": "تُحمى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برُتِكتِد",
+          "note": ""
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "what's called",
+          "ar": "ما يُسمّى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "وَتس كولد",
+          "note": "عبارة تمهيدية لتعريف مصطلح تقني جديد للمستمع."
+        },
+        {
+          "en": "end-to-end encryption",
+          "ar": "التشفير من طرف إلى طرف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِند تو إِند إِنكرِبشِن",
+          "note": "نظام تشفير يتيح للمرسِل والمستقبِل وحدهما قراءة الرسائل.",
+          "arMatch": "التشفير من طرف إلى طرف"
+        }
+      ]
+    },
+    {
+      "en": "This encryption happens whenever you send",
+      "ar": "يحدث هذا التشفير كلّما أرسلتَ",
+      "note": "",
+      "start": 20.92,
+      "end": 22.64,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "encryption",
+          "ar": "التشفير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِبشِن",
+          "note": ""
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابِنز",
+          "note": ""
+        },
+        {
+          "en": "whenever",
+          "ar": "كلّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِنإِڤَر",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "send",
+          "ar": "أرسلتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "a secure text message from your smartphone.",
+      "ar": "رسالة نصّية آمنة من هاتفك الذكي.",
+      "note": "",
+      "start": 22.64,
+      "end": 25.8,
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "secure",
+          "ar": "آمنة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِكيور",
+          "note": "محميّة من التنصّت أو الاختراق أو التلاعب.",
+          "arMatch": "آمنة"
+        },
+        {
+          "en": "text message",
+          "ar": "رسالة نصّية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِكست مِسِج",
+          "note": "رسالة مكتوبة قصيرة عبر خدمة مراسلة."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "smartphone",
+          "ar": "هاتفك الذكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمارتفون",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Here's how end-to-end encryption works",
+      "ar": "إليك كيف يعمل التشفير من طرف إلى طرف",
+      "note": "",
+      "start": 25.8,
+      "end": 27.64,
+      "words": [
+        {
+          "en": "Here's",
+          "ar": "إليك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرز",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "end-to-end encryption",
+          "ar": "التشفير من طرف إلى طرف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِند تو إِند إِنكرِبشِن",
+          "note": "آلية حماية تمنع أي طرف ثالث من الاطّلاع على الرسالة."
+        },
+        {
+          "en": "works",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويركس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to keep your data private while in transit.",
+      "ar": "لإبقاء بياناتك خاصة أثناء انتقالها.",
+      "note": "عبارة «in transit» تصف البيانات أثناء سيرها عبر الشبكة.",
+      "start": 27.64,
+      "end": 30.44,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "keep",
+          "ar": "إبقاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيب",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "بياناتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "private",
+          "ar": "خاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برايڤِت",
+          "note": ""
+        },
+        {
+          "en": "while",
+          "ar": "أثناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "in transit",
+          "ar": "أثناء انتقالها",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن ترانزِت",
+          "note": "حالة البيانات وهي تسافر بين الأجهزة عبر الإنترنت.",
+          "arMatch": "أثناء انتقالها"
+        }
+      ]
+    },
+    {
+      "en": "Your phone has two unique keys",
+      "ar": "يمتلك هاتفك مفتاحين فريدين",
+      "note": "",
+      "start": 30.44,
+      "end": 32.36,
+      "words": [
+        {
+          "en": "Your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "phone",
+          "ar": "هاتفك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فون",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "unique",
+          "ar": "فريدين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "يونيك",
+          "note": "مختلفين تماماً ولا يتكرر مثيلهما لدى أي مستخدم آخر.",
+          "arMatch": "فريدين"
+        },
+        {
+          "en": "keys",
+          "ar": "مفتاحين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that encrypt and decrypt messages.",
+      "ar": "يشفّران الرسائل ويفكّان تشفيرها.",
+      "note": "«encrypt» يشفّر النص و«decrypt» يعيده إلى نص مقروء.",
+      "start": 32.36,
+      "end": 35.08,
+      "words": [
+        {
+          "en": "that",
+          "ar": "اللذين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "encrypt",
+          "ar": "يشفّران",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكرِبت",
+          "note": "تحويل البيانات إلى شيفرة غير مفهومة لحمايتها.",
+          "arMatch": "يشفّران"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "decrypt",
+          "ar": "يفكّان تشفيرها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديكرِبت",
+          "note": "عكس عملية التشفير لإرجاع الرسالة إلى نصها الأصلي المقروء.",
+          "arMatch": "ويفكّان تشفيرها"
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "These are called public and private keys.",
+      "ar": "ويُسمّيان المفتاحين العام والخاص.",
+      "note": "",
+      "start": 35.08,
+      "end": 38.68,
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّيان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "public",
+          "ar": "العام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَبلِك",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "private keys",
+          "ar": "المفتاح الخاص",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "برايڤِت كيز",
+          "note": "مفاتيح سرّية تبقى على جهاز المستخدم ولا تُشارَك مع أحد.",
+          "arMatch": "والخاص"
+        }
+      ]
+    },
+    {
+      "en": "Your public key is shared with other people,",
+      "ar": "يُشارَك مفتاحك العام مع الآخرين،",
+      "note": "المفتاح العام يُشارَك علناً مع الجميع دون الإضرار بالأمان.",
+      "start": 38.68,
+      "end": 41.32,
+      "words": [
+        {
+          "en": "Your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "public key",
+          "ar": "مفتاحك العام",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بَبلِك كي",
+          "note": "مفتاح تشفير رقمي يمكن مشاركته علناً لاستقبال رسائل آمنة.",
+          "arMatch": "مفتاحك العام"
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "shared",
+          "ar": "يُشارَك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شَيرد",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الآخرين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "people",
+          "ar": "الناس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبِل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and it's used as part of the encryption protocol.",
+      "ar": "ويُستخدَم كجزء من بروتوكول التشفير.",
+      "note": "",
+      "start": 41.32,
+      "end": 44.76,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "يُستخدَم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "كجزء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "part of",
+          "ar": "جزء من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بارت أَڤ",
+          "note": "عنصر مدمج ضمن آلية أو منظومة أكبر.",
+          "arMatch": "كجزء من"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "encryption protocol",
+          "ar": "بروتوكول التشفير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنكرِبشِن بروتُكول",
+          "note": "مجموعة القواعد الرياضية التي تضبط تبادل المفاتيح وحماية البيانات.",
+          "arMatch": "بروتوكول التشفير"
+        }
+      ]
+    },
+    {
+      "en": "Your private key is only on your device",
+      "ar": "أمّا مفتاحك الخاص فيوجد على جهازك فقط",
+      "note": "المفتاح الخاص لا يغادر الهاتف الذكي أبداً لضمان الأمان.",
+      "start": 44.76,
+      "end": 47.08,
+      "words": [
+        {
+          "en": "Your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "private key",
+          "ar": "مفتاحك الخاص",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برايڤِت كي",
+          "note": "المفتاح السري الوحيد المخزّن محلياً على جهاز صاحبه."
+        },
+        {
+          "en": "is",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "device",
+          "ar": "جهازك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤايس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and is never shared.",
+      "ar": "ولا يُشارَك أبداً.",
+      "note": "",
+      "start": 47.08,
+      "end": 48.72,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "never",
+          "ar": "أبداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِڤَر",
+          "note": ""
+        },
+        {
+          "en": "shared",
+          "ar": "يُشارَك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شَيرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "When two people want to securely chat,",
+      "ar": "عندما يريد شخصان الدردشة بأمان،",
+      "note": "",
+      "start": 48.72,
+      "end": 50.92,
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "two",
+          "ar": "شخصان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "people",
+          "ar": "أشخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبِل",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "يريدون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "securely",
+          "ar": "بأمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكيورلي",
+          "note": ""
+        },
+        {
+          "en": "chat",
+          "ar": "يتحادثا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشات",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "they use a combination of public and private keys",
+      "ar": "يستخدمان مزيجاً من المفتاحين العام والخاص",
+      "note": "",
+      "start": 50.92,
+      "end": 53.72,
+      "words": [
+        {
+          "en": "they",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "يستخدمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "combination",
+          "ar": "مزيجاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كومبِنَيشِن",
+          "note": "دمج عنصرين أو أكثر معاً لإنتاج نتيجة مشتركة.",
+          "arMatch": "مزيجاً"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "public",
+          "ar": "العام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَبلِك",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "private keys",
+          "ar": "المفاتيح الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برايڤِت كيز",
+          "note": "المفاتيح السرّية التي لا تخرج من جهاز المستخدم."
+        }
+      ]
+    },
+    {
+      "en": "to create a temporary shared key.",
+      "ar": "لإنشاء مفتاح مشترك مؤقّت.",
+      "note": "المفتاح المشترك المؤقّت يُجدَّد باستمرار لحماية الجلسة.",
+      "start": 53.72,
+      "end": 57.52,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "temporary",
+          "ar": "مؤقّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِمبُرَري",
+          "note": ""
+        },
+        {
+          "en": "shared key",
+          "ar": "مفتاح مشترك",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "شَيرد كي",
+          "note": "مفتاح سري ينشئه الطرفان لتشفير محادثتهما الحالية فقط.",
+          "arMatch": "مفتاح مشترك"
+        }
+      ]
+    },
+    {
+      "en": "Let's look at how this works.",
+      "ar": "لننظر في كيفية عمل ذلك.",
+      "note": "",
+      "start": 57.52,
+      "end": 59.64,
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "look at",
+          "ar": "ننظر في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوك أَت",
+          "note": "فعل مركّب يعني فحص أو استعراض مثال عملي."
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "works",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويركس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Alice sends Bob a message,",
+      "ar": "ترسل «Alice» رسالة إلى «Bob»،",
+      "note": "«Alice» و«Bob» اسمان افتراضيان شهيران في علم التشفير.",
+      "start": 60.6,
+      "end": 62.08,
+      "words": [
+        {
+          "en": "Alice",
+          "ar": "أليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلِس",
+          "note": "اسم افتراضي شائع في علم التشفير لتمثيل الطرف الأول المرسل للرسالة."
+        },
+        {
+          "en": "sends",
+          "ar": "ترسل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِندز",
+          "note": ""
+        },
+        {
+          "en": "Bob",
+          "ar": "بوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوب",
+          "note": "اسم افتراضي شائع في علم التشفير لتمثيل الطرف الثاني المستقبل للرسالة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "message",
+          "ar": "رسالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which simultaneously causes an exchange of public keys.",
+      "ar": "ما يسبّب في الوقت نفسه تبادلاً للمفاتيح العامة.",
+      "note": "",
+      "start": 62.08,
+      "end": 66.16,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "simultaneously",
+          "ar": "في الوقت نفسه",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سايمُلتَينيَسلي",
+          "note": "أي بحدوث عمليتين في اللحظة نفسها تماماً.",
+          "arMatch": "في الوقت نفسه"
+        },
+        {
+          "en": "causes",
+          "ar": "يسبّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوزِز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "exchange",
+          "ar": "تبادلاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكستشَينج",
+          "note": "إرسال واستقبال عناصر أو مفاتيح بين طرفين بالتوازي.",
+          "arMatch": "تبادلاً"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "public keys",
+          "ar": "المفاتيح العامة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَبلِك كيز",
+          "note": "المفاتيح القابلة للمشاركة لتأسيس قناة آمنة."
+        }
+      ]
+    },
+    {
+      "en": "Both Bob and Alice use the other person's public key",
+      "ar": "يستخدم كلٌّ من «Bob» و«Alice» المفتاح العام للطرف الآخر",
+      "note": "",
+      "start": 66.16,
+      "end": 69.28,
+      "words": [
+        {
+          "en": "Both",
+          "ar": "كلٌّ من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوث",
+          "note": ""
+        },
+        {
+          "en": "Bob",
+          "ar": "بوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوب",
+          "note": "اسم افتراضي شائع في علم التشفير لتمثيل الطرف الثاني المستقبل للرسالة."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Alice",
+          "ar": "أليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلِس",
+          "note": "اسم افتراضي شائع في علم التشفير لتمثيل الطرف الأول المرسل للرسالة."
+        },
+        {
+          "en": "use",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الآخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "person's",
+          "ar": "الطرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيرسِنز",
+          "note": ""
+        },
+        {
+          "en": "public key",
+          "ar": "المفتاح العام",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَبلِك كي",
+          "note": "مفتاح الطرف الآخر الذي يُشارَك لتشفير الرسائل."
+        }
+      ]
+    },
+    {
+      "en": "combined with their own private key",
+      "ar": "مقترناً بمفتاحهما الخاص",
+      "note": "",
+      "start": 69.28,
+      "end": 71,
+      "words": [
+        {
+          "en": "combined with",
+          "ar": "مقترناً مع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كُمبايند وِذ",
+          "note": "مُدمَجاً حسابياً مع عنصر آخر لإنتاج نتيجة فريدة."
+        },
+        {
+          "en": "their",
+          "ar": "الخاص بهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "private key",
+          "ar": "المفتاح الخاص",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برايڤِت كي",
+          "note": "المفتاح السرّي المحفوظ على جهاز المستخدم نفسه."
+        }
+      ]
+    },
+    {
+      "en": "to create a temporary shared key.",
+      "ar": "لإنشاء مفتاح مشترك مؤقّت.",
+      "note": "",
+      "start": 71,
+      "end": 74.84,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "temporary",
+          "ar": "مؤقّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِمبُرَري",
+          "note": ""
+        },
+        {
+          "en": "shared key",
+          "ar": "مفتاح مشترك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "شَيرد كي",
+          "note": "مفتاح مؤقت يستخدمه الطرفان معاً لتأمين المحادثة."
+        }
+      ]
+    },
+    {
+      "en": "They then use this shared key",
+      "ar": "ثم يستخدمان هذا المفتاح المشترك",
+      "note": "",
+      "start": 74.84,
+      "end": 76.6,
+      "words": [
+        {
+          "en": "They",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "يستخدمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "shared key",
+          "ar": "المفتاح المشترك",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "شَيرد كي",
+          "note": "المفتاح السري الموحّد الذي يشفّر المحادثة بين الطرفين.",
+          "arMatch": "المفتاح المشترك"
+        }
+      ]
+    },
+    {
+      "en": "to encrypt messages to each other,",
+      "ar": "لتشفير الرسائل المتبادلة بينهما،",
+      "note": "",
+      "start": 76.6,
+      "end": 78.4,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "encrypt",
+          "ar": "تشفير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِبت",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "each other",
+          "ar": "بعضهما بعضاً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إيتش أَذَر",
+          "note": "تعبير يشير إلى الفعل المتبادل بين طرفين."
+        }
+      ]
+    },
+    {
+      "en": "and their public keys are used to confirm",
+      "ar": "وتُستخدَم مفاتيحهما العامة لتأكيد",
+      "note": "",
+      "start": 78.4,
+      "end": 80.4,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "public keys",
+          "ar": "مفاتيحهما العامة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَبلِك كيز",
+          "note": "تُستخدَم هنا للتحقق من هوية المفتاح المشترك."
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدَم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "confirm",
+          "ar": "تأكيد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كُنفيرم",
+          "note": "التحقّق من صحة معلومة أو هوية قبل الاعتماد عليها.",
+          "arMatch": "لتأكيد"
+        }
+      ]
+    },
+    {
+      "en": "that those shared keys are authentic.",
+      "ar": "أنّ تلك المفاتيح المشتركة أصليّة.",
+      "note": "التحقّق من الأصالة «authentic» يمنع هجمات الانتحال.",
+      "start": 80.4,
+      "end": 84.48,
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "shared keys",
+          "ar": "المفاتيح المشتركة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "شَيرد كيز",
+          "note": "المفاتيح المؤقتة الخاصة بجلسة المحادثة."
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "authentic",
+          "ar": "أصليّة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوثِنتِك",
+          "note": "صحيحة وموثوقة ولم يجرِ التلاعب بها أو انتحالها.",
+          "arMatch": "أصليّة"
+        }
+      ]
+    },
+    {
+      "en": "The shared keys are being erased and regenerated constantly,",
+      "ar": "تُمسَح المفاتيح المشتركة ويُعاد توليدها باستمرار،",
+      "note": "تجديد المفاتيح يحقّق ميزة السرّية المستقبلية للرسائل.",
+      "start": 84.48,
+      "end": 87.64,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "shared keys",
+          "ar": "المفاتيح المشتركة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "شَيرد كيز",
+          "note": "المفاتيح المتجدّدة التي تحمي كل دفعة من الرسائل."
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "being",
+          "ar": "جاري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيِنگ",
+          "note": ""
+        },
+        {
+          "en": "erased",
+          "ar": "تُمسَح",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِرَيزد",
+          "note": "تُحذَف نهائياً بحيث لا يمكن استرجاعها لاحقاً.",
+          "arMatch": "تُمسَح"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "regenerated",
+          "ar": "يُعاد توليدها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريجِنَرَيتِد",
+          "note": "توليد مفاتيح جديدة تماماً بعد حذف القديمة لزيادة الأمان.",
+          "arMatch": "ويُعاد توليدها"
+        },
+        {
+          "en": "constantly",
+          "ar": "باستمرار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونستَنتلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which ensures that Bob and Alice's conversation",
+      "ar": "ما يضمن أنّ محادثة «Bob» و«Alice»",
+      "note": "",
+      "start": 87.64,
+      "end": 89.96,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "ensures",
+          "ar": "يضمن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنشورز",
+          "note": "يجعل النتيجة مؤكّدة ويحول دون وقوع الخطأ أو الخطر.",
+          "arMatch": "يضمن"
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "Bob",
+          "ar": "بوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوب",
+          "note": "اسم افتراضي شائع في علم التشفير لتمثيل الطرف الثاني المستقبل للرسالة."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Alice's",
+          "ar": "أليس (ملكية)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلِسِز",
+          "note": "صيغة ملكية تشير إلى رسالة أو مفتاح أليس في أمثلة التشفير."
+        },
+        {
+          "en": "conversation",
+          "ar": "محادثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونڤَرسَيشِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "cannot be decrypted in the future.",
+      "ar": "لا يمكن فكّ تشفيرها في المستقبل.",
+      "note": "",
+      "start": 89.96,
+      "end": 92.88,
+      "words": [
+        {
+          "en": "cannot",
+          "ar": "لا يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كانوت",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "decrypted",
+          "ar": "فكّ تشفيرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديكرِبتِد",
+          "note": ""
+        },
+        {
+          "en": "in the future",
+          "ar": "في المستقبل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن ذَ فيوتشَر",
+          "note": "عبارة زمنية تشير إلى الأمان طويل المدى."
+        }
+      ]
+    },
+    {
+      "en": "An eavesdropper could see that Alice and Bob",
+      "ar": "قد يرى المتنصّت أنّ «Alice» و«Bob»",
+      "note": "",
+      "start": 92.88,
+      "end": 95.24,
+      "words": [
+        {
+          "en": "An",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "eavesdropper",
+          "ar": "المتنصّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤزدروبَر",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "يرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "Alice",
+          "ar": "أليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلِس",
+          "note": "اسم افتراضي شائع في علم التشفير لتمثيل الطرف الأول المرسل للرسالة."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Bob",
+          "ar": "بوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوب",
+          "note": "اسم افتراضي شائع في علم التشفير لتمثيل الطرف الثاني المستقبل للرسالة."
+        }
+      ]
+    },
+    {
+      "en": "exchanged messages, but because the eavesdropper",
+      "ar": "تبادلا رسائل، لكن لأنّ المتنصّت",
+      "note": "",
+      "start": 95.24,
+      "end": 98.12,
+      "words": [
+        {
+          "en": "exchanged",
+          "ar": "تبادلا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكستشَينجد",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "رسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "because",
+          "ar": "لأنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "eavesdropper",
+          "ar": "المتنصّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤزدروبَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "doesn't have Alice's or Bob's shared key,",
+      "ar": "لا يملك المفتاح المشترك بين «Alice» و«Bob»،",
+      "note": "",
+      "start": 98.12,
+      "end": 100.64,
+      "words": [
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزِنت",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يملك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "Alice's",
+          "ar": "أليس (ملكية)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلِسِز",
+          "note": "صيغة ملكية تشير إلى رسالة أو مفتاح أليس في أمثلة التشفير."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "Bob's",
+          "ar": "بوب (ملكية)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوبز",
+          "note": "صيغة ملكية تشير إلى رسالة أو مفتاح بوب في أمثلة التشفير."
+        },
+        {
+          "en": "shared key",
+          "ar": "المفتاح المشترك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "شَيرد كي",
+          "note": "المفتاح المؤقت الضروري لقراءة الرسالة المشفّرة."
+        }
+      ]
+    },
+    {
+      "en": "these messages can't be decrypted.",
+      "ar": "فلا يمكن فكّ تشفير هذه الرسائل.",
+      "note": "",
+      "start": 100.64,
+      "end": 102.92,
+      "words": [
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        },
+        {
+          "en": "can't",
+          "ar": "لا يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كانت",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "decrypted",
+          "ar": "فكّ تشفيرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديكرِبتِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Some people believe that tech and telecom companies",
+      "ar": "يعتقد البعض أنّ شركات التقنية والاتصالات",
+      "note": "",
+      "start": 102.92,
+      "end": 105.32,
+      "words": [
+        {
+          "en": "Some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "people",
+          "ar": "الناس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبِل",
+          "note": ""
+        },
+        {
+          "en": "believe",
+          "ar": "يعتقدون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِليڤ",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "tech",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِك",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "telecom companies",
+          "ar": "شركات الاتصالات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تِلِكوم كَمبَنيز",
+          "note": "شركات الهاتف والإنترنت المسؤولة عن نقل البيانات.",
+          "arMatch": "والاتصالات"
+        }
+      ]
+    },
+    {
+      "en": "should provide what's called backdoor access",
+      "ar": "يجب أن توفّر ما يُسمّى منفذاً خلفياً للوصول",
+      "note": "«backdoor access» ممر سرّي لتجاوز التشفير عمداً.",
+      "start": 105.32,
+      "end": 107.8,
+      "words": [
+        {
+          "en": "should",
+          "ar": "يجب أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شود",
+          "note": ""
+        },
+        {
+          "en": "provide",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برُڤايد",
+          "note": ""
+        },
+        {
+          "en": "what's called",
+          "ar": "ما يُسمّى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "وَتس كولد",
+          "note": "عبارة لتقديم مصطلح متداول في النقاش."
+        },
+        {
+          "en": "backdoor access",
+          "ar": "منفذاً خلفياً للوصول",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "باكدور أَكسِس",
+          "note": "طريقة التفافية مدمجة تسمح بالدخول إلى البيانات المشفّرة دون إذن المستخدم.",
+          "arMatch": "منفذاً خلفياً للوصول"
+        }
+      ]
+    },
+    {
+      "en": "to these encrypted messages.",
+      "ar": "إلى هذه الرسائل المشفّرة.",
+      "note": "",
+      "start": 107.8,
+      "end": 109.72,
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "encrypted",
+          "ar": "المشفّرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِبتِد",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "There are two types of backdoors.",
+      "ar": "هناك نوعان من المنافذ الخلفية.",
+      "note": "",
+      "start": 109.72,
+      "end": 111.24,
+      "words": [
+        {
+          "en": "There are",
+          "ar": "هناك",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "ذَير آر",
+          "note": "صيغة تقديم شائعة لذكر عدد الخيارات أو الأنواع."
+        },
+        {
+          "en": "two",
+          "ar": "اثنان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "types",
+          "ar": "نوعان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايبس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "backdoors",
+          "ar": "المنافذ الخلفية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "باكدورز",
+          "note": "طرق التفافية مخفيّة تتيح تجاوز آليات الحماية والتشفير.",
+          "arMatch": "المنافذ الخلفية"
+        }
+      ]
+    },
+    {
+      "en": "The first type is a list of private keys",
+      "ar": "النوع الأول هو قائمة بالمفاتيح الخاصة",
+      "note": "",
+      "start": 111.88,
+      "end": 113.88,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "الأول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيرست",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "list",
+          "ar": "قائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِست",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "private keys",
+          "ar": "المفاتيح الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برايڤِت كيز",
+          "note": "المفاتيح السرّية التي يُفترض بقاؤها لدى المستخدمين فقط."
+        }
+      ]
+    },
+    {
+      "en": "that would allow the company access to encrypted messages",
+      "ar": "تسمح للشركة بالوصول إلى الرسائل المشفّرة",
+      "note": "",
+      "start": 113.88,
+      "end": 116.4,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "allow",
+          "ar": "تسمح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "company",
+          "ar": "للشركة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبَني",
+          "note": ""
+        },
+        {
+          "en": "access",
+          "ar": "بالوصول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكسِس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "encrypted",
+          "ar": "المشفّرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكرِبتِد",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "so they could deliver these messages",
+      "ar": "حتى تتمكّن من تسليم هذه الرسائل",
+      "note": "",
+      "start": 116.4,
+      "end": 117.84,
+      "words": [
+        {
+          "en": "so",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "تتمكّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "deliver",
+          "ar": "تسليم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِلِڤَر",
+          "note": "نقل أو إعطاء بيانات مطلوبة إلى جهة محددة.",
+          "arMatch": "تسليم"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to an agency such as the FBI.",
+      "ar": "إلى جهة أمنية مثل «FBI».",
+      "note": "مكتب التحقيقات الفيدرالي «FBI» وكالة إنفاذ قانون أمريكية.",
+      "start": 117.84,
+      "end": 120.36,
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "agency",
+          "ar": "جهة أمنية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَيجِنسي",
+          "note": "هيئة حكومية أو مؤسسة رسمية ذات صلاحيات محددة.",
+          "arMatch": "جهة أمنية"
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "سَتش أَز",
+          "note": "أداة تمثيل رسمية تعني على سبيل المثال."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "FBI",
+          "ar": "مكتب التحقيقات الفيدرالي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف بي آي",
+          "note": "وكالة التحقيقات والأمن الداخلي الرئيسية في الولايات المتحدة الأمريكية."
+        }
+      ]
+    },
+    {
+      "en": "There are two problems with this method.",
+      "ar": "توجد مشكلتان في هذه الطريقة.",
+      "note": "النوع الأول يركّز على تخزين نسخة من المفاتيح الخاصة مركزياً.",
+      "start": 120.36,
+      "end": 123.44,
+      "words": [
+        {
+          "en": "There are",
+          "ar": "توجد",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "ذَير آر",
+          "note": "تعبير تمهيدي لعرض سلبيات أو تحديات محدّدة."
+        },
+        {
+          "en": "two",
+          "ar": "اثنتان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "problems",
+          "ar": "مشكلتان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلِمز",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "method",
+          "ar": "الطريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِثُد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "One: if this list is hacked or compromised,",
+      "ar": "أولاً: إذا اختُرقت هذه القائمة أو تعرّضت للانكشاف،",
+      "note": "كلمة «compromised» تعني اختراق الأمان وفقدان السريّة.",
+      "start": 123.44,
+      "end": 126.04,
+      "words": [
+        {
+          "en": "One",
+          "ar": "أولاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "list",
+          "ar": "القائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِست",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "hacked",
+          "ar": "اختُرقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاكت",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "compromised",
+          "ar": "تعرّضت للانكشاف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كومبرُمايزد",
+          "note": "وصف لنظام أو بيانات تضرّرت أمنياً وأصبحت مكشوفة لجهات غير مصرح لها.",
+          "arMatch": "تعرّضت للانكشاف"
+        }
+      ]
+    },
+    {
+      "en": "every person's private key is up for grabs.",
+      "ar": "سيكون المفتاح الخاص لكل شخص متاحاً للجميع.",
+      "note": "تعبير «up for grabs» يعني مكشوفاً ومتاحاً لمن يأخذه.",
+      "start": 126.04,
+      "end": 129.36,
+      "words": [
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "person's",
+          "ar": "شخص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيرسِنز",
+          "note": ""
+        },
+        {
+          "en": "private key",
+          "ar": "المفتاح الخاص",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برايڤِت كي",
+          "note": "المفتاح السري الذي يحمي بيانات المستخدم وحده."
+        },
+        {
+          "en": "is",
+          "ar": "سيكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "up for grabs",
+          "ar": "متاحاً للجميع",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَب فور گرابز",
+          "note": "تعبير اصطلاحي يعني أنّ الشيء أصبح متاحاً بسهولة لأي شخص ينتزعه.",
+          "arMatch": "متاحاً للجميع"
+        }
+      ]
+    },
+    {
+      "en": "Two: if the system is abused,",
+      "ar": "ثانياً: إذا أُسيء استخدام النظام،",
+      "note": "",
+      "start": 129.36,
+      "end": 131.84,
+      "words": [
+        {
+          "en": "Two",
+          "ar": "ثانياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستِم",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "abused",
+          "ar": "أُسيء استخدام",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبيوزد",
+          "note": "استغلال صلاحية أو أداة بشكل غير قانوني أو ضار.",
+          "arMatch": "أُسيء استخدام"
+        }
+      ]
+    },
+    {
+      "en": "you, the user, would have no idea",
+      "ar": "فلن تكون لديك، بصفتك المستخدِم، أي فكرة",
+      "note": "",
+      "start": 131.84,
+      "end": 133.96,
+      "words": [
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "user",
+          "ar": "المستخدِم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزَر",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "have no idea",
+          "ar": "لا فكرة لديك",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "هاڤ نو آيديا",
+          "note": "تعبير شائع يعني الجهل التام بحدوث أمر ما."
+        }
+      ]
+    },
+    {
+      "en": "that someone is accessing your data.",
+      "ar": "عن أنّ شخصاً ما يصل إلى بياناتك.",
+      "note": "",
+      "start": 133.96,
+      "end": 136,
+      "words": [
+        {
+          "en": "that",
+          "ar": "عن أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "someone",
+          "ar": "شخصاً ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَموَن",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "accessing",
+          "ar": "يصل إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكسِسِنگ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "بياناتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The second type of backdoor is for tech companies",
+      "ar": "أمّا النوع الثاني من المنافذ الخلفية فهو أن تقوم شركات التقنية",
+      "note": "",
+      "start": 136,
+      "end": 138.4,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "second",
+          "ar": "الثاني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكِند",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "backdoor",
+          "ar": "المنافذ الخلفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكدور",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "tech companies",
+          "ar": "شركات التقنية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِك كَمبَنيز",
+          "note": "الشركات المسؤولة عن تصميم تطبيقات التشفير وتشغيلها."
+        }
+      ]
+    },
+    {
+      "en": "to deliberately build a weakness or flaw",
+      "ar": "بإدخال نقطة ضعف أو ثغرة عمداً",
+      "note": "كلمة «deliberately» تعني عن قصد وليس عن طريق الخطأ.",
+      "start": 138.4,
+      "end": 140.8,
+      "words": [
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "deliberately",
+          "ar": "عمداً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِلِبَرَتلي",
+          "note": "عن قصد وتخطيط مسبق وليس بالصدفة.",
+          "arMatch": "عمداً"
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "weakness",
+          "ar": "نقطة ضعف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ويكنِس",
+          "note": "خلل في تصميم النظام يقلّل من متانته أمام الاختراق.",
+          "arMatch": "نقطة ضعف"
+        },
+        {
+          "en": "or",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "flaw",
+          "ar": "ثغرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "into the encryption formula",
+      "ar": "داخل معادلة التشفير",
+      "note": "",
+      "start": 140.8,
+      "end": 142.68,
+      "words": [
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "encryption formula",
+          "ar": "معادلة التشفير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِنكرِبشِن فورميولا",
+          "note": "الخوارزمية الرياضية المسؤولة عن حماية البيانات."
+        }
+      ]
+    },
+    {
+      "en": "that would allow law enforcement to access the messages",
+      "ar": "تتيح لجهات إنفاذ القانون الوصول إلى الرسائل",
+      "note": "«law enforcement» تشير إلى الشرطة والهيئات الأمنية.",
+      "start": 142.68,
+      "end": 145.68,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "allow",
+          "ar": "تتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاو",
+          "note": ""
+        },
+        {
+          "en": "law enforcement",
+          "ar": "جهات إنفاذ القانون",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لو إِنفورسمِنت",
+          "note": "الشرطة والوكالات الرسمية المكلّفة بتطبيق القوانين والتحقيق.",
+          "arMatch": "لجهات إنفاذ القانون"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "access",
+          "ar": "الوصول إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكسِس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "on a case-by-case basis.",
+      "ar": "على أساس كل حالة على حدة.",
+      "note": "عبارة «case-by-case basis» تعني دراسة كل طلب منفرداً.",
+      "start": 145.68,
+      "end": 147.84,
+      "words": [
+        {
+          "en": "on a case-by-case basis",
+          "ar": "على أساس كل حالة على حدة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أون أَ كَيس باي كَيس بَيسِس",
+          "note": "التعامل مع كل قضية أو طلب بشكل منفرد حسب ظروفه.",
+          "arMatch": "على أساس كل حالة على حدة"
+        }
+      ]
+    },
+    {
+      "en": "The problem with this method is that hackers",
+      "ar": "مشكلة هذه الطريقة هي أنّ المخترقين",
+      "note": "",
+      "start": 147.84,
+      "end": 149.48,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "problem",
+          "ar": "مشكلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبلِم",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "method",
+          "ar": "الطريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِثُد",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "hackers",
+          "ar": "المخترقين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاكَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "might eventually find a way to exploit those weaknesses too.",
+      "ar": "قد يجدون في نهاية المطاف طريقة لاستغلال تلك الثغرات أيضاً.",
+      "note": "فعل «exploit» في الأمن السيبراني يعني استغلال ثغرة أمنية.",
+      "start": 149.48,
+      "end": 153.76,
+      "words": [
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "eventually",
+          "ar": "في نهاية المطاف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِڤِنتشوَلي",
+          "note": "بعد مرور فترة من الوقت مهما طال الانتظار.",
+          "arMatch": "في نهاية المطاف"
+        },
+        {
+          "en": "find a way",
+          "ar": "يجدون طريقة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فايند أَ وَي",
+          "note": "الوصول إلى حل أو أسلوب للتغلّب على حاجز."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "exploit",
+          "ar": "استغلال",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبلويت",
+          "note": "الاستفادة الخبيثة من ثغرة برمجية لاختراق نظام ما.",
+          "arMatch": "لاستغلال"
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": ""
+        },
+        {
+          "en": "weaknesses",
+          "ar": "الثغرات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويكنِسِز",
+          "note": ""
+        },
+        {
+          "en": "too",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "At the core of this whole debate is the very thorny issue",
+      "ar": "في صميم هذا النقاش كلّه تكمن القضية الشائكة جداً",
+      "note": "«thorny issue» تعبير يصف مسألة معقّدة وحسّاسة جداً.",
+      "start": 153.76,
+      "end": 156.92,
+      "words": [
+        {
+          "en": "At the core of",
+          "ar": "في صميم",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَت ذَ كور أَڤ",
+          "note": "عبارة بلاغية تشير إلى جوهر المشكلة وأساسها."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "whole",
+          "ar": "كلّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هول",
+          "note": ""
+        },
+        {
+          "en": "debate",
+          "ar": "النقاش",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِبَيت",
+          "note": "حوار عام تتواجه فيه آراء وحجج متباينة حول قضية شائكة.",
+          "arMatch": "النقاش"
+        },
+        {
+          "en": "is",
+          "ar": "تكمن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "thorny issue",
+          "ar": "القضية الشائكة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "ثورني إِشو",
+          "note": "مشكلة معقّدة وحسّاسة يصعب إيجاد حل يرضي الجميع لها.",
+          "arMatch": "القضية الشائكة"
+        }
+      ]
+    },
+    {
+      "en": "of personal privacy versus national security.",
+      "ar": "المتمثّلة في الخصوصية الشخصية مقابل الأمن القومي.",
+      "note": "",
+      "start": 156.92,
+      "end": 160.36,
+      "words": [
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "personal privacy",
+          "ar": "الخصوصية الشخصية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بيرسِنَل برايڤَسي",
+          "note": "حق الفرد في حماية بياناته ومحادثاته من الاطّلاع غير المصرّح به.",
+          "arMatch": "الخصوصية الشخصية"
+        },
+        {
+          "en": "versus",
+          "ar": "مقابل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيرسَس",
+          "note": ""
+        },
+        {
+          "en": "national security",
+          "ar": "الأمن القومي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ناشِنَل سِكيورِتي",
+          "note": "حماية الدولة ومواطنيها من التهديدات والأخطار الداخلية والخارجية.",
+          "arMatch": "الأمن القومي"
+        }
+      ]
+    },
+    {
+      "en": "It's one that society, tech companies, and the government",
+      "ar": "إنّها قضية ما زال المجتمع وشركات التقنية والحكومة",
+      "note": "",
+      "start": 160.36,
+      "end": 163.32,
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "قضية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "society",
+          "ar": "المجتمع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سُسايَتي",
+          "note": ""
+        },
+        {
+          "en": "tech companies",
+          "ar": "شركات التقنية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تِك كَمبَنيز",
+          "note": "الشركات المطوّرة للتطبيقات والأنظمة المشفّرة."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "government",
+          "ar": "الحكومة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گَڤَرنمِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "are still trying to decrypt.",
+      "ar": "يحاولون فكّ شيفرتها حتى الآن.",
+      "note": "ختام بلاغي يوظّف فعل «decrypt» بمعنى حل لغز النقاش.",
+      "start": 163.32,
+      "end": 164.69,
+      "words": [
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "still",
+          "ar": "ما زالوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِل",
+          "note": ""
+        },
+        {
+          "en": "trying",
+          "ar": "يحاولون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترايِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "decrypt",
+          "ar": "فكّ شيفرتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديكرِبت",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

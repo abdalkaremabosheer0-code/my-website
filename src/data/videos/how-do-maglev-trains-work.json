@@ -1,0 +1,5759 @@
+{
+  "id": "how-do-maglev-trains-work",
+  "order": 378,
+  "ytId": "2A1IEBFt6Xg",
+  "title": "How do Maglev trains work? - Ning Zhao",
+  "titleAr": "كيف تعمل قطارات الرفع المغناطيسي؟",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed — Ning Zhao",
+  "category": "physics",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "6:00",
+  "durationSec": 360,
+  "description": "يشرح نينغ تشاو عبر «TED-Ed» المبادئ الفيزيائية والهندسية وراء القطارات فائقة السرعة وقطارات الرفع المغناطيسي «maglev»، ويعرض التحديات المتعلقة بمقاومة الهواء والبنية التحتية.",
+  "summaryAr": "ينطلق الدرس من إطلاق قطار الشينكانسن الياباني عام 1964 ليشرح العوامل الثلاثة التي تصنع سرعة القطارات الحديثة وهي المحركات الكهربائية والديناميكا الهوائية والبنية التحتية، ثم يوضّح كيف تلغي قطارات الرفع المغناطيسي الاحتكاك عبر التعليق الكهرومغناطيسي والكهروديناميكي، قبل أن يناقش عقبات استهلاك الطاقة ومقاومة الهواء وتكلفة المسارات المستقيمة.",
+  "thumbnail": "https://i.ytimg.com/vi/2A1IEBFt6Xg/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم المصطلحات الفيزيائية والهندسية مثل «magnetic levitation» و«aerodynamics» و«friction»",
+    "التمييز بين أنظمة الرفع المغناطيسي عبر «electromagnetic suspension» و«electrodynamic suspension»",
+    "إتقان تعبيرات المقارنة والكمية مثل «on par with» و«accounts for» و«in as little as»",
+    "استخدام الأفعال العلمية الدقيقة مثل «decelerate» و«eliminate» و«overcome» و«combust»",
+    "فهم التعبيرات الاصطلاحية الختامية مثل «on the right track» و«in development»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "magnetic levitation",
+      "ar": "الرفع المغناطيسي",
+      "note": "تقنية تستخدم القوى المغناطيسية لرفع القطار فوق السكة وإلغاء الاحتكاك تماماً."
+    },
+    {
+      "en": "air resistance",
+      "ar": "مقاومة الهواء",
+      "note": "القوة التي يعارض بها الهواء حركة القطار، وتستهلك النسبة الأكبر من طاقته."
+    },
+    {
+      "en": "on par with",
+      "ar": "يضاهي",
+      "note": "تعبير اصطلاحي يعني مساوياً لشيء آخر في المستوى أو الأداء."
+    },
+    {
+      "en": "energy-efficient",
+      "ar": "عالي الكفاءة في الطاقة",
+      "note": "صفة مركّبة تصف تقنيةً تحقق أداءً مرتفعاً بأقل استهلاك ممكن للطاقة."
+    },
+    {
+      "en": "accounts for",
+      "ar": "يشكّل نسبةً",
+      "note": "فعل مركّب شائع في الشروح العلمية لتحديد حصة عامل معيّن من المجموع."
+    },
+    {
+      "en": "vacuum-sealed",
+      "ar": "مفرّغ ومحكم الإغلاق",
+      "note": "صفة مركّبة تصف حيزاً خالياً من الهواء ومغلقاً بإحكام لتقليل المقاومة."
+    },
+    {
+      "en": "on the right track",
+      "ar": "على المسار الصحيح",
+      "note": "تعبير اصطلاحي يعني التقدّم في الاتجاه الصائب، ويُستخدم هنا بتورية مع القطارات."
+    }
+  ],
+  "connected": [
+    {
+      "written": "on par with",
+      "spoken": "on-par-with",
+      "ar": "وصل الكلمات الثلاث بإيقاع واحد متّصل دون توقّف.",
+      "phonetic": "أون بار وِذ"
+    },
+    {
+      "written": "on the other hand",
+      "spoken": "on-thee-uh-ther-hand",
+      "ar": "تُلفظ «the» بصوت «ذي» قبل المتحرّك وتندمج العبارة بسلاسة.",
+      "phonetic": "أون ذي أَذَر هاند"
+    },
+    {
+      "written": "accounts for",
+      "spoken": "uh-kownts-fer",
+      "ar": "تخفيف «for» إلى «فَر» وربطها مباشرة بنهاية «accounts».",
+      "phonetic": "أَكاؤنتس فَر"
+    },
+    {
+      "written": "such as",
+      "spoken": "suh-chuhz",
+      "ar": "وصل صوت «ch» في «such» مباشرة بكلمة «as» المخفّفة.",
+      "phonetic": "سَتشَز"
+    },
+    {
+      "written": "in as little as",
+      "spoken": "in-uhz-li-duhl-uhz",
+      "ar": "تخفيف «as» مرتين وتحويل «t» في «little» إلى نقرة خفيفة.",
+      "phonetic": "إِنَز لِدَلَز"
+    }
+  ],
+  "tags": [
+    "physics",
+    "maglev",
+    "trains",
+    "engineering",
+    "magnetism",
+    "ted-ed"
+  ],
+  "lines": [
+    {
+      "start": 6.63,
+      "end": 10.79,
+      "en": "To coincide with the 1964 Tokyo Olympics,",
+      "ar": "تزامناً مع أولمبياد طوكيو عام 1964،",
+      "note": "«coincide with» تعني يتزامن مع حدث آخر في الوقت نفسه.",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "coincide with",
+          "ar": "يتزامن مع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوإِنسايد وِذ",
+          "note": "فعل مركّب رسمي يعني يحدث في الوقت نفسه مع مناسبة أخرى.",
+          "arMatch": "تزامناً مع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "1964",
+          "ar": "1964",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين سِكستي فور",
+          "note": ""
+        },
+        {
+          "en": "Tokyo Olympics",
+          "ar": "أولمبياد طوكيو",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توكيو أُولِمبِكس",
+          "note": "دورة الألعاب الأولمبية الصيفية التي أُقيمت في طوكيو عام 1964."
+        }
+      ]
+    },
+    {
+      "start": 10.88,
+      "end": 16.55,
+      "en": "Japan launched the world's first high-speed train, the Shinkansen,",
+      "ar": "أطلقت اليابان أول قطار فائق السرعة في العالم، وهو الشينكانسن،",
+      "note": "",
+      "words": [
+        {
+          "en": "Japan",
+          "ar": "اليابان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَبان",
+          "note": ""
+        },
+        {
+          "en": "launched",
+          "ar": "أطلقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونتشت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "world's",
+          "ar": "العالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرلدز",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "أول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِرست",
+          "note": ""
+        },
+        {
+          "en": "high-speed train",
+          "ar": "قطار فائق السرعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هاي سبيد ترين",
+          "note": "قطار مخصص للسير بسرعات عالية تفوق القطارات التقليدية بكثير.",
+          "arMatch": "قطار فائق السرعة"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Shinkansen",
+          "ar": "الشينكانسن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "شِنگكانسِن",
+          "note": "اسم شبكة القطارات السريعة اليابانية الشهيرة بقطار الرصاصة.",
+          "arMatch": "الشينكانسن"
+        }
+      ]
+    },
+    {
+      "start": 16.76,
+      "end": 21.1,
+      "en": "capable of running at 210 km per hour.",
+      "ar": "القادر على السير بسرعة 210 كيلومترات في الساعة.",
+      "note": "",
+      "words": [
+        {
+          "en": "capable of",
+          "ar": "قادر على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كيبَبَل أَڤ",
+          "note": "عبارة رسمية تصف قدرة آلة أو شخص على أداء مهمة."
+        },
+        {
+          "en": "running",
+          "ar": "السير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَنِنگ",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "210",
+          "ar": "210",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو هَندرَد أند تِن",
+          "note": ""
+        },
+        {
+          "en": "km",
+          "ar": "كيلومترات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِلومِتَرز",
+          "note": ""
+        },
+        {
+          "en": "per hour",
+          "ar": "في الساعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِر آوَر",
+          "note": "وحدة قياس شائعة للتعبير عن السرعة."
+        }
+      ]
+    },
+    {
+      "start": 21.1,
+      "end": 25.94,
+      "en": "This groundbreaking bullet train inspired countries around the world",
+      "ar": "وقد ألهم قطار الرصاصة الرائد هذا دولاً حول العالم",
+      "note": "«groundbreaking» صفة تصف ابتكاراً رائداً يفتح آفاقاً جديدة.",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "groundbreaking",
+          "ar": "الرائد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گراوندبريكِنگ",
+          "note": "صفة قوية تصف إنجازاً مبتكراً يُحدث نقلةً نوعية في مجاله.",
+          "arMatch": "الرائد"
+        },
+        {
+          "en": "bullet train",
+          "ar": "قطار الرصاصة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بولِت ترين",
+          "note": "الاسم الشائع للقطار فائق السرعة بسبب مقدمته الانسيابية.",
+          "arMatch": "قطار الرصاصة"
+        },
+        {
+          "en": "inspired",
+          "ar": "ألهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنسبايَرد",
+          "note": ""
+        },
+        {
+          "en": "countries",
+          "ar": "دولاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتريز",
+          "note": ""
+        },
+        {
+          "en": "around",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَراوند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "world",
+          "ar": "العالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِرلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 25.94,
+      "end": 28.4,
+      "en": "to invest in high-speed rail.",
+      "ar": "للاستثمار في السكك الحديدية فائقة السرعة.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "invest in",
+          "ar": "الاستثمار في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِنڤِست إِن",
+          "note": "فعل مركّب يعني توظيف المال والموارد في مشروع مستقبلي."
+        },
+        {
+          "en": "high-speed rail",
+          "ar": "السكك الحديدية فائقة السرعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي سبيد ريل",
+          "note": "منظومة النقل بالقطارات السريعة ومساراتها المخصصة."
+        }
+      ]
+    },
+    {
+      "start": 28.98,
+      "end": 35.78,
+      "en": "Today, these trains regularly travel at over 300 km per hour,",
+      "ar": "واليوم، تسير هذه القطارات بانتظام بسرعة تتجاوز 300 كيلومتر في الساعة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُدي",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "regularly",
+          "ar": "بانتظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِگيولَرلي",
+          "note": ""
+        },
+        {
+          "en": "travel",
+          "ar": "تسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراڤَل",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "تتجاوز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "300",
+          "ar": "300",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري هَندرَد",
+          "note": ""
+        },
+        {
+          "en": "km",
+          "ar": "كيلومتر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِلومِتَرز",
+          "note": ""
+        },
+        {
+          "en": "per hour",
+          "ar": "في الساعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِر آوَر",
+          "note": "وحدة قياس شائعة للتعبير عن السرعة."
+        }
+      ]
+    },
+    {
+      "start": 35.78,
+      "end": 39.57,
+      "en": "on par with the takeoff speed of a commercial airplane.",
+      "ar": "بما يضاهي سرعة إقلاع طائرة تجارية.",
+      "note": "«on par with» تعبير اصطلاحي يعني مساوياً أو مماثلاً في المستوى.",
+      "words": [
+        {
+          "en": "on par with",
+          "ar": "يضاهي",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أون بار وِذ",
+          "note": "تعبير اصطلاحي يعني على المستوى نفسه أو مساوياً لشيء آخر.",
+          "arMatch": "يضاهي"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "takeoff",
+          "ar": "إقلاع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تيكوف",
+          "note": "لحظة ارتفاع الطائرة عن المدرج وبداية طيرانها.",
+          "arMatch": "إقلاع"
+        },
+        {
+          "en": "speed",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيد",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "تخصّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "commercial",
+          "ar": "تجارية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمِرشَل",
+          "note": ""
+        },
+        {
+          "en": "airplane",
+          "ar": "طائرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيربلين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 39.83,
+      "end": 42.91,
+      "en": "But could these trains go even faster,",
+      "ar": "لكن هل يمكن لهذه القطارات أن تنطلق بسرعة أكبر،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "هل يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "go",
+          "ar": "تنطلق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گو",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 43.04,
+      "end": 47.96,
+      "en": "whisking passengers to their destinations quicker than the smoothest flight?",
+      "ar": "لتنقل بخفّة الركاب إلى وجهاتهم أسرع من أكثر الرحلات الجوية سلاسةً؟",
+      "note": "«whisking» فعل تصويري يعني النقل بسرعة وخفّة لافتة.",
+      "words": [
+        {
+          "en": "whisking",
+          "ar": "تنقل بخفّة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "وِسكِنگ",
+          "note": "فعل تعبيري يعني نقل شخص أو شيء بسرعة وخفّة عالية.",
+          "arMatch": "لتنقل بخفّة"
+        },
+        {
+          "en": "passengers",
+          "ar": "الركاب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باسِنجَرز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "destinations",
+          "ar": "وجهاتهم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِستِنيشَنز",
+          "note": "الأماكن التي يقصدها المسافرون في نهاية رحلتهم.",
+          "arMatch": "وجهاتهم"
+        },
+        {
+          "en": "quicker",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِكَر",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "smoothest",
+          "ar": "الأكثر سلاسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سموذِست",
+          "note": ""
+        },
+        {
+          "en": "flight",
+          "ar": "رحلة جوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 48.46,
+      "end": 50.84,
+      "en": "To answer this, it helps to understand",
+      "ar": "للإجابة عن هذا، من المفيد أن نفهم",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "answer",
+          "ar": "الإجابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آنسَر",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "helps",
+          "ar": "يفيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلبس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "understand",
+          "ar": "نفهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَرستاند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 50.84,
+      "end": 55.09,
+      "en": "how these trains reach their already impressive speeds.",
+      "ar": "كيف تصل هذه القطارات إلى سرعاتها المذهلة أصلاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "reach",
+          "ar": "تصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريتش",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "already",
+          "ar": "أصلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولرِدي",
+          "note": ""
+        },
+        {
+          "en": "impressive",
+          "ar": "المذهلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبرِسِڤ",
+          "note": ""
+        },
+        {
+          "en": "speeds",
+          "ar": "سرعات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيدز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 55.26,
+      "end": 59.47,
+      "en": "There are three main factors that separate bullet trains",
+      "ar": "ثمة ثلاثة عوامل رئيسية تميّز قطارات الرصاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "There are",
+          "ar": "ثمة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ذير آر",
+          "note": "تركيب وجودي للجمع يعني يوجد أو هناك."
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "main",
+          "ar": "رئيسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مين",
+          "note": ""
+        },
+        {
+          "en": "factors",
+          "ar": "عوامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاكتَرز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "separate",
+          "ar": "تميّز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِبَريت",
+          "note": ""
+        },
+        {
+          "en": "bullet trains",
+          "ar": "قطارات الرصاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بولِت ترينز",
+          "note": "القطارات فائقة السرعة ذات التصميم الانسيابي."
+        }
+      ]
+    },
+    {
+      "start": 59.47,
+      "end": 62.14,
+      "en": "from traditional low-speed trains:",
+      "ar": "عن القطارات التقليدية بطيئة السرعة:",
+      "note": "",
+      "words": [
+        {
+          "en": "from",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "low-speed trains",
+          "ar": "القطارات بطيئة السرعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لو سبيد ترينز",
+          "note": "القطارات التقليدية التي تسير بسرعات منخفضة نسبياً."
+        }
+      ]
+    },
+    {
+      "start": 62.39,
+      "end": 66.43,
+      "en": "engines, aerodynamics, and infrastructure.",
+      "ar": "المحركات، والديناميكا الهوائية، والبنية التحتية.",
+      "note": "«aerodynamics» هو علم حركة الهواء وتقليل مقاومته للأجسام.",
+      "words": [
+        {
+          "en": "engines",
+          "ar": "المحركات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنجِنز",
+          "note": ""
+        },
+        {
+          "en": "aerodynamics",
+          "ar": "الديناميكا الهوائية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيروداينامِكس",
+          "note": "فرع من الفيزياء يدرس حركة الهواء وتأثيرها في الأجسام المتحركة.",
+          "arMatch": "الديناميكا الهوائية"
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "infrastructure",
+          "ar": "البنية التحتية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنفرَسترَكتشَر",
+          "note": "المنشآت الأساسية كالسكك والجسور والأنفاق التي يقوم عليها النقل.",
+          "arMatch": "البنية التحتية"
+        }
+      ]
+    },
+    {
+      "start": 68.86,
+      "end": 73.48,
+      "en": "Most traditional trains are powered by combustion engines,",
+      "ar": "تعمل معظم القطارات التقليدية بمحركات الاحتراق الداخلي،",
+      "note": "«combustion engines» محركات تولّد الطاقة بحرق الوقود.",
+      "words": [
+        {
+          "en": "Most",
+          "ar": "معظم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "powered",
+          "ar": "تعمل بقوة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوَرد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "combustion engines",
+          "ar": "محركات الاحتراق",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَمبَستشَن إِنجِنز",
+          "note": "محركات تحرق الوقود لإنتاج طاقة ميكانيكية أو كهربائية.",
+          "arMatch": "بمحركات الاحتراق"
+        }
+      ]
+    },
+    {
+      "start": 74.11,
+      "end": 79.2,
+      "en": "which combust fuel, typically diesel, to turn an electric generator.",
+      "ar": "التي تحرق الوقود، وعادةً الديزل، لتدوير مولّد كهربائي.",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "combust",
+          "ar": "تحرق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبَست",
+          "note": "فعل علمي يعني يشعل الوقود ويحرقه كيميائياً لإطلاق الطاقة.",
+          "arMatch": "تحرق"
+        },
+        {
+          "en": "fuel",
+          "ar": "الوقود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيول",
+          "note": ""
+        },
+        {
+          "en": "typically",
+          "ar": "عادةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِبِكلي",
+          "note": ""
+        },
+        {
+          "en": "diesel",
+          "ar": "الديزل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديزَل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "turn",
+          "ar": "تدوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِرن",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "electric generator",
+          "ar": "مولّد كهربائي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِلِكترِك جِنَريتَر",
+          "note": "جهاز يحوّل الطاقة الميكانيكية الدورانية إلى طاقة كهربائية.",
+          "arMatch": "مولّد كهربائي"
+        }
+      ]
+    },
+    {
+      "start": 79.58,
+      "end": 84.62,
+      "en": "This electricity is then used to power motors that turn the train's wheels.",
+      "ar": "وتُستخدَم هذه الكهرباء بعد ذلك لتشغيل المحركات التي تدوّر عجلات القطار.",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "electricity",
+          "ar": "الكهرباء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلِكترِسِتي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدَم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "power",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوَر",
+          "note": ""
+        },
+        {
+          "en": "motors",
+          "ar": "المحركات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موتَرز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "turn",
+          "ar": "تدوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِرن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "train's",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "wheels",
+          "ar": "عجلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 85,
+      "end": 90.67,
+      "en": "High-speed trains, on the other hand, use electric engines to power their motors.",
+      "ar": "أما القطارات فائقة السرعة، من ناحية أخرى، فتستخدم محركات كهربائية لتشغيل محركات الدفع فيها.",
+      "note": "",
+      "words": [
+        {
+          "en": "High-speed trains",
+          "ar": "القطارات فائقة السرعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي سبيد ترينز",
+          "note": "القطارات المصممة للانطلاق بسرعات عالية جداً."
+        },
+        {
+          "en": "on the other hand",
+          "ar": "من ناحية أخرى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أون ذي أَذَر هاند",
+          "note": "عبارة ربط شائعة للانتقال إلى جانب مقابل في المقارنة."
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "electric engines",
+          "ar": "محركات كهربائية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِلِكترِك إِنجِنز",
+          "note": "محركات تعتمد مباشرةً على الكهرباء بدلاً من حرق الوقود."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "power",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوَر",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "motors",
+          "ar": "محركاتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موتَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 90.88,
+      "end": 94.76,
+      "en": "This process is more energy-efficient than combustion,",
+      "ar": "وهذه العملية أكثر كفاءةً في استهلاك الطاقة من الاحتراق،",
+      "note": "«energy-efficient» تعني يستهلك طاقةً أقل لتحقيق الأداء نفسه.",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "energy-efficient",
+          "ar": "كفاءةً في استهلاك الطاقة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنَرجي إِفِشَنت",
+          "note": "صفة مركّبة تصف نظاماً يحقق أعلى أداء بأقل هدر للطاقة.",
+          "arMatch": "كفاءةً في استهلاك الطاقة"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "combustion",
+          "ar": "الاحتراق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبَستشَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 94.76,
+      "end": 99.8,
+      "en": "and allows train operators to reach top speeds more quickly.",
+      "ar": "وتتيح لمشغّلي القطارات بلوغ السرعات القصوى بصورة أسرع.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "allows",
+          "ar": "تتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوز",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        },
+        {
+          "en": "operators",
+          "ar": "مشغّلي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوبَريتَرز",
+          "note": "الأشخاص أو الجهات المسؤولة عن قيادة القطارات وإدارتها.",
+          "arMatch": "لمشغّلي"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "reach",
+          "ar": "يبلغوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريتش",
+          "note": ""
+        },
+        {
+          "en": "top speeds",
+          "ar": "السرعات القصوى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توب سبيدز",
+          "note": "أعلى سرعة يمكن للمركبة الوصول إليها بأمان."
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "quickly",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِكلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 100.56,
+      "end": 102.76,
+      "en": "Next up is aerodynamics.",
+      "ar": "التالي هو الديناميكا الهوائية.",
+      "note": "",
+      "words": [
+        {
+          "en": "Next up",
+          "ar": "التالي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نِكست أَب",
+          "note": "تعبير غير رسمي شائع للانتقال إلى النقطة التالية في الشرح."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "aerodynamics",
+          "ar": "الديناميكا الهوائية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيروداينامِكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 102.97,
+      "end": 107.6,
+      "en": "While low and high-speed trains use the same steel wheels",
+      "ar": "ومع أن القطارات البطيئة والسريعة تستخدم العجلات الفولاذية نفسها",
+      "note": "",
+      "words": [
+        {
+          "en": "While",
+          "ar": "مع أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "low",
+          "ar": "البطيئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "high-speed",
+          "ar": "السريعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاي سبيد",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيم",
+          "note": ""
+        },
+        {
+          "en": "steel",
+          "ar": "الفولاذية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيل",
+          "note": ""
+        },
+        {
+          "en": "wheels",
+          "ar": "العجلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 107.6,
+      "end": 110.02,
+      "en": "to minimize friction with the track,",
+      "ar": "لتقليل الاحتكاك مع القضبان إلى أدنى حد،",
+      "note": "«friction» مصطلح فيزيائي أساسي يعني قوة الاحتكاك.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "minimize",
+          "ar": "تقلّل إلى أدنى حد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِنِمايز",
+          "note": "فعل رسمي يعني خفض قيمة أو أثر معيّن إلى أقل مستوى ممكن.",
+          "arMatch": "لتقليل"
+        },
+        {
+          "en": "friction",
+          "ar": "الاحتكاك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فرِكشَن",
+          "note": "القوة المقاومة التي تنشأ عند تلامس سطحين يتحرك أحدهما فوق الآخر.",
+          "arMatch": "الاحتكاك"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "track",
+          "ar": "القضبان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 110.02,
+      "end": 114.44,
+      "en": "bullet trains are also designed with aerodynamic bodies",
+      "ar": "فإن قطارات الرصاصة مصمّمة أيضاً بهياكل انسيابية",
+      "note": "",
+      "words": [
+        {
+          "en": "bullet trains",
+          "ar": "قطارات الرصاصة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بولِت ترينز",
+          "note": "القطارات السريعة ذات المقدمة الانسيابية."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "designed",
+          "ar": "مصمّمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِزايند",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "aerodynamic",
+          "ar": "انسيابية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيروداينامِك",
+          "note": "صفة هندسية تصف شكلاً يقلّل مقاومة الهواء أثناء الحركة.",
+          "arMatch": "انسيابية"
+        },
+        {
+          "en": "bodies",
+          "ar": "هياكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوديز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 114.53,
+      "end": 117.98,
+      "en": "that slice through air with minimal resistance.",
+      "ar": "تشقّ الهواء بأقل قدر من المقاومة.",
+      "note": "«slice through» تعني تشقّ طريقها بسلاسة وسط الهواء.",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "slice through",
+          "ar": "تشقّ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سلايس ثرو",
+          "note": "فعل مركّب تصويري يعني يخترق وسطاً بسلاسة وسرعة عالية.",
+          "arMatch": "تشقّ"
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إير",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "minimal",
+          "ar": "أقل قدر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِنِمَل",
+          "note": "صفة تعني في أدنى مستوى ممكن أو ضئيل جداً.",
+          "arMatch": "بأقل قدر"
+        },
+        {
+          "en": "resistance",
+          "ar": "المقاومة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِزِستَنس",
+          "note": "القوة الفيزيائية التي تعارض حركة الجسم عبر الهواء أو سائل.",
+          "arMatch": "المقاومة"
+        }
+      ]
+    },
+    {
+      "start": 118.11,
+      "end": 122.91,
+      "en": "Engineers could use these slicker designs on traditional train cars.",
+      "ar": "ويمكن للمهندسين استخدام هذه التصاميم الأكثر انسيابيةً في عربات القطارات التقليدية.",
+      "note": "",
+      "words": [
+        {
+          "en": "Engineers",
+          "ar": "المهندسون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنجِنيرز",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكنهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "slicker",
+          "ar": "أكثر انسيابية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سلِكَر",
+          "note": "صفة تعني أكثر سلاسةً وأناقةً وانسيابية في التصميم.",
+          "arMatch": "الأكثر انسيابيةً"
+        },
+        {
+          "en": "designs",
+          "ar": "التصاميم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِزاينز",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        },
+        {
+          "en": "cars",
+          "ar": "عربات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كارز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 123.16,
+      "end": 128.5,
+      "en": "But while upgrading to electric engines would make low-speed trains more efficient,",
+      "ar": "لكن رغم أن الترقية إلى محركات كهربائية ستجعل القطارات البطيئة أكثر كفاءةً،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "while",
+          "ar": "رغم أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "upgrading",
+          "ar": "الترقية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبگريدِنگ",
+          "note": "استبدال نظام قديم بنسخة أحدث وأعلى كفاءةً.",
+          "arMatch": "الترقية"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "electric engines",
+          "ar": "محركات كهربائية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِلِكترِك إِنجِنز",
+          "note": "محركات تعمل بالكهرباء بدلاً من الوقود."
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "تجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        },
+        {
+          "en": "low-speed trains",
+          "ar": "القطارات البطيئة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لو سبيد ترينز",
+          "note": "القطارات التقليدية التي تعمل بسرعات منخفضة."
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "efficient",
+          "ar": "كفاءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِفِشَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 128.5,
+      "end": 132.58,
+      "en": "they wouldn't get much benefit from these aerodynamic designs",
+      "ar": "فإنها لن تجني فائدةً كبيرة من هذه التصاميم الانسيابية",
+      "note": "",
+      "words": [
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "wouldn't",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وودَنت",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "تجني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "كبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "benefit",
+          "ar": "فائدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِنِفِت",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "aerodynamic",
+          "ar": "الانسيابية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيروداينامِك",
+          "note": ""
+        },
+        {
+          "en": "designs",
+          "ar": "التصاميم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِزاينز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 132.71,
+      "end": 136.05,
+      "en": "because of the third factor: infrastructure.",
+      "ar": "بسبب العامل الثالث: البنية التحتية.",
+      "note": "",
+      "words": [
+        {
+          "en": "because of",
+          "ar": "بسبب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِكوز أَڤ",
+          "note": "عبارة سببية تُتبع باسم أو عبارة اسمية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "third",
+          "ar": "الثالث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِرد",
+          "note": ""
+        },
+        {
+          "en": "factor",
+          "ar": "العامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاكتَر",
+          "note": ""
+        },
+        {
+          "en": "infrastructure",
+          "ar": "البنية التحتية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفرَسترَكتشَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 136.51,
+      "end": 140.8,
+      "en": "Traditional train tracks were built to meet people where they lived,",
+      "ar": "لقد بُنيت مسارات القطارات التقليدية لتصل إلى الناس حيث يعيشون،",
+      "note": "",
+      "words": [
+        {
+          "en": "Traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        },
+        {
+          "en": "tracks",
+          "ar": "مسارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراكس",
+          "note": ""
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِر",
+          "note": ""
+        },
+        {
+          "en": "built",
+          "ar": "بُنيت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "meet",
+          "ar": "تصل إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميت",
+          "note": ""
+        },
+        {
+          "en": "people",
+          "ar": "الناس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيبَل",
+          "note": ""
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "lived",
+          "ar": "يعيشون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِڤد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 140.93,
+      "end": 145.3,
+      "en": "ensuring stations were accessible to any potential passengers.",
+      "ar": "مما يضمن سهولة وصول أي ركاب محتملين إلى المحطات.",
+      "note": "",
+      "words": [
+        {
+          "en": "ensuring",
+          "ar": "مما يضمن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنشورِنگ",
+          "note": ""
+        },
+        {
+          "en": "stations",
+          "ar": "المحطات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستيشَنز",
+          "note": ""
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِر",
+          "note": ""
+        },
+        {
+          "en": "accessible",
+          "ar": "سهل الوصول",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَكسِسَبَل",
+          "note": "صفة تعني متاح أو يسهل الوصول إليه دون عناء.",
+          "arMatch": "سهولة وصول"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "potential",
+          "ar": "محتملين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بُتِنشَل",
+          "note": "صفة تعني متوقّع أو محتمل في المستقبل.",
+          "arMatch": "محتملين"
+        },
+        {
+          "en": "passengers",
+          "ar": "ركاب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باسِنجَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 145.52,
+      "end": 149.73,
+      "en": "But to prevent derailments in these highly populated areas,",
+      "ar": "لكن لمنع خروج القطارات عن المسار في هذه المناطق المكتظة بالسكان،",
+      "note": "«derailments» تعني حوادث خروج القطار عن القضبان.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "prevent",
+          "ar": "منع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِڤِنت",
+          "note": ""
+        },
+        {
+          "en": "derailments",
+          "ar": "خروج عن المسار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِريلمَنتس",
+          "note": "مصطلح سككي يعني انحراف القطار وخروجه عن القضبان الحديدية.",
+          "arMatch": "خروج القطارات عن المسار"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "highly populated",
+          "ar": "المكتظة بالسكان",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هايلي بوبيوليتِد",
+          "note": "عبارة جغرافية تصف مناطق ذات كثافة سكانية عالية.",
+          "arMatch": "المكتظة بالسكان"
+        },
+        {
+          "en": "areas",
+          "ar": "المناطق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيريَز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 149.9,
+      "end": 154.95,
+      "en": "trains need to frequently decelerate to safely hit turns and crossroads.",
+      "ar": "تحتاج القطارات إلى التباطؤ المتكرر لتجاوز المنعطفات والتقاطعات بأمان.",
+      "note": "«decelerate» عكس «accelerate»، وتعني يخفض السرعة تدريجياً.",
+      "words": [
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "frequently",
+          "ar": "بصورة متكررة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فريكوِنتلي",
+          "note": ""
+        },
+        {
+          "en": "decelerate",
+          "ar": "التباطؤ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسِلَريت",
+          "note": "فعل فيزيائي يعني تقليل السرعة تدريجياً، وهو عكس التسارع.",
+          "arMatch": "التباطؤ"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "safely",
+          "ar": "بأمان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيفلي",
+          "note": ""
+        },
+        {
+          "en": "hit",
+          "ar": "تتجاوز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِت",
+          "note": ""
+        },
+        {
+          "en": "turns",
+          "ar": "المنعطفات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِرنز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "crossroads",
+          "ar": "التقاطعات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كروسرودز",
+          "note": "نقاط التقاء الطرق أو تقاطع السكك مع الشوارع.",
+          "arMatch": "والتقاطعات"
+        }
+      ]
+    },
+    {
+      "start": 155.86,
+      "end": 160.57,
+      "en": "High-speed rails, on the other hand, were built to prioritize speed.",
+      "ar": "أما السكك فائقة السرعة، من ناحية أخرى، فبُنيت لإعطاء الأولوية للسرعة.",
+      "note": "",
+      "words": [
+        {
+          "en": "High-speed rails",
+          "ar": "السكك فائقة السرعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي سبيد ريلز",
+          "note": "مسارات السكك الحديدية المصممة للقطارات السريعة."
+        },
+        {
+          "en": "on the other hand",
+          "ar": "من ناحية أخرى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أون ذي أَذَر هاند",
+          "note": "عبارة للمقارنة وإبراز الفارق بين طرفين."
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِر",
+          "note": ""
+        },
+        {
+          "en": "built",
+          "ar": "بُنيت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "prioritize",
+          "ar": "إعطاء الأولوية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برايورِتايز",
+          "note": "فعل رسمي يعني تقديم عنصر على غيره بوصفه الأهم.",
+          "arMatch": "لإعطاء الأولوية"
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 160.74,
+      "end": 165.08,
+      "en": "They run on long, straight lines that avoid road crossings,",
+      "ar": "فهي تمتد على خطوط طويلة ومستقيمة تتجنّب تقاطعات الطرق،",
+      "note": "",
+      "words": [
+        {
+          "en": "They",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "تمتد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "long",
+          "ar": "طويلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونگ",
+          "note": ""
+        },
+        {
+          "en": "straight",
+          "ar": "مستقيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستريت",
+          "note": ""
+        },
+        {
+          "en": "lines",
+          "ar": "خطوط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاينز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "avoid",
+          "ar": "تتجنّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤويد",
+          "note": ""
+        },
+        {
+          "en": "road crossings",
+          "ar": "تقاطعات الطرق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رود كروسِنگز",
+          "note": "الأماكن التي يتقاطع فيها مسار القطار مع طريق السيارات."
+        }
+      ]
+    },
+    {
+      "start": 165.08,
+      "end": 168.16,
+      "en": "sharp curves, and high-traffic areas.",
+      "ar": "والمنحنيات الحادّة، والمناطق المزدحمة بحركة المرور.",
+      "note": "",
+      "words": [
+        {
+          "en": "sharp",
+          "ar": "الحادّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شارب",
+          "note": ""
+        },
+        {
+          "en": "curves",
+          "ar": "المنحنيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِرڤز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "high-traffic",
+          "ar": "المزدحمة بالمرور",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاي ترافِك",
+          "note": "صفة مركّبة تصف مناطق تشهد حركة مرور كثيفة ومستمرة.",
+          "arMatch": "المزدحمة بحركة المرور"
+        },
+        {
+          "en": "areas",
+          "ar": "المناطق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيريَز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 169.12,
+      "end": 174.82,
+      "en": "These three differences allow high-speed trains to reach top speeds",
+      "ar": "تتيح هذه الفروق الثلاثة للقطارات السريعة بلوغ سرعات قصوى",
+      "note": "",
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "الثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "differences",
+          "ar": "الفروق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنسِز",
+          "note": ""
+        },
+        {
+          "en": "allow",
+          "ar": "تتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاو",
+          "note": ""
+        },
+        {
+          "en": "high-speed trains",
+          "ar": "القطارات السريعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي سبيد ترينز",
+          "note": "قطارات مصممة للسير بسرعات عالية جداً."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "reach",
+          "ar": "تبلغ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريتش",
+          "note": ""
+        },
+        {
+          "en": "top speeds",
+          "ar": "سرعات قصوى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توب سبيدز",
+          "note": "أعلى سرعة تصل إليها المركبة."
+        }
+      ]
+    },
+    {
+      "start": 174.82,
+      "end": 177.38,
+      "en": "over double their traditional counterparts.",
+      "ar": "تفوق ضعف سرعة نظيراتها التقليدية.",
+      "note": "«counterparts» تعني النظائر أو المثيلات في المقارنة.",
+      "words": [
+        {
+          "en": "over",
+          "ar": "تفوق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "double",
+          "ar": "ضعف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَبَل",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "counterparts",
+          "ar": "نظيراتها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كاونتَربارتس",
+          "note": "اسم رسمي يُشير إلى الشيء المقابل أو المماثل في فئة أخرى.",
+          "arMatch": "نظيراتها"
+        }
+      ]
+    },
+    {
+      "start": 177.63,
+      "end": 183.26,
+      "en": "And since their infrastructure allows them to travel longer distances between stops,",
+      "ar": "وبما أن بنيتها التحتية تتيح لها قطع مسافات أطول بين المحطات،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "infrastructure",
+          "ar": "البنية التحتية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفرَسترَكتشَر",
+          "note": ""
+        },
+        {
+          "en": "allows",
+          "ar": "تتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوز",
+          "note": ""
+        },
+        {
+          "en": "them",
+          "ar": "تلك القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "travel",
+          "ar": "تقطع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراڤَل",
+          "note": ""
+        },
+        {
+          "en": "longer",
+          "ar": "أطول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونگَر",
+          "note": ""
+        },
+        {
+          "en": "distances",
+          "ar": "مسافات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِستَنسِز",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "stops",
+          "ar": "المحطات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستوبس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 183.3,
+      "end": 186.72,
+      "en": "they spend more time cruising near top speed,",
+      "ar": "فإنها تقضي وقتاً أطول وهي تنساب بسرعة قريبة من القصوى،",
+      "note": "«cruising» تعني السير بسرعة ثابتة ومريحة دون توقّف.",
+      "words": [
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذي",
+          "note": ""
+        },
+        {
+          "en": "spend",
+          "ar": "تقضي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبِند",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أطول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "وقتاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "cruising",
+          "ar": "تنساب بسرعة ثابتة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كروزِنگ",
+          "note": "فعل يصف حركة مركبة بسرعة ثابتة وسلسة لفترة متواصلة.",
+          "arMatch": "تنساب"
+        },
+        {
+          "en": "near",
+          "ar": "قريبة من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نير",
+          "note": ""
+        },
+        {
+          "en": "top speed",
+          "ar": "السرعة القصوى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توب سبيد",
+          "note": "أقصى سرعة تشغيلية للقطار."
+        }
+      ]
+    },
+    {
+      "start": 187.02,
+      "end": 192.69,
+      "en": "often traveling up to three times the average speed of traditional trains.",
+      "ar": "لتسير غالباً بما يصل إلى ثلاثة أضعاف متوسط سرعة القطارات التقليدية.",
+      "note": "",
+      "words": [
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفَن",
+          "note": ""
+        },
+        {
+          "en": "traveling",
+          "ar": "تسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراڤَلِنگ",
+          "note": ""
+        },
+        {
+          "en": "up to",
+          "ar": "ما يصل إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَب تو",
+          "note": "عبارة كمية تحدد الحد الأعلى لرقم أو نسبة."
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "times",
+          "ar": "أضعاف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايمز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آڤرِج",
+          "note": ""
+        },
+        {
+          "en": "speed",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيد",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "تخصّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "traditional",
+          "ar": "التقليدية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترَدِشَنَل",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 193.31,
+      "end": 198.23,
+      "en": "But new technology is emerging to make even faster trains.",
+      "ar": "لكن تقنيةً جديدةً تبرز اليوم لصنع قطارات أسرع من ذلك أيضاً.",
+      "note": "«emerging» تعني ناشئة أو آخذة في الظهور والتطوّر.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "technology",
+          "ar": "تقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِكنولَجي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "emerging",
+          "ar": "تبرز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمِرجِنگ",
+          "note": "فعل رسمي يصف تقنيةً أو ظاهرةً جديدة تبدأ في الظهور والانتشار.",
+          "arMatch": "تبرز"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "صنع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستَر",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "قطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 199.32,
+      "end": 202.61,
+      "en": "To eliminate friction between rails and wheels,",
+      "ar": "ولإزالة الاحتكاك تماماً بين القضبان والعجلات،",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "eliminate",
+          "ar": "إزالة تماماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِلِمِنيت",
+          "note": "فعل رسمي يعني القضاء على مشكلة أو عائق بشكل كامل.",
+          "arMatch": "ولإزالة"
+        },
+        {
+          "en": "friction",
+          "ar": "الاحتكاك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرِكشَن",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "rails",
+          "ar": "القضبان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "wheels",
+          "ar": "العجلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 202.66,
+      "end": 208.2,
+      "en": "engineers have developed new magnetic levitation, or maglev, trains.",
+      "ar": "طوّر المهندسون قطارات الرفع المغناطيسي الجديدة، أو «maglev».",
+      "note": "«maglev» اختصار من «magnetic levitation» أي الرفع المغناطيسي.",
+      "words": [
+        {
+          "en": "engineers",
+          "ar": "المهندسون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنجِنيرز",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "developed",
+          "ar": "طوّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤِلَبت",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "الجديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "magnetic levitation",
+          "ar": "الرفع المغناطيسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ماگنِتِك لِڤِتيشَن",
+          "note": "تقنية تعتمد على القوى المغناطيسية لرفع القطار فوق المسار دون تلامس.",
+          "arMatch": "الرفع المغناطيسي"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "maglev",
+          "ar": "الماغليف «maglev»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماگلِڤ",
+          "note": "اختصار تقني لقطارات الرفع المغناطيسي فائقة السرعة.",
+          "arMatch": "«maglev»"
+        },
+        {
+          "en": "trains",
+          "ar": "قطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 208.5,
+      "end": 210.49,
+      "en": "There are two major approaches here.",
+      "ar": "ثمة مقاربتان رئيسيتان في هذا المجال.",
+      "note": "",
+      "words": [
+        {
+          "en": "There are",
+          "ar": "ثمة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ذير آر",
+          "note": "تركيب وجودي للجمع يعني يوجد."
+        },
+        {
+          "en": "two",
+          "ar": "اثنتان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "major",
+          "ar": "رئيسيتان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميجَر",
+          "note": ""
+        },
+        {
+          "en": "approaches",
+          "ar": "مقاربتان",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبروتشِز",
+          "note": "طرق أو أساليب هندسية مختلفة لحل المشكلة نفسها.",
+          "arMatch": "مقاربتان"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 210.79,
+      "end": 215.92,
+      "en": "In electromagnetic suspension, magnetized arms wrap under the track",
+      "ar": "ففي التعليق الكهرومغناطيسي، تلتفّ أذرع ممغنطة أسفل المسار",
+      "note": "«electromagnetic suspension» نظام يرفع القطار بجذب مغناطيسي.",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "electromagnetic suspension",
+          "ar": "التعليق الكهرومغناطيسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِلِكتروماگنِتِك سَسبِنشَن",
+          "note": "نظام رفع مغناطيسي يستخدم أذرعاً ممغنطةً تلتف أسفل السكة لرفع القطار.",
+          "arMatch": "التعليق الكهرومغناطيسي"
+        },
+        {
+          "en": "magnetized",
+          "ar": "ممغنطة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماگنَتايزد",
+          "note": "صفة فيزيائية تعني مُكتسِباً لخصائص مغناطيسية.",
+          "arMatch": "ممغنطة"
+        },
+        {
+          "en": "arms",
+          "ar": "أذرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرمز",
+          "note": ""
+        },
+        {
+          "en": "wrap",
+          "ar": "تلتفّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "راب",
+          "note": ""
+        },
+        {
+          "en": "under",
+          "ar": "أسفل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَندَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "track",
+          "ar": "المسار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 215.92,
+      "end": 218.29,
+      "en": "and pull the train up.",
+      "ar": "وتسحب القطار إلى الأعلى.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "pull",
+          "ar": "تسحب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بول",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        },
+        {
+          "en": "up",
+          "ar": "إلى الأعلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 218.71,
+      "end": 224.28,
+      "en": "Meanwhile, in electrodynamic suspension, coils embedded in the track",
+      "ar": "في المقابل، في التعليق الكهروديناميكي، تقوم ملفّات مدمجة داخل المسار",
+      "note": "«embedded» تعني مدمجاً أو مغروساً داخل بنية المسار.",
+      "words": [
+        {
+          "en": "Meanwhile",
+          "ar": "في المقابل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينوايل",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "electrodynamic suspension",
+          "ar": "التعليق الكهروديناميكي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِلِكتروداينامِك سَسبِنشَن",
+          "note": "نظام رفع مغناطيسي يعتمد على التنافر والتجاذب بين ملفات المسار ومغناطيسات القطار.",
+          "arMatch": "التعليق الكهروديناميكي"
+        },
+        {
+          "en": "coils",
+          "ar": "ملفّات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كويلز",
+          "note": "أسلاك كهربائية ملفوفة تولّد مجالاً مغناطيسياً عند مرور التيار.",
+          "arMatch": "ملفّات"
+        },
+        {
+          "en": "embedded",
+          "ar": "مدمجة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمبِدِد",
+          "note": "صفة هندسية تعني مثبّتاً بعمق داخل جسم أو سطح آخر.",
+          "arMatch": "مدمجة"
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "track",
+          "ar": "المسار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 224.28,
+      "end": 227.72,
+      "en": "create a pattern of alternating magnetic fields",
+      "ar": "بتوليد نمط من المجالات المغناطيسية المتناوبة",
+      "note": "«alternating» تعني متناوباً يتبدّل اتجاهه بانتظام.",
+      "words": [
+        {
+          "en": "create",
+          "ar": "تولّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِرييت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "pattern",
+          "ar": "نمط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باتَرن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "alternating",
+          "ar": "المتناوبة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أولتَرنِيتِنگ",
+          "note": "صفة تعني يتبدّل بصورة منتظمة بين اتجاهين أو حالتين.",
+          "arMatch": "المتناوبة"
+        },
+        {
+          "en": "magnetic fields",
+          "ar": "المجالات المغناطيسية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ماگنِتِك فيلدز",
+          "note": "المناطق المحيطة بالمغناطيس أو التيار الكهربائي حيث تظهر القوة المغناطيسية.",
+          "arMatch": "المجالات المغناطيسية"
+        }
+      ]
+    },
+    {
+      "start": 227.76,
+      "end": 230.39,
+      "en": "that interact with magnets on the train",
+      "ar": "التي تتفاعل مع المغناطيسات المثبّتة على القطار",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "interact with",
+          "ar": "تتفاعل مع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنتَراكت وِذ",
+          "note": "فعل مركّب علمي يعني يؤثّر كل طرف في الآخر بقوة متبادلة.",
+          "arMatch": "تتفاعل مع"
+        },
+        {
+          "en": "magnets",
+          "ar": "المغناطيسات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماگنِتس",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 230.48,
+      "end": 234.44,
+      "en": "to float the vehicle a few cm in the air.",
+      "ar": "لتجعل المركبة تطفو بضعة سنتيمترات في الهواء.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "float",
+          "ar": "تطفو",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فلوت",
+          "note": "فعل يعني يعلو ويحوم في الهواء دون ملامسة السطح.",
+          "arMatch": "تطفو"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "vehicle",
+          "ar": "المركبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤيِكَل",
+          "note": ""
+        },
+        {
+          "en": "a few",
+          "ar": "بضعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ فيو",
+          "note": "تعبير كمي يدل على عدد قليل."
+        },
+        {
+          "en": "cm",
+          "ar": "سنتيمترات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنتِميتَرز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "air",
+          "ar": "الهواء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 234.77,
+      "end": 240.52,
+      "en": "To change speed, train operators alternate the direction of the train's magnetic field,",
+      "ar": "ولتغيير السرعة، يعكس مشغّلو القطار اتجاه المجال المغناطيسي للقطار بالتناوب،",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تغيير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشينج",
+          "note": ""
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيد",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        },
+        {
+          "en": "operators",
+          "ar": "مشغّلو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبَريتَرز",
+          "note": ""
+        },
+        {
+          "en": "alternate",
+          "ar": "يعكسون بالتناوب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أولتَرنِيت",
+          "note": "فعل يعني يبدّل بين اتجاهين أو وضعين بصورة متكررة.",
+          "arMatch": "يعكس"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "direction",
+          "ar": "اتجاه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِرِكشَن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "train's",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "magnetic field",
+          "ar": "المجال المغناطيسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ماگنِتِك فيلد",
+          "note": "المنطقة التي تؤثّر فيها القوة المغناطيسية."
+        }
+      ]
+    },
+    {
+      "start": 240.9,
+      "end": 244.95,
+      "en": "attracting the front of the train to the next coil to speed up,",
+      "ar": "فيجذبون مقدّمة القطار نحو الملف التالي لزيادة السرعة،",
+      "note": "",
+      "words": [
+        {
+          "en": "attracting",
+          "ar": "يجذبون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَتراكتِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "front",
+          "ar": "مقدّمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَنت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "next",
+          "ar": "التالي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِكست",
+          "note": ""
+        },
+        {
+          "en": "coil",
+          "ar": "الملف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كويل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "speed up",
+          "ar": "زيادة السرعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سبيد أَب",
+          "note": "فعل مركّب يعني التسارع ورفع سرعة الحركة."
+        }
+      ]
+    },
+    {
+      "start": 245.07,
+      "end": 248.32,
+      "en": "or reversing the field's phase to brake.",
+      "ar": "أو يعكسون طور المجال المغناطيسي للكبح.",
+      "note": "«brake» تعني الكبح أو الفرملة، وتختلف إملائياً عن «break».",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "reversing",
+          "ar": "يعكسون",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِڤِرسِنگ",
+          "note": "فعل يعني قلب الاتجاه أو الترتيب إلى العكس تماماً.",
+          "arMatch": "يعكسون"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "field's",
+          "ar": "المجال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيلدز",
+          "note": ""
+        },
+        {
+          "en": "phase",
+          "ar": "طور",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فيز",
+          "note": "مصطلح فيزيائي يشير إلى موضع الموجة أو الدورة الكهرومغناطيسية.",
+          "arMatch": "طور"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "brake",
+          "ar": "الكبح",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بريك",
+          "note": "فعل يعني إبطاء المركبة أو إيقافها باستخدام المكابح أو القوة المعاكسة.",
+          "arMatch": "للكبح"
+        }
+      ]
+    },
+    {
+      "start": 248.79,
+      "end": 252.98,
+      "en": "Given enough runway, these trains can reach speeds",
+      "ar": "وعند توفّر مسار كافٍ، يمكن لهذه القطارات بلوغ سرعات",
+      "note": "«Given...» تعني عند توفّر شرط معيّن أو بافتراض وجوده.",
+      "words": [
+        {
+          "en": "Given",
+          "ar": "عند توفّر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "گِڤِن",
+          "note": "كلمة شرطية رسمية تعني إذا توافر كذا أو بالنظر إلى كذا.",
+          "arMatch": "وعند توفّر"
+        },
+        {
+          "en": "enough",
+          "ar": "كاف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَف",
+          "note": ""
+        },
+        {
+          "en": "runway",
+          "ar": "مسار ممتد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رَنوي",
+          "note": "تعني أصلاً مدرج الطائرات، وتُستخدم هنا لمسافة طويلة تتيح التسارع.",
+          "arMatch": "مسار"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "reach",
+          "ar": "بلوغ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريتش",
+          "note": ""
+        },
+        {
+          "en": "speeds",
+          "ar": "سرعات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيدز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 252.98,
+      "end": 258.13,
+      "en": "from 430 to a theoretical 600 km per hour,",
+      "ar": "تتراوح بين 430 وحتى 600 كيلومتر في الساعة نظرياً،",
+      "note": "",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "430",
+          "ar": "430",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور هَندرَد أند ثِرتي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "theoretical",
+          "ar": "نظرياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ثِيرِتِكَل",
+          "note": "صفة تشير إلى قيمة محسوبة نظرياً ولم تُعمَّم تجارياً بعد.",
+          "arMatch": "نظرياً"
+        },
+        {
+          "en": "600",
+          "ar": "600",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِكس هَندرَد",
+          "note": ""
+        },
+        {
+          "en": "km",
+          "ar": "كيلومتر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِلومِتَرز",
+          "note": ""
+        },
+        {
+          "en": "per hour",
+          "ar": "في الساعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِر آوَر",
+          "note": "وحدة قياس شائعة للسرعة."
+        }
+      ]
+    },
+    {
+      "start": 258.13,
+      "end": 262.59,
+      "en": "allowing them to make the over 4,400 km trip",
+      "ar": "مما يتيح لها قطع الرحلة التي تتجاوز 4,400 كيلومتر",
+      "note": "",
+      "words": [
+        {
+          "en": "allowing",
+          "ar": "مما يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوِنگ",
+          "note": ""
+        },
+        {
+          "en": "them",
+          "ar": "تلك القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِم",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "تقطع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميك",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "تتجاوز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "4,400 km",
+          "ar": "4,400 كيلومتر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فور ثاوزَند فور هَندرَد كِلومِتَر",
+          "note": "المسافة التقريبية بين مدينة نيويورك ولوس أنجلوس."
+        },
+        {
+          "en": "trip",
+          "ar": "الرحلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترِب",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 262.72,
+      "end": 267.43,
+      "en": "from New York City to Los Angeles in as little as 7 hours.",
+      "ar": "من مدينة نيويورك إلى لوس أنجلوس في 7 ساعات فقط.",
+      "note": "«in as little as» تُستخدم لإبراز قِصَر المدة الزمنية.",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "New York City",
+          "ar": "مدينة نيويورك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نيو يورك سِتي",
+          "note": "أكبر مدن الولايات المتحدة وتقع على الساحل الشرقي."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "Los Angeles",
+          "ar": "لوس أنجلوس",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوس آنجِلِس",
+          "note": "مدينة كبرى على الساحل الغربي للولايات المتحدة."
+        },
+        {
+          "en": "in",
+          "ar": "خلال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "as little as",
+          "ar": "مجرد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أز لِتَل أز",
+          "note": "تعبير يُستخدم للتأكيد على أن الوقت أو العدد قليل على نحو مدهش.",
+          "arMatch": "فقط"
+        },
+        {
+          "en": "7",
+          "ar": "7",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِڤِن",
+          "note": ""
+        },
+        {
+          "en": "hours",
+          "ar": "ساعات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوِرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 267.89,
+      "end": 274.35,
+      "en": "So why haven't we built maglev trains, or even high-speed trains, everywhere?",
+      "ar": "إذاً، لماذا لم نبنِ قطارات الماغليف، أو حتى قطارات سريعة، في كل مكان؟",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "واي",
+          "note": ""
+        },
+        {
+          "en": "haven't",
+          "ar": "لم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤَنت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "built",
+          "ar": "نبنِ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلت",
+          "note": ""
+        },
+        {
+          "en": "maglev trains",
+          "ar": "قطارات الماغليف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ماگلِڤ ترينز",
+          "note": "قطارات فائقة السرعة تعمل بتقنية الرفع المغناطيسي دون احتكاك."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "high-speed trains",
+          "ar": "قطارات سريعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي سبيد ترينز",
+          "note": "القطارات المصممة للسرعات العالية."
+        },
+        {
+          "en": "everywhere",
+          "ar": "في كل مكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤريوير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 275.4,
+      "end": 278.94,
+      "en": "First, these trains require lots of energy,",
+      "ar": "أولاً، تتطلّب هذه القطارات قدراً كبيراً من الطاقة،",
+      "note": "",
+      "words": [
+        {
+          "en": "First",
+          "ar": "أولاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِرست",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "require",
+          "ar": "تتطلّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوايَر",
+          "note": ""
+        },
+        {
+          "en": "lots of",
+          "ar": "قدراً كبيراً من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوتس أَڤ",
+          "note": "تعبير شائع يعني الكثير من."
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 279.02,
+      "end": 282.52,
+      "en": "most of which is needed to overcome air resistance.",
+      "ar": "يُحتاج معظمه للتغلّب على مقاومة الهواء.",
+      "note": "«overcome» تعني التغلّب على عائق أو قوة معارِضة.",
+      "words": [
+        {
+          "en": "most of",
+          "ar": "معظم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "موست أَڤ",
+          "note": "عبارة كمية تعني الغالبية العظمى من شيء."
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "needed",
+          "ar": "مطلوباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدِد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "overcome",
+          "ar": "التغلّب على",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوڤَركَم",
+          "note": "فعل رسمي يعني تجاوز عقبة أو قوة معاكسة بنجاح.",
+          "arMatch": "للتغلّب على"
+        },
+        {
+          "en": "air resistance",
+          "ar": "مقاومة الهواء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إير رِزِستَنس",
+          "note": "قوة السحب التي يبذلها الهواء ضد أي جسم يتحرك خلاله بسرعة.",
+          "arMatch": "مقاومة الهواء"
+        }
+      ]
+    },
+    {
+      "start": 282.74,
+      "end": 286.37,
+      "en": "In fact, at 300 km per hour,",
+      "ar": "وفي الواقع، عند سرعة 300 كيلومتر في الساعة،",
+      "note": "",
+      "words": [
+        {
+          "en": "In fact",
+          "ar": "في الواقع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن فاكت",
+          "note": "عبارة توكيدية تُستخدم لتقديم حقيقة لافتة تدعم الفكرة."
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "300",
+          "ar": "300",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري هَندرَد",
+          "note": ""
+        },
+        {
+          "en": "km",
+          "ar": "كيلومتر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِلومِتَرز",
+          "note": ""
+        },
+        {
+          "en": "per hour",
+          "ar": "في الساعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِر آوَر",
+          "note": "وحدة قياس شائعة للسرعة."
+        }
+      ]
+    },
+    {
+      "start": 286.37,
+      "end": 291.74,
+      "en": "this task accounts for over 80% of a train's energy consumption.",
+      "ar": "تشكّل هذه المهمة أكثر من 80% من استهلاك الطاقة للقطار.",
+      "note": "«accounts for» فعل مركّب علمي يعني يشكّل نسبةً من المجموع.",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "task",
+          "ar": "المهمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تاسك",
+          "note": ""
+        },
+        {
+          "en": "accounts for",
+          "ar": "تشكّل نسبةً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَكاؤنتس فور",
+          "note": "فعل مركّب شائع في البيانات العلمية لبيان الحصة من المجموع.",
+          "arMatch": "تشكّل"
+        },
+        {
+          "en": "over",
+          "ar": "أكثر من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "80",
+          "ar": "80 في المئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "train's",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "energy consumption",
+          "ar": "استهلاك الطاقة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنَرجي كَنسَمبشَن",
+          "note": "مقدار الطاقة التي تستهلكها الآلة أو المركبة أثناء التشغيل.",
+          "arMatch": "استهلاك الطاقة"
+        }
+      ]
+    },
+    {
+      "start": 292.2,
+      "end": 296.12,
+      "en": "Engineers are researching ways to reduce air resistance,",
+      "ar": "ويبحث المهندسون عن طرق لتقليل مقاومة الهواء،",
+      "note": "",
+      "words": [
+        {
+          "en": "Engineers",
+          "ar": "المهندسون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنجِنيرز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "يكونون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "researching",
+          "ar": "يبحثون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِسِرتشِنگ",
+          "note": ""
+        },
+        {
+          "en": "ways",
+          "ar": "طرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "reduce",
+          "ar": "تقليل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِديوس",
+          "note": ""
+        },
+        {
+          "en": "air resistance",
+          "ar": "مقاومة الهواء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إير رِزِستَنس",
+          "note": "قوة احتكاك الهواء بالجسم المتحرك."
+        }
+      ]
+    },
+    {
+      "start": 296.12,
+      "end": 300.08,
+      "en": "such as putting maglevs in near vacuum environments.",
+      "ar": "مثل وضع قطارات الماغليف في بيئات شبه مفرّغة من الهواء.",
+      "note": "«vacuum» تعني الفراغ الخالي من الهواء لتقليل مقاومة السير.",
+      "words": [
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش أز",
+          "note": "أداة رسمية لتقديم أمثلة توضيحية."
+        },
+        {
+          "en": "putting",
+          "ar": "وضع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوتِنگ",
+          "note": ""
+        },
+        {
+          "en": "maglevs",
+          "ar": "قطارات الماغليف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماگلِڤز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "near",
+          "ar": "شبه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نير",
+          "note": ""
+        },
+        {
+          "en": "vacuum",
+          "ar": "مفرّغة من الهواء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤاكيوم",
+          "note": "حيّز خالٍ تماماً أو شبه خالٍ من الهواء والغازات لتقليل المقاومة.",
+          "arMatch": "مفرّغة من الهواء"
+        },
+        {
+          "en": "environments",
+          "ar": "بيئات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنڤايرَنمَنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 300.42,
+      "end": 305.21,
+      "en": "But building a vacuum-sealed tunnel across an entire country",
+      "ar": "لكن بناء نفق مفرّغ ومحكم الإغلاق يمتدّ عبر بلد بأكمله",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "vacuum-sealed",
+          "ar": "مفرّغ ومحكم الإغلاق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤاكيوم سيلد",
+          "note": "صفة مركّبة تصف حيزاً مغلقاً بإحكام يمنع تسرّب الهواء إلى داخله.",
+          "arMatch": "مفرّغ ومحكم الإغلاق"
+        },
+        {
+          "en": "tunnel",
+          "ar": "نفق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَنَل",
+          "note": ""
+        },
+        {
+          "en": "across",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكروس",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "entire",
+          "ar": "بأكمله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتايَر",
+          "note": ""
+        },
+        {
+          "en": "country",
+          "ar": "بلد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 305.26,
+      "end": 310.05,
+      "en": "would be an infrastructure project of science fictional proportions.",
+      "ar": "سيكون مشروع بنية تحتية بأبعاد تشبه الخيال العلمي.",
+      "note": "«of ... proportions» تعني بأبعاد ضخمة أو بحجم استثنائي.",
+      "words": [
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "infrastructure",
+          "ar": "بنية تحتية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنفرَسترَكتشَر",
+          "note": ""
+        },
+        {
+          "en": "project",
+          "ar": "مشروع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروجِكت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "ذو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "science fictional",
+          "ar": "الخيال العلمي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سايَنس فِكشَنَل",
+          "note": "صفة تصف شيئاً يبدو أقرب إلى قصص الخيال العلمي لضخامته."
+        },
+        {
+          "en": "proportions",
+          "ar": "أبعاد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برَبورشَنز",
+          "note": "اسم رسمي يعني أحجاماً أو أبعاداً هائلة لحدث أو مشروع.",
+          "arMatch": "بأبعاد"
+        }
+      ]
+    },
+    {
+      "start": 310.64,
+      "end": 314.39,
+      "en": "Besides, it's hard enough to build regular high-speed rails.",
+      "ar": "وفضلاً عن ذلك، من الصعب أصلاً بناء السكك السريعة العادية.",
+      "note": "",
+      "words": [
+        {
+          "en": "Besides",
+          "ar": "فضلاً عن ذلك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بِسايدز",
+          "note": "أداة ربط تُستخدم لإضافة حجة أو سبب إضافي يدعم الفكرة.",
+          "arMatch": "وفضلاً عن ذلك"
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "hard",
+          "ar": "صعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هارد",
+          "note": ""
+        },
+        {
+          "en": "enough",
+          "ar": "بما يكفي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَف",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "نبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "regular",
+          "ar": "العادية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِگيولَر",
+          "note": ""
+        },
+        {
+          "en": "high-speed rails",
+          "ar": "السكك السريعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي سبيد ريلز",
+          "note": "خطوط السكك الحديدية التقليدية للقطارات السريعة."
+        }
+      ]
+    },
+    {
+      "start": 314.6,
+      "end": 319.69,
+      "en": "To go fast, trains need long, straight tracks with wide curves,",
+      "ar": "فلكي تسير بسرعة، تحتاج القطارات إلى مسارات طويلة ومستقيمة بمنحنيات واسعة،",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "go",
+          "ar": "تسير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گو",
+          "note": ""
+        },
+        {
+          "en": "fast",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاست",
+          "note": ""
+        },
+        {
+          "en": "trains",
+          "ar": "القطارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "long",
+          "ar": "طويلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونگ",
+          "note": ""
+        },
+        {
+          "en": "straight",
+          "ar": "مستقيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستريت",
+          "note": ""
+        },
+        {
+          "en": "tracks",
+          "ar": "مسارات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراكس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "ذات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "wide",
+          "ar": "واسعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايد",
+          "note": ""
+        },
+        {
+          "en": "curves",
+          "ar": "منحنيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كِرڤز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 319.86,
+      "end": 326.23,
+      "en": "which are very difficult to build in mountains, cities, or densely populated areas.",
+      "ar": "وهو ما يصعب بناؤه جداً في الجبال أو المدن أو المناطق ذات الكثافة السكانية العالية.",
+      "note": "«densely populated» تصف مناطق شديدة الازدحام السكاني.",
+      "words": [
+        {
+          "en": "which",
+          "ar": "وهو ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "difficult",
+          "ar": "صعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفِكَلت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "البناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "mountains",
+          "ar": "الجبال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماونتِنز",
+          "note": ""
+        },
+        {
+          "en": "cities",
+          "ar": "المدن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِتيز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "densely populated",
+          "ar": "ذات الكثافة السكانية العالية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دِنسلي بوبيوليتِد",
+          "note": "تعبير يصف منطقةً يعيش فيها عدد كبير من السكان في مساحة محدودة.",
+          "arMatch": "ذات الكثافة السكانية العالية"
+        },
+        {
+          "en": "areas",
+          "ar": "المناطق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيريَز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 326.61,
+      "end": 330.57,
+      "en": "Building such routes is costly, politically sensitive,",
+      "ar": "إن بناء مثل هذه المسارات مكلف، وحساس سياسياً،",
+      "note": "",
+      "words": [
+        {
+          "en": "Building",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "such",
+          "ar": "مثل هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَتش",
+          "note": ""
+        },
+        {
+          "en": "routes",
+          "ar": "المسارات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "روتس",
+          "note": "الطرق أو الخطوط المحددة التي تسلكها وسائل النقل.",
+          "arMatch": "المسارات"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "costly",
+          "ar": "مكلف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوستلي",
+          "note": "صفة رسمية تعني باهظ الثمن أو يتطلّب نفقات ضخمة.",
+          "arMatch": "مكلف"
+        },
+        {
+          "en": "politically",
+          "ar": "سياسياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَلِتِكلي",
+          "note": ""
+        },
+        {
+          "en": "sensitive",
+          "ar": "حساس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنسِتِڤ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 330.62,
+      "end": 333.32,
+      "en": "and often physically impossible.",
+      "ar": "وغالباً ما يكون مستحيلاً من الناحية المادية.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفَن",
+          "note": ""
+        },
+        {
+          "en": "physically",
+          "ar": "مادياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِزِكلي",
+          "note": ""
+        },
+        {
+          "en": "impossible",
+          "ar": "مستحيلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبوسَبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 333.95,
+      "end": 337.85,
+      "en": "Despite these hurdles, Japan and China are expanding",
+      "ar": "ورغم هذه العقبات، تعمل اليابان والصين على توسيع",
+      "note": "«hurdles» تعني عقبات أو تحديات تعترض الطريق.",
+      "words": [
+        {
+          "en": "Despite",
+          "ar": "رغم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسبايت",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "hurdles",
+          "ar": "العقبات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هِردَلز",
+          "note": "اسم مجازي يعني الصعوبات أو العوائق التي يجب تخطيها.",
+          "arMatch": "العقبات"
+        },
+        {
+          "en": "Japan",
+          "ar": "اليابان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَبان",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "China",
+          "ar": "الصين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشاينا",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكونان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "expanding",
+          "ar": "توسيع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسباندِنگ",
+          "note": "فعل يعني توسيع نطاق شبكة أو مشروع وزيادة حجمه.",
+          "arMatch": "توسيع"
+        }
+      ]
+    },
+    {
+      "start": 337.85,
+      "end": 341.29,
+      "en": "their existing high-speed and maglev rails,",
+      "ar": "خطوطهما القائمة للقطارات السريعة وقطارات الماغليف،",
+      "note": "",
+      "words": [
+        {
+          "en": "their",
+          "ar": "الخاصة بهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": ""
+        },
+        {
+          "en": "existing",
+          "ar": "القائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزِستِنگ",
+          "note": ""
+        },
+        {
+          "en": "high-speed",
+          "ar": "السريعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاي سبيد",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "maglev",
+          "ar": "الماغليف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماگلِڤ",
+          "note": ""
+        },
+        {
+          "en": "rails",
+          "ar": "خطوط السكك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 341.34,
+      "end": 344.67,
+      "en": "and several projects currently in development",
+      "ar": "كما أن عدة مشاريع قيد التطوير حالياً",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "several",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِڤرَل",
+          "note": ""
+        },
+        {
+          "en": "projects",
+          "ar": "مشاريع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروجِكتس",
+          "note": ""
+        },
+        {
+          "en": "currently",
+          "ar": "حالياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَرَنتلي",
+          "note": ""
+        },
+        {
+          "en": "in development",
+          "ar": "قيد التطوير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن دِڤِلَبمَنت",
+          "note": "عبارة عملية تصف مشروعاً لا يزال في مرحلة التصميم والتنفيذ.",
+          "arMatch": "قيد التطوير"
+        }
+      ]
+    },
+    {
+      "start": 344.67,
+      "end": 348.21,
+      "en": "might finally bring high-speed rail to the US.",
+      "ar": "قد تجلب أخيراً السكك فائقة السرعة إلى الولايات المتحدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "finally",
+          "ar": "أخيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاينَلي",
+          "note": ""
+        },
+        {
+          "en": "bring",
+          "ar": "تجلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِنگ",
+          "note": ""
+        },
+        {
+          "en": "high-speed rail",
+          "ar": "السكك فائقة السرعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاي سبيد ريل",
+          "note": "شبكة القطارات السريعة ومساراتها."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "US",
+          "ar": "الولايات المتحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو إِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 348.93,
+      "end": 352.93,
+      "en": "But we'll need to carefully consider our trains' top speeds",
+      "ar": "لكننا سنحتاج إلى دراسة السرعات القصوى لقطاراتنا بعناية",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "we'll",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويل",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "carefully",
+          "ar": "بعناية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيرفُلي",
+          "note": ""
+        },
+        {
+          "en": "consider",
+          "ar": "دراسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنسِدَر",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "trains'",
+          "ar": "قطاراتنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترينز",
+          "note": ""
+        },
+        {
+          "en": "top speeds",
+          "ar": "السرعات القصوى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توب سبيدز",
+          "note": "أعلى سرعة تصل إليها القطارات."
+        }
+      ]
+    },
+    {
+      "start": 352.93,
+      "end": 356.72,
+      "en": "alongside cost, energy use, and safety",
+      "ar": "إلى جانب التكلفة، واستهلاك الطاقة، والسلامة",
+      "note": "«alongside» تعني جنباً إلى جنب مع عوامل أخرى.",
+      "words": [
+        {
+          "en": "alongside",
+          "ar": "إلى جانب",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَلونگسايد",
+          "note": "حرف جر رسمي يعني بالتوازي مع أو جنباً إلى جنب مع.",
+          "arMatch": "إلى جانب"
+        },
+        {
+          "en": "cost",
+          "ar": "التكلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوست",
+          "note": ""
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنَرجي",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استهلاك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوس",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "safety",
+          "ar": "السلامة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيفتي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 356.77,
+      "end": 360,
+      "en": "to keep the future of train travel on the right track.",
+      "ar": "لإبقاء مستقبل السفر بالقطارات على المسار الصحيح.",
+      "note": "«on the right track» تورية ذكية تعني على المسار الصحيح.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "keep",
+          "ar": "إبقاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيب",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "future",
+          "ar": "مستقبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيوتشَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "train",
+          "ar": "القطار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترين",
+          "note": ""
+        },
+        {
+          "en": "travel",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراڤَل",
+          "note": ""
+        },
+        {
+          "en": "on the right track",
+          "ar": "على المسار الصحيح",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أون ذَ رايت تراك",
+          "note": "تعبير اصطلاحي يعني السير في الاتجاه السليم، ويحمل هنا توريةً مع سكة القطار.",
+          "arMatch": "على المسار الصحيح"
+        }
+      ]
+    }
+  ]
+}

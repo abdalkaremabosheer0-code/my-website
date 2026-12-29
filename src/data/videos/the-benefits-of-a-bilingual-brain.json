@@ -57,16 +57,34 @@
     "bilingual",
     "brain",
     "TED-Ed",
-    "language",
-    "B2"
+    "language"
   ],
   "lines": [
     {
-      "start": 12.0,
-      "end": 16.83,
+      "start": 12.49,
+      "end": 18.33,
       "en": "If you answered 'sí,' 'oui,' or 'zhè shì,' and you're watching this in English,",
-      "ar": "إن أجبت بـ «سي» أو «وي» وأنت تشاهد هذا بالإنجليزية،",
+      "ar": "إن أجبت بقولك «سي» أو «وي» أو «جِه شي» وأنت تشاهد هذا بالإنجليزية،",
       "words": [
+        {
+          "en": "zhè shì",
+          "ar": "نعم (بالصينية الماندرين)",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير بالصينية الماندرين يُنطق «جِه شي» ويُستخدم هنا بمعنى الإيجاب."
+        },
+        {
+          "en": "If",
+          "ar": "إن / إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "answered",
           "ar": "أجبت",
@@ -74,8 +92,52 @@
           "hard": false
         },
         {
+          "en": "'s",
+          "ar": "نعم (بالإسبانية: sí)",
+          "kind": "word",
+          "hard": false,
+          "note": "كلمة sí الإسبانية تعني «نعم» وتُنطق «سي»."
+        },
+        {
+          "en": "oui",
+          "ar": "نعم (بالفرنسية)",
+          "kind": "word",
+          "hard": false,
+          "note": "كلمة oui الفرنسية تعني «نعم» وتُنطق «وي»."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you're",
+          "ar": "أنت (اختصار you are)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "watching",
-          "ar": "مشاهدة",
+          "ar": "تشاهد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في / بواسطة",
           "kind": "word",
           "hard": false
         },
@@ -89,8 +151,8 @@
       "note": ""
     },
     {
-      "start": 16.92,
-      "end": 22.07,
+      "start": 18.33,
+      "end": 23.47,
       "en": "chances are you belong to the world's bilingual and multilingual majority.",
       "ar": "فالأرجح أنك تنتمي إلى الأغلبية ثنائية ومتعددة اللغات في العالم.",
       "words": [
@@ -99,7 +161,7 @@
           "ar": "الأرجح أن",
           "kind": "word",
           "hard": true,
-          "arMatch": "فالأرجح أنك"
+          "arMatch": "الأرجح أن"
         },
         {
           "en": "bilingual",
@@ -113,17 +175,36 @@
           "ar": "متعدد اللغات",
           "kind": "word",
           "hard": true,
-          "arMatch": "ومتعددة اللغات"
+          "arMatch": "متعددة اللغات"
         },
         {
-          "en": "belong",
-          "ar": "ينتمي إلى",
+          "en": "belong to",
+          "ar": "تنتمي إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني «ينتمي إلى مجموعة أو فئة محددة»."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "world's",
-          "ar": "العالم",
+          "ar": "العالم (للملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
@@ -137,8 +218,8 @@
       "note": "chances are تعبير طبيعي جداً لبدء جملة بمعنى «على الأرجح»."
     },
     {
-      "start": 22.13,
-      "end": 26.86,
+      "start": 23.47,
+      "end": 27.47,
       "en": "And besides having an easier time traveling or watching movies without subtitles,",
       "ar": "وإلى جانب سهولة السفر أو مشاهدة الأفلام دون ترجمة مكتوبة،",
       "words": [
@@ -150,32 +231,33 @@
           "arMatch": "ترجمة مكتوبة"
         },
         {
+          "en": "having an easier time",
+          "ar": "تجد سهولة أكبر في",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني «يجد الأمر أسهل عند القيام بنشاط معين»."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "besides",
-          "ar": "إلى جانب / فضلاً عن",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "having",
-          "ar": "امتلاك / يمرّ بـ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "easier",
-          "ar": "أسهل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "time",
-          "ar": "وقت",
+          "ar": "إلى جانب",
           "kind": "word",
           "hard": false
         },
         {
           "en": "traveling",
           "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
           "kind": "word",
           "hard": false
         },
@@ -193,7 +275,7 @@
         },
         {
           "en": "without",
-          "ar": "بدون",
+          "ar": "دون / بدون",
           "kind": "word",
           "hard": false
         }
@@ -201,32 +283,21 @@
       "note": ""
     },
     {
-      "start": 26.92,
-      "end": 32.32,
+      "start": 27.47,
+      "end": 32.34,
       "en": "knowing two or more languages means that your brain may actually look and work differently",
       "ar": "فإن معرفة لغتين أو أكثر تعني أن دماغك قد يبدو ويعمل بشكل مختلف فعلياً",
       "words": [
         {
-          "en": "differently",
-          "ar": "بشكل مختلف",
+          "en": "two or more",
+          "ar": "لغتين أو أكثر",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير شائع يُستخدم لتحديد حد أدنى مقداره اثنان فما فوق."
         },
         {
           "en": "knowing",
           "ar": "معرفة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "two",
-          "ar": "اثنان",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "more",
-          "ar": "أكثر",
           "kind": "word",
           "hard": false
         },
@@ -243,26 +314,56 @@
           "hard": false
         },
         {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك (للملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "may",
+          "ar": "قد",
           "kind": "word",
           "hard": false
         },
         {
           "en": "actually",
-          "ar": "فعلًا",
+          "ar": "فعلياً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "look",
-          "ar": "ينظر / يبدو",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "work",
-          "ar": "ينجح",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "differently",
+          "ar": "بشكل مختلف",
           "kind": "word",
           "hard": false
         }
@@ -270,8 +371,8 @@
       "note": ""
     },
     {
-      "start": 32.38,
-      "end": 34.7,
+      "start": 32.34,
+      "end": 34.78,
       "en": "than those of your monolingual friends.",
       "ar": "عن أدمغة أصدقائك أحاديي اللغة.",
       "words": [
@@ -283,6 +384,30 @@
           "arMatch": "أحاديي اللغة"
         },
         {
+          "en": "than",
+          "ar": "عن / من (للمقارنة)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "those",
+          "ar": "تلك (تشير إلى الأدمغة)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من / التابع إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك (للملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "friends",
           "ar": "أصدقاء",
           "kind": "word",
@@ -292,8 +417,8 @@
       "note": "البادئة mono تعني «واحد»، وbi تعني «اثنان»، وmulti تعني «متعدد»."
     },
     {
-      "start": 34.76,
-      "end": 37.56,
+      "start": 34.78,
+      "end": 38.27,
       "en": "So what does it really mean to know a language?",
       "ar": "إذن، ماذا يعني حقاً أن تعرف لغة؟",
       "words": [
@@ -301,23 +426,48 @@
           "en": "really mean",
           "ar": "يعني حقاً",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير يُستخدم للتساؤل عن المعنى الحقيقي أو العميق لأمر ما."
         },
         {
-          "en": "really",
-          "ar": "فعلًا",
+          "en": "So",
+          "ar": "إذن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "mean",
-          "ar": "يقصد / أعني",
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "does",
+          "ar": "فعل مساعد للسؤال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو / الأمر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن (قبل الفعل)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "know",
-          "ar": "يعرف",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -331,8 +481,8 @@
       "note": ""
     },
     {
-      "start": 37.62,
-      "end": 42.92,
+      "start": 38.27,
+      "end": 43.13,
       "en": "Language ability is typically measured in two active parts, speaking and writing,",
       "ar": "تُقاس القدرة اللغوية عادةً بجزأين نشطين هما التحدث والكتابة،",
       "words": [
@@ -351,14 +501,21 @@
           "arMatch": "تُقاس"
         },
         {
-          "en": "Language",
-          "ar": "لغة",
+          "en": "Language ability",
+          "ar": "القدرة اللغوية",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح يشير إلى مستوى إتقان الفرد لمهارات اللغة المختلفة."
+        },
+        {
+          "en": "is",
+          "ar": "تكون (للمبني للمجهول)",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "ability",
-          "ar": "قدرة",
+          "en": "in",
+          "ar": "في / بواسطة",
           "kind": "word",
           "hard": false
         },
@@ -387,8 +544,14 @@
           "hard": false
         },
         {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "writing",
-          "ar": "كتابة",
+          "ar": "الكتابة",
           "kind": "word",
           "hard": false
         }
@@ -396,17 +559,23 @@
       "note": ""
     },
     {
-      "start": 42.99,
-      "end": 46.13,
+      "start": 43.13,
+      "end": 46.98,
       "en": "and two passive parts, listening and reading.",
       "ar": "وجزأين سلبيين هما الاستماع والقراءة.",
       "words": [
         {
           "en": "passive",
-          "ar": "سلبي / استقبالي",
+          "ar": "استقبالي",
           "kind": "word",
           "hard": true,
           "arMatch": "سلبيين"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "two",
@@ -422,13 +591,13 @@
         },
         {
           "en": "listening",
-          "ar": "يستمع",
+          "ar": "الاستماع",
           "kind": "word",
           "hard": false
         },
         {
           "en": "reading",
-          "ar": "قراءة",
+          "ar": "القراءة",
           "kind": "word",
           "hard": false
         }
@@ -436,8 +605,8 @@
       "note": ""
     },
     {
-      "start": 46.2,
-      "end": 52.06,
+      "start": 46.98,
+      "end": 52.38,
       "en": "While a balanced bilingual has near-equal abilities across the board in two languages,",
       "ar": "وبينما يمتلك ثنائي اللغة المتوازن قدرات شبه متساوية في جميع الجوانب بلغتين،",
       "words": [
@@ -449,26 +618,33 @@
           "arMatch": "في جميع الجوانب"
         },
         {
+          "en": "balanced bilingual",
+          "ar": "ثنائي اللغة المتوازن",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح لغوي يصف من يتقن لغتين بمستوى متقارب جداً."
+        },
+        {
           "en": "While",
-          "ar": "بينما / رغم أن",
+          "ar": "بينما",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "balanced",
-          "ar": "متوازن",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "bilingual",
-          "ar": "ثنائي اللغة",
+          "en": "has",
+          "ar": "يمتلك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "near-equal",
-          "ar": "شبه متساوٍ",
+          "ar": "شبه متساوية",
           "kind": "word",
           "hard": false
         },
@@ -479,8 +655,14 @@
           "hard": false
         },
         {
+          "en": "in",
+          "ar": "في / بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "two",
-          "ar": "اثنان",
+          "ar": "اثنتين",
           "kind": "word",
           "hard": false
         },
@@ -494,8 +676,8 @@
       "note": "across the board تعبير شائع يعني «في كل المجالات بلا استثناء»."
     },
     {
-      "start": 52.12,
-      "end": 57.38,
+      "start": 52.38,
+      "end": 57.98,
       "en": "most bilinguals around the world know and use their languages in varying proportions.",
       "ar": "يعرف معظم ثنائيي اللغة حول العالم لغاتهم ويستخدمونها بنسب متفاوتة.",
       "words": [
@@ -507,8 +689,15 @@
           "arMatch": "بنسب متفاوتة"
         },
         {
+          "en": "around the world",
+          "ar": "حول العالم",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شائعة تعني «في مختلف أنحاء العالم»."
+        },
+        {
           "en": "most",
-          "ar": "معظم / الأكثر",
+          "ar": "معظم",
           "kind": "word",
           "hard": false
         },
@@ -519,26 +708,26 @@
           "hard": false
         },
         {
-          "en": "around",
-          "ar": "حول / قرابة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "world",
-          "ar": "عالم",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "know",
-          "ar": "يعرف",
+          "ar": "يعرفون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "use",
-          "ar": "يستخدم",
+          "ar": "يستخدمون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "خاصتهم (للملكية)",
           "kind": "word",
           "hard": false
         },
@@ -547,13 +736,19 @@
           "ar": "لغات",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في / بواسطة",
+          "kind": "word",
+          "hard": false
         }
       ],
       "note": ""
     },
     {
-      "start": 57.44,
-      "end": 61.78,
+      "start": 57.98,
+      "end": 61.61,
       "en": "And depending on their situation and how they acquired each language,",
       "ar": "وبحسب وضعهم وكيفية اكتسابهم لكل لغة،",
       "words": [
@@ -565,14 +760,45 @@
           "arMatch": "اكتسابهم"
         },
         {
-          "en": "depending",
-          "ar": "اعتماداً على / بحسب",
+          "en": "depending on",
+          "ar": "بحسب / اعتماداً على",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يُستخدم لربط نتيجة بظرف أو عامل محدد."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "خاصتهم (للملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "situation",
-          "ar": "وضع / موقف",
+          "ar": "وضع / حال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيفية / كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هم",
           "kind": "word",
           "hard": false
         },
@@ -592,8 +818,8 @@
       "note": "acquire a language أبلغ وأدق علمياً من learn عند الحديث عن اكتساب اللغة."
     },
     {
-      "start": 61.84,
-      "end": 64.93,
+      "start": 61.61,
+      "end": 64.92,
       "en": "they can be classified into three general types.",
       "ar": "يمكن تصنيفهم إلى ثلاثة أنواع عامة.",
       "words": [
@@ -605,6 +831,30 @@
           "arMatch": "تصنيفهم"
         },
         {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن يكونوا (للمبني للمجهول)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "three",
           "ar": "ثلاثة",
           "kind": "word",
@@ -612,13 +862,13 @@
         },
         {
           "en": "general",
-          "ar": "جنرال",
+          "ar": "عامة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "types",
-          "ar": "الأنواع",
+          "ar": "أنواع",
           "kind": "word",
           "hard": false
         }
@@ -626,8 +876,8 @@
       "note": ""
     },
     {
-      "start": 65.0,
-      "end": 71.62,
+      "start": 64.92,
+      "end": 72.01,
       "en": "For example, let's take Gabriella, whose family immigrates to the US from Peru when she's two years old.",
       "ar": "على سبيل المثال، لنأخذ غابرييلا، التي تهاجر عائلتها إلى أمريكا من بيرو وعمرها سنتان.",
       "words": [
@@ -639,20 +889,40 @@
           "arMatch": "تهاجر"
         },
         {
-          "en": "example",
-          "ar": "مثال",
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة انتقالية ثابتة تُستخدم لتقديم مثال يوضح الفكرة."
+        },
+        {
+          "en": "years old",
+          "ar": "من العمر",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير ثابت يُستخدم بعد الرقم لبيان عمر الشخص."
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا (اختصار let us)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "take",
-          "ar": "يأخذ / يتخذ",
+          "ar": "نأخذ (كمثال)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Gabriella",
+          "ar": "غابرييلا (اسم علم)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "whose",
-          "ar": "الذي (للملكية)",
+          "ar": "التي (للملكية)",
           "kind": "word",
           "hard": false
         },
@@ -663,26 +933,50 @@
           "hard": false
         },
         {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "US",
+          "ar": "الولايات المتحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "Peru",
           "ar": "بيرو",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "she's",
+          "ar": "عمرها / هي (اختصار she is)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "two",
-          "ar": "اثنان",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "years",
-          "ar": "سنوات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "old",
-          "ar": "كبير في السن / قديم",
+          "ar": "سنتان / اثنان",
           "kind": "word",
           "hard": false
         }
@@ -690,8 +984,8 @@
       "note": ""
     },
     {
-      "start": 71.69,
-      "end": 79.92,
+      "start": 72.01,
+      "end": 80.3,
       "en": "As a compound bilingual, Gabriella develops two linguistic codes simultaneously with a single set of concepts,",
       "ar": "بصفتها ثنائية لغة مركّبة، تطوّر غابرييلا منظومتين لغويتين في آن واحد مع مجموعة مفاهيم واحدة،",
       "words": [
@@ -704,32 +998,57 @@
         },
         {
           "en": "simultaneously",
-          "ar": "في آن واحد / بالتزامن",
+          "ar": "في آن واحد",
           "kind": "word",
           "hard": true,
           "arMatch": "في آن واحد"
         },
         {
+          "en": "set of",
+          "ar": "مجموعة من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم للإشارة إلى مجموعة مترابطة من العناصر أو المفاهيم."
+        },
+        {
+          "en": "As",
+          "ar": "بصفتها / مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "bilingual",
-          "ar": "ثنائي اللغة",
+          "ar": "ثنائية لغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Gabriella",
+          "ar": "غابرييلا (اسم علم)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "develops",
-          "ar": "يطوّر",
+          "ar": "تطوّر",
           "kind": "word",
           "hard": false
         },
         {
           "en": "two",
-          "ar": "اثنان",
+          "ar": "اثنتين",
           "kind": "word",
           "hard": false
         },
         {
           "en": "linguistic",
-          "ar": "لغوي",
+          "ar": "لغوية",
           "kind": "word",
           "hard": false
         },
@@ -740,14 +1059,14 @@
           "hard": false
         },
         {
-          "en": "single",
-          "ar": "واحد / مفرد",
+          "en": "with",
+          "ar": "مع",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "set",
-          "ar": "مجموعة / يضبط",
+          "en": "single",
+          "ar": "واحدة",
           "kind": "word",
           "hard": false
         },
@@ -761,27 +1080,34 @@
       "note": ""
     },
     {
-      "start": 80.0,
-      "end": 84.85,
+      "start": 80.3,
+      "end": 85.36,
       "en": "learning both English and Spanish as she begins to process the world around her.",
       "ar": "فتتعلّم الإنجليزية والإسبانية معاً وهي تبدأ في استيعاب العالم من حولها.",
       "words": [
         {
           "en": "process",
-          "ar": "تستوعب / تعالج",
+          "ar": "تستوعب",
           "kind": "word",
           "hard": true,
           "arMatch": "استيعاب"
         },
         {
+          "en": "around her",
+          "ar": "من حولها",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة تشير إلى البيئة والمحيط القريب من الشخص."
+        },
+        {
           "en": "learning",
-          "ar": "التعلّم",
+          "ar": "تتعلّم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "both",
-          "ar": "كلا / كلتا",
+          "ar": "كلا / معاً",
           "kind": "word",
           "hard": false
         },
@@ -792,26 +1118,50 @@
           "hard": false
         },
         {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "Spanish",
           "ar": "الإسبانية",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "as",
+          "ar": "بينما / وهي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "she",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "begins",
-          "ar": "يبدأ",
+          "ar": "تبدأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "في / أن (قبل الفعل)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "world",
-          "ar": "عالم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "around",
-          "ar": "حول / قرابة",
+          "ar": "العالم",
           "kind": "word",
           "hard": false
         }
@@ -819,8 +1169,8 @@
       "note": ""
     },
     {
-      "start": 84.91,
-      "end": 91.23,
+      "start": 85.36,
+      "end": 91.34,
       "en": "Her teenage brother, on the other hand, might be a coordinate bilingual, working with two sets of concepts,",
       "ar": "أما أخوها المراهق، من ناحية أخرى، فقد يكون ثنائي لغة متوازيًا يعمل بمجموعتين من المفاهيم،",
       "words": [
@@ -833,10 +1183,30 @@
         },
         {
           "en": "coordinate",
-          "ar": "متوازٍ / منسّق",
+          "ar": "متوازٍ",
           "kind": "word",
           "hard": true,
           "arMatch": "متوازيًا"
+        },
+        {
+          "en": "working with",
+          "ar": "يتعامل مع / يعمل عبر",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني «يعتمد على أو يتعامل مع مجموعة محددة من العناصر»."
+        },
+        {
+          "en": "sets of",
+          "ar": "مجموعات من",
+          "kind": "word",
+          "hard": false,
+          "note": "صيغة الجمع من set of وتعني «مجموعات من»."
+        },
+        {
+          "en": "Her",
+          "ar": "خاصتها (للملكية)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "teenage",
@@ -851,26 +1221,32 @@
           "hard": false
         },
         {
-          "en": "bilingual",
-          "ar": "ثنائي اللغة",
+          "en": "might",
+          "ar": "قد",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "working",
-          "ar": "يعمل",
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bilingual",
+          "ar": "ثنائي لغة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "two",
-          "ar": "اثنان",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "sets",
-          "ar": "مجموعات",
+          "ar": "اثنتين",
           "kind": "word",
           "hard": false
         },
@@ -884,20 +1260,28 @@
       "note": ""
     },
     {
-      "start": 91.29,
-      "end": 96.5,
+      "start": 91.34,
+      "end": 96.76,
       "en": "learning English in school while continuing to speak Spanish at home and with friends.",
       "ar": "يتعلّم الإنجليزية في المدرسة بينما يواصل التحدث بالإسبانية في المنزل ومع الأصدقاء.",
       "words": [
         {
-          "en": "continuing",
-          "ar": "يواصل",
+          "en": "in school",
+          "ar": "في المدرسة",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "عبارة شائعة تشير إلى التعلّم داخل البيئة المدرسية."
+        },
+        {
+          "en": "at home",
+          "ar": "في المنزل",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير ثابت يشير إلى المكان الذي يعيش فيه الشخص مع أسرته."
         },
         {
           "en": "learning",
-          "ar": "التعلّم",
+          "ar": "يتعلّم",
           "kind": "word",
           "hard": false
         },
@@ -908,20 +1292,26 @@
           "hard": false
         },
         {
-          "en": "school",
-          "ar": "مدرسة / كلية",
+          "en": "while",
+          "ar": "بينما",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "while",
-          "ar": "بينما / رغم أن",
+          "en": "continuing",
+          "ar": "يواصل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن (قبل الفعل)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "speak",
-          "ar": "يتحدث",
+          "ar": "التحدث",
           "kind": "word",
           "hard": false
         },
@@ -932,14 +1322,20 @@
           "hard": false
         },
         {
-          "en": "home",
-          "ar": "منزل / بيت",
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
           "kind": "word",
           "hard": false
         },
         {
           "en": "friends",
-          "ar": "أصدقاء",
+          "ar": "الأصدقاء",
           "kind": "word",
           "hard": false
         }
@@ -947,21 +1343,34 @@
       "note": ""
     },
     {
-      "start": 96.56,
-      "end": 100.59,
+      "start": 96.76,
+      "end": 101.84,
       "en": "Finally, Gabriella's parents are likely to be subordinate bilinguals,",
       "ar": "وأخيراً، يُرجّح أن يكون والدا غابرييلا من ثنائيي اللغة التابعين،",
       "words": [
         {
           "en": "subordinate",
-          "ar": "تابع / ثانوي",
+          "ar": "تابع",
           "kind": "word",
           "hard": true,
           "arMatch": "التابعين"
         },
         {
+          "en": "likely to",
+          "ar": "يُرجّح أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يُستخدم للدلالة على احتمال قوي لحدوث أمر ما."
+        },
+        {
           "en": "Finally",
           "ar": "أخيراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Gabriella's",
+          "ar": "غابرييلا (للملكية)",
           "kind": "word",
           "hard": false
         },
@@ -972,8 +1381,14 @@
           "hard": false
         },
         {
-          "en": "likely",
-          "ar": "محتمل / مُرجّح",
+          "en": "are",
+          "ar": "يكونان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكونوا",
           "kind": "word",
           "hard": false
         },
@@ -987,45 +1402,71 @@
       "note": ""
     },
     {
-      "start": 100.65,
-      "end": 105.21,
+      "start": 101.84,
+      "end": 106.2,
       "en": "who learn a secondary language by filtering it through their primary language.",
       "ar": "الذين يتعلّمون لغة ثانوية عبر تمريرها وترجمتها من خلال لغتهم الأم.",
       "words": [
         {
           "en": "filtering",
-          "ar": "تمرير / تصفية",
+          "ar": "تمرير",
           "kind": "word",
           "hard": true,
           "arMatch": "تمريرها"
         },
         {
+          "en": "secondary language",
+          "ar": "لغة ثانوية",
+          "kind": "word",
+          "hard": false,
+          "note": "اللغة التي يتعلّمها الشخص بعد لغته الأم."
+        },
+        {
+          "en": "primary language",
+          "ar": "اللغة الأم / الأساسية",
+          "kind": "word",
+          "hard": false,
+          "note": "اللغة الأولى والأكثر رسوخاً لدى المتحدث."
+        },
+        {
+          "en": "who",
+          "ar": "الذين",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "learn",
-          "ar": "يتعلّم",
+          "ar": "يتعلّمون",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "secondary",
-          "ar": "ثانوي",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "language",
-          "ar": "لغة",
+          "en": "by",
+          "ar": "عبر / بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "إياها (تعود على اللغة الثانوية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "through",
-          "ar": "عبر / من خلال",
+          "ar": "من خلال",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "primary",
-          "ar": "أساسي / أولي",
+          "en": "their",
+          "ar": "خاصتهم (للملكية)",
           "kind": "word",
           "hard": false
         }
@@ -1033,14 +1474,14 @@
       "note": ""
     },
     {
-      "start": 105.27,
-      "end": 112.18,
+      "start": 106.2,
+      "end": 112.72,
       "en": "Because all types of bilingual people can become fully proficient in a language regardless of accent or pronunciation,",
       "ar": "ولأن جميع أنواع ثنائيي اللغة يمكنهم إتقان اللغة بالكامل بغضّ النظر عن اللكنة أو النطق،",
       "words": [
         {
           "en": "proficient",
-          "ar": "متقن / بارع",
+          "ar": "متقن",
           "kind": "word",
           "hard": true,
           "arMatch": "إتقان"
@@ -1060,37 +1501,61 @@
         },
         {
           "en": "all",
-          "ar": "كل / جميع",
+          "ar": "جميع",
           "kind": "word",
           "hard": false
         },
         {
           "en": "types",
-          "ar": "الأنواع",
+          "ar": "أنواع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
         {
           "en": "bilingual",
-          "ar": "ثنائي اللغة",
+          "ar": "ثنائيي اللغة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "people",
-          "ar": "ناس / أشخاص",
+          "ar": "أشخاص",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "become",
-          "ar": "يصبح",
+          "ar": "يصبحوا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "fully",
           "ar": "بالكامل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -1102,7 +1567,13 @@
         },
         {
           "en": "accent",
-          "ar": "لكنة / لهجة",
+          "ar": "لكنة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
           "kind": "word",
           "hard": false
         },
@@ -1116,14 +1587,14 @@
       "note": ""
     },
     {
-      "start": 112.24,
-      "end": 115.47,
+      "start": 112.72,
+      "end": 115.84,
       "en": "the difference may not be apparent to a casual observer.",
       "ar": "فقد لا يكون الفارق واضحاً لملاحظ عابر.",
       "words": [
         {
           "en": "apparent",
-          "ar": "واضح / جليّ",
+          "ar": "واضح",
           "kind": "word",
           "hard": true,
           "arMatch": "واضحاً"
@@ -1136,8 +1607,44 @@
           "arMatch": "لملاحظ عابر"
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "difference",
-          "ar": "فارق / اختلاف",
+          "ar": "الفارق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا (للنفي)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى / بالنسبة إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -1145,14 +1652,14 @@
       "note": ""
     },
     {
-      "start": 115.53,
-      "end": 120.54,
+      "start": 115.84,
+      "end": 120.86,
       "en": "But recent advances in brain imaging technology have given neurolinguists a glimpse",
       "ar": "لكن التطورات الحديثة في تقنية تصوير الدماغ منحت علماء اللسانيات العصبية لمحة",
       "words": [
         {
           "en": "advances",
-          "ar": "تطورات / تقدم",
+          "ar": "تطورات",
           "kind": "word",
           "hard": true,
           "arMatch": "التطورات"
@@ -1165,32 +1672,45 @@
           "arMatch": "لمحة"
         },
         {
+          "en": "brain imaging",
+          "ar": "تصوير الدماغ",
+          "kind": "word",
+          "hard": false,
+          "note": "تقنيات طبية وعلمية تُستخدم لرصد بنية الدماغ ونشاطه."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "recent",
-          "ar": "حديث",
+          "ar": "حديثة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "brain",
-          "ar": "الدماغ",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "imaging",
-          "ar": "تصوير طبي",
+          "en": "in",
+          "ar": "في",
           "kind": "word",
           "hard": false
         },
         {
           "en": "technology",
-          "ar": "تقنية / تكنولوجيا",
+          "ar": "تقنية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "فعل مساعد للماضي القريب",
           "kind": "word",
           "hard": false
         },
         {
           "en": "given",
-          "ar": "مُعطى / مُنح",
+          "ar": "منحت",
           "kind": "word",
           "hard": false
         },
@@ -1199,13 +1719,19 @@
           "ar": "علماء اللسانيات العصبية",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
         }
       ],
       "note": ""
     },
     {
-      "start": 120.6,
-      "end": 125.0,
+      "start": 120.86,
+      "end": 125.71,
       "en": "into how specific aspects of language learning affect the bilingual brain.",
       "ar": "عن كيفية تأثير جوانب محددة من تعلّم اللغة على الدماغ ثنائي اللغة.",
       "words": [
@@ -1217,26 +1743,45 @@
           "arMatch": "جوانب"
         },
         {
+          "en": "language learning",
+          "ar": "تعلّم اللغة",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح يشير إلى عملية اكتساب مهارات لغة جديدة."
+        },
+        {
+          "en": "into",
+          "ar": "عن / في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "specific",
-          "ar": "محدد / معيّن",
+          "ar": "محددة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "language",
-          "ar": "لغة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "learning",
-          "ar": "التعلّم",
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
         {
           "en": "affect",
-          "ar": "يؤثّر على",
+          "ar": "تؤثر على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
@@ -1256,8 +1801,8 @@
       "note": ""
     },
     {
-      "start": 125.06,
-      "end": 131.14,
+      "start": 125.71,
+      "end": 131.62,
       "en": "It's well known that the brain's left hemisphere is more dominant in analytical and logical processes,",
       "ar": "من المعروف أن النصف الأيسر من الدماغ أكثر هيمنة في العمليات التحليلية والمنطقية،",
       "words": [
@@ -1270,7 +1815,7 @@
         },
         {
           "en": "dominant",
-          "ar": "مهيمن / سائد",
+          "ar": "مهيمن",
           "kind": "word",
           "hard": true,
           "arMatch": "هيمنة"
@@ -1283,20 +1828,45 @@
           "arMatch": "التحليلية"
         },
         {
-          "en": "known",
-          "ar": "معروف",
+          "en": "well known",
+          "ar": "معروف جيداً",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني «من المعلوم والراسخ لدى الناس»."
+        },
+        {
+          "en": "It's",
+          "ar": "إنه (اختصار It is)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain's",
-          "ar": "الدماغ",
+          "ar": "الدماغ (للملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "left",
-          "ar": "أيسر / غادر",
+          "ar": "الأيسر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
           "kind": "word",
           "hard": false
         },
@@ -1307,8 +1877,20 @@
           "hard": false
         },
         {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "logical",
-          "ar": "منطقي",
+          "ar": "منطقية",
           "kind": "word",
           "hard": false
         },
@@ -1322,32 +1904,33 @@
       "note": ""
     },
     {
-      "start": 131.21,
-      "end": 135.91,
+      "start": 131.62,
+      "end": 136.2,
       "en": "while the right hemisphere is more active in emotional and social ones.",
       "ar": "بينما يكون النصف الأيمن أكثر نشاطاً في العمليات العاطفية والاجتماعية.",
       "words": [
         {
-          "en": "emotional",
-          "ar": "عاطفي",
+          "en": "right hemisphere",
+          "ar": "النصف الأيمن للدماغ",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "الجانب الأيمن من الدماغ المرتبط غالباً بالمعالجة العاطفية والاجتماعية."
         },
         {
           "en": "while",
-          "ar": "بينما / رغم أن",
+          "ar": "بينما",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "right",
-          "ar": "أيمن / صحيح",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "hemisphere",
-          "ar": "نصف كرة دماغية",
+          "en": "is",
+          "ar": "يكون",
           "kind": "word",
           "hard": false
         },
@@ -1359,19 +1942,37 @@
         },
         {
           "en": "active",
-          "ar": "نشط",
+          "ar": "نشاطاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "emotional",
+          "ar": "عاطفية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "social",
-          "ar": "اجتماعي",
+          "ar": "اجتماعية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "ones",
-          "ar": "تلك / آخرون",
+          "ar": "العمليات (ضمير يعود على processes)",
           "kind": "word",
           "hard": false
         }
@@ -1379,8 +1980,8 @@
       "note": ""
     },
     {
-      "start": 135.97,
-      "end": 139.66,
+      "start": 136.2,
+      "end": 140.07,
       "en": "Though this is a matter of degree, not an absolute split,",
       "ar": "ورغم أن هذا مسألة درجة لا انقسام مطلق،",
       "words": [
@@ -1403,13 +2004,43 @@
           "ar": "رغم أن",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا / ليس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
         }
       ],
       "note": ""
     },
     {
-      "start": 139.73,
-      "end": 146.06,
+      "start": 140.07,
+      "end": 145.86,
       "en": "the fact that language involves both types of functions while lateralization develops gradually with age",
       "ar": "فإن اشتمال اللغة على كلا النوعين بينما يتطور التخصص النصفي تدريجياً مع العمر",
       "words": [
@@ -1428,32 +2059,39 @@
           "arMatch": "تدريجياً"
         },
         {
-          "en": "fact",
-          "ar": "حقيقة / واقع",
+          "en": "the fact that",
+          "ar": "حقيقة أن / كون أن",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير ربطي يُستخدم لتقديم حقيقة ثابتة تُبنى عليها الجملة."
         },
         {
           "en": "language",
-          "ar": "لغة",
+          "ar": "اللغة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "involves",
-          "ar": "يشمل",
+          "ar": "تشمل / تنطوي على",
           "kind": "word",
           "hard": false
         },
         {
           "en": "both",
-          "ar": "كلا / كلتا",
+          "ar": "كلا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "types",
-          "ar": "الأنواع",
+          "ar": "نوعين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
@@ -1465,19 +2103,25 @@
         },
         {
           "en": "while",
-          "ar": "بينما / رغم أن",
+          "ar": "بينما",
           "kind": "word",
           "hard": false
         },
         {
           "en": "develops",
-          "ar": "يطوّر",
+          "ar": "يتطور",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
           "kind": "word",
           "hard": false
         },
         {
           "en": "age",
-          "ar": "عمر / يتقدّم في السن",
+          "ar": "العمر",
           "kind": "word",
           "hard": false
         }
@@ -1485,8 +2129,8 @@
       "note": ""
     },
     {
-      "start": 146.12,
-      "end": 148.61,
+      "start": 145.86,
+      "end": 148.8,
       "en": "has led to the critical period hypothesis.",
       "ar": "قاد إلى فرضية الفترة الحرجة.",
       "words": [
@@ -1498,20 +2142,28 @@
           "arMatch": "فرضية"
         },
         {
-          "en": "led",
-          "ar": "قاد / أدّى إلى",
+          "en": "led to",
+          "ar": "قاد إلى / أدى إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني «أفضى إلى نتيجة أو فرضية معينة»."
+        },
+        {
+          "en": "critical period",
+          "ar": "الفترة الحرجة",
+          "kind": "word",
+          "hard": false,
+          "note": "مصطلح علمي يشير إلى مرحلة عمرية مثالية لاكتساب اللغة بسهولة."
+        },
+        {
+          "en": "has",
+          "ar": "قد (فعل مساعد)",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "critical",
-          "ar": "حرج / حاسم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "period",
-          "ar": "فترة / مدة",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         }
@@ -1519,8 +2171,8 @@
       "note": ""
     },
     {
-      "start": 148.67,
-      "end": 155.28,
+      "start": 148.8,
+      "end": 155.2,
       "en": "According to this, children learn languages more easily because the plasticity of their developing brains",
       "ar": "وبحسب هذه الفرضية، يتعلّم الأطفال اللغات بسهولة أكبر لأن مرونة أدمغتهم النامية",
       "words": [
@@ -1532,26 +2184,33 @@
           "arMatch": "مرونة"
         },
         {
-          "en": "According",
-          "ar": "وفقاً لـ / بحسب",
+          "en": "According to",
+          "ar": "بحسب / وفقاً إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة ثابتة تُستخدم لإسناد القول إلى مصدر أو فرضية."
+        },
+        {
+          "en": "this",
+          "ar": "هذه الفرضية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "children",
-          "ar": "أطفال",
+          "ar": "الأطفال",
           "kind": "word",
           "hard": false
         },
         {
           "en": "learn",
-          "ar": "يتعلّم",
+          "ar": "يتعلّمون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "languages",
-          "ar": "لغات",
+          "ar": "اللغات",
           "kind": "word",
           "hard": false
         },
@@ -1574,8 +2233,26 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من / التابع إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "خاصتهم (للملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "developing",
-          "ar": "نامٍ / قيد التطور",
+          "ar": "النامية",
           "kind": "word",
           "hard": false
         },
@@ -1589,8 +2266,8 @@
       "note": "brain plasticity تعني قدرة الدماغ على التكيّف وبناء وصلات جديدة."
     },
     {
-      "start": 155.34,
-      "end": 158.65,
+      "start": 155.2,
+      "end": 158.97,
       "en": "lets them use both hemispheres in language acquisition,",
       "ar": "تتيح لهم استخدام نصفي الدماغ معاً في اكتساب اللغة،",
       "words": [
@@ -1603,19 +2280,25 @@
         },
         {
           "en": "lets",
-          "ar": "يتيح / يسمح",
+          "ar": "تتيح / تسمح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "them",
+          "ar": "لهم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "use",
-          "ar": "يستخدم",
+          "ar": "استخدام",
           "kind": "word",
           "hard": false
         },
         {
           "en": "both",
-          "ar": "كلا / كلتا",
+          "ar": "كلا",
           "kind": "word",
           "hard": false
         },
@@ -1626,8 +2309,14 @@
           "hard": false
         },
         {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "language",
-          "ar": "لغة",
+          "ar": "اللغة",
           "kind": "word",
           "hard": false
         }
@@ -1635,8 +2324,8 @@
       "note": ""
     },
     {
-      "start": 158.71,
-      "end": 164.06,
+      "start": 158.97,
+      "end": 164.9,
       "en": "while in most adults, language is lateralized to one hemisphere, usually the left.",
       "ar": "بينما تتمركز اللغة لدى معظم البالغين في نصف واحد، ويكون عادةً الأيسر.",
       "words": [
@@ -1649,25 +2338,43 @@
         },
         {
           "en": "while",
-          "ar": "بينما / رغم أن",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "لدى / في",
           "kind": "word",
           "hard": false
         },
         {
           "en": "most",
-          "ar": "معظم / الأكثر",
+          "ar": "معظم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "adults",
-          "ar": "البالغون",
+          "ar": "البالغين",
           "kind": "word",
           "hard": false
         },
         {
           "en": "language",
-          "ar": "لغة",
+          "ar": "اللغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون (للمبني للمجهول)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى / في",
           "kind": "word",
           "hard": false
         },
@@ -1679,7 +2386,7 @@
         },
         {
           "en": "hemisphere",
-          "ar": "نصف كرة دماغية",
+          "ar": "نصف دماغي",
           "kind": "word",
           "hard": false
         },
@@ -1690,8 +2397,14 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "left",
-          "ar": "أيسر / غادر",
+          "ar": "الأيسر",
           "kind": "word",
           "hard": false
         }
@@ -1699,8 +2412,8 @@
       "note": ""
     },
     {
-      "start": 164.13,
-      "end": 169.93,
+      "start": 164.9,
+      "end": 170.27,
       "en": "If this is true, learning a language in childhood may give you a more holistic grasp",
       "ar": "وإن صحّ ذلك، فإن تعلّم لغة في الطفولة قد يمنحك فهماً أكثر شمولية",
       "words": [
@@ -1713,20 +2426,44 @@
         },
         {
           "en": "grasp",
-          "ar": "فهم / إدراك",
+          "ar": "فهم",
           "kind": "word",
           "hard": true,
           "arMatch": "فهماً"
         },
         {
+          "en": "If",
+          "ar": "إن / إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "true",
-          "ar": "صحيح",
+          "ar": "صحيحاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "learning",
-          "ar": "التعلّم",
+          "ar": "تعلّم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -1737,14 +2474,32 @@
           "hard": false
         },
         {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "childhood",
           "ar": "الطفولة",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "give",
-          "ar": "يعطي / يمنح",
+          "ar": "يمنح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "لك / أنت",
           "kind": "word",
           "hard": false
         },
@@ -1758,8 +2513,8 @@
       "note": ""
     },
     {
-      "start": 170.0,
-      "end": 172.34,
+      "start": 170.27,
+      "end": 172.48,
       "en": "of its social and emotional contexts.",
       "ar": "لسياقاتها الاجتماعية والعاطفية.",
       "words": [
@@ -1771,14 +2526,32 @@
           "arMatch": "لسياقاتها"
         },
         {
+          "en": "of",
+          "ar": "من / التابع إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "خاصتها (للملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "social",
-          "ar": "اجتماعي",
+          "ar": "اجتماعية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "emotional",
-          "ar": "عاطفي",
+          "ar": "عاطفية",
           "kind": "word",
           "hard": false
         }
@@ -1786,8 +2559,8 @@
       "note": ""
     },
     {
-      "start": 172.4,
-      "end": 178.12,
+      "start": 172.48,
+      "end": 177.52,
       "en": "Conversely, recent research showed that people who learned a second language in adulthood",
       "ar": "وعلى العكس، أظهرت أبحاث حديثة أن من تعلّموا لغة ثانية في مرحلة البلوغ",
       "words": [
@@ -1799,44 +2572,63 @@
           "arMatch": "وعلى العكس"
         },
         {
+          "en": "second language",
+          "ar": "لغة ثانية",
+          "kind": "word",
+          "hard": false,
+          "note": "أي لغة يتعلّمها الشخص إضافةً إلى لغته الأم."
+        },
+        {
           "en": "recent",
-          "ar": "حديث",
+          "ar": "حديثة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "research",
-          "ar": "بحث / أبحاث",
+          "ar": "أبحاث",
           "kind": "word",
           "hard": false
         },
         {
           "en": "showed",
-          "ar": "أظهر",
+          "ar": "أظهرت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "people",
-          "ar": "ناس / أشخاص",
+          "ar": "أشخاص",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "who",
+          "ar": "الذين",
           "kind": "word",
           "hard": false
         },
         {
           "en": "learned",
-          "ar": "تعلّم",
+          "ar": "تعلّموا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "second",
-          "ar": "ثانٍ / ثانية",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "language",
-          "ar": "لغة",
+          "en": "in",
+          "ar": "في",
           "kind": "word",
           "hard": false
         },
@@ -1847,11 +2639,11 @@
           "hard": false
         }
       ],
-      "note": "رابط أكاديمي ممتاز لتقديم فكرة مقابلة."
+      "note": "Conversely رابط أكاديمي ممتاز لتقديم فكرة مقابلة."
     },
     {
-      "start": 178.18,
-      "end": 184.07,
+      "start": 177.52,
+      "end": 183.81,
       "en": "exhibit less emotional bias and a more rational approach when confronting problems in the second language",
       "ar": "يُظهرون تحيّزاً عاطفياً أقل ونهجاً أكثر عقلانية عند مواجهة المشكلات باللغة الثانية",
       "words": [
@@ -1877,14 +2669,33 @@
           "arMatch": "مواجهة"
         },
         {
+          "en": "second language",
+          "ar": "اللغة الثانية",
+          "kind": "word",
+          "hard": false,
+          "note": "أي لغة يتعلّمها الشخص إضافةً إلى لغته الأم."
+        },
+        {
           "en": "exhibit",
-          "ar": "يُظهر / يبدي",
+          "ar": "يُظهرون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "less",
           "ar": "أقل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -1896,7 +2707,13 @@
         },
         {
           "en": "approach",
-          "ar": "نهج / أسلوب",
+          "ar": "نهج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عند",
           "kind": "word",
           "hard": false
         },
@@ -1907,14 +2724,14 @@
           "hard": false
         },
         {
-          "en": "second",
-          "ar": "ثانٍ / ثانية",
+          "en": "in",
+          "ar": "في / بواسطة",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "language",
-          "ar": "لغة",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         }
@@ -1922,21 +2739,39 @@
       "note": ""
     },
     {
-      "start": 184.13,
-      "end": 185.4,
+      "start": 183.81,
+      "end": 185.46,
       "en": "than in their native one.",
       "ar": "مقارنةً بلغتهم الأم.",
       "words": [
         {
           "en": "native",
-          "ar": "أم / أصلية",
+          "ar": "الأم",
           "kind": "word",
           "hard": true,
           "arMatch": "الأم"
         },
         {
+          "en": "than",
+          "ar": "مقارنةً مع / من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في / بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "خاصتهم (للملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "one",
-          "ar": "واحد",
+          "ar": "اللغة (ضمير يعود على language)",
           "kind": "word",
           "hard": false
         }
@@ -1944,39 +2779,64 @@
       "note": ""
     },
     {
-      "start": 185.45,
-      "end": 191.79,
+      "start": 185.46,
+      "end": 192.21,
       "en": "But regardless of when you acquire additional languages, being multilingual gives your brain some remarkable advantages.",
       "ar": "لكن بغضّ النظر عن وقت اكتسابك للغات إضافية، يمنح تعدد اللغات دماغك مزايا مذهلة.",
       "words": [
         {
           "en": "remarkable",
-          "ar": "مذهل / لافت",
+          "ar": "مذهلة",
           "kind": "word",
           "hard": true,
           "arMatch": "مذهلة"
         },
         {
-          "en": "regardless",
-          "ar": "بغضّ النظر",
+          "en": "regardless of",
+          "ar": "بغضّ النظر عن",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير ثابت يعني «دون اعتبار لأي ظرف أو بصرف النظر عن»."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "وقت / متى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
         {
           "en": "acquire",
-          "ar": "يكتسب",
+          "ar": "تكتسب",
           "kind": "word",
           "hard": false
         },
         {
           "en": "additional",
-          "ar": "إضافي",
+          "ar": "إضافية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "languages",
           "ar": "لغات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "being",
+          "ar": "كونك / تعدد",
           "kind": "word",
           "hard": false
         },
@@ -1988,13 +2848,19 @@
         },
         {
           "en": "gives",
-          "ar": "يعطي / يمنح",
+          "ar": "يمنح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك (للملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغ",
           "kind": "word",
           "hard": false
         },
@@ -2006,7 +2872,7 @@
         },
         {
           "en": "advantages",
-          "ar": "مزايا / فوائد",
+          "ar": "مزايا",
           "kind": "word",
           "hard": false
         }
@@ -2014,8 +2880,8 @@
       "note": ""
     },
     {
-      "start": 191.84,
-      "end": 195.87,
+      "start": 192.21,
+      "end": 196.34,
       "en": "Some of these are even visible, such as higher density of the gray matter",
       "ar": "وبعض هذه المزايا مرئي فعلاً، مثل الكثافة الأعلى للمادة الرمادية",
       "words": [
@@ -2034,20 +2900,46 @@
           "arMatch": "الكثافة"
         },
         {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة شائعة تُستخدم لتقديم أمثلة توضيحية."
+        },
+        {
+          "en": "gray matter",
+          "ar": "المادة الرمادية",
+          "kind": "word",
+          "hard": false,
+          "note": "نسيج في الدماغ يحتوي على معظم أجسام الخلايا العصبية ويؤدي دوراً أساسياً في معالجة المعلومات."
+        },
+        {
           "en": "Some",
           "ar": "بعض",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "even",
-          "ar": "حتى",
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "such",
-          "ar": "مثل",
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى / فعلاً",
           "kind": "word",
           "hard": false
         },
@@ -2058,14 +2950,8 @@
           "hard": false
         },
         {
-          "en": "gray",
-          "ar": "رمادي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "matter",
-          "ar": "مسألة / يهمّ",
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         }
@@ -2073,8 +2959,8 @@
       "note": ""
     },
     {
-      "start": 195.92,
-      "end": 202.79,
+      "start": 196.34,
+      "end": 203.5,
       "en": "that contains most of your brain's neurons and synapses, and more activity in certain regions when engaging a second language.",
       "ar": "التي تضم معظم الخلايا العصبية والمشابك، ونشاطاً أكبر في مناطق معيّنة عند استخدام لغة ثانية.",
       "words": [
@@ -2090,29 +2976,60 @@
           "ar": "مشابك عصبية",
           "kind": "word",
           "hard": true,
-          "arMatch": "والمشابك"
+          "arMatch": "المشابك"
+        },
+        {
+          "en": "second language",
+          "ar": "لغة ثانية",
+          "kind": "word",
+          "hard": false,
+          "note": "أي لغة يتعلّمها الشخص إضافةً إلى لغته الأم."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "contains",
-          "ar": "يحتوي على",
+          "ar": "تضم / تحتوي على",
           "kind": "word",
           "hard": false
         },
         {
           "en": "most",
-          "ar": "معظم / الأكثر",
+          "ar": "معظم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك (للملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain's",
-          "ar": "الدماغ",
+          "ar": "الدماغ (للملكية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "more",
-          "ar": "أكثر",
+          "ar": "أكبر / أكثر",
           "kind": "word",
           "hard": false
         },
@@ -2123,8 +3040,14 @@
           "hard": false
         },
         {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "certain",
-          "ar": "معيّن / مؤكد",
+          "ar": "معيّنة",
           "kind": "word",
           "hard": false
         },
@@ -2135,20 +3058,20 @@
           "hard": false
         },
         {
+          "en": "when",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "engaging",
-          "ar": "يستخدم / ينخرط في",
+          "ar": "استخدام / إشراك",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "second",
-          "ar": "ثانٍ / ثانية",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "language",
-          "ar": "لغة",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -2156,28 +3079,40 @@
       "note": ""
     },
     {
-      "start": 202.85,
-      "end": 209.05,
+      "start": 203.5,
+      "end": 209.85,
       "en": "The heightened workout a bilingual brain receives throughout its life can also help delay the onset of diseases",
       "ar": "كما أن التمرين المكثّف الذي يتلقاه الدماغ ثنائي اللغة طوال حياته قد يؤخّر ظهور أمراض",
       "words": [
         {
           "en": "heightened",
-          "ar": "مكثّف / متزايد",
+          "ar": "مكثّف",
           "kind": "word",
           "hard": true,
           "arMatch": "المكثّف"
         },
         {
           "en": "onset",
-          "ar": "ظهور / بداية",
+          "ar": "ظهور",
           "kind": "word",
           "hard": true,
           "arMatch": "ظهور"
         },
         {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "workout",
           "ar": "تمرين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -2189,19 +3124,25 @@
         },
         {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغ",
           "kind": "word",
           "hard": false
         },
         {
           "en": "receives",
-          "ar": "يتلقّى",
+          "ar": "يتلقاه",
           "kind": "word",
           "hard": false
         },
         {
           "en": "throughout",
-          "ar": "طوال / في أنحاء",
+          "ar": "طوال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "خاصته (للملكية)",
           "kind": "word",
           "hard": false
         },
@@ -2212,14 +3153,38 @@
           "hard": false
         },
         {
+          "en": "can",
+          "ar": "قد / يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "help",
-          "ar": "يساعد",
+          "ar": "يساعد على",
           "kind": "word",
           "hard": false
         },
         {
           "en": "delay",
-          "ar": "تؤجّل",
+          "ar": "تأخير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من / التابع إلى",
           "kind": "word",
           "hard": false
         },
@@ -2233,8 +3198,8 @@
       "note": ""
     },
     {
-      "start": 209.11,
-      "end": 212.19,
+      "start": 209.85,
+      "end": 213.22,
       "en": "like Alzheimer's and dementia by as much as five years.",
       "ar": "مثل ألزهايمر والخرف بما يصل إلى خمس سنوات.",
       "words": [
@@ -2243,29 +3208,42 @@
           "ar": "الخرف",
           "kind": "word",
           "hard": true,
-          "arMatch": "والخرف"
+          "arMatch": "الخرف"
+        },
+        {
+          "en": "as much as",
+          "ar": "بما يصل إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم لتوضيح الحد الأقصى أو المقدار الكبير لشيء ما."
         },
         {
           "en": "like",
-          "ar": "مثل / يحب",
+          "ar": "مثل",
           "kind": "word",
           "hard": false
         },
         {
           "en": "Alzheimer's",
-          "ar": "مرض ألزهايمر",
+          "ar": "ألزهايمر",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "much",
-          "ar": "كثيراً",
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "بمقدار",
           "kind": "word",
           "hard": false
         },
         {
           "en": "five",
-          "ar": "خمسة",
+          "ar": "خمس",
           "kind": "word",
           "hard": false
         },
@@ -2279,14 +3257,14 @@
       "note": ""
     },
     {
-      "start": 212.26,
-      "end": 217.1,
+      "start": 213.22,
+      "end": 217.52,
       "en": "The idea of major cognitive benefits to bilingualism may seem intuitive now,",
       "ar": "قد تبدو فكرة الفوائد المعرفية الكبرى لثنائية اللغة بديهية الآن،",
       "words": [
         {
           "en": "cognitive",
-          "ar": "معرفي / إدراكي",
+          "ar": "معرفي",
           "kind": "word",
           "hard": true,
           "arMatch": "المعرفية"
@@ -2299,14 +3277,26 @@
           "arMatch": "بديهية"
         },
         {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "idea",
           "ar": "فكرة",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "of",
+          "ar": "عن / من",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "major",
-          "ar": "رئيسي / كبير",
+          "ar": "كبرى / رئيسية",
           "kind": "word",
           "hard": false
         },
@@ -2317,14 +3307,32 @@
           "hard": false
         },
         {
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "bilingualism",
           "ar": "ثنائية اللغة",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "seem",
-          "ar": "يبدو",
+          "ar": "تبدو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
           "kind": "word",
           "hard": false
         }
@@ -2332,26 +3340,50 @@
       "note": ""
     },
     {
-      "start": 217.16,
-      "end": 219.94,
+      "start": 217.52,
+      "end": 220.51,
       "en": "but it would have surprised earlier experts.",
       "ar": "لكنها كانت ستفاجئ الخبراء في السابق.",
       "words": [
         {
-          "en": "experts",
-          "ar": "خبراء",
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هي (يعود على الفكرة)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "كانت سوف (للشرط)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "فعل مساعد للماضي التام",
           "kind": "word",
           "hard": false
         },
         {
           "en": "surprised",
-          "ar": "مندهش",
+          "ar": "فاجأت",
           "kind": "word",
           "hard": false
         },
         {
           "en": "earlier",
-          "ar": "سابقاً",
+          "ar": "السابقين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "experts",
+          "ar": "الخبراء",
           "kind": "word",
           "hard": false
         }
@@ -2359,14 +3391,14 @@
       "note": ""
     },
     {
-      "start": 220.0,
-      "end": 225.4,
+      "start": 220.51,
+      "end": 226.0,
       "en": "Before the 1960s, bilingualism was considered a handicap that slowed a child's development",
       "ar": "قبل ستينيات القرن الماضي، كانت ثنائية اللغة تُعدّ عائقاً يبطئ نمو الطفل",
       "words": [
         {
           "en": "handicap",
-          "ar": "عائق / إعاقة",
+          "ar": "عائق",
           "kind": "word",
           "hard": true,
           "arMatch": "عائقاً"
@@ -2378,14 +3410,44 @@
           "hard": false
         },
         {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1960s",
+          "ar": "ستينيات القرن الماضي",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "bilingualism",
           "ar": "ثنائية اللغة",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "considered",
-          "ar": "تُعتبر",
+          "ar": "تُعدّ / تُعتبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
           "kind": "word",
           "hard": false
         },
@@ -2397,7 +3459,7 @@
         },
         {
           "en": "child's",
-          "ar": "الطفل",
+          "ar": "الطفل (للملكية)",
           "kind": "word",
           "hard": false
         },
@@ -2411,8 +3473,8 @@
       "note": ""
     },
     {
-      "start": 225.46,
-      "end": 232.32,
+      "start": 226.0,
+      "end": 234.09,
       "en": "by forcing them to spend too much energy distinguishing between languages — a view based largely on flawed studies.",
       "ar": "بإجباره على بذل طاقة كبيرة للتمييز بين اللغات — وهو رأي استند غالباً إلى دراسات معيبة.",
       "words": [
@@ -2425,10 +3487,30 @@
         },
         {
           "en": "flawed",
-          "ar": "معيبة / بها خلل",
+          "ar": "معيبة",
           "kind": "word",
           "hard": true,
           "arMatch": "معيبة"
+        },
+        {
+          "en": "too much",
+          "ar": "أكثر من اللازم / كبيرة جداً",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم لوصف كمية مفرطة من شيء غير معدود."
+        },
+        {
+          "en": "based largely on",
+          "ar": "استند غالباً إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة تعني «مبني في معظمه على دليل أو أساس معين»."
+        },
+        {
+          "en": "by",
+          "ar": "عبر / بواسطة",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "forcing",
@@ -2437,14 +3519,20 @@
           "hard": false
         },
         {
-          "en": "spend",
-          "ar": "يقضي / ينفق",
+          "en": "them",
+          "ar": "إياهم / إياه",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "much",
-          "ar": "كثيراً",
+          "en": "to",
+          "ar": "على / أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spend",
+          "ar": "بذل / إنفاق",
           "kind": "word",
           "hard": false
         },
@@ -2462,25 +3550,19 @@
         },
         {
           "en": "languages",
-          "ar": "لغات",
+          "ar": "اللغات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "view",
-          "ar": "رأي / وجهة نظر",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "based",
-          "ar": "مبني على / مستند إلى",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "largely",
-          "ar": "إلى حد كبير / غالباً",
+          "ar": "رأي / نظرة",
           "kind": "word",
           "hard": false
         },
@@ -2494,8 +3576,8 @@
       "note": ""
     },
     {
-      "start": 232.38,
-      "end": 240.31,
+      "start": 234.09,
+      "end": 241.43,
       "en": "And while a more recent study did show that reaction times and errors increase for some bilingual students in cross-language tests,",
       "ar": "ورغم أن دراسة أحدث أظهرت ارتفاع زمن الاستجابة والأخطاء لدى بعض الطلاب في اختبارات التبديل اللغوي،",
       "words": [
@@ -2507,8 +3589,20 @@
           "arMatch": "زمن الاستجابة"
         },
         {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "while",
-          "ar": "بينما / رغم أن",
+          "ar": "رغم أن / بينما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
@@ -2520,19 +3614,37 @@
         },
         {
           "en": "recent",
-          "ar": "حديث",
+          "ar": "أحدث / حديثة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "study",
-          "ar": "يدرس / دراسة",
+          "ar": "دراسة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "did",
+          "ar": "فعلاً (للتأكيد)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "show",
-          "ar": "يُظهر / عرض",
+          "ar": "أظهرت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
@@ -2544,7 +3656,13 @@
         },
         {
           "en": "increase",
-          "ar": "يزداد / زيادة",
+          "ar": "ترتفع / تزيد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لدى / لأجل",
           "kind": "word",
           "hard": false
         },
@@ -2556,19 +3674,25 @@
         },
         {
           "en": "bilingual",
-          "ar": "ثنائي اللغة",
+          "ar": "ثنائيي اللغة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "students",
-          "ar": "طلاب",
+          "ar": "الطلاب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
           "kind": "word",
           "hard": false
         },
         {
           "en": "cross-language",
-          "ar": "عابر للغات / تبديل لغوي",
+          "ar": "التبديل اللغوي / عبر اللغات",
           "kind": "word",
           "hard": false
         },
@@ -2582,63 +3706,94 @@
       "note": ""
     },
     {
-      "start": 240.38,
-      "end": 247.04,
+      "start": 241.43,
+      "end": 246.78,
       "en": "it also showed that the effort and attention needed to switch between languages triggered more activity in,",
       "ar": "إلا أنها أظهرت أيضاً أن الجهد والانتباه اللازمين للتبديل بين اللغات حفّزا نشاطاً أكبر في،",
       "words": [
         {
           "en": "triggered",
-          "ar": "حفّز / أطلق",
+          "ar": "حفّز",
           "kind": "word",
           "hard": true,
           "arMatch": "حفّزا"
         },
         {
+          "en": "switch between",
+          "ar": "التبديل بين",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مع حرف جر يعني «الانتقال السريع بين لغتين أو أمرين»."
+        },
+        {
+          "en": "it",
+          "ar": "هي (يعود على الدراسة)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "showed",
-          "ar": "أظهر",
+          "ar": "أظهرت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "effort",
-          "ar": "جهد",
+          "ar": "الجهد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "attention",
-          "ar": "انتباه / تركيز",
+          "ar": "الانتباه",
           "kind": "word",
           "hard": false
         },
         {
           "en": "needed",
-          "ar": "لازم / مطلوب",
+          "ar": "اللازمين",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "switch",
-          "ar": "يبدّل / ينتقل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "between",
-          "ar": "بين",
+          "en": "to",
+          "ar": "لأجل (قبل الفعل)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "languages",
-          "ar": "لغات",
+          "ar": "اللغات",
           "kind": "word",
           "hard": false
         },
         {
           "en": "more",
-          "ar": "أكثر",
+          "ar": "أكبر / أكثر",
           "kind": "word",
           "hard": false
         },
@@ -2647,13 +3802,19 @@
           "ar": "نشاط",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
         }
       ],
       "note": ""
     },
     {
-      "start": 247.11,
-      "end": 251.16,
+      "start": 246.78,
+      "end": 251.47,
       "en": "and potentially strengthened, the dorsolateral prefrontal cortex.",
       "ar": "وربما قوّيا، القشرة الجبهية الأمامية الظهرية الجانبية.",
       "words": [
@@ -2665,20 +3826,32 @@
           "arMatch": "القشرة الجبهية الأمامية"
         },
         {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "potentially",
-          "ar": "ربما / محتمَل",
+          "ar": "ربما / محتملاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "strengthened",
-          "ar": "تقويتها",
+          "ar": "قوّيا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "dorsolateral",
-          "ar": "ظهري جانبي (تشريحي)",
+          "ar": "الظهرية الجانبية",
           "kind": "word",
           "hard": false
         }
@@ -2686,8 +3859,8 @@
       "note": ""
     },
     {
-      "start": 251.22,
-      "end": 257.41,
+      "start": 251.47,
+      "end": 257.16,
       "en": "This is the part of the brain that plays a large role in executive function, problem solving,",
       "ar": "وهذا هو الجزء من الدماغ الذي يؤدي دوراً كبيراً في الوظائف التنفيذية وحل المشكلات،",
       "words": [
@@ -2699,8 +3872,46 @@
           "arMatch": "الوظائف التنفيذية"
         },
         {
+          "en": "plays a large role in",
+          "ar": "يؤدي دوراً كبيراً في",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني «يسهم بشكل مهم ومؤثر في أمر ما»."
+        },
+        {
+          "en": "problem solving",
+          "ar": "حل المشكلات",
+          "kind": "word",
+          "hard": false,
+          "note": "مهارة عقلية تعني إيجاد حلول فعّالة للتحديات والصعوبات."
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "part",
-          "ar": "جزء",
+          "ar": "الجزء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
           "kind": "word",
           "hard": false
         },
@@ -2711,32 +3922,8 @@
           "hard": false
         },
         {
-          "en": "plays",
-          "ar": "يؤدي (دوراً) / يلعب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "large",
-          "ar": "كبير",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "role",
-          "ar": "دور",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "problem",
-          "ar": "مشكلة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "solving",
-          "ar": "حلّ",
+          "en": "that",
+          "ar": "الذي",
           "kind": "word",
           "hard": false
         }
@@ -2744,51 +3931,53 @@
       "note": ""
     },
     {
-      "start": 257.48,
-      "end": 262.62,
+      "start": 257.16,
+      "end": 262.64,
       "en": "switching between tasks, and focusing while filtering out irrelevant information.",
       "ar": "والتنقل بين المهام، والتركيز مع استبعاد المعلومات غير المهمة.",
       "words": [
         {
           "en": "irrelevant",
-          "ar": "غير مهم / غير ذي صلة",
+          "ar": "غير مهم",
           "kind": "word",
           "hard": true,
           "arMatch": "غير المهمة"
         },
         {
-          "en": "switching",
-          "ar": "التبديل / التنقل",
+          "en": "switching between",
+          "ar": "التنقل بين",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "فعل مع حرف جر يعني «الانتقال المرن من مهمة إلى أخرى»."
         },
         {
-          "en": "between",
-          "ar": "بين",
+          "en": "filtering out",
+          "ar": "استبعاد / تصفية",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "فعل مركّب يعني «إزالة أو تجاهل ما هو غير مهم والتركيز على الأساسي»."
         },
         {
           "en": "tasks",
-          "ar": "مهام",
+          "ar": "المهام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "focusing",
-          "ar": "تركيز",
+          "ar": "التركيز",
           "kind": "word",
           "hard": false
         },
         {
           "en": "while",
-          "ar": "بينما / رغم أن",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "filtering",
-          "ar": "تمرير / تصفية",
+          "ar": "مع / بينما",
           "kind": "word",
           "hard": false
         },
@@ -2802,8 +3991,8 @@
       "note": ""
     },
     {
-      "start": 262.69,
-      "end": 266.31,
+      "start": 262.64,
+      "end": 266.48,
       "en": "So while bilingualism may not necessarily make you smarter,",
       "ar": "لذا، فرغم أن ثنائية اللغة قد لا تجعلك أذكى بالضرورة،",
       "words": [
@@ -2815,8 +4004,14 @@
           "arMatch": "بالضرورة"
         },
         {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "while",
-          "ar": "بينما / رغم أن",
+          "ar": "رغم أن / بينما",
           "kind": "word",
           "hard": false
         },
@@ -2827,8 +4022,26 @@
           "hard": false
         },
         {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا (للنفي)",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "make",
-          "ar": "يجعل / يصنع",
+          "ar": "تجعلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت / لك",
           "kind": "word",
           "hard": false
         },
@@ -2842,8 +4055,8 @@
       "note": ""
     },
     {
-      "start": 266.38,
-      "end": 270.4,
+      "start": 266.48,
+      "end": 270.9,
       "en": "it does make your brain more healthy, complex, and actively engaged.",
       "ar": "إلا أنها تجعل دماغك أكثر صحةً وتعقيداً وتفاعلاً نشطاً.",
       "words": [
@@ -2852,17 +4065,35 @@
           "ar": "متفاعلاً بنشاط",
           "kind": "word",
           "hard": true,
-          "arMatch": "وتفاعلاً نشطاً"
+          "arMatch": "تفاعلاً نشطاً"
+        },
+        {
+          "en": "it",
+          "ar": "هي (يعود على ثنائية اللغة)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "does",
+          "ar": "فعلاً (للتأكيد)",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "make",
-          "ar": "يجعل / يصنع",
+          "ar": "تجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك (للملكية)",
           "kind": "word",
           "hard": false
         },
         {
           "en": "brain",
-          "ar": "الدماغ",
+          "ar": "دماغ",
           "kind": "word",
           "hard": false
         },
@@ -2874,13 +4105,19 @@
         },
         {
           "en": "healthy",
-          "ar": "صحي",
+          "ar": "صحةً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "complex",
-          "ar": "المعقّدة",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         }
@@ -2888,8 +4125,8 @@
       "note": ""
     },
     {
-      "start": 270.46,
-      "end": 275.26,
+      "start": 270.9,
+      "end": 275.65,
       "en": "And even if you didn't have the good fortune of learning a second language as a child,",
       "ar": "وحتى إن لم يحالفك حسن الحظ بتعلّم لغة ثانية في طفولتك،",
       "words": [
@@ -2901,32 +4138,71 @@
           "arMatch": "حسن الحظ"
         },
         {
-          "en": "even",
-          "ar": "حتى",
+          "en": "even if",
+          "ar": "حتى إن / حتى لو",
+          "kind": "word",
+          "hard": false,
+          "note": "أداة ربط تُستخدم لتأكيد استمرار النتيجة رغم وجود ظرف معاكس."
+        },
+        {
+          "en": "second language",
+          "ar": "لغة ثانية",
+          "kind": "word",
+          "hard": false,
+          "note": "أي لغة يتعلّمها الشخص إضافةً إلى لغته الأم."
+        },
+        {
+          "en": "as a child",
+          "ar": "في طفولتك / كطفل",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يعني «أثناء مرحلة الطفولة»."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "didn't",
+          "ar": "لم (اختصار did not)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "تحظى / تمتلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من / في",
           "kind": "word",
           "hard": false
         },
         {
           "en": "learning",
-          "ar": "التعلّم",
+          "ar": "تعلّم",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "second",
-          "ar": "ثانٍ / ثانية",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "language",
-          "ar": "لغة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "child",
-          "ar": "طفل",
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -2934,8 +4210,8 @@
       "note": ""
     },
     {
-      "start": 275.31,
-      "end": 285.2,
+      "start": 275.65,
+      "end": 283.56,
       "en": "it's never too late to do yourself a favor and make the linguistic leap from 'Hello' to 'Hola,' 'Bonjour,' or 'Nǐ hǎo.'",
       "ar": "فلم يفت الأوان أبداً لتصنع لنفسك معروفاً وتقفز تلك القفزة اللغوية من «هلو» إلى «أولا» أو «بونجور» أو «ني هاو».",
       "words": [
@@ -2944,7 +4220,7 @@
           "ar": "تصنع لنفسك معروفاً",
           "kind": "slang",
           "hard": true,
-          "arMatch": "لتصنع لنفسك معروفاً"
+          "arMatch": "تصنع لنفسك معروفاً"
         },
         {
           "en": "linguistic leap",
@@ -2954,26 +4230,78 @@
           "arMatch": "القفزة اللغوية"
         },
         {
-          "en": "never",
-          "ar": "أبداً",
+          "en": "never too late",
+          "ar": "لم يفت الأوان أبداً",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير تحفيزي شائع يعني أن الفرصة لا تزال متاحة دائماً للبدء."
+        },
+        {
+          "en": "Nǐ hǎo",
+          "ar": "مرحباً (بالصينية)",
+          "kind": "word",
+          "hard": false,
+          "note": "تحية «مرحباً» باللغة الصينية الماندرين وتُنطق «ني هاو»."
+        },
+        {
+          "en": "it's",
+          "ar": "إنه (اختصار it is)",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "late",
-          "ar": "متأخر",
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "make",
-          "ar": "يجعل / يصنع",
+          "ar": "تقفز / تصنع",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "Hello'",
-          "ar": "مرحباً",
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "'Hello'",
+          "ar": "مرحباً (بالإنجليزية)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Hola",
+          "ar": "مرحباً (بالإسبانية)",
+          "kind": "word",
+          "hard": false,
+          "note": "تحية «مرحباً» بالإسبانية وتُنطق «أولا» مع إسقاط حرف h."
+        },
+        {
+          "en": "Bonjour",
+          "ar": "مرحباً (بالفرنسية)",
+          "kind": "word",
+          "hard": false,
+          "note": "تحية «مرحباً» بالفرنسية وتُنطق «بونجور»."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
           "kind": "word",
           "hard": false
         }
@@ -2981,8 +4309,8 @@
       "note": ""
     },
     {
-      "start": 285.38,
-      "end": 300.0,
+      "start": 283.56,
+      "end": 288.16,
       "en": "Because when it comes to our brains, a little exercise can go a long way.",
       "ar": "لأنه حين يتعلق الأمر بأدمغتنا، فإن القليل من التمرين يُحدث فرقاً كبيراً.",
       "words": [
@@ -2994,14 +4322,28 @@
           "arMatch": "يُحدث فرقاً كبيراً"
         },
         {
+          "en": "when it comes to",
+          "ar": "حين يتعلق الأمر",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع جداً يُستخدم لتحديد الموضوع الذي يدور حوله الحديث."
+        },
+        {
+          "en": "a little",
+          "ar": "القليل من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يُستخدم للدلالة على مقدار بسيط لكنه مؤثر."
+        },
+        {
           "en": "Because",
-          "ar": "لأن",
+          "ar": "لأنه",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "comes",
-          "ar": "يأتي",
+          "en": "our",
+          "ar": "خاصتنا (للملكية)",
           "kind": "word",
           "hard": false
         },
@@ -3012,19 +4354,19 @@
           "hard": false
         },
         {
-          "en": "little",
-          "ar": "قليل / صغير",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "exercise",
           "ar": "تمرين",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false
         }
       ],
-      "note": "تعبير إنجليزي أنيق يُستخدم بكثرة في الخواتيم والنصائح."
+      "note": "go a long way تعبير إنجليزي أنيق يُستخدم بكثرة في الخواتيم والنصائح."
     }
   ]
 }

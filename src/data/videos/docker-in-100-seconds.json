@@ -1,0 +1,3200 @@
+{
+  "id": "docker-in-100-seconds",
+  "order": 52,
+  "title": "Docker in 100 Seconds — Fireship",
+  "category": "technology",
+  "ytId": "Gjnup-PuquQ",
+  "durationSec": 126.46,
+  "summaryAr": "مقدمة سريعة ومكثّفة من قناة Fireship تشرح أداة Docker لتغليف التطبيقات داخل حاويات خفيفة تعمل بموثوقية في أي بيئة، وتقارنها بالأجهزة الافتراضية، ثم تستعرض العناصر الثلاثة الأساسية: ملف Dockerfile، والصورة (Image)، والحاوية (Container) مع أوامر البناء والتشغيل.",
+  "lines": [
+    {
+      "start": 0.32,
+      "end": 3.12,
+      "en": "Docker: a tool that can package software into containers",
+      "ar": "Docker: أداة يمكنها تغليف البرمجيات داخل حاويات",
+      "note": "",
+      "words": [
+        {
+          "en": "package",
+          "ar": "تغليف",
+          "arMatch": "تغليف",
+          "phonetic": "pa-kij",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل يعني حزم أو تغليف البرنامج مع ملفاته."
+        },
+        {
+          "en": "containers",
+          "ar": "حاويات",
+          "arMatch": "حاويات",
+          "phonetic": "kun-tay-nerz",
+          "kind": "word",
+          "hard": true,
+          "note": "بيئات معزولة تشغّل التطبيقات بشكل موحّد."
+        },
+        {
+          "en": "Docker",
+          "ar": "دوكر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "dah-ker",
+          "note": "أداة شهيرة لتغليف التطبيقات وتشغيلها داخل حاويات معزولة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "tool"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "software",
+          "ar": "البرمجيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sawft-wehr"
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 3.12,
+      "end": 5.28,
+      "en": "that run reliably in any environment.",
+      "ar": "تعمل بموثوقية في أي بيئة تشغيل.",
+      "note": "",
+      "words": [
+        {
+          "en": "reliably",
+          "ar": "بموثوقية",
+          "arMatch": "بموثوقية",
+          "phonetic": "ri-ly-uh-blee",
+          "kind": "word",
+          "hard": true,
+          "note": "ظرف يعني بثبات واعتمادية دون أعطال مفاجئة."
+        },
+        {
+          "en": "environment",
+          "ar": "بيئة",
+          "arMatch": "بيئة",
+          "phonetic": "in-vy-run-munt",
+          "kind": "word",
+          "hard": true,
+          "note": "حرف n الأول غالباً ما يختفي في النطق الأمريكي السريع."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "run",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "run",
+          "note": "في البرمجة تعني تشغيل البرنامج أو عمله باستمرار."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 5.28,
+      "end": 7.36,
+      "en": "But what is a container, and why do you need one?",
+      "ar": "لكن ما هي الحاوية، ولماذا تحتاج إليها؟",
+      "note": "do you تندمج في النطق السريع الأمريكي إلى duh-yuh.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "container",
+          "ar": "الحاوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kun-tay-ner",
+          "note": "بيئة معزولة خفيفة تشغّل التطبيق مع كل ما يحتاجه."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد للسؤال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "need"
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false,
+          "note": "ضمير يشير هنا إلى الحاوية (container) لتفادي تكرار الكلمة."
+        }
+      ]
+    },
+    {
+      "start": 7.36,
+      "end": 8.88,
+      "en": "Let's imagine you built an app with COBOL",
+      "ar": "لنتخيل أنك بنيت تطبيقاً بلغة COBOL",
+      "note": "",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "imagine",
+          "ar": "نتخيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ih-ma-jin"
+        },
+        {
+          "en": "you",
+          "ar": "أنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "built",
+          "ar": "بنيت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bilt"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "app",
+          "ar": "تطبيقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ap",
+          "note": "اختصار شائع لكلمة application بمعنى تطبيق برمجي."
+        },
+        {
+          "en": "with",
+          "ar": "بلغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "COBOL",
+          "ar": "لغة كوبول",
+          "kind": "word",
+          "hard": false,
+          "note": "لغة برمجة قديمة شائعة في الأنظمة المصرفية والمؤسسية."
+        }
+      ]
+    },
+    {
+      "start": 8.88,
+      "end": 10.8,
+      "en": "that runs on some weird flavor of Linux.",
+      "ar": "يعمل على توزيعة غريبة من نظام لينكس.",
+      "note": "flavor تعني هنا نسخة أو توزيعة مخصصة من النظام.",
+      "words": [
+        {
+          "en": "flavor",
+          "ar": "توزيعة",
+          "arMatch": "توزيعة",
+          "phonetic": "flay-ver",
+          "kind": "slang",
+          "hard": true,
+          "note": "حرفياً نكهة، وتُستخدم مجازاً لوصف نوع أو نسخة من نظام."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "runs on",
+          "ar": "يعمل على",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير تقني يعني أن البرنامج يعمل فوق نظام تشغيل أو بيئة محددة."
+        },
+        {
+          "en": "some",
+          "ar": "إحدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "weird",
+          "ar": "غريبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "weerd"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Linux",
+          "ar": "لينكس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "lih-nuks",
+          "note": "نظام تشغيل مفتوح المصدر شائع جداً في الخوادم والحاويات."
+        }
+      ]
+    },
+    {
+      "start": 10.8,
+      "end": 12.16,
+      "en": "You want to share this app with your friend,",
+      "ar": "تريد مشاركة هذا التطبيق مع صديقك،",
+      "note": "want to تُختصر غالباً في الكلام الطبيعي إلى wanna.",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "تريد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "share",
+          "ar": "تشارك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "shehr"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "app",
+          "ar": "التطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ap"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "friend",
+          "ar": "صديقك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "frend"
+        }
+      ]
+    },
+    {
+      "start": 12.16,
+      "end": 13.84,
+      "en": "but he has an entirely different system.",
+      "ar": "لكنه يملك نظاماً مختلفاً تماماً.",
+      "note": "",
+      "words": [
+        {
+          "en": "entirely",
+          "ar": "تماماً",
+          "arMatch": "تماماً",
+          "phonetic": "in-ty-er-lee",
+          "kind": "word",
+          "hard": true,
+          "note": "ظرف يعني كلياً أو بشكل كامل."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "يملك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "different",
+          "ar": "مختلفاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "dif-runt"
+        },
+        {
+          "en": "system",
+          "ar": "نظاماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sis-tum",
+          "note": "تشير هنا إلى نظام التشغيل وإعدادات الجهاز."
+        }
+      ]
+    },
+    {
+      "start": 13.84,
+      "end": 15.76,
+      "en": "So the problem becomes: how do we replicate",
+      "ar": "لذا تصبح المشكلة: كيف نستنسخ",
+      "note": "",
+      "words": [
+        {
+          "en": "replicate",
+          "ar": "نستنسخ",
+          "arMatch": "نستنسخ",
+          "phonetic": "rep-luh-kayt",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل يعني استنساخ أو إعادة إنشاء شيء طبق الأصل."
+        },
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "problem",
+          "ar": "المشكلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "prah-blum"
+        },
+        {
+          "en": "becomes",
+          "ar": "تصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bi-kumz"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد للسؤال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 15.76,
+      "end": 17.92,
+      "en": "the environment our software needs on any machine?",
+      "ar": "البيئة التي يحتاجها برنامجنا على أي جهاز؟",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "environment",
+          "ar": "البيئة",
+          "kind": "word",
+          "hard": false,
+          "note": "إعدادات النظام والمكتبات التي يحتاجها البرنامج للعمل."
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "software",
+          "ar": "برنامجنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاجها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "needz"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "machine",
+          "ar": "جهاز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "muh-sheen",
+          "note": "تُستخدم في التقنية للإشارة إلى الحاسوب أو الخادم."
+        }
+      ]
+    },
+    {
+      "start": 17.92,
+      "end": 20.08,
+      "en": "One way to package an app is with a virtual machine,",
+      "ar": "إحدى طرق تغليف التطبيق هي استخدام جهاز افتراضي،",
+      "note": "virtual تبدأ بصوت ڤ وتُنطق ver-choo-wuhl في الأمريكية.",
+      "words": [
+        {
+          "en": "virtual machine",
+          "ar": "جهاز افتراضي",
+          "arMatch": "جهاز افتراضي",
+          "phonetic": "ver-choo-wuhl muh-sheen",
+          "kind": "word",
+          "hard": true,
+          "note": "حاسوب برمجي يُحاكي جهازاً حقيقياً بنظام تشغيل مستقل."
+        },
+        {
+          "en": "One",
+          "ar": "إحدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "way",
+          "ar": "طرق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "package",
+          "ar": "تغليف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "pa-kij",
+          "note": "حزم التطبيق مع ملفاته ليكون جاهزاً للنقل والتشغيل."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "app",
+          "ar": "التطبيق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 20.08,
+      "end": 21.44,
+      "en": "where the hardware is simulated,",
+      "ar": "حيث تتم محاكاة العتاد الصلب،",
+      "note": "simulated تنتهي بصوت did خفيف في النطق الأمريكي.",
+      "words": [
+        {
+          "en": "simulated",
+          "ar": "محاكاة",
+          "arMatch": "محاكاة",
+          "phonetic": "sim-yuh-lay-did",
+          "kind": "word",
+          "hard": true,
+          "note": "تصف شيئاً يُقلَّد برمجياً ليبدو كالحقيقي."
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hardware",
+          "ar": "العتاد الصلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "hard-wehr",
+          "note": "المكونات المادية للحاسوب مثل المعالج والذاكرة والقرص."
+        },
+        {
+          "en": "is",
+          "ar": "تتم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 21.44,
+      "end": 24.16,
+      "en": "then installed with the required OS and dependencies.",
+      "ar": "ثم يُثبَّت عليه نظام التشغيل المطلوب والاعتماديات.",
+      "note": "",
+      "words": [
+        {
+          "en": "dependencies",
+          "ar": "الاعتماديات",
+          "arMatch": "والاعتماديات",
+          "phonetic": "di-pen-dun-seez",
+          "kind": "word",
+          "hard": true,
+          "note": "المكتبات والحزم التي يحتاجها البرنامج ليعمل."
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "installed",
+          "ar": "يُثبَّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "in-stawld"
+        },
+        {
+          "en": "with",
+          "ar": "عليه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "required",
+          "ar": "المطلوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-kwy-erd"
+        },
+        {
+          "en": "OS",
+          "ar": "نظام التشغيل",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار لعبارة Operating System أي نظام التشغيل."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 24.16,
+      "end": 27.12,
+      "en": "This allows us to run multiple apps on the same infrastructure.",
+      "ar": "هذا يتيح لنا تشغيل عدة تطبيقات على البنية التحتية نفسها.",
+      "note": "",
+      "words": [
+        {
+          "en": "infrastructure",
+          "ar": "البنية التحتية",
+          "arMatch": "البنية التحتية",
+          "phonetic": "in-fruh-struk-cher",
+          "kind": "word",
+          "hard": true,
+          "note": "الخوادم والشبكات والأجهزة التي تشغّل الأنظمة."
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "allows",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "uh-lowz"
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "run",
+          "ar": "نشغّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "mul-tuh-puhl"
+        },
+        {
+          "en": "apps",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 27.12,
+      "end": 30.32,
+      "en": "However, because each VM is running its own operating system,",
+      "ar": "لكن لأن كل جهاز افتراضي يشغّل نظام تشغيله الخاص،",
+      "note": "operating يُنطق حرف t فيها بصوت d سريع ah-puh-ray-ding.",
+      "words": [
+        {
+          "en": "operating system",
+          "ar": "نظام تشغيل",
+          "arMatch": "نظام تشغيله",
+          "phonetic": "ah-puh-ray-ding sis-tum",
+          "kind": "word",
+          "hard": true,
+          "note": "النظام الأساسي الذي يدير موارد الحاسوب مثل Linux و Windows."
+        },
+        {
+          "en": "However",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "VM",
+          "ar": "جهاز افتراضي",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار لعبارة Virtual Machine أي الجهاز الافتراضي."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "running",
+          "ar": "يشغّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ruh-ning"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "own",
+          "ar": "المستقل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 30.32,
+      "end": 32.08,
+      "en": "they tend to be bulky and slow.",
+      "ar": "فإنها تميل إلى أن تكون ضخمة وبطيئة.",
+      "note": "",
+      "words": [
+        {
+          "en": "bulky",
+          "ar": "ضخمة وثقيلة",
+          "arMatch": "ضخمة",
+          "phonetic": "bul-kee",
+          "kind": "word",
+          "hard": true,
+          "note": "صفة تصف شيئاً كبيراً وثقيلاً يستهلك موارد كثيرة."
+        },
+        {
+          "en": "they",
+          "ar": "فإنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tend to",
+          "ar": "تميل إلى",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير شائع يُستخدم لوصف سمة غالبة أو متكررة في شيء ما."
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "slow",
+          "ar": "بطيئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sloh"
+        }
+      ]
+    },
+    {
+      "start": 32.08,
+      "end": 34.64,
+      "en": "Now, a Docker container is conceptually very similar",
+      "ar": "الآن، حاوية Docker تشبه من حيث المبدأ إلى حد كبير",
+      "note": "",
+      "words": [
+        {
+          "en": "conceptually",
+          "ar": "من حيث المبدأ",
+          "arMatch": "من حيث المبدأ",
+          "phonetic": "kun-sep-choo-wuh-lee",
+          "kind": "word",
+          "hard": true,
+          "note": "ظرف يعني نظرياً أو من ناحية الفكرة الأساسية."
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Docker container",
+          "ar": "حاوية Docker",
+          "kind": "word",
+          "hard": false,
+          "note": "بيئة تشغيل معزولة وخفيفة ينشئها Docker لتشغيل التطبيق."
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "very",
+          "ar": "إلى حد كبير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "similar",
+          "ar": "مشابهة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sim-uh-ler"
+        }
+      ]
+    },
+    {
+      "start": 34.64,
+      "end": 36.56,
+      "en": "to a VM with one key difference:",
+      "ar": "الجهاز الافتراضي مع فارق جوهري واحد:",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "VM",
+          "ar": "الجهاز الافتراضي",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار لعبارة Virtual Machine أي الجهاز الافتراضي."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "key difference",
+          "ar": "فارق جوهري",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يشير إلى الاختلاف الأساسي والأكثر أهمية بين شيئين."
+        }
+      ]
+    },
+    {
+      "start": 36.56,
+      "end": 40.32,
+      "en": "instead of virtualizing hardware, containers only virtualize the OS.",
+      "ar": "بدلاً من محاكاة العتاد افتراضياً، تحاكي الحاويات نظام التشغيل فقط.",
+      "note": "virtualizing تبدأ بصوت ڤ وتنتهي بصوت zing.",
+      "words": [
+        {
+          "en": "virtualizing",
+          "ar": "المحاكاة الافتراضية",
+          "arMatch": "محاكاة",
+          "phonetic": "ver-choo-wuh-ly-zing",
+          "kind": "word",
+          "hard": true,
+          "note": "إنشاء نسخة افتراضية برمجية من جهاز أو نظام."
+        },
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "kind": "slang",
+          "hard": false,
+          "note": "عبارة ربط تعني عوضاً عن أو بديلاً عن شيء آخر."
+        },
+        {
+          "en": "hardware",
+          "ar": "العتاد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "hard-wehr"
+        },
+        {
+          "en": "containers",
+          "ar": "الحاويات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "virtualize",
+          "ar": "تحاكي افتراضياً",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل تقني يعني إنشاء نسخة برمجية افتراضية من نظام أو مورد."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "OS",
+          "ar": "نظام التشغيل",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار لعبارة Operating System أي نظام التشغيل."
+        }
+      ]
+    },
+    {
+      "start": 40.32,
+      "end": 42.56,
+      "en": "Or in other words, all apps or containers",
+      "ar": "أو بعبارة أخرى، جميع التطبيقات أو الحاويات",
+      "note": "in other words عبارة ربط ممتازة لإعادة الشرح ببساطة.",
+      "words": [
+        {
+          "en": "in other words",
+          "ar": "بعبارة أخرى",
+          "arMatch": "بعبارة أخرى",
+          "phonetic": "in-uh-ther-werdz",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير شائع لتبسيط فكرة أو صياغتها بطريقة أوضح."
+        },
+        {
+          "en": "Or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "apps",
+          "ar": "التطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "aps"
+        },
+        {
+          "en": "containers",
+          "ar": "الحاويات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kun-tay-nerz"
+        }
+      ]
+    },
+    {
+      "start": 42.56,
+      "end": 44,
+      "en": "are run by a single kernel,",
+      "ar": "تعمل بواسطة نواة نظام واحدة،",
+      "note": "",
+      "words": [
+        {
+          "en": "kernel",
+          "ar": "نواة النظام",
+          "arMatch": "نواة",
+          "phonetic": "ker-nuhl",
+          "kind": "word",
+          "hard": true,
+          "note": "القلب الأساسي لنظام التشغيل الذي يتواصل مع العتاد."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "run",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "single",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sing-guhl"
+        }
+      ]
+    },
+    {
+      "start": 44,
+      "end": 46.72,
+      "en": "and this makes almost everything faster and more efficient.",
+      "ar": "وهذا يجعل كل شيء تقريباً أسرع وأكثر كفاءة.",
+      "note": "",
+      "words": [
+        {
+          "en": "efficient",
+          "ar": "كفاءة",
+          "arMatch": "كفاءة",
+          "phonetic": "ih-fish-unt",
+          "kind": "word",
+          "hard": true,
+          "note": "المقطع ci يُنطق sh، وتصف أداءً عالياً بأقل موارد."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "almost",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "awl-mohst"
+        },
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "fas-ter"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 46.72,
+      "end": 49.68,
+      "en": "There are three fundamental elements in the universe of Docker:",
+      "ar": "هناك ثلاثة عناصر أساسية في عالم Docker:",
+      "note": "",
+      "words": [
+        {
+          "en": "fundamental",
+          "ar": "أساسية",
+          "arMatch": "أساسية",
+          "phonetic": "fun-duh-men-tuhl",
+          "kind": "word",
+          "hard": true,
+          "note": "صفة تعني جوهري أو أساسي يُبنى عليه كل شيء."
+        },
+        {
+          "en": "There are",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير وجودي شائع يعني يوجد أو هناك للجمع."
+        },
+        {
+          "en": "three",
+          "ar": "ثلاثة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "elements",
+          "ar": "عناصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "eh-luh-munts"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "universe",
+          "ar": "عالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yoo-nuh-vers",
+          "note": "حرفياً الكون، وتُستخدم هنا مجازاً لوصف منظومة Docker."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Docker",
+          "ar": "دوكر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 49.68,
+      "end": 52.64,
+      "en": "the Dockerfile, the image, and the container.",
+      "ar": "ملف Dockerfile، والصورة، والحاوية.",
+      "note": "",
+      "words": [
+        {
+          "en": "Dockerfile",
+          "ar": "ملف Dockerfile",
+          "arMatch": "Dockerfile",
+          "phonetic": "dah-ker-fyl",
+          "kind": "word",
+          "hard": true,
+          "note": "ملف نصي يحتوي على تعليمات بناء صورة Docker."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "image",
+          "ar": "الصورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ih-mij",
+          "note": "في Docker تعني القالب الثابت الجاهز الذي تُنشأ منه الحاويات."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "container",
+          "ar": "الحاوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kun-tay-ner",
+          "note": "النسخة الحيّة قيد التشغيل التي تُنشأ من الصورة."
+        }
+      ]
+    },
+    {
+      "start": 52.64,
+      "end": 55.36,
+      "en": "The Dockerfile is like DNA: it's just code",
+      "ar": "ملف Dockerfile يشبه الحمض النووي: إنه مجرد كود",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Dockerfile",
+          "ar": "ملف Dockerfile",
+          "kind": "word",
+          "hard": false,
+          "note": "ملف نصي يحتوي على تعليمات بناء صورة Docker خطوة بخطوة."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "يشبه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "DNA",
+          "ar": "الحمض النووي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "dee-en-ay",
+          "note": "اختصار يُستخدم هنا للتشبيه بالشيفرة الوراثية التي تحدد بنية الصورة."
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "code",
+          "ar": "كود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kohd"
+        }
+      ]
+    },
+    {
+      "start": 55.36,
+      "end": 57.76,
+      "en": "that tells Docker how to build an image,",
+      "ar": "يُخبر Docker بكيفية بناء صورة،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tells",
+          "ar": "يُخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "telz"
+        },
+        {
+          "en": "Docker",
+          "ar": "دوكر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bild",
+          "note": "في البرمجة تعني تجميع الملفات وتوليد الصورة الجاهزة."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "image",
+          "ar": "صورة",
+          "kind": "word",
+          "hard": false,
+          "note": "قالب Docker الذي يجمع التطبيق واعتمادياته."
+        }
+      ]
+    },
+    {
+      "start": 57.76,
+      "end": 60.08,
+      "en": "which itself is a snapshot of your software",
+      "ar": "وهي بحد ذاتها لقطة كاملة لبرنامجك",
+      "note": "",
+      "words": [
+        {
+          "en": "snapshot",
+          "ar": "لقطة كاملة",
+          "arMatch": "لقطة",
+          "phonetic": "snap-shaht",
+          "kind": "word",
+          "hard": true,
+          "note": "نسخة محفوظة لحالة النظام والملفات في لحظة معينة."
+        },
+        {
+          "en": "which",
+          "ar": "وهي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "itself",
+          "ar": "بحد ذاتها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "software",
+          "ar": "برنامجك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sawft-wehr"
+        }
+      ]
+    },
+    {
+      "start": 60.08,
+      "end": 63.2,
+      "en": "along with all of its dependencies down to the operating system level.",
+      "ar": "مع جميع اعتمادياته وصولاً إلى مستوى نظام التشغيل.",
+      "note": "down to تعني هنا حتى أدق التفاصيل أو أدنى مستوى.",
+      "words": [
+        {
+          "en": "down to",
+          "ar": "وصولاً إلى",
+          "arMatch": "وصولاً إلى",
+          "phonetic": "down-tuh",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير يوضح شمول الشيء حتى أدق مستوى فيه."
+        },
+        {
+          "en": "along with",
+          "ar": "مع",
+          "kind": "slang",
+          "hard": false,
+          "note": "عبارة ربط تعني إلى جانب أو برفقة شيء آخر."
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة به",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dependencies",
+          "ar": "اعتمادياته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "di-pen-dun-seez",
+          "note": "المكتبات والحزم التي يعتمد عليها البرنامج ليعمل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "operating system",
+          "ar": "نظام التشغيل",
+          "kind": "word",
+          "hard": false,
+          "note": "النظام الأساسي الذي يدير موارد الجهاز مثل لينكس وويندوز."
+        },
+        {
+          "en": "level",
+          "ar": "مستوى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "leh-vuhl"
+        }
+      ]
+    },
+    {
+      "start": 63.2,
+      "end": 65.28,
+      "en": "The image is immutable, and it can be used",
+      "ar": "الصورة غير قابلة للتعديل، ويمكن استخدامها",
+      "note": "immutable يُنطق حرف t فيها بصوت d سريع ih-myoo-duh-buhl.",
+      "words": [
+        {
+          "en": "immutable",
+          "ar": "غير قابلة للتعديل",
+          "arMatch": "غير قابلة للتعديل",
+          "phonetic": "ih-myoo-duh-buhl",
+          "kind": "word",
+          "hard": true,
+          "note": "مصطلح برمجي يعني ثابت لا يتغير بعد إنشائه."
+        },
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "image",
+          "ar": "الصورة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "used",
+          "ar": "مستخدمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yoozd"
+        }
+      ]
+    },
+    {
+      "start": 65.28,
+      "end": 67.04,
+      "en": "to spin up multiple containers, which is",
+      "ar": "لإطلاق عدة حاويات، وهو ما يمثّل",
+      "note": "spin up فعل مركب تقني شائع يعني تشغيل خادم أو حاوية بسرعة.",
+      "words": [
+        {
+          "en": "spin up",
+          "ar": "إطلاق وتشغيل",
+          "arMatch": "لإطلاق",
+          "phonetic": "spin-up",
+          "kind": "slang",
+          "hard": true,
+          "note": "مصطلح تقني دارج يعني تشغيل خادم أو حاوية بسرعة."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "mul-tuh-puhl"
+        },
+        {
+          "en": "containers",
+          "ar": "حاويات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "which",
+          "ar": "وهو ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يمثّل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 67.04,
+      "end": 69.36,
+      "en": "your actual software running in the real world.",
+      "ar": "برنامجك الفعلي وهو يعمل في العالم الحقيقي.",
+      "note": "",
+      "words": [
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actual",
+          "ar": "الفعلي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ak-choo-wuhl"
+        },
+        {
+          "en": "software",
+          "ar": "برنامجك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "running",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "real world",
+          "ar": "العالم الحقيقي",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يشير إلى بيئة التشغيل الفعلية في الواقع لا مجرد التجربة."
+        }
+      ]
+    },
+    {
+      "start": 69.36,
+      "end": 71.52,
+      "en": "Create a Dockerfile and use FROM to start",
+      "ar": "أنشئ ملف Dockerfile واستخدم أمر FROM لتبدأ",
+      "note": "",
+      "words": [
+        {
+          "en": "Create",
+          "ar": "أنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kree-ayt"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Dockerfile",
+          "ar": "ملف Dockerfile",
+          "kind": "word",
+          "hard": false,
+          "note": "الملف الذي تُكتب فيه خطوات بناء صورة Docker."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "FROM",
+          "ar": "أمر FROM",
+          "kind": "word",
+          "hard": false,
+          "note": "تعليمة في Dockerfile تحدد الصورة الأساسية التي يبدأ منها البناء."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "start",
+          "ar": "تبدأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "start"
+        }
+      ]
+    },
+    {
+      "start": 71.52,
+      "end": 73.6,
+      "en": "from an existing template like Ubuntu.",
+      "ar": "من قالب موجود مسبقاً مثل أوبونتو.",
+      "note": "",
+      "words": [
+        {
+          "en": "template",
+          "ar": "قالب",
+          "arMatch": "قالب",
+          "phonetic": "tem-plut",
+          "kind": "word",
+          "hard": true,
+          "note": "نموذج جاهز يُبنى عليه المشروع لتوفير الوقت."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "existing",
+          "ar": "موجود مسبقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ig-zis-ting"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Ubuntu",
+          "ar": "أوبونتو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "oo-boon-too",
+          "note": "إحدى أشهر توزيعات نظام لينكس المستخدمة في الخوادم والحاويات."
+        }
+      ]
+    },
+    {
+      "start": 73.6,
+      "end": 75.84,
+      "en": "This base image gets pulled down from the cloud,",
+      "ar": "تُنزَّل هذه الصورة الأساسية من السحابة،",
+      "note": "pulled down تعني في البرمجة تحميل الملف أو الصورة من الخادم.",
+      "words": [
+        {
+          "en": "pulled down",
+          "ar": "تُنزَّل",
+          "arMatch": "تُنزَّل",
+          "phonetic": "poold-down",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير تقني يعني سحب أو تنزيل صورة من مستودع سحابي."
+        },
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "base image",
+          "ar": "الصورة الأساسية",
+          "kind": "word",
+          "hard": false,
+          "note": "صورة أولية جاهزة يُبنى فوقها تطبيقك داخل Dockerfile."
+        },
+        {
+          "en": "gets",
+          "ar": "تُصبح",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم هنا لبناء صيغة المبني للمجهول بأسلوب طبيعي وسلس."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cloud",
+          "ar": "السحابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "klowd",
+          "note": "الخوادم البعيدة المتصلة بالإنترنت التي تستضيف الصور والخدمات."
+        }
+      ]
+    },
+    {
+      "start": 75.84,
+      "end": 77.6,
+      "en": "and you can also upload your own images",
+      "ar": "ويمكنك أيضاً رفع صورك الخاصة",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "upload",
+          "ar": "رفع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "up-lohd"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "own",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "images",
+          "ar": "صورك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ih-muh-jiz"
+        }
+      ]
+    },
+    {
+      "start": 77.6,
+      "end": 79.76,
+      "en": "to a variety of different Docker registries.",
+      "ar": "إلى مجموعة متنوعة من سجلات Docker المختلفة.",
+      "note": "variety تبدأ بصوت ڤ وتنتهي بصوت dee الأمريكي.",
+      "words": [
+        {
+          "en": "registries",
+          "ar": "سجلات",
+          "arMatch": "سجلات",
+          "phonetic": "reh-jis-treez",
+          "kind": "word",
+          "hard": true,
+          "note": "مستودعات سحابية لحفظ ومشاركة صور Docker."
+        },
+        {
+          "en": "variety",
+          "ar": "مجموعة متنوعة",
+          "arMatch": "مجموعة متنوعة",
+          "phonetic": "vuh-ry-uh-dee",
+          "kind": "word",
+          "hard": true,
+          "note": "اسم يعني تنوّع أو تشكيلة واسعة من الخيارات."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "different",
+          "ar": "المختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "dif-runt"
+        },
+        {
+          "en": "Docker",
+          "ar": "دوكر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 79.76,
+      "end": 81.28,
+      "en": "From there, you might want to use RUN",
+      "ar": "بعد ذلك، قد ترغب في استخدام أمر RUN",
+      "note": "From there تعني في الشرح الخطوة التالية أو بعد ذلك.",
+      "words": [
+        {
+          "en": "From there",
+          "ar": "بعد ذلك",
+          "arMatch": "بعد ذلك",
+          "phonetic": "frum-thehr",
+          "kind": "slang",
+          "hard": true,
+          "note": "عبارة انتقالية شائعة تعني انطلاقاً من هذه الخطوة."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "ترغب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "yooz"
+        },
+        {
+          "en": "RUN",
+          "ar": "أمر RUN",
+          "kind": "word",
+          "hard": false,
+          "note": "تعليمة في Dockerfile تنفّذ أوامر داخل الصورة أثناء عملية البناء."
+        }
+      ]
+    },
+    {
+      "start": 81.28,
+      "end": 84.4,
+      "en": "to run a terminal command that installs dependencies into your image.",
+      "ar": "لتشغيل أمر طرفي يثبّت الاعتماديات داخل صورتك.",
+      "note": "",
+      "words": [
+        {
+          "en": "terminal",
+          "ar": "طرفي",
+          "arMatch": "طرفي",
+          "phonetic": "ter-muh-nuhl",
+          "kind": "word",
+          "hard": true,
+          "note": "واجهة سطر الأوامر التي يكتب فيها المطور أوامره."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "run",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "command",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kuh-mand"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "installs",
+          "ar": "يثبّت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "in-stawlz"
+        },
+        {
+          "en": "dependencies",
+          "ar": "الاعتماديات",
+          "kind": "word",
+          "hard": false,
+          "note": "الحزم والمكتبات التي يحتاجها التطبيق ليعمل."
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "image",
+          "ar": "صورتك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 84.4,
+      "end": 87.2,
+      "en": "You can set environment variables and do all kinds of other stuff.",
+      "ar": "يمكنك ضبط متغيرات البيئة والقيام بشتى أنواع الأمور الأخرى.",
+      "note": "all kinds of other stuff أسلوب عفوي يعني أشياء أخرى كثيرة.",
+      "words": [
+        {
+          "en": "variables",
+          "ar": "متغيرات",
+          "arMatch": "متغيرات",
+          "phonetic": "veh-ree-uh-buhlz",
+          "kind": "word",
+          "hard": true,
+          "note": "قيم قابلة للتغيير تخزّن إعدادات التطبيق كالمفاتيح."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "set",
+          "ar": "ضبط",
+          "kind": "word",
+          "hard": false,
+          "note": "تعني في البرمجة تعيين قيمة لإعداد أو متغير."
+        },
+        {
+          "en": "environment",
+          "ar": "البيئة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all kinds of",
+          "ar": "شتى أنواع",
+          "kind": "slang",
+          "hard": false,
+          "note": "عبارة شائعة تعني أنواعاً متعددة ومختلفة من الأشياء."
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stuff",
+          "ar": "أمور",
+          "kind": "slang",
+          "hard": false,
+          "phonetic": "stuf",
+          "note": "كلمة غير رسمية شائعة جداً بمعنى أشياء أو مهام متنوعة."
+        }
+      ]
+    },
+    {
+      "start": 87.2,
+      "end": 89.36,
+      "en": "Then the last thing you'll do is set a default command",
+      "ar": "ثم آخر ما ستفعله هو تعيين أمر افتراضي",
+      "note": "",
+      "words": [
+        {
+          "en": "default",
+          "ar": "افتراضي",
+          "arMatch": "افتراضي",
+          "phonetic": "di-fawlt",
+          "kind": "word",
+          "hard": true,
+          "note": "الإعداد التلقائي الذي يعمل ما لم يغيّره المستخدم."
+        },
+        {
+          "en": "Then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "last",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "last"
+        },
+        {
+          "en": "thing",
+          "ar": "شيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "thing"
+        },
+        {
+          "en": "you'll",
+          "ar": "ستفعله",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "تفعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "set",
+          "ar": "تعيين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "command",
+          "ar": "أمر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 89.36,
+      "end": 91.44,
+      "en": "that's executed when you start up a container.",
+      "ar": "يُنفَّذ عند تشغيل الحاوية.",
+      "note": "executed تنتهي بصوت did خفيف في الأمريكية.",
+      "words": [
+        {
+          "en": "executed",
+          "ar": "يُنفَّذ",
+          "arMatch": "يُنفَّذ",
+          "phonetic": "ek-suh-kyoo-did",
+          "kind": "word",
+          "hard": true,
+          "note": "في البرمجة تعني تنفيذ أمر أو تشغيل كود."
+        },
+        {
+          "en": "start up",
+          "ar": "تشغيل",
+          "arMatch": "تشغيل",
+          "phonetic": "star-dup",
+          "kind": "slang",
+          "hard": true,
+          "note": "فعل مركب يعني إقلاع أو بدء تشغيل برنامج أو نظام."
+        },
+        {
+          "en": "that's",
+          "ar": "الذي يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "container",
+          "ar": "الحاوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kun-tay-ner"
+        }
+      ]
+    },
+    {
+      "start": 91.44,
+      "end": 93.12,
+      "en": "And now we can create the image file",
+      "ar": "والآن يمكننا إنشاء ملف الصورة",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kree-ayt"
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "image file",
+          "ar": "ملف الصورة",
+          "kind": "word",
+          "hard": false,
+          "note": "ملف صورة Docker الجاهز الناتج عن تنفيذ تعليمات Dockerfile."
+        }
+      ]
+    },
+    {
+      "start": 93.12,
+      "end": 94.88,
+      "en": "by running the docker build command.",
+      "ar": "عن طريق تشغيل الأمر docker build.",
+      "note": "",
+      "words": [
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "running",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ruh-ning"
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "docker build",
+          "ar": "أمر docker build",
+          "kind": "word",
+          "hard": false,
+          "note": "أمر في سطر الأوامر يقرأ ملف Dockerfile ويبني منه صورة Docker."
+        },
+        {
+          "en": "command",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kuh-mand"
+        }
+      ]
+    },
+    {
+      "start": 94.88,
+      "end": 96.64,
+      "en": "It goes through each step in our Dockerfile",
+      "ar": "يمرّ بكل خطوة داخل ملف Dockerfile لدينا",
+      "note": "goes through فعل مركب يعني يستعرض أو ينفّذ خطوة بخطوة.",
+      "words": [
+        {
+          "en": "goes through",
+          "ar": "يمرّ على",
+          "arMatch": "يمرّ",
+          "phonetic": "gohz-throo",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير يعني المرور على خطوات متتالية بالترتيب."
+        },
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "step",
+          "ar": "خطوة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "step"
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Dockerfile",
+          "ar": "ملف Dockerfile",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 96.64,
+      "end": 98.64,
+      "en": "to build the image layer by layer.",
+      "ar": "لبناء الصورة طبقةً تلو الأخرى.",
+      "note": "",
+      "words": [
+        {
+          "en": "layer",
+          "ar": "طبقة",
+          "arMatch": "طبقةً",
+          "phonetic": "lay-er",
+          "kind": "word",
+          "hard": true,
+          "note": "كل خطوة في Docker تضيف طبقة مستقلة قابلة للتخزين."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bild"
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "image",
+          "ar": "الصورة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "تلو",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم في عبارة layer by layer بمعنى واحدة تلو الأخرى."
+        }
+      ]
+    },
+    {
+      "start": 98.64,
+      "end": 100.24,
+      "en": "We can then bring this image to life",
+      "ar": "يمكننا بعدها بثّ الحياة في هذه الصورة",
+      "note": "bring to life تعبير مجازي يعني تحويل الفكرة أو القالب لواقع.",
+      "words": [
+        {
+          "en": "to life",
+          "ar": "إلى الحياة",
+          "arMatch": "الحياة",
+          "phonetic": "tuh-lyf",
+          "kind": "slang",
+          "hard": true,
+          "note": "تأتي مع bring بمعنى تحويل القالب الساكن إلى تطبيق حيّ."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "then",
+          "ar": "بعدها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bring",
+          "ar": "بثّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "bring",
+          "note": "تأتي مع to life بمعنى إحياء الشيء وتحويله من قالب ساكن إلى تطبيق يعمل."
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "image",
+          "ar": "الصورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ih-mij"
+        }
+      ]
+    },
+    {
+      "start": 100.24,
+      "end": 102.56,
+      "en": "as a container with the docker run command.",
+      "ar": "كحاوية باستخدام الأمر docker run.",
+      "note": "",
+      "words": [
+        {
+          "en": "as",
+          "ar": "بصفتها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "container",
+          "ar": "حاوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kun-tay-ner"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "docker run",
+          "ar": "أمر docker run",
+          "kind": "word",
+          "hard": false,
+          "note": "أمر في سطر الأوامر يُطلق حاوية جديدة قيد التشغيل انطلاقاً من صورة."
+        },
+        {
+          "en": "command",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kuh-mand"
+        }
+      ]
+    },
+    {
+      "start": 102.56,
+      "end": 104.72,
+      "en": "As your app demands more resources, you can run it",
+      "ar": "ومع تزايد حاجة تطبيقك للموارد، يمكنك تشغيله",
+      "note": "",
+      "words": [
+        {
+          "en": "demands",
+          "ar": "يتطلب",
+          "arMatch": "حاجة",
+          "phonetic": "di-mandz",
+          "kind": "word",
+          "hard": true,
+          "note": "فعل يعني يطلب بإلحاح أو يحتاج قدراً أكبر."
+        },
+        {
+          "en": "resources",
+          "ar": "للموارد",
+          "arMatch": "للموارد",
+          "phonetic": "ree-sor-siz",
+          "kind": "word",
+          "hard": true,
+          "note": "المعالج والذاكرة والتخزين التي يستهلكها التطبيق."
+        },
+        {
+          "en": "As",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم هنا للربط الزمني بمعنى بينما أو مع تزايد شيء ما."
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "app",
+          "ar": "تطبيقك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ap"
+        },
+        {
+          "en": "more",
+          "ar": "المزيد من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "run",
+          "ar": "تشغيله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "run"
+        },
+        {
+          "en": "it",
+          "ar": "إياه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 104.72,
+      "end": 109.28,
+      "en": "on multiple machines, multiple clouds, on-prem, or wherever you want, reliably.",
+      "ar": "على عدة أجهزة، أو سحابات متعددة، أو خوادم محلية، أو أينما شئت بموثوقية.",
+      "note": "on-prem اختصار تقني شائع لعبارة on-premises أي خوادم محلية.",
+      "words": [
+        {
+          "en": "on-prem",
+          "ar": "خوادم محلية",
+          "arMatch": "خوادم محلية",
+          "phonetic": "ahn-prem",
+          "kind": "slang",
+          "hard": true,
+          "note": "اختصار شائع يعني تشغيل الأنظمة على خوادم الشركة الخاصة."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "machines",
+          "ar": "أجهزة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "muh-sheenz",
+          "note": "تُستخدم هنا بمعنى خوادم أو حواسيب."
+        },
+        {
+          "en": "clouds",
+          "ar": "سحابات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "klowdz",
+          "note": "مزوّدو الحوسبة السحابية مثل AWS و Google Cloud."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wherever",
+          "ar": "أينما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "want",
+          "ar": "شئت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reliably",
+          "ar": "بموثوقية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ri-ly-uh-blee"
+        }
+      ]
+    },
+    {
+      "start": 109.28,
+      "end": 111.36,
+      "en": "This has been Docker in 100 Seconds.",
+      "ar": "كان هذا شرح Docker في 100 ثانية.",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has been",
+          "ar": "كان هذا",
+          "kind": "word",
+          "hard": false,
+          "note": "صيغة ختامية شائعة في نهاية الفيديوهات والعروض التقديمية."
+        },
+        {
+          "en": "Docker",
+          "ar": "دوكر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "dah-ker"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "100",
+          "ar": "مئة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Seconds",
+          "ar": "ثانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "seh-kundz"
+        }
+      ]
+    },
+    {
+      "start": 111.36,
+      "end": 113.6,
+      "en": "If you enjoyed it, make sure to like and subscribe,",
+      "ar": "إذا أعجبك الفيديو، احرص على الإعجاب والاشتراك،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "enjoyed",
+          "ar": "أعجبك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "in-joyd"
+        },
+        {
+          "en": "it",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make sure",
+          "ar": "احرص على",
+          "kind": "slang",
+          "hard": false,
+          "note": "تعبير شائع يعني تأكد من فعل شيء أو لا تنسَ فعله."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "الإعجاب",
+          "kind": "word",
+          "hard": false,
+          "note": "الضغط على زر الإعجاب في يوتيوب."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "subscribe",
+          "ar": "الاشتراك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "sub-skryb"
+        }
+      ]
+    },
+    {
+      "start": 113.6,
+      "end": 116.64,
+      "en": "and stay tuned for more Docker content coming to this channel soon.",
+      "ar": "وترقّب المزيد من محتوى Docker القادم إلى هذه القناة قريباً.",
+      "note": "stay tuned تعبير شائع في الإعلام يعني ابقَ متابعاً ومترقباً.",
+      "words": [
+        {
+          "en": "stay tuned",
+          "ar": "ترقّب",
+          "arMatch": "وترقّب",
+          "phonetic": "stay-toond",
+          "kind": "slang",
+          "hard": true,
+          "note": "تعبير إعلامي شهير يعني ابقَ على تواصل لمتابعة الجديد."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "المزيد من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Docker",
+          "ar": "دوكر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "content",
+          "ar": "محتوى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "kahn-tent"
+        },
+        {
+          "en": "coming",
+          "ar": "القادم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "channel",
+          "ar": "القناة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "cha-nuhl"
+        },
+        {
+          "en": "soon",
+          "ar": "قريباً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 116.64,
+      "end": 125.85,
+      "en": "Thanks for watching, and I will see you in the next one.",
+      "ar": "شكراً للمشاهدة، وأراك في الفيديو القادم.",
+      "note": "",
+      "words": [
+        {
+          "en": "Thanks",
+          "ar": "شكراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "watching",
+          "ar": "المشاهدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "wah-ching"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "أرى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أراك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "next one",
+          "ar": "الفيديو القادم",
+          "kind": "slang",
+          "hard": false,
+          "note": "عبارة ختامية شائعة في يوتيوب تشير إلى الحلقة أو الفيديو التالي."
+        }
+      ]
+    }
+  ],
+  "titleAr": "Docker في 100 ثانية — فايرشيب",
+  "credit": "Fireship"
+}

@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { CURATED } from '../data/videos.js'
-import { MUSIC_TRACKS } from '../data/music.js'
+import { VIDEOS_INDEX as CURATED } from 'virtual:sayit-videos-index'
+import { MUSIC_INDEX as MUSIC_TRACKS } from 'virtual:sayit-music-index'
 import { SERIES_EPISODES } from '../data/series.js'
-import { findWordBySlug, speakWord } from '../data/vocabulary.js'
+import { findMiniWordBySlug as findWordBySlug } from 'virtual:sayit-vocab-mini'
+import { speakWord } from '../lib/speech.js'
 import './MyWords.css'
 
 const WORDS_KEY = 'sayit-my-words'
@@ -15,6 +16,7 @@ const SOURCE_TABS = [
   { id: 'music', label: 'Music' },
   { id: 'series', label: 'Series' },
   { id: 'vocabulary', label: 'Vocabulary', optional: true },
+  { id: 'expressions', label: 'Expressions', optional: true },
 ]
 
 const SOURCE_META = {
@@ -23,6 +25,7 @@ const SOURCE_META = {
   music: { label: 'Music', cls: 'music' },
   series: { label: 'Series', cls: 'series' },
   vocabulary: { label: 'Vocabulary', cls: 'vocabulary' },
+  expressions: { label: 'Expressions', cls: 'expressions' },
 }
 
 function loadWords() {
@@ -37,6 +40,7 @@ function loadWords() {
 function saveWords(list) {
   try {
     localStorage.setItem(WORDS_KEY, JSON.stringify(list))
+    window.dispatchEvent(new Event('sayit:words'))
   } catch {
     /* ignore */
   }
@@ -141,7 +145,7 @@ export default function MyWords() {
   )
 
   const counts = useMemo(() => {
-    const m = { all: enriched.length, reading: 0, shadowing: 0, music: 0, series: 0, vocabulary: 0 }
+    const m = { all: enriched.length, reading: 0, shadowing: 0, music: 0, series: 0, vocabulary: 0, expressions: 0 }
     enriched.forEach((item) => {
       if (m[item.src] != null) m[item.src] += 1
     })
@@ -225,7 +229,7 @@ export default function MyWords() {
       <header className="page-head fade-up mw-head">
         <img className="mw-mascot" src="/images/mascot-notebook.png" alt="" draggable="false" />
         <div className="label">your personal word bank</div>
-        <h1 className="title-xl">My Words</h1>
+        <h1 className="title-xl">My <em>Words</em></h1>
         <p className="ar-sub" dir="rtl">
           كل الكلمات التي حفظتها من القراءة، الفيديوهات، الأغاني، والمسلسلات في مكان واحد — مع نطقها وجملتها الأصلية ومراجعة سريعة.
         </p>
@@ -525,6 +529,13 @@ export default function MyWords() {
                                 to={w.storyId ? `/reading?id=${encodeURIComponent(w.storyId)}` : '/reading'}
                               >
                                 {w.storyId ? 'Open Story →' : 'Reading Room →'}
+                              </Link>
+                            ) : src === 'expressions' ? (
+                              <Link
+                                className="mw-pill ghost"
+                                to={w.expSlug ? `/expressions?open=${encodeURIComponent(w.expSlug)}` : '/expressions'}
+                              >
+                                {w.expSlug ? 'Open Expression →' : 'Expressions →'}
                               </Link>
                             ) : null}
 

@@ -1,0 +1,5783 @@
+{
+  "id": "how-crispr-lets-you-edit-dna",
+  "order": 276,
+  "ytId": "6tw_JVz_IEc",
+  "title": "How CRISPR Lets You Edit DNA",
+  "titleAr": "كيف تتيح لك تقنية كريسبر تعديل الحمض النووي؟",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed (Andrea M. Henle)",
+  "category": "biology",
+  "level": "hard",
+  "difficulty": "متقدم",
+  "duration": "5:29",
+  "durationSec": 329,
+  "description": "تشرح أندريا هينلي في هذا الدرس العلمي من TED-Ed كيف نشأت تقنية كريسبر أصلاً كجهاز مناعي طبيعي لدى البكتيريا لمحاربة الفيروسات، وكيف طوّعها العلماء باستخدام إنزيم كاس 9 والحمض النووي الريبوزي الموجّه لتعديل الجينات بدقة عالية، مع استعراض آليات الإصلاح الخلوي والتطبيقات الطبية والزراعية والتساؤلات الأخلاقية المرتبطة بها.",
+  "summaryAr": "يوضّح الفيديو الأصل البكتيري لنظام كريسبر وآلية عمله كمقص جزيئي بمساعدة بروتين كاس 9، ويشرح كيف يوجّهه العلماء لتعديل الجينات أو إصلاحها عبر قالب حمض نووي سليم، مع مناقشة آفاقه في علاج الأمراض الوراثية والأسئلة الأخلاقية التي يثيرها.",
+  "thumbnail": "https://i.ytimg.com/vi/6tw_JVz_IEc/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان المصطلحات الأساسية في علم الوراثة والتقنية الحيوية مثل gene editing وmolecular scissors وguide RNA وtemplate DNA وgenome",
+    "تعلّم الأفعال المركّبة الشائعة في الشرح العلمي مثل strung together وchop up وcut out وlatching onto وfigured out وturned off",
+    "فهم التعبيرات الاصطلاحية الدقيقة في الخطاب الأكاديمي مثل in record time وin the case of وprone to وup to us وcourse forward",
+    "التدرّب على نطق وربط الجمل العلمية الطويلة بإيقاع طبيعي ومتماسك في دروس TED-Ed"
+  ],
+  "keyPhrases": [
+    {
+      "en": "in record time",
+      "ar": "في وقت قياسي",
+      "example": "Scientists can change an organism's fundamental features in record time.",
+      "phonetic": "إن ريكورد تايم"
+    },
+    {
+      "en": "molecular scissors",
+      "ar": "مقص جزيئي",
+      "example": "Cas proteins chop up DNA like molecular scissors.",
+      "phonetic": "مولِكيولَر سيزَرز"
+    },
+    {
+      "en": "latching onto",
+      "ar": "تتشبّث",
+      "example": "The resulting complexes act like scouts, latching onto free-floating genetic material.",
+      "phonetic": "لاتشِنگ أونتو"
+    },
+    {
+      "en": "figured out",
+      "ar": "اكتشفوا كيفية",
+      "example": "In 2012, scientists figured out how to hijack CRISPR.",
+      "phonetic": "فيگيَرد آوت"
+    },
+    {
+      "en": "prone to",
+      "ar": "كثيرة التعرّض",
+      "example": "This type of repair process is prone to mistakes.",
+      "phonetic": "برون تو"
+    },
+    {
+      "en": "turned off",
+      "ar": "معطّل",
+      "example": "The resulting gene is often unusable and turned off.",
+      "phonetic": "تيرند أوف"
+    },
+    {
+      "en": "up to us",
+      "ar": "الأمر متروك لنا",
+      "example": "It's up to us to decide the best course forward.",
+      "phonetic": "أب تو أس"
+    },
+    {
+      "en": "course forward",
+      "ar": "المسار المستقبلي",
+      "example": "It's up to us to decide the best course forward.",
+      "phonetic": "كورس فوروارد"
+    }
+  ],
+  "connected": [
+    {
+      "en": "chop up → cho-pup",
+      "ar": "وصل صوت p في نهاية chop مباشرة مع بداية up دون توقّف.",
+      "written": "chop up",
+      "spoken": "cho-pup",
+      "phonetic": "تشو-باب",
+      "noteAr": "وصل صوت p في نهاية chop مباشرة مع بداية up دون توقّف."
+    },
+    {
+      "en": "cut out → kuh-dout",
+      "ar": "تحوّل حرف t بين صوتَي علّة إلى نطق سريع قريب من الدال الخفيفة في الإنجليزية الأمريكية.",
+      "written": "cut out",
+      "spoken": "kuh-dout",
+      "phonetic": "كا-داوت",
+      "noteAr": "تحوّل حرف t بين صوتَي علّة إلى نطق سريع قريب من الدال الخفيفة في الإنجليزية الأمريكية."
+    },
+    {
+      "en": "figured out → fig-yerd-out",
+      "ar": "ربط صوت d في نهاية figured مباشرة مع بداية out بسلاسة.",
+      "written": "figured out",
+      "spoken": "fig-yerd-out",
+      "phonetic": "فيگيَرد-آوت",
+      "noteAr": "ربط صوت d في نهاية figured مباشرة مع بداية out بسلاسة."
+    },
+    {
+      "en": "turned off → turnd-off",
+      "ar": "انسياب صوت d في نهاية turned إلى بداية off كوحدة نطقية واحدة.",
+      "written": "turned off",
+      "spoken": "turnd-off",
+      "phonetic": "تيرند-أوف",
+      "noteAr": "انسياب صوت d في نهاية turned إلى بداية off كوحدة نطقية واحدة."
+    },
+    {
+      "en": "heads into → hed-zinto",
+      "ar": "وصل صوت z في نهاية heads مباشرة مع بداية into في دفقة واحدة.",
+      "written": "heads into",
+      "spoken": "hed-zinto",
+      "phonetic": "هيد-زينتو",
+      "noteAr": "وصل صوت z في نهاية heads مباشرة مع بداية into في دفقة واحدة."
+    }
+  ],
+  "tags": [
+    "crispr",
+    "dna",
+    "gene-editing",
+    "biology",
+    "genetics",
+    "biotechnology"
+  ],
+  "lines": [
+    {
+      "start": 5.98,
+      "end": 10.64,
+      "en": "From the smallest single-celled organism to the largest creatures on Earth,",
+      "ar": "من أصغر كائن حي وحيد الخلية إلى أكبر المخلوقات على الأرض،",
+      "note": "بنية «From ... to ...» ترسم مدىً شاملاً من الأصغر للأكبر.",
+      "words": [
+        {
+          "en": "From",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": "حرف جر يدل على نقطة البداية أو المصدر."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "smallest",
+          "ar": "الأصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولِست",
+          "note": "صيغة تفضيل من small تدل على أصغر حجم ممكن."
+        },
+        {
+          "en": "single-celled",
+          "ar": "وحيد الخلية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِنگِل سيلد",
+          "note": "صفة علمية تصف الكائن المكوّن من خلية واحدة فقط.",
+          "arMatch": "وحيد الخلية"
+        },
+        {
+          "en": "organism",
+          "ar": "كائن حي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أورگَنيزِم",
+          "note": "مصطلح أحيائي يطلق على أي كائن حي من البكتيريا إلى الإنسان.",
+          "arMatch": "كائن حي"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "largest",
+          "ar": "الأكبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارجِست",
+          "note": "صيغة تفضيل من large تدل على أضخم حجم."
+        },
+        {
+          "en": "creatures",
+          "ar": "المخلوقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريتشَرز",
+          "note": "اسم جمع يشير إلى الكائنات الحية والحيوانات."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": "حرف جر يدل على الموضع أو السطح."
+        },
+        {
+          "en": "Earth",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيرث",
+          "note": "اسم علم لكوكب الأرض."
+        }
+      ]
+    },
+    {
+      "start": 10.64,
+      "end": 14.17,
+      "en": "every living thing is defined by its genes.",
+      "ar": "كلّ كائن حي تُحدَّد هويته بواسطة جيناته.",
+      "note": "",
+      "words": [
+        {
+          "en": "every",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤري",
+          "note": "محدّد كمي يشير إلى جميع أفراد المجموعة دون استثناء."
+        },
+        {
+          "en": "living thing",
+          "ar": "كائن حي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ليڤِنگ ثِنگ",
+          "note": "تعبير أحيائي شامل يطلق على أي كائن يتمتع بالحياة."
+        },
+        {
+          "en": "is",
+          "ar": "تُحدَّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "defined",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديفايند",
+          "note": "تصريف ثالث من define يعني يُعرَّف أو تُحدَّد هويته."
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": "حرف جر يدل على الفاعل في المبني للمجهول أو الوسيلة."
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إتس",
+          "note": "صفة ملكية تعود على غير العاقل المفرد."
+        },
+        {
+          "en": "genes",
+          "ar": "جيناته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جينز",
+          "note": "جمع gene، وهي الوحدات الوراثية التي تحمل تعليمات الصفات."
+        }
+      ]
+    },
+    {
+      "start": 14.17,
+      "end": 16.37,
+      "en": "The DNA contained in our genes",
+      "ar": "فالحمض النووي الموجود في جيناتنا",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "DNA",
+          "ar": "الحمض النووي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دي إن إيه",
+          "note": "اختصار الحمض النووي الريبوزي منقوص الأكسجين الحامل للشيفرة الوراثية."
+        },
+        {
+          "en": "contained",
+          "ar": "الموجود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كونتَيند",
+          "note": "تصريف ثالث يُستخدم كصفة بمعنى المحتوى أو الكامن داخل شيء."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": "صفة ملكية للجمع المتكلّم."
+        },
+        {
+          "en": "genes",
+          "ar": "جيناتنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جينز",
+          "note": "جمع gene، وهي الوحدات الوراثية التي تحمل تعليمات الصفات."
+        }
+      ]
+    },
+    {
+      "start": 16.37,
+      "end": 19.33,
+      "en": "acts like an instruction manual for our cells.",
+      "ar": "يعمل مثل دليل إرشادي لخلايانا.",
+      "note": "تشبيه علمي يقرّب وظيفة الحمض النووي بدليل التعليمات.",
+      "words": [
+        {
+          "en": "acts like",
+          "ar": "يعمل مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آكتس لايك",
+          "note": "تعبير شائع للتشبيه الوظيفي بين شيئين."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت علّة."
+        },
+        {
+          "en": "instruction manual",
+          "ar": "دليل إرشادي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إنستراكشَن مانيوَل",
+          "note": "مصطلح مركّب يشبّه الحمض النووي بكتيّب تعليمات يوجّه الخلية.",
+          "arMatch": "دليل إرشادي"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": "حرف جر يدل على الغرض أو الفائدة أو المخصّص له."
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": "صفة ملكية للجمع المتكلّم."
+        },
+        {
+          "en": "cells",
+          "ar": "خلايانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيلز",
+          "note": "جمع cell، وهي الوحدات البنائية الأساسية في الكائنات الحية."
+        }
+      ]
+    },
+    {
+      "start": 19.33,
+      "end": 24.5,
+      "en": "Four building blocks called bases are strung together in precise sequences,",
+      "ar": "إذ تصطفّ أربع لبنات أساسية تُسمّى القواعد معاً في تسلسلات دقيقة،",
+      "note": "الفعل المركّب «strung together» يعني مصطفّة في سلسلة مترابطة.",
+      "words": [
+        {
+          "en": "Four",
+          "ar": "أربع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": "عدد يساوي أربعة، يشير هنا إلى القواعد النيتروجينية الأربع."
+        },
+        {
+          "en": "building blocks",
+          "ar": "لبنات أساسية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بيلدِنگ بلوكس",
+          "note": "تعبير علمي يصف الوحدات الأولية التي يتكوّن منها تركيب معقّد.",
+          "arMatch": "لبنات أساسية"
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": "تصريف ثالث من call يُستخدم لتقديم المصطلحات العلمية."
+        },
+        {
+          "en": "bases",
+          "ar": "القواعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيسِز",
+          "note": "مصطلح وراثي يشير إلى القواعد النيتروجينية الأربع في الحمض النووي."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": "فعل كينونة في المضارع للجمع."
+        },
+        {
+          "en": "strung together",
+          "ar": "مصطفّة معاً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سترانگ توگيذَر",
+          "note": "فعل مركّب يعني مترابطة في سلسلة متصلة كحبّات العقد.",
+          "arMatch": "تصطفّ"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "precise",
+          "ar": "دقيقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بريسايس",
+          "note": "صفة تعني مضبوطة ومتقنة للغاية دون خطأ."
+        },
+        {
+          "en": "sequences",
+          "ar": "تسلسلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيكوَنسِز",
+          "note": "جمع sequence، وتعني تتابعات مرتّبة من القواعد الوراثية."
+        }
+      ]
+    },
+    {
+      "start": 24.5,
+      "end": 26.57,
+      "en": "which tell the cell how to behave",
+      "ar": "تخبر الخلية كيف تتصرّف",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويتش",
+          "note": "اسم موصول يعود على غير العاقل لتوضيح صفة أو نتيجة."
+        },
+        {
+          "en": "tell",
+          "ar": "تخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيل",
+          "note": "فعل يعني هنا توجّه أو تعطي تعليمات للخلية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "cell",
+          "ar": "الخلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيل",
+          "note": "الوحدة البنائية والوظيفية الأساسية في جسم الكائن الحي."
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": "أداة استفهام أو وصل تدل على الكيفية والطريقة."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "behave",
+          "ar": "تتصرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيهَيڤ",
+          "note": "فعل يعني تعمل أو تؤدي وظيفتها الحيوية."
+        }
+      ]
+    },
+    {
+      "start": 26.57,
+      "end": 29.36,
+      "en": "and form the basis for our every trait.",
+      "ar": "وتشكّل الأساس لكلّ صفة وراثية فينا.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "form",
+          "ar": "تشكّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورم",
+          "note": "فعل يعني تكوّن أو تصنع الأساس لشيء."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "basis",
+          "ar": "الأساس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيسِس",
+          "note": "اسم يعني الركيزة الجوهرية التي يقوم عليها شيء."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": "حرف جر يدل على الغرض أو الفائدة أو المخصّص له."
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": "صفة ملكية للجمع المتكلّم."
+        },
+        {
+          "en": "every",
+          "ar": "كلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤري",
+          "note": "محدّد كمي يشير إلى جميع أفراد المجموعة دون استثناء."
+        },
+        {
+          "en": "trait",
+          "ar": "صفة وراثية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترَيت",
+          "note": "اسم أحيائي يصف سمة مميّزة في الكائن الحي كلون العين.",
+          "arMatch": "صفة وراثية"
+        }
+      ]
+    },
+    {
+      "start": 29.36,
+      "end": 32.92,
+      "en": "But with recent advancements in gene editing tools,",
+      "ar": "لكن مع التطوّرات الأخيرة في أدوات تعديل الجينات،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بات",
+          "note": "حرف استدراك يعرض تبايناً أو تحوّلاً في الفكرة."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويذ",
+          "note": "حرف جر يدل على المصاحبة أو الأداة المستخدمة."
+        },
+        {
+          "en": "recent",
+          "ar": "الأخيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريسِنت",
+          "note": "صفة تشير إلى ما حدث في الزمن القريب الحديث."
+        },
+        {
+          "en": "advancements",
+          "ar": "التطوّرات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أدڤانسمِنتس",
+          "note": "اسم جمع يصف التقدّم العلمي والتقني الملحوظ.",
+          "arMatch": "التطوّرات"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "gene editing",
+          "ar": "تعديل الجينات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "جين إيدِتِنگ",
+          "note": "مصطلح حيوي يشير إلى تغيير الحمض النووي بدقة متناهية.",
+          "arMatch": "تعديل الجينات"
+        },
+        {
+          "en": "tools",
+          "ar": "أدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": "جمع tool، وتشير هنا إلى التقنيات المخبرية الدقيقة."
+        }
+      ]
+    },
+    {
+      "start": 32.92,
+      "end": 37.55,
+      "en": "scientists can change an organism's fundamental features in record time.",
+      "ar": "يستطيع العلماء تغيير الخصائص الأساسية للكائن الحي في وقت قياسي.",
+      "note": "عبارة «in record time» تعني بسرعة فائقة غير مسبوقة.",
+      "words": [
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنتِستس",
+          "note": "جمع scientist، وهم الباحثون المتخصصون في العلوم."
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": "فعل ناقص يدل على القدرة أو الإمكانية."
+        },
+        {
+          "en": "change",
+          "ar": "تغيير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": "فعل يعني يعدّل أو يبدّل في بنية شيء."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت علّة."
+        },
+        {
+          "en": "organism's",
+          "ar": "للكائن الحي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورگَنيزِمز",
+          "note": "صيغة ملكية تشير إلى الصفات التابعة للكائن الحي."
+        },
+        {
+          "en": "fundamental",
+          "ar": "الأساسية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فاندَمِنتَل",
+          "note": "صفة تعني جوهرية وأساسية في البنية أو الوظيفة.",
+          "arMatch": "الأساسية"
+        },
+        {
+          "en": "features",
+          "ar": "الخصائص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيتشَرز",
+          "note": "جمع feature، وتعني السمات والخصائص المميّزة."
+        },
+        {
+          "en": "in record time",
+          "ar": "في وقت قياسي",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إن ريكورد تايم",
+          "note": "تعبير اصطلاحي يعني بسرعة فائقة تفوق المعتاد بكثير.",
+          "arMatch": "في وقت قياسي"
+        }
+      ]
+    },
+    {
+      "start": 37.55,
+      "end": 42.68,
+      "en": "They can engineer drought-resistant crops and create apples that don't brown.",
+      "ar": "ويمكنهم هندسة محاصيل مقاومة للجفاف وابتكار تفاح لا يسمرّ.",
+      "note": "الفعل «brown» هنا يعني يتحوّل إلى اللون البني بعد تقطيعه.",
+      "words": [
+        {
+          "en": "They",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": "ضمير فاعل للجمع الغائب يعود هنا على العلماء."
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": "فعل ناقص يدل على القدرة أو الإمكانية."
+        },
+        {
+          "en": "engineer",
+          "ar": "هندسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إنجِنير",
+          "note": "فعل علمي يعني يصمّم أو يعدّل وراثياً بدقة."
+        },
+        {
+          "en": "drought-resistant",
+          "ar": "مقاومة للجفاف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دراوت ريزِستَنت",
+          "note": "صفة مركّبة تصف محاصيل تتحمّل شحّ المياه.",
+          "arMatch": "مقاومة للجفاف"
+        },
+        {
+          "en": "crops",
+          "ar": "محاصيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كروبس",
+          "note": "جمع crop، وهي النباتات الزراعية المزروعة للغذاء."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "create",
+          "ar": "ابتكار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": "فعل يعني يُنتج أو يطوّر شيئاً جديداً."
+        },
+        {
+          "en": "apples",
+          "ar": "تفاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبِلز",
+          "note": "جمع apple، ويُضرب به المثل هنا على التعديل الجيني للأغذية."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": "اسم موصول أو أداة ربط تربط الجملة التابعة بالرئيسية."
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دونت",
+          "note": "صيغة نفي مختصرة للفعل المساعد do not في المضارع."
+        },
+        {
+          "en": "brown",
+          "ar": "يسمرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "براون",
+          "note": "فعل يعني يتحوّل لونه إلى البني بفعل الأكسدة بعد تقطيعه."
+        }
+      ]
+    },
+    {
+      "start": 42.68,
+      "end": 46.34,
+      "en": "They might even prevent the spread of infectious outbreaks",
+      "ar": "بل ربما يمنعون انتشار تفشّي الأمراض المعدية",
+      "note": "",
+      "words": [
+        {
+          "en": "They",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": "ضمير فاعل للجمع الغائب يعود هنا على العلماء."
+        },
+        {
+          "en": "might",
+          "ar": "ربما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": "فعل ناقص يعبّر عن احتمال قائم في المستقبل."
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": "ظرف للتوكيد يبرز أمراً غير متوقّع أو لافتاً."
+        },
+        {
+          "en": "prevent",
+          "ar": "يمنعون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بريڤِنت",
+          "note": "فعل يعني يحول دون وقوع أمر ضار أو انتشاره."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "spread",
+          "ar": "انتشار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبريد",
+          "note": "اسم يعني توسّع نطاق مرض أو عدوى بين الناس."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "infectious outbreaks",
+          "ar": "تفشّي الأمراض المعدية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إنفيكشَس آوتبرَيكس",
+          "note": "مصطلح وبائي يصف الانتشار السريع لمرض معدٍ في مجتمع.",
+          "arMatch": "تفشّي الأمراض المعدية"
+        }
+      ]
+    },
+    {
+      "start": 46.34,
+      "end": 48.91,
+      "en": "and develop cures for genetic diseases.",
+      "ar": "ويطوّرون علاجات شافية للأمراض الوراثية.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "develop",
+          "ar": "يطوّرون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديڤيلَب",
+          "note": "فعل يعني يبتكر أو يبني علاجاً عبر البحث العلمي."
+        },
+        {
+          "en": "cures",
+          "ar": "علاجات شافية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيورز",
+          "note": "جمع cure، وتعني أدوية تقضي على المرض نهائياً."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": "حرف جر يدل على الغرض أو الفائدة أو المخصّص له."
+        },
+        {
+          "en": "genetic diseases",
+          "ar": "الأمراض الوراثية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "جينيتِك ديزيزِز",
+          "note": "مصطلح طبي يشير إلى الأمراض الناتجة عن خلل في الجينات.",
+          "arMatch": "للأمراض الوراثية"
+        }
+      ]
+    },
+    {
+      "start": 48.91,
+      "end": 53.57,
+      "en": "CRISPR is the fastest, easiest, and cheapest of the gene editing tools",
+      "ar": "وتُعدّ كريسبر أسرع وأسهل وأرخص أدوات تعديل الجينات",
+      "note": "تتابع ثلاث صيغ تفضيل (-est) لإبراز التفوّق العملي للتقنية.",
+      "words": [
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "fastest",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستِست",
+          "note": "صيغة تفضيل من fast تدل على أعلى سرعة."
+        },
+        {
+          "en": "easiest",
+          "ar": "أسهل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزيِست",
+          "note": "صيغة تفضيل من easy تدل على أكبر قدر من البساطة."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "cheapest",
+          "ar": "أرخص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشيبِست",
+          "note": "صيغة تفضيل من cheap تدل على أقل تكلفة مالية."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "gene editing",
+          "ar": "تعديل الجينات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جين إيدِتِنگ",
+          "note": "مصطلح حيوي يشير إلى تغيير الحمض النووي بدقة متناهية."
+        },
+        {
+          "en": "tools",
+          "ar": "أدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": "جمع tool، وتشير هنا إلى التقنيات المخبرية الدقيقة."
+        }
+      ]
+    },
+    {
+      "start": 53.57,
+      "end": 56.11,
+      "en": "responsible for this new wave of science.",
+      "ar": "المسؤولة عن هذه الموجة الجديدة من العلم.",
+      "note": "",
+      "words": [
+        {
+          "en": "responsible",
+          "ar": "المسؤولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريسبونسِبِل",
+          "note": "صفة تعني التي تقف وراء حدوث ظاهرة أو تقدّم معيّن."
+        },
+        {
+          "en": "for",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": "حرف جر يدل على الغرض أو الفائدة أو المخصّص له."
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "new",
+          "ar": "الجديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": "صفة تعني حديثة ومبتكرة."
+        },
+        {
+          "en": "wave",
+          "ar": "الموجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَيڤ",
+          "note": "اسم يُستخدم مجازياً لوصف انطلاقة واسعة ومؤثرة في العلم."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "science",
+          "ar": "العلم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنس",
+          "note": "المعرفة المنهجية والبحث العلمي التجريبي."
+        }
+      ]
+    },
+    {
+      "start": 56.11,
+      "end": 59.06,
+      "en": "But where did this medical marvel come from?",
+      "ar": "لكن من أين جاءت هذه الأعجوبة الطبية؟",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بات",
+          "note": "حرف استدراك يعرض تبايناً أو تحوّلاً في الفكرة."
+        },
+        {
+          "en": "where",
+          "ar": "أين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": "أداة استفهام تسأل عن المكان أو المصدر."
+        },
+        {
+          "en": "did",
+          "ar": "هل في الماضي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديد",
+          "note": "فعل مساعد لتكوين السؤال في الزمن الماضي البسيط."
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "medical marvel",
+          "ar": "أعجوبة طبية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ميديكَل مارڤِل",
+          "note": "تعبير وصفي يبرز الطفرة الاستثنائية في الطب الحديث.",
+          "arMatch": "الأعجوبة الطبية"
+        },
+        {
+          "en": "come from",
+          "ar": "جاءت من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كام فروم",
+          "note": "فعل مركّب يسأل عن الأصل والمنشأ الحقيقي لشيء."
+        }
+      ]
+    },
+    {
+      "start": 59.06,
+      "end": 62.23,
+      "en": "How does it work, and what can it do?",
+      "ar": "كيف تعمل، وماذا تستطيع أن تفعل؟",
+      "note": "",
+      "words": [
+        {
+          "en": "How",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": "أداة استفهام أو وصل تدل على الكيفية والطريقة."
+        },
+        {
+          "en": "does",
+          "ar": "هل في المضارع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "داز",
+          "note": "فعل مساعد لتكوين السؤال مع المفرد الغائب."
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إت",
+          "note": "ضمير يعود على غير العاقل المفرد."
+        },
+        {
+          "en": "work",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وورك",
+          "note": "فعل يعني تؤدي وظيفتها أو تعمل وفق آلية محدّدة."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": "أداة استفهام تسأل عن الشيء أو الوظيفة."
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": "فعل ناقص يدل على القدرة أو الإمكانية."
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إت",
+          "note": "ضمير يعود على غير العاقل المفرد."
+        },
+        {
+          "en": "do",
+          "ar": "تفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": "فعل يعني يُنجز أو يحقق من تطبيقات."
+        }
+      ]
+    },
+    {
+      "start": 62.3,
+      "end": 66.06,
+      "en": "Surprisingly, CRISPR is actually a natural process",
+      "ar": "بشكل مفاجئ، تُعدّ كريسبر في الواقع عملية طبيعية",
+      "note": "",
+      "words": [
+        {
+          "en": "Surprisingly",
+          "ar": "بشكل مفاجئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَربرايزِنگلي",
+          "note": "ظرف جملة يمهّد لحقيقة علمية غير متوقعة للقارئ."
+        },
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "actually",
+          "ar": "في الواقع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آكتشُوَلي",
+          "note": "ظرف يُستخدم لتصحيح تصور شائع أو إبراز الحقيقة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "natural process",
+          "ar": "عملية طبيعية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ناتشُرَل بروسيس",
+          "note": "مصطلح يصف آلية حيوية تحدث في الطبيعة تلقائياً."
+        }
+      ]
+    },
+    {
+      "start": 66.06,
+      "end": 70.01,
+      "en": "that's long functioned as a bacterial immune system,",
+      "ar": "عملت طويلاً بوصفها جهازاً مناعياً بكتيرياً،",
+      "note": "الاختصار «that's» هنا هو «that has» وليس «that is».",
+      "words": [
+        {
+          "en": "that's",
+          "ar": "الذي قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتس",
+          "note": "اختصار لعبارة that has مع المضارع التام هنا."
+        },
+        {
+          "en": "long",
+          "ar": "طويلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونگ",
+          "note": "ظرف زمني يعني منذ أمد طويل وممتد."
+        },
+        {
+          "en": "functioned",
+          "ar": "عملت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فانكشَند",
+          "note": "فعل في التصريف الثالث يعني أدّت وظيفة معيّنة.",
+          "arMatch": "عملت"
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": "أداة تدل على الدور أو الوظيفة أو التزامن."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "bacterial",
+          "ar": "بكتيرياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكتيريَل",
+          "note": "صفة منسوبة إلى البكتيريا."
+        },
+        {
+          "en": "immune system",
+          "ar": "جهازاً مناعياً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إميون سيستِم",
+          "note": "مصطلح أحيائي يصف منظومة الدفاع التي تحمي الكائن من العدوى.",
+          "arMatch": "جهازاً مناعياً"
+        }
+      ]
+    },
+    {
+      "start": 70.01,
+      "end": 76.26,
+      "en": "originally found defending single-cell bacteria and archaea against invading viruses.",
+      "ar": "واكتُشفت في الأصل وهي تدافع عن البكتيريا وحيدة الخلية والعتائق ضد الفيروسات المهاجمة.",
+      "note": "",
+      "words": [
+        {
+          "en": "originally",
+          "ar": "في الأصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوريجِنَلي",
+          "note": "ظرف يدل على النشأة الأولى أو الاكتشاف الأولي."
+        },
+        {
+          "en": "found",
+          "ar": "اكتُشفت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاوند",
+          "note": "تصريف ثالث من find يُستخدم هنا للمبني للمجهول."
+        },
+        {
+          "en": "defending",
+          "ar": "تدافع عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديفِندِنگ",
+          "note": "اسم فاعل من defend يعني تحمي من الهجوم."
+        },
+        {
+          "en": "single-cell",
+          "ar": "وحيدة الخلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگِل سيل",
+          "note": "صفة مركّبة تصف البكتيريا المكوّنة من خلية واحدة."
+        },
+        {
+          "en": "bacteria",
+          "ar": "البكتيريا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكتيريا",
+          "note": "كائنات مجهرية وحيدة الخلية تعيش في مختلف البيئات."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "archaea",
+          "ar": "العتائق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آركيا",
+          "note": "كائنات مجهرية وحيدة الخلية تشبه البكتيريا لكنها تختلف عنها وراثياً.",
+          "arMatch": "العتائق"
+        },
+        {
+          "en": "against",
+          "ar": "ضد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أگينست",
+          "note": "حرف جر يدل على المواجهة أو الحماية من خطر."
+        },
+        {
+          "en": "invading",
+          "ar": "المهاجمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إنڤَيدِنگ",
+          "note": "صفة من الفعل invade تصف الفيروسات التي تقتحم الخلية."
+        },
+        {
+          "en": "viruses",
+          "ar": "الفيروسات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايرَسِز",
+          "note": "جمع virus، وهي عوامل معدية مجهرية تتكاثر داخل الخلايا."
+        }
+      ]
+    },
+    {
+      "start": 76.26,
+      "end": 80.25,
+      "en": "Naturally-occurring CRISPR uses two main components.",
+      "ar": "ويستخدم نظام كريسبر الطبيعي الحدوث مكوّنين رئيسيين.",
+      "note": "",
+      "words": [
+        {
+          "en": "naturally-occurring",
+          "ar": "الطبيعي الحدوث",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ناتشُرَلي أوكَرِنگ",
+          "note": "صفة مركّبة تصف ظاهرة تنشأ في الطبيعة دون تدخل بشري.",
+          "arMatch": "الطبيعي الحدوث"
+        },
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": "فعل في المضارع يعني يعتمد على أو يوظّف."
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "عدد يساوي اثنين، يمهّد لتفصيل مكوّنين رئيسيين."
+        },
+        {
+          "en": "main",
+          "ar": "رئيسيين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَين",
+          "note": "صفة تعني أساسيين أو مركزيين."
+        },
+        {
+          "en": "components",
+          "ar": "مكوّنين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبونِنتس",
+          "note": "جمع component، وتعني الأجزاء الأساسية التي يتألف منها النظام."
+        }
+      ]
+    },
+    {
+      "start": 80.25,
+      "end": 84.42,
+      "en": "The first are short snippets of repetitive DNA sequences",
+      "ar": "الأول هو مقاطع قصيرة من تسلسلات الحمض النووي المتكررة",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "first",
+          "ar": "الأول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيرست",
+          "note": "عدد ترتيبي يشير إلى المكوّن الأول في التعداد."
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": "فعل كينونة في المضارع للجمع."
+        },
+        {
+          "en": "short",
+          "ar": "قصيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شورت",
+          "note": "صفة تدل على قصر الطول أو العدد."
+        },
+        {
+          "en": "snippets",
+          "ar": "مقاطع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سنيبِتس",
+          "note": "اسم جمع يصف أجزاء قصيرة ومقتطعة من التسلسل الوراثي.",
+          "arMatch": "مقاطع"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "repetitive",
+          "ar": "المتكررة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريبيتِتِڤ",
+          "note": "صفة تصف تسلسلات تتكرر بنمط منتظم.",
+          "arMatch": "المتكررة"
+        },
+        {
+          "en": "DNA sequences",
+          "ar": "تسلسلات الحمض النووي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دي إن إيه سيكوَنسِز",
+          "note": "مصطلح وراثي يشير إلى ترتيب القواعد في شريط الحمض النووي."
+        }
+      ]
+    },
+    {
+      "start": 84.42,
+      "end": 90.99,
+      "en": "called clustered regularly interspaced short palindromic repeats, or simply CRISPRs.",
+      "ar": "تُسمّى التكرارات المتناظرة القصيرة المتجمّعة بانتظام، أو ببساطة تكرارات كريسبر.",
+      "note": "من الحروف الأولى لهذه العبارة العلمية اشتُقّ اسم CRISPR.",
+      "words": [
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": "تصريف ثالث من call يُستخدم لتقديم المصطلحات العلمية."
+        },
+        {
+          "en": "clustered regularly interspaced short palindromic repeats",
+          "ar": "التكرارات المتناظرة القصيرة المتجمّعة بانتظام",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كلاستَرد ريگيولَرلي إنتَرسبيست شورت بالِندرومِك ريبيتس",
+          "note": "الاسم العلمي الكامل الذي اشتُقّ منه اختصار CRISPR.",
+          "arMatch": "التكرارات المتناظرة القصيرة المتجمّعة بانتظام"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": "حرف عطف للتخيير أو تقديم اسم بديل."
+        },
+        {
+          "en": "simply",
+          "ar": "ببساطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيمبلي",
+          "note": "ظرف يُستخدم لتقديم تسمية مختصرة وميسّرة."
+        },
+        {
+          "en": "CRISPRs",
+          "ar": "تكرارات كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَرز",
+          "note": "صيغة الجمع للتسلسلات الوراثية المتكررة في البكتيريا."
+        }
+      ]
+    },
+    {
+      "start": 91.56,
+      "end": 95.85,
+      "en": "The second are Cas, or CRISPR-associated proteins,",
+      "ar": "والثاني هو بروتينات كاس، أي البروتينات المرتبطة بكريسبر،",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "second",
+          "ar": "الثاني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيكَند",
+          "note": "عدد ترتيبي يشير إلى المكوّن الثاني في الشرح."
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": "فعل كينونة في المضارع للجمع."
+        },
+        {
+          "en": "Cas",
+          "ar": "كاس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاس",
+          "note": "اختصار البروتينات المرتبطة بنظام كريسبر."
+        },
+        {
+          "en": "or",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": "حرف عطف للتخيير أو تقديم اسم بديل."
+        },
+        {
+          "en": "CRISPR-associated proteins",
+          "ar": "البروتينات المرتبطة بكريسبر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كريسبَر أسوشيَيتِد بروتينز",
+          "note": "الاسم الكامل لعائلة بروتينات Cas التي تعمل مع نظام كريسبر.",
+          "arMatch": "البروتينات المرتبطة بكريسبر"
+        }
+      ]
+    },
+    {
+      "start": 95.85,
+      "end": 99.32,
+      "en": "which chop up DNA like molecular scissors.",
+      "ar": "التي تقطّع الحمض النووي مثل مقص جزيئي.",
+      "note": "الفعل المركّب «chop up» يبرز القصّ السريع للحمض النووي.",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويتش",
+          "note": "اسم موصول يعود على غير العاقل لتوضيح صفة أو نتيجة."
+        },
+        {
+          "en": "chop up",
+          "ar": "تقطّع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تشوب أب",
+          "note": "فعل مركّب حيوي يعني تفرم أو تقصّ الحمض النووي إلى أجزاء.",
+          "arMatch": "تقطّع"
+        },
+        {
+          "en": "DNA",
+          "ar": "الحمض النووي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دي إن إيه",
+          "note": "اختصار الحمض النووي الريبوزي منقوص الأكسجين الحامل للشيفرة الوراثية."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": "حرف جر للتشبيه والمقارنة بين شيئين."
+        },
+        {
+          "en": "molecular scissors",
+          "ar": "مقص جزيئي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مولِكيولَر سيزَرز",
+          "note": "استعارة علمية شهيرة لوصف الإنزيمات القادرة على قصّ الحمض النووي.",
+          "arMatch": "مقص جزيئي"
+        }
+      ]
+    },
+    {
+      "start": 99.32,
+      "end": 102.12,
+      "en": "When a virus invades a bacterium,",
+      "ar": "فعندما يغزو فيروس بكتيريا واحدة،",
+      "note": "لاحظ المفرد «bacterium» مقابل الجمع الشائع «bacteria».",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وين",
+          "note": "أداة شرط زمني تربط الحدث بوقوعه."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "virus",
+          "ar": "فيروس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايرَس",
+          "note": "كائن مجهري معدي يغزو الخلايا الحية ليتكاثر بداخلها."
+        },
+        {
+          "en": "invades",
+          "ar": "يغزو",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إنڤَيدز",
+          "note": "فعل في المضارع يعني يقتحم الخلية ويهاجمها.",
+          "arMatch": "يغزو"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "bacterium",
+          "ar": "بكتيريا واحدة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "باكتيريَم",
+          "note": "المفرد العلمي لكلمة bacteria.",
+          "arMatch": "بكتيريا واحدة"
+        }
+      ]
+    },
+    {
+      "start": 102.12,
+      "end": 105.75,
+      "en": "Cas proteins cut out a segment of the viral DNA",
+      "ar": "تقتطع بروتينات كاس مقطعاً من الحمض النووي الفيروسي",
+      "note": "",
+      "words": [
+        {
+          "en": "Cas proteins",
+          "ar": "بروتينات كاس",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كاس بروتينز",
+          "note": "إنزيمات بكتيرية متخصصة تتولى قصّ الحمض النووي الدخيل."
+        },
+        {
+          "en": "cut out",
+          "ar": "تقتطع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كات آوت",
+          "note": "فعل مركّب يعني تقصّ وتفصل جزءاً محدّداً من شريط أطول.",
+          "arMatch": "تقتطع"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "segment",
+          "ar": "مقطعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيگمِنت",
+          "note": "اسم يعني جزءاً أو قطعة محدّدة من شريط أطول."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "viral DNA",
+          "ar": "الحمض النووي الفيروسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤايرَل دي إن إيه",
+          "note": "المادة الوراثية الخاصة بالفيروس الغازي للخلية."
+        }
+      ]
+    },
+    {
+      "start": 105.75,
+      "end": 109.17,
+      "en": "to stitch into the bacterium's CRISPR region,",
+      "ar": "لتدمجه في منطقة كريسبر الخاصة بالبكتيريا،",
+      "note": "استخدام «stitch into» يشبّه إدماج الجين بالخياطة الدقيقة.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "stitch into",
+          "ar": "تدمجه في",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستيتش إنتو",
+          "note": "فعل مركّب مجازي يعني تخيط أو تدرج مقطعاً وراثياً داخل آخر.",
+          "arMatch": "لتدمجه في"
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "bacterium's",
+          "ar": "الخاصة بالبكتيريا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكتيريَمز",
+          "note": "صيغة ملكية تعود على خلية البكتيريا الواحدة."
+        },
+        {
+          "en": "CRISPR region",
+          "ar": "منطقة كريسبر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كريسبَر ريجَن",
+          "note": "موضع مخصّص في جينوم البكتيريا لتخزين ذاكرة الفيروسات."
+        }
+      ]
+    },
+    {
+      "start": 109.17,
+      "end": 112.25,
+      "en": "capturing a chemical snapshot of the infection.",
+      "ar": "مما يلتقط لقطة كيميائية للعدوى.",
+      "note": "",
+      "words": [
+        {
+          "en": "capturing",
+          "ar": "مما يلتقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كابتشَرِنگ",
+          "note": "اسم فاعل يبيّن النتيجة الفورية لعملية النسخ والتخزين."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "chemical snapshot",
+          "ar": "لقطة كيميائية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كيميكَل سنابشوت",
+          "note": "تعبير مجازي يصف سجلاً جزيئياً ثابتاً يحتفظ ببصمة العدوى.",
+          "arMatch": "لقطة كيميائية"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "infection",
+          "ar": "للعدوى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إنفيكشَن",
+          "note": "اسم طبي يصف إصابة الخلية أو الجسم بفيروس أو ميكروب."
+        }
+      ]
+    },
+    {
+      "start": 112.25,
+      "end": 117.26,
+      "en": "Those viral codes are then copied into short pieces of RNA.",
+      "ar": "ثم تُنسخ تلك الشيفرات الفيروسية إلى قطع قصيرة من الحمض النووي الريبوزي.",
+      "note": "",
+      "words": [
+        {
+          "en": "Those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذوز",
+          "note": "اسم إشارة للجمع البعيد أو المذكور سابقاً."
+        },
+        {
+          "en": "viral codes",
+          "ar": "الشيفرات الفيروسية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤايرَل كودز",
+          "note": "المقاطع الوراثية المأخوذة من الفيروس والمحفوظة في الذاكرة البكتيرية."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": "فعل كينونة في المضارع للجمع."
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذين",
+          "note": "ظرف زمني يدل على الترتيب والتعاقب في الخطوات."
+        },
+        {
+          "en": "copied",
+          "ar": "تُنسخ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوبيد",
+          "note": "تصريف ثالث في المبني للمجهول يعني يتم استنساخها."
+        },
+        {
+          "en": "into",
+          "ar": "إلى داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إنتو",
+          "note": "حرف جر يدل على التحوّل أو الإدخال داخل شيء."
+        },
+        {
+          "en": "short",
+          "ar": "قصيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شورت",
+          "note": "صفة تدل على قصر الطول أو العدد."
+        },
+        {
+          "en": "pieces",
+          "ar": "قطع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيسِز",
+          "note": "جمع piece، وتعني أجزاء صغيرة."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "RNA",
+          "ar": "الحمض النووي الريبوزي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر إن إيه",
+          "note": "جزيء وراثي ينقل التعليمات الجينية ويوجّه البروتينات في الخلية."
+        }
+      ]
+    },
+    {
+      "start": 117.26,
+      "end": 120.45,
+      "en": "This molecule plays many roles in our cells,",
+      "ar": "ويؤدي هذا الجزيء أدواراً عديدة في خلايانا،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "molecule",
+          "ar": "الجزيء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مولِكيول",
+          "note": "أصغر وحدة كيميائية تحتفظ بخصائص المادة."
+        },
+        {
+          "en": "plays",
+          "ar": "يؤدي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَيز",
+          "note": "فعل يعني يضطلع بدور معيّن في سياق plays roles."
+        },
+        {
+          "en": "many",
+          "ar": "عديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميني",
+          "note": "محدّد كمي يدل على الكثرة والتعدّد."
+        },
+        {
+          "en": "roles",
+          "ar": "أدواراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رولز",
+          "note": "جمع role، وتعني الوظائف الحيوية المختلفة."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": "صفة ملكية للجمع المتكلّم."
+        },
+        {
+          "en": "cells",
+          "ar": "خلايانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيلز",
+          "note": "جمع cell، وهي الوحدات البنائية الأساسية في الكائنات الحية."
+        }
+      ]
+    },
+    {
+      "start": 120.45,
+      "end": 122.49,
+      "en": "but in the case of CRISPR,",
+      "ar": "لكن في حالة كريسبر،",
+      "note": "عبارة «in the case of» تحصر الشرح في حالة محدّدة.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بات",
+          "note": "حرف استدراك يعرض تبايناً أو تحوّلاً في الفكرة."
+        },
+        {
+          "en": "in the case of",
+          "ar": "في حالة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إن ذَ كَيس أوڤ",
+          "note": "تعبير شائع يُستخدم لتخصيص الكلام عن حالة أو مثال محدّد.",
+          "arMatch": "في حالة"
+        },
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        }
+      ]
+    },
+    {
+      "start": 122.49,
+      "end": 125.54,
+      "en": "RNA binds to a special protein called Cas9.",
+      "ar": "يرتبط الحمض النووي الريبوزي ببروتين خاص يُسمّى كاس 9.",
+      "note": "",
+      "words": [
+        {
+          "en": "RNA",
+          "ar": "الحمض النووي الريبوزي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر إن إيه",
+          "note": "جزيء وراثي ينقل التعليمات الجينية ويوجّه البروتينات في الخلية."
+        },
+        {
+          "en": "binds to",
+          "ar": "يرتبط مع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بايندز تو",
+          "note": "فعل مركّب كيميائي يصف التصاق جزيء بآخر بصلة محدّدة.",
+          "arMatch": "يرتبط"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "special",
+          "ar": "خاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيشَل",
+          "note": "صفة تعني مميّز ومخصّص لوظيفة دقيقة."
+        },
+        {
+          "en": "protein",
+          "ar": "بروتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروتين",
+          "note": "جزيء حيوي كبير يؤدي وظائف بنيوية وإنزيمية في الخلية."
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": "تصريف ثالث من call يُستخدم لتقديم المصطلحات العلمية."
+        },
+        {
+          "en": "Cas9",
+          "ar": "كاس 9",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاس ناين",
+          "note": "إنزيم بروتيني محدّد يعمل كمقص جزيئي لقص الحمض النووي."
+        }
+      ]
+    },
+    {
+      "start": 126.33,
+      "end": 129.78,
+      "en": "The resulting complexes act like scouts,",
+      "ar": "وتعمل المركّبات الناتجة مثل كشّافة،",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "resulting",
+          "ar": "الناتجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريزالتِنگ",
+          "note": "صفة تصف ما ينتج عن التفاعل أو الارتباط السابق."
+        },
+        {
+          "en": "complexes",
+          "ar": "المركّبات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كومبليكسِز",
+          "note": "مصطلح كيميائي حيوي يصف ارتباط جزيئين أو أكثر معاً.",
+          "arMatch": "المركّبات"
+        },
+        {
+          "en": "act like",
+          "ar": "تعمل مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آكت لايك",
+          "note": "تعبير يبيّن أن المركّبات تؤدي وظيفة تشبه الكشّافة."
+        },
+        {
+          "en": "scouts",
+          "ar": "كشّافة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكاوتس",
+          "note": "اسم مجازي يشبّه المركّبات البروتينية بعناصر استطلاع تبحث عن العدو.",
+          "arMatch": "كشّافة"
+        }
+      ]
+    },
+    {
+      "start": 129.78,
+      "end": 135.57,
+      "en": "latching onto free-floating genetic material and searching for a match to the virus.",
+      "ar": "تتشبّث بالمادة الوراثية الحرة الطافية وتبحث عن تطابق مع الفيروس.",
+      "note": "الفعل المركّب «latch onto» يصف الالتصاق المحكم بالهدف.",
+      "words": [
+        {
+          "en": "latching onto",
+          "ar": "تتشبّث",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لاتشِنگ أونتو",
+          "note": "فعل مركّب يعني تلتصق بإحكام بالمادة الوراثية لفحصها.",
+          "arMatch": "تتشبّث"
+        },
+        {
+          "en": "free-floating",
+          "ar": "الحرة الطافية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فري فلوتِنگ",
+          "note": "صفة مركّبة تصف مادة وراثية تسبح بحرية داخل الخلية.",
+          "arMatch": "الحرة الطافية"
+        },
+        {
+          "en": "genetic material",
+          "ar": "المادة الوراثية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جينيتِك ماتيريَل",
+          "note": "مصطلح أحيائي شامل للحمض النووي الحامل للمعلومات الجينية."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "searching for",
+          "ar": "تبحث عن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سيرتشِنگ فور",
+          "note": "فعل مركّب يعني تفتّش بدقة عن هدف مطابق."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "match",
+          "ar": "تطابق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماتش",
+          "note": "اسم يعني تتماثل شيفرته مع الهدف، أو فعل يعني يطابق."
+        },
+        {
+          "en": "to",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "virus",
+          "ar": "الفيروس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايرَس",
+          "note": "كائن مجهري معدي يغزو الخلايا الحية ليتكاثر بداخلها."
+        }
+      ]
+    },
+    {
+      "start": 135.57,
+      "end": 140.13,
+      "en": "If the virus invades again, the scout complex recognizes it immediately,",
+      "ar": "فإذا غزا الفيروس مجدّداً، يتعرّف إليه المركّب الكشّاف فوراً،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إف",
+          "note": "أداة شرط تدل على احتمال وقوع الحدث."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "virus",
+          "ar": "الفيروس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايرَس",
+          "note": "كائن مجهري معدي يغزو الخلايا الحية ليتكاثر بداخلها."
+        },
+        {
+          "en": "invades",
+          "ar": "غزا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إنڤَيدز",
+          "note": "فعل في المضارع يعني يقتحم الخلية ويهاجمها."
+        },
+        {
+          "en": "again",
+          "ar": "مجدّداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أگين",
+          "note": "ظرف يعني مرة أخرى أو تكرار الفعل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "scout complex",
+          "ar": "المركّب الكشّاف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سكاوت كومبليكس",
+          "note": "مصطلح وصفي يطلق على اتحاد الحمض النووي الريبوزي مع بروتين كاس 9."
+        },
+        {
+          "en": "recognizes",
+          "ar": "يتعرّف إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريكوگنايزِز",
+          "note": "فعل يعني يميّز الهدف فوراً بناءً على الذاكرة السابقة."
+        },
+        {
+          "en": "it",
+          "ar": "إليه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إت",
+          "note": "ضمير يعود على غير العاقل المفرد."
+        },
+        {
+          "en": "immediately",
+          "ar": "فوراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيميديَتلي",
+          "note": "ظرف يدل على السرعة اللحظية دون أي تأخير."
+        }
+      ]
+    },
+    {
+      "start": 140.13,
+      "end": 144.02,
+      "en": "and Cas9 swiftly destroys the viral DNA.",
+      "ar": "ويدمّر بروتين كاس 9 الحمض النووي الفيروسي بسرعة خاطفة.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "Cas9",
+          "ar": "كاس 9",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاس ناين",
+          "note": "إنزيم بروتيني محدّد يعمل كمقص جزيئي لقص الحمض النووي."
+        },
+        {
+          "en": "swiftly",
+          "ar": "بسرعة خاطفة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سويفتلي",
+          "note": "ظرف أدبي وعلمي يعني بسرعة فائقة وسلاسة.",
+          "arMatch": "بسرعة خاطفة"
+        },
+        {
+          "en": "destroys",
+          "ar": "يدمّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديسترويز",
+          "note": "فعل يعني يقضي على الحمض النووي الفيروسي ويفكّكه."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "viral DNA",
+          "ar": "الحمض النووي الفيروسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤايرَل دي إن إيه",
+          "note": "المادة الوراثية الخاصة بالفيروس الغازي للخلية."
+        }
+      ]
+    },
+    {
+      "start": 144.02,
+      "end": 147.72,
+      "en": "Lots of bacteria have this type of defense mechanism,",
+      "ar": "وتمتلك أنواع كثيرة من البكتيريا هذا النوع من الآليات الدفاعية،",
+      "note": "",
+      "words": [
+        {
+          "en": "Lots of",
+          "ar": "الكثير من",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "لوتس أوڤ",
+          "note": "تعبير غير رسمي شائع يعني عدداً كبيراً من."
+        },
+        {
+          "en": "bacteria",
+          "ar": "البكتيريا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باكتيريا",
+          "note": "كائنات مجهرية وحيدة الخلية تعيش في مختلف البيئات."
+        },
+        {
+          "en": "have",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": "فعل يدل على الملكية أو الاتصاف بصفة."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": "اسم يعني صنف أو فئة من الآليات."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "defense mechanism",
+          "ar": "آلية دفاعية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديفِنس ميكَنيزِم",
+          "note": "مصطلح علمي يصف وسيلة الحماية التي يطوّرها الكائن ضد الأخطار.",
+          "arMatch": "الآليات الدفاعية"
+        }
+      ]
+    },
+    {
+      "start": 147.72,
+      "end": 152.31,
+      "en": "but in 2012, scientists figured out how to hijack CRISPR",
+      "ar": "لكن في عام 2012، اكتشف العلماء كيفية تسخير كريسبر",
+      "note": "«hijack» هنا مجاز علمي يعني إعادة توجيه نظام طبيعي لهدف جديد.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بات",
+          "note": "حرف استدراك يعرض تبايناً أو تحوّلاً في الفكرة."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "2012",
+          "ar": "عام 2012",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توَنتي توَيلڤ",
+          "note": "السنة التي شهدت الإنجاز العلمي في تطويع تقنية كريسبر."
+        },
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنتِستس",
+          "note": "جمع scientist، وهم الباحثون المتخصصون في العلوم."
+        },
+        {
+          "en": "figured out",
+          "ar": "اكتشفوا كيفية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فيگيَرد آوت",
+          "note": "فعل مركّب شائع يعني توصّلوا إلى حل أو فهم طريقة عمل شيء.",
+          "arMatch": "اكتشف"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": "أداة استفهام أو وصل تدل على الكيفية والطريقة."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "hijack",
+          "ar": "تسخير",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هايجاك",
+          "note": "فعل يُستخدم هنا مجازياً بمعنى إعادة توجيه نظام طبيعي لخدمة غرض علمي.",
+          "arMatch": "تسخير"
+        },
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        }
+      ]
+    },
+    {
+      "start": 152.31,
+      "end": 158.06,
+      "en": "to target not just viral DNA, but any DNA in almost any organism.",
+      "ar": "لاستهداف ليس الحمض النووي الفيروسي فحسب، بل أيّ حمض نووي في أيّ كائن تقريباً.",
+      "note": "بنية «not just ... but ...» توسّع النطاق من الخاص إلى العام.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "target",
+          "ar": "استهداف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تارگِت",
+          "note": "فعل يعني توجيه الأداة نحو موقع محدّد بدقة."
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": "أداة نفي تُستخدم لنفي الصفة أو الفعل أو التخصيص."
+        },
+        {
+          "en": "just",
+          "ar": "فحسب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاست",
+          "note": "ظرف للحصر يعني مجرد أو فحسب."
+        },
+        {
+          "en": "viral DNA",
+          "ar": "الحمض النووي الفيروسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤايرَل دي إن إيه",
+          "note": "المادة الوراثية الخاصة بالفيروس الغازي للخلية."
+        },
+        {
+          "en": "but",
+          "ar": "بل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بات",
+          "note": "حرف استدراك يعرض تبايناً أو تحوّلاً في الفكرة."
+        },
+        {
+          "en": "any",
+          "ar": "أيّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيني",
+          "note": "محدّد يدل على العموم وعدم التقييد بنوع معيّن."
+        },
+        {
+          "en": "DNA",
+          "ar": "حمض نووي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دي إن إيه",
+          "note": "اختصار الحمض النووي الريبوزي منقوص الأكسجين الحامل للشيفرة الوراثية."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "almost",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولموست",
+          "note": "ظرف يدل على القرب الشديد من الكمال أو الشمول."
+        },
+        {
+          "en": "any",
+          "ar": "أيّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيني",
+          "note": "محدّد يدل على العموم وعدم التقييد بنوع معيّن."
+        },
+        {
+          "en": "organism",
+          "ar": "كائن حي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورگَنيزِم",
+          "note": "مصطلح أحيائي يطلق على أي كائن حي من البكتيريا إلى الإنسان."
+        }
+      ]
+    },
+    {
+      "start": 158.06,
+      "end": 161.82,
+      "en": "With the right tools, this viral immune system",
+      "ar": "وبالأدوات المناسبة، يصبح هذا الجهاز المناعي الفيروسي",
+      "note": "",
+      "words": [
+        {
+          "en": "With",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويذ",
+          "note": "حرف جر يدل على المصاحبة أو الأداة المستخدمة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "right",
+          "ar": "المناسبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايت",
+          "note": "صفة تعني الصحيحة والملائمة للمهمة."
+        },
+        {
+          "en": "tools",
+          "ar": "الأدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": "جمع tool، وتشير هنا إلى التقنيات المخبرية الدقيقة."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "viral",
+          "ar": "الفيروسي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤايرَل",
+          "note": "صفة منسوبة إلى الفيروس."
+        },
+        {
+          "en": "immune system",
+          "ar": "الجهاز المناعي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إميون سيستِم",
+          "note": "مصطلح أحيائي يصف منظومة الدفاع التي تحمي الكائن من العدوى."
+        }
+      ]
+    },
+    {
+      "start": 161.82,
+      "end": 164.07,
+      "en": "becomes a precise gene editing tool,",
+      "ar": "أداة دقيقة لتعديل الجينات،",
+      "note": "",
+      "words": [
+        {
+          "en": "becomes",
+          "ar": "يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيكامز",
+          "note": "فعل تحوّل يعني ينتقل إلى حالة أو وظيفة جديدة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "precise",
+          "ar": "دقيقة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بريسايس",
+          "note": "صفة تعني مضبوطة ومتقنة للغاية دون خطأ.",
+          "arMatch": "دقيقة"
+        },
+        {
+          "en": "gene editing",
+          "ar": "تعديل الجينات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جين إيدِتِنگ",
+          "note": "مصطلح حيوي يشير إلى تغيير الحمض النووي بدقة متناهية."
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تول",
+          "note": "وسيلة أو تقنية تُستخدم لإنجاز مهمة علمية محدّدة."
+        }
+      ]
+    },
+    {
+      "start": 164.07,
+      "end": 167.55,
+      "en": "which can alter DNA and change specific genes",
+      "ar": "تستطيع تعديل الحمض النووي وتغيير جينات محدّدة",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويتش",
+          "note": "اسم موصول يعود على غير العاقل لتوضيح صفة أو نتيجة."
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": "فعل ناقص يدل على القدرة أو الإمكانية."
+        },
+        {
+          "en": "alter",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أولتَر",
+          "note": "فعل رسمي يعني يغيّر أو يبدّل في بنية الحمض النووي.",
+          "arMatch": "تعديل"
+        },
+        {
+          "en": "DNA",
+          "ar": "الحمض النووي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دي إن إيه",
+          "note": "اختصار الحمض النووي الريبوزي منقوص الأكسجين الحامل للشيفرة الوراثية."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "change",
+          "ar": "تغيير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": "فعل يعني يعدّل أو يبدّل في بنية شيء."
+        },
+        {
+          "en": "specific",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيسيفِك",
+          "note": "صفة تعني معيّنة ومختارة بدقة."
+        },
+        {
+          "en": "genes",
+          "ar": "جينات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جينز",
+          "note": "جمع gene، وهي الوحدات الوراثية التي تحمل تعليمات الصفات."
+        }
+      ]
+    },
+    {
+      "start": 167.55,
+      "end": 170.33,
+      "en": "almost as easily as fixing a typo.",
+      "ar": "بسهولة تقارب تصحيح خطأ مطبعي.",
+      "note": "تشبيه بصري شهير يبسّط دقة التعديل الجيني.",
+      "words": [
+        {
+          "en": "almost",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولموست",
+          "note": "ظرف يدل على القرب الشديد من الكمال أو الشمول."
+        },
+        {
+          "en": "as",
+          "ar": "بقدر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": "أداة تدل على الدور أو الوظيفة أو التزامن."
+        },
+        {
+          "en": "easily",
+          "ar": "بسهولة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزيلي",
+          "note": "ظرف يدل على اليسر وقلة التعقيد."
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": "أداة تدل على الدور أو الوظيفة أو التزامن."
+        },
+        {
+          "en": "fixing",
+          "ar": "تصحيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيكسِنگ",
+          "note": "مصدر من fix يعني إصلاح خطأ أو خلل."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "typo",
+          "ar": "خطأ مطبعي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تايبو",
+          "note": "اسم شائع يعني غلطة إملائية بسيطة في النص، استُخدم هنا للتشبيه.",
+          "arMatch": "خطأ مطبعي"
+        }
+      ]
+    },
+    {
+      "start": 170.33,
+      "end": 172.46,
+      "en": "Here's how it works in the lab.",
+      "ar": "وإليك كيف تعمل التقنية في المختبر.",
+      "note": "",
+      "words": [
+        {
+          "en": "Here's",
+          "ar": "إليك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرز",
+          "note": "اختصار لعبارة here is للتقديم لشرح عملي."
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": "أداة استفهام أو وصل تدل على الكيفية والطريقة."
+        },
+        {
+          "en": "it",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إت",
+          "note": "ضمير يعود على غير العاقل المفرد."
+        },
+        {
+          "en": "works",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووركس",
+          "note": "صيغة المضارع للمفرد الغائب من work بمعنى تعمل."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "lab",
+          "ar": "المختبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاب",
+          "note": "اختصار شائع لكلمة laboratory بمعنى المختبر العلمي."
+        }
+      ]
+    },
+    {
+      "start": 172.46,
+      "end": 177.42,
+      "en": "Scientists design a guide RNA to match the gene they want to edit,",
+      "ar": "يصمّم العلماء حمضاً نووياً ريبوزياً موجّهاً ليطابق الجين الذي يريدون تعديله،",
+      "note": "",
+      "words": [
+        {
+          "en": "Scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنتِستس",
+          "note": "جمع scientist، وهم الباحثون المتخصصون في العلوم."
+        },
+        {
+          "en": "design",
+          "ar": "يصمّمون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديزاين",
+          "note": "فعل يعني يخطّط ويبتكر تسلسلاً مخبرياً بدقة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "guide RNA",
+          "ar": "حمضاً نووياً ريبوزياً موجّهاً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گايد آر إن إيه",
+          "note": "شريط مصمّم مخبرياً يقود بروتين كاس 9 إلى الجين المستهدف بدقة.",
+          "arMatch": "حمضاً نووياً ريبوزياً موجّهاً"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "match",
+          "ar": "يطابق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماتش",
+          "note": "اسم يعني تتماثل شيفرته مع الهدف، أو فعل يعني يطابق."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "gene",
+          "ar": "الجين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جين",
+          "note": "مقطع محدّد من الحمض النووي يحمل شيفرة صفة أو بروتين."
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": "ضمير فاعل للجمع الغائب يعود هنا على العلماء."
+        },
+        {
+          "en": "want",
+          "ar": "يريدون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": "فعل يعبّر عن الرغبة أو القصد."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "edit",
+          "ar": "تعديله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيدِت",
+          "note": "فعل يعني تعديل الشيفرة الوراثية، أو اسم يعني عملية التعديل."
+        }
+      ]
+    },
+    {
+      "start": 177.42,
+      "end": 179.28,
+      "en": "and attach it to Cas9.",
+      "ar": "ويربطونه ببروتين كاس 9.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "attach",
+          "ar": "يربطونه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أتاتش",
+          "note": "فعل يعني يصل أو يدمج جزيئاً بآخر."
+        },
+        {
+          "en": "it",
+          "ar": "إياه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إت",
+          "note": "ضمير يعود على غير العاقل المفرد."
+        },
+        {
+          "en": "to",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "Cas9",
+          "ar": "كاس 9",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاس ناين",
+          "note": "إنزيم بروتيني محدّد يعمل كمقص جزيئي لقص الحمض النووي."
+        }
+      ]
+    },
+    {
+      "start": 179.28,
+      "end": 182.79,
+      "en": "Like the viral RNA in the CRISPR immune system,",
+      "ar": "ومثل الحمض النووي الريبوزي الفيروسي في الجهاز المناعي لكريسبر،",
+      "note": "",
+      "words": [
+        {
+          "en": "Like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": "حرف جر للتشبيه والمقارنة بين شيئين."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "viral RNA",
+          "ar": "الحمض النووي الريبوزي الفيروسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤايرَل آر إن إيه",
+          "note": "النسخة المشتقّة من شيفرة الفيروس داخل النظام المناعي للبكتيريا."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "immune system",
+          "ar": "الجهاز المناعي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إميون سيستِم",
+          "note": "مصطلح أحيائي يصف منظومة الدفاع التي تحمي الكائن من العدوى."
+        }
+      ]
+    },
+    {
+      "start": 182.79,
+      "end": 186.7,
+      "en": "the guide RNA directs Cas9 to the target gene,",
+      "ar": "يوجّه الحمض النووي الريبوزي الموجّه بروتين كاس 9 إلى الجين المستهدف،",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "guide RNA",
+          "ar": "الحمض النووي الريبوزي الموجّه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گايد آر إن إيه",
+          "note": "شريط مصمّم مخبرياً يقود بروتين كاس 9 إلى الجين المستهدف بدقة."
+        },
+        {
+          "en": "directs",
+          "ar": "يوجّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديريكتس",
+          "note": "فعل يعني يرشد ويقود البروتين نحو الموضع المستهدف."
+        },
+        {
+          "en": "Cas9",
+          "ar": "كاس 9",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاس ناين",
+          "note": "إنزيم بروتيني محدّد يعمل كمقص جزيئي لقص الحمض النووي."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "target gene",
+          "ar": "الجين المستهدف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تارگِت جين",
+          "note": "الجين المحدّد الذي يريد العلماء تعديله أو إيقافه.",
+          "arMatch": "الجين المستهدف"
+        }
+      ]
+    },
+    {
+      "start": 186.7,
+      "end": 190.39,
+      "en": "and the protein's molecular scissors snip the DNA.",
+      "ar": "فتقصّ مقصّات البروتين الجزيئية الحمض النووي.",
+      "note": "الفعل «snip» يدل على قصّة سريعة ودقيقة كالمقص.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "protein's",
+          "ar": "الخاص بالبروتين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروتينز",
+          "note": "صيغة ملكية تعود على بروتين كاس 9."
+        },
+        {
+          "en": "molecular scissors",
+          "ar": "مقص جزيئي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مولِكيولَر سيزَرز",
+          "note": "استعارة علمية شهيرة لوصف الإنزيمات القادرة على قصّ الحمض النووي."
+        },
+        {
+          "en": "snip",
+          "ar": "تقصّ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سنيب",
+          "note": "فعل دقيق يعني تقطع بقصّة سريعة ومحدّدة كالمقص.",
+          "arMatch": "فتقصّ"
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "DNA",
+          "ar": "الحمض النووي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دي إن إيه",
+          "note": "اختصار الحمض النووي الريبوزي منقوص الأكسجين الحامل للشيفرة الوراثية."
+        }
+      ]
+    },
+    {
+      "start": 190.39,
+      "end": 192.88,
+      "en": "This is the key to CRISPR's power.",
+      "ar": "وهذا هو مفتاح قوة تقنية كريسبر.",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "key",
+          "ar": "مفتاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي",
+          "note": "اسم يُستخدم مجازياً بمعنى السر أو العنصر الجوهري."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "CRISPR's",
+          "ar": "لتقنية كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَرز",
+          "note": "صيغة ملكية تشير إلى مصدر قوة تقنية كريسبر."
+        },
+        {
+          "en": "power",
+          "ar": "قوة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوَر",
+          "note": "اسم يعني القدرة والفاعلية الهائلة."
+        }
+      ]
+    },
+    {
+      "start": 192.88,
+      "end": 198.9,
+      "en": "Just by injecting Cas9 bound to a short piece of custom guide RNA,",
+      "ar": "فبمجرد حقن كاس 9 المرتبط بقطعة قصيرة من الحمض الريبوزي الموجّه المخصّص،",
+      "note": "«bound to» هنا صفة مختصرة لجملة «which is bound to».",
+      "words": [
+        {
+          "en": "Just",
+          "ar": "بمجرد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاست",
+          "note": "ظرف للحصر يعني مجرد أو فحسب."
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": "حرف جر يدل على الفاعل في المبني للمجهول أو الوسيلة."
+        },
+        {
+          "en": "injecting",
+          "ar": "حقن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إنجيكتِنگ",
+          "note": "مصدر من inject يعني إدخال مادة داخل الخلية.",
+          "arMatch": "حقن"
+        },
+        {
+          "en": "Cas9",
+          "ar": "كاس 9",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاس ناين",
+          "note": "إنزيم بروتيني محدّد يعمل كمقص جزيئي لقص الحمض النووي."
+        },
+        {
+          "en": "bound to",
+          "ar": "المرتبط",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "باوند تو",
+          "note": "تعبير صفة يصف بروتيناً متصلاً كيميائياً بجزيء آخر.",
+          "arMatch": "المرتبط"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "short",
+          "ar": "قصيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شورت",
+          "note": "صفة تدل على قصر الطول أو العدد."
+        },
+        {
+          "en": "piece",
+          "ar": "قطعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيس",
+          "note": "جزء صغير ومحدّد من مادة وراثية."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "custom",
+          "ar": "مخصّص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاستَم",
+          "note": "صفة تعني مصمّم خصيصاً لهدف بعينه."
+        },
+        {
+          "en": "guide RNA",
+          "ar": "الحمض النووي الريبوزي الموجّه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گايد آر إن إيه",
+          "note": "شريط مصمّم مخبرياً يقود بروتين كاس 9 إلى الجين المستهدف بدقة."
+        }
+      ]
+    },
+    {
+      "start": 198.9,
+      "end": 202.65,
+      "en": "scientists can edit practically any gene in the genome.",
+      "ar": "يمكن للعلماء تعديل أيّ جين تقريباً في الجينوم.",
+      "note": "",
+      "words": [
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنتِستس",
+          "note": "جمع scientist، وهم الباحثون المتخصصون في العلوم."
+        },
+        {
+          "en": "can",
+          "ar": "يمكنهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": "فعل ناقص يدل على القدرة أو الإمكانية."
+        },
+        {
+          "en": "edit",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيدِت",
+          "note": "فعل يعني تعديل الشيفرة الوراثية، أو اسم يعني عملية التعديل."
+        },
+        {
+          "en": "practically",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "براكتيكَلي",
+          "note": "ظرف يعني تقريباً أو في الواقع العملي.",
+          "arMatch": "تقريباً"
+        },
+        {
+          "en": "any",
+          "ar": "أيّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيني",
+          "note": "محدّد يدل على العموم وعدم التقييد بنوع معيّن."
+        },
+        {
+          "en": "gene",
+          "ar": "جين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جين",
+          "note": "مقطع محدّد من الحمض النووي يحمل شيفرة صفة أو بروتين."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إن",
+          "note": "حرف جر يدل على الظرفية المكانية أو الزمنية أو السياقية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "genome",
+          "ar": "الجينوم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "جينوم",
+          "note": "مصطلح أحيائي يطلق على كامل المادة الوراثية في الكائن الحي.",
+          "arMatch": "الجينوم"
+        }
+      ]
+    },
+    {
+      "start": 202.65,
+      "end": 206.47,
+      "en": "Once the DNA is cut, the cell will try to repair it.",
+      "ar": "وبمجرد أن يُقطع الحمض النووي، ستحاول الخلية إصلاحه.",
+      "note": "«Once» هنا أداة شرط زمني تعني فور حدوث القصّ.",
+      "words": [
+        {
+          "en": "Once",
+          "ar": "بمجرد أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وانس",
+          "note": "أداة ربط زمنية تعني فور حدوث الفعل الأول."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "DNA",
+          "ar": "الحمض النووي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دي إن إيه",
+          "note": "اختصار الحمض النووي الريبوزي منقوص الأكسجين الحامل للشيفرة الوراثية."
+        },
+        {
+          "en": "is",
+          "ar": "يتم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "cut",
+          "ar": "يُقطع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كات",
+          "note": "تصريف ثالث في المبني للمجهول يعني يتم قصّه."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "cell",
+          "ar": "الخلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيل",
+          "note": "الوحدة البنائية والوظيفية الأساسية في جسم الكائن الحي."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويل",
+          "note": "فعل مساعد يدل على المستقبل أو النتيجة المتوقعة."
+        },
+        {
+          "en": "try",
+          "ar": "تحاول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تراي",
+          "note": "فعل يعني تسعى وتبذل جهداً لإنجاز أمر."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "repair",
+          "ar": "إصلاحه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريبير",
+          "note": "فعل يعني ترميم وإعادة وصل الشريط المقطوع."
+        },
+        {
+          "en": "it",
+          "ar": "إياه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إت",
+          "note": "ضمير يعود على غير العاقل المفرد."
+        }
+      ]
+    },
+    {
+      "start": 206.47,
+      "end": 210.64,
+      "en": "Typically, proteins called nucleases trim the broken ends",
+      "ar": "وعادةً ما تقلّم بروتينات تُسمّى إنزيمات النيوكلياز الأطراف المكسورة",
+      "note": "",
+      "words": [
+        {
+          "en": "Typically",
+          "ar": "عادةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيبيكَلي",
+          "note": "ظرف يعني في الحالات المعتادة والغالبة."
+        },
+        {
+          "en": "proteins",
+          "ar": "بروتينات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروتينز",
+          "note": "جمع protein، وهي جزيئات حيوية تنفّذ التفاعلات داخل الخلية."
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": "تصريف ثالث من call يُستخدم لتقديم المصطلحات العلمية."
+        },
+        {
+          "en": "nucleases",
+          "ar": "إنزيمات النيوكلياز",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نيوكليَيزِز",
+          "note": "إنزيمات متخصصة تقص أو تقصّر أطراف الأحماض النووية.",
+          "arMatch": "إنزيمات النيوكلياز"
+        },
+        {
+          "en": "trim",
+          "ar": "تقلّم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تريم",
+          "note": "فعل يعني تزيل الأطراف الزائدة أو التالفة بدقة.",
+          "arMatch": "تقلّم"
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "broken",
+          "ar": "المكسورة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروكِن",
+          "note": "صفة تصف أطراف الحمض النووي بعد قصّها."
+        },
+        {
+          "en": "ends",
+          "ar": "الأطراف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إندز",
+          "note": "جمع end، وتعني نهايتي شريط الحمض النووي المقطوع."
+        }
+      ]
+    },
+    {
+      "start": 210.64,
+      "end": 212.04,
+      "en": "and join them back together.",
+      "ar": "وتصلها معاً مجدّداً.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "join",
+          "ar": "تصلها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوين",
+          "note": "فعل يعني تدمج وتربط طرفين معاً."
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيم",
+          "note": "ضمير مفعول به للجمع يعود هنا على الأطراف المكسورة."
+        },
+        {
+          "en": "back together",
+          "ar": "معاً مجدّداً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "باك توگيذَر",
+          "note": "تعبير ظرفي يدل على إعادة وصل الأجزاء المنفصلة كما كانت."
+        }
+      ]
+    },
+    {
+      "start": 212.04,
+      "end": 216.19,
+      "en": "But this type of repair process, called non-homologous end joining,",
+      "ar": "لكن هذا النوع من عملية الإصلاح، المسمّى الربط النهائي غير المتماثل،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بات",
+          "note": "حرف استدراك يعرض تبايناً أو تحوّلاً في الفكرة."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": "اسم يعني صنف أو فئة من الآليات."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "repair process",
+          "ar": "عملية الإصلاح",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ريبير بروسيس",
+          "note": "الآلية الخلوية التي ترمّم الكسور في الحمض النووي."
+        },
+        {
+          "en": "called",
+          "ar": "المسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": "تصريف ثالث من call يُستخدم لتقديم المصطلحات العلمية."
+        },
+        {
+          "en": "non-homologous end joining",
+          "ar": "الربط النهائي غير المتماثل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نون هومولوگَس إند جوينِنگ",
+          "note": "آلية إصلاح سريعة لكنها معرّضة للأخطاء وتؤدي غالباً لتعطيل الجين.",
+          "arMatch": "الربط النهائي غير المتماثل"
+        }
+      ]
+    },
+    {
+      "start": 216.19,
+      "end": 220.77,
+      "en": "is prone to mistakes and can lead to extra or missing bases.",
+      "ar": "معرّض للأخطاء ويمكن أن يؤدي إلى قواعد إضافية أو مفقودة.",
+      "note": "عبارة «prone to» تعني كثير التعرّض للأخطاء بطبيعته.",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "prone to",
+          "ar": "معرّض إلى",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "برون تو",
+          "note": "تعبير شائع يعني شديدة القابلية للوقوع في خطأ أو مشكلة.",
+          "arMatch": "معرّض"
+        },
+        {
+          "en": "mistakes",
+          "ar": "الأخطاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميستَيكس",
+          "note": "جمع mistake، وتعني الهفوات غير المقصودة أثناء الإصلاح."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": "فعل ناقص يدل على القدرة أو الإمكانية."
+        },
+        {
+          "en": "lead to",
+          "ar": "يؤدي إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ليد تو",
+          "note": "فعل مركّب سببي يعني تتسبب في نتيجة معيّنة.",
+          "arMatch": "يؤدي إلى"
+        },
+        {
+          "en": "extra",
+          "ar": "إضافية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إكسترا",
+          "note": "صفة تعني زائدة عن العدد الأصلي."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": "حرف عطف للتخيير أو تقديم اسم بديل."
+        },
+        {
+          "en": "missing",
+          "ar": "مفقودة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميسِنگ",
+          "note": "صفة تعني ناقصة أو محذوفة من التسلسل."
+        },
+        {
+          "en": "bases",
+          "ar": "قواعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيسِز",
+          "note": "مصطلح وراثي يشير إلى القواعد النيتروجينية الأربع في الحمض النووي."
+        }
+      ]
+    },
+    {
+      "start": 220.77,
+      "end": 225.22,
+      "en": "The resulting gene is often unusable and turned off.",
+      "ar": "فيصبح الجين الناتج غالباً غير صالح للاستخدام ومعطّلاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "resulting",
+          "ar": "الناتج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريزالتِنگ",
+          "note": "صفة تصف ما ينتج عن التفاعل أو الارتباط السابق."
+        },
+        {
+          "en": "gene",
+          "ar": "الجين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جين",
+          "note": "مقطع محدّد من الحمض النووي يحمل شيفرة صفة أو بروتين."
+        },
+        {
+          "en": "is",
+          "ar": "يصبح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفِن",
+          "note": "ظرف تكرار يدل على كثرة الحدوث."
+        },
+        {
+          "en": "unusable",
+          "ar": "غير صالح للاستخدام",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أنيوزَبِل",
+          "note": "صفة تعني معطّل ولا يمكن للخلية الاستفادة منه.",
+          "arMatch": "غير صالح للاستخدام"
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "turned off",
+          "ar": "معطّلاً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تيرند أوف",
+          "note": "فعل مركّب يعني مُوقَف عن العمل أو غير نشط وراثياً.",
+          "arMatch": "معطّلاً"
+        }
+      ]
+    },
+    {
+      "start": 225.22,
+      "end": 229.0,
+      "en": "However, if scientists add a separate sequence",
+      "ar": "ومع ذلك، إذا أضاف العلماء تسلسلاً منفصلاً",
+      "note": "",
+      "words": [
+        {
+          "en": "However",
+          "ar": "ومع ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاوإيڤَر",
+          "note": "أداة استدراك رسمية تقدّم مساراً أو خياراً بديلاً."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إف",
+          "note": "أداة شرط تدل على احتمال وقوع الحدث."
+        },
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنتِستس",
+          "note": "جمع scientist، وهم الباحثون المتخصصون في العلوم."
+        },
+        {
+          "en": "add",
+          "ar": "أضافوا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آد",
+          "note": "فعل يعني يُدخل عنصراً إضافياً إلى المزيج."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "separate",
+          "ar": "منفصلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيبَرِت",
+          "note": "صفة تعني مستقل عن الشريط الأصلي."
+        },
+        {
+          "en": "sequence",
+          "ar": "تسلسلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيكوَنس",
+          "note": "تتابع محدّد ومرتّب من الوحدات في الحمض النووي."
+        }
+      ]
+    },
+    {
+      "start": 229.0,
+      "end": 231.7,
+      "en": "of template DNA to their CRISPR cocktail,",
+      "ar": "من الحمض النووي القالب إلى مزيج كريسبر الخاص بهم،",
+      "note": "«cocktail» هنا مصطلح مخبري مجازي يعني مزيجاً جزيئياً.",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "template DNA",
+          "ar": "الحمض النووي القالب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تيمبلِت دي إن إيه",
+          "note": "تسلسل مرجعي سليم يُضاف لترميم الجين المكسور وفق نسخة صحيحة.",
+          "arMatch": "الحمض النووي القالب"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "their",
+          "ar": "الخاص بهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذير",
+          "note": "صفة ملكية للجمع الغائب."
+        },
+        {
+          "en": "CRISPR cocktail",
+          "ar": "مزيج كريسبر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كريسبَر كوكتَيل",
+          "note": "تعبير مخبري مجازي يصف الخليط الذي يحقنه العلماء داخل الخلية.",
+          "arMatch": "مزيج كريسبر"
+        }
+      ]
+    },
+    {
+      "start": 231.7,
+      "end": 234.49,
+      "en": "cellular proteins can perform a different",
+      "ar": "يمكن للبروتينات الخلوية أن تنفّذ عملية",
+      "note": "",
+      "words": [
+        {
+          "en": "cellular proteins",
+          "ar": "البروتينات الخلوية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سيليولَر بروتينز",
+          "note": "البروتينات الطبيعية الموجودة داخل الخلية لإنجاز عمليات الإصلاح."
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": "فعل ناقص يدل على القدرة أو الإمكانية."
+        },
+        {
+          "en": "perform",
+          "ar": "تنفّذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيرفورم",
+          "note": "فعل رسمي يعني تؤدي عملية حيوية محدّدة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديفرَنت",
+          "note": "صفة تعني مغايرة للآلية السابقة."
+        }
+      ]
+    },
+    {
+      "start": 234.49,
+      "end": 237.93,
+      "en": "DNA repair process called homology-directed repair.",
+      "ar": "مختلفة لإصلاح الحمض النووي تُسمّى الإصلاح الموجّه بالتماثل.",
+      "note": "",
+      "words": [
+        {
+          "en": "DNA repair",
+          "ar": "إصلاح الحمض النووي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دي إن إيه ريبير",
+          "note": "مصطلح أحيائي يصف الآليات التي تعالج تلف المادة الوراثية."
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسيس",
+          "note": "اسم يعني سلسلة الخطوات المتتابعة."
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": "تصريف ثالث من call يُستخدم لتقديم المصطلحات العلمية."
+        },
+        {
+          "en": "homology-directed repair",
+          "ar": "الإصلاح الموجّه بالتماثل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هومولَجي ديريكتِد ريبير",
+          "note": "آلية ترميم دقيقة تستخدم قالب حمض نووي سليم لإصلاح الجين أو استبداله.",
+          "arMatch": "الإصلاح الموجّه بالتماثل"
+        }
+      ]
+    },
+    {
+      "start": 237.93,
+      "end": 242.85,
+      "en": "This template DNA is used as a blueprint to guide the rebuilding process,",
+      "ar": "ويُستخدم هذا الحمض النووي القالب بوصفه مخطّطاً هندسياً لتوجيه عملية إعادة البناء،",
+      "note": "كلمة «blueprint» تعني المخطّط المرجعي الذي يُبنى عليه الترميم.",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "template DNA",
+          "ar": "الحمض النووي القالب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تيمبلِت دي إن إيه",
+          "note": "تسلسل مرجعي سليم يُضاف لترميم الجين المكسور وفق نسخة صحيحة."
+        },
+        {
+          "en": "is",
+          "ar": "يتم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيز",
+          "note": "فعل كينونة في المضارع للمفرد الغائب."
+        },
+        {
+          "en": "used",
+          "ar": "يُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": "تصريف ثالث في المبني للمجهول يعني يتم توظيفه."
+        },
+        {
+          "en": "as",
+          "ar": "بوصفه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": "أداة تدل على الدور أو الوظيفة أو التزامن."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "blueprint",
+          "ar": "مخطّطاً هندسياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بلوبرِنت",
+          "note": "اسم يعني نموذجاً مرجعياً يُبنى عليه الإصلاح الدقيق.",
+          "arMatch": "مخطّطاً هندسياً"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "guide",
+          "ar": "توجيه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گايد",
+          "note": "فعل يعني إرشاد العملية نحو النتيجة المطلوبة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "rebuilding",
+          "ar": "إعادة البناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريبيلدِنگ",
+          "note": "اسم فاعل يُستخدم صفة لعملية ترميم الحمض النووي."
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسيس",
+          "note": "اسم يعني سلسلة الخطوات المتتابعة."
+        }
+      ]
+    },
+    {
+      "start": 242.85,
+      "end": 247.5,
+      "en": "repairing a defective gene or even inserting a completely new one.",
+      "ar": "لإصلاح جين معيب أو حتى إدخال جين جديد تماماً.",
+      "note": "",
+      "words": [
+        {
+          "en": "repairing",
+          "ar": "لإصلاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريبيرِنگ",
+          "note": "اسم فاعل يوضّح إحدى نتائج عملية الترميم."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "defective gene",
+          "ar": "جين معيب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديفيكتِڤ جين",
+          "note": "مصطلح طبي يصف جيناً يحتوي على طفرة أو خلل وظيفي.",
+          "arMatch": "جين معيب"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": "حرف عطف للتخيير أو تقديم اسم بديل."
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": "ظرف للتوكيد يبرز أمراً غير متوقّع أو لافتاً."
+        },
+        {
+          "en": "inserting",
+          "ar": "إدخال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إنسيرتِنگ",
+          "note": "مصدر من insert يعني زرع جين جديد داخل التسلسل."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "completely",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبليتلي",
+          "note": "ظرف توكيد يعني بصورة كاملة."
+        },
+        {
+          "en": "new",
+          "ar": "جديد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": "صفة تعني حديثة ومبتكرة."
+        },
+        {
+          "en": "one",
+          "ar": "جين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وان",
+          "note": "ضمير عددي يعود على اسم مفرد مذكور سابقاً تفادياً للتكرار."
+        }
+      ]
+    },
+    {
+      "start": 247.5,
+      "end": 252.25,
+      "en": "The ability to fix DNA errors means that CRISPR could potentially",
+      "ar": "وتعني القدرة على إصلاح أخطاء الحمض النووي أن كريسبر يمكنها محتمَلاً",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "ability",
+          "ar": "القدرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أبيلِتي",
+          "note": "اسم يعني الاستطاعة والإمكانية العملية."
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "fix",
+          "ar": "إصلاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيكس",
+          "note": "فعل يعني معالجة وتصحيح الأخطاء الوراثية."
+        },
+        {
+          "en": "DNA errors",
+          "ar": "أخطاء الحمض النووي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دي إن إيه إيرَرز",
+          "note": "الطفرات والاختلالات الواقعة في تسلسل القواعد الوراثية."
+        },
+        {
+          "en": "means",
+          "ar": "تعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": "فعل يدل على النتيجة أو الدلالة المترتبة."
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": "اسم موصول أو أداة ربط تربط الجملة التابعة بالرئيسية."
+        },
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "could",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": "فعل ناقص يعبّر عن إمكانية مستقبلية واعدة."
+        },
+        {
+          "en": "potentially",
+          "ar": "محتمَلاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بوتينشَلي",
+          "note": "ظرف يدل على إمكانية قوية قد تتحقق مستقبلاً.",
+          "arMatch": "محتمَلاً"
+        }
+      ]
+    },
+    {
+      "start": 252.25,
+      "end": 256.15,
+      "en": "create new treatments for diseases linked to specific genetic errors,",
+      "ar": "ابتكار علاجات جديدة لأمراض مرتبطة بأخطاء وراثية محدّدة،",
+      "note": "",
+      "words": [
+        {
+          "en": "create",
+          "ar": "ابتكار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": "فعل يعني يُنتج أو يطوّر شيئاً جديداً."
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": "صفة تعني حديثة ومبتكرة."
+        },
+        {
+          "en": "treatments",
+          "ar": "علاجات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تريتمِنتس",
+          "note": "جمع treatment، وتعني أساليب طبية لمعالجة الأمراض."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": "حرف جر يدل على الغرض أو الفائدة أو المخصّص له."
+        },
+        {
+          "en": "diseases",
+          "ar": "أمراض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديزيزِز",
+          "note": "جمع disease، وهي الحالات المرضية المختلفة."
+        },
+        {
+          "en": "linked to",
+          "ar": "المرتبطة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لينكت تو",
+          "note": "فعل مركّب يعني ذات صلة سببية مباشرة بأمر معيّن."
+        },
+        {
+          "en": "specific",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبيسيفِك",
+          "note": "صفة تعني معيّنة ومختارة بدقة."
+        },
+        {
+          "en": "genetic errors",
+          "ar": "أخطاء وراثية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جينيتِك إيرَرز",
+          "note": "خلل محدّد في الشيفرة الجينية يسبّب مرضاً وراثياً."
+        }
+      ]
+    },
+    {
+      "start": 256.15,
+      "end": 258.73,
+      "en": "like cystic fibrosis or sickle cell anemia.",
+      "ar": "مثل التليّف الكيسي أو فقر الدم المنجلي.",
+      "note": "مثالان طبيان بارزان لأمراض تنتج عن طفرات وراثية محدّدة.",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": "حرف جر للتشبيه والمقارنة بين شيئين."
+        },
+        {
+          "en": "cystic fibrosis",
+          "ar": "التليّف الكيسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سيستِك فايبروسِس",
+          "note": "مرض وراثي مزمن يصيب الرئتين والجهاز الهضمي.",
+          "arMatch": "التليّف الكيسي"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": "حرف عطف للتخيير أو تقديم اسم بديل."
+        },
+        {
+          "en": "sickle cell anemia",
+          "ar": "فقر الدم المنجلي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سيكِل سيل أنيميا",
+          "note": "مرض دموي وراثي يتغيّر فيه شكل خلايا الدم الحمراء إلى هلالي.",
+          "arMatch": "فقر الدم المنجلي"
+        }
+      ]
+    },
+    {
+      "start": 258.73,
+      "end": 263.31,
+      "en": "And since it's not limited to humans, the applications are almost endless.",
+      "ar": "وبما أنها ليست مقتصرة على البشر، فإن التطبيقات لا حصر لها تقريباً.",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سينس",
+          "note": "أداة ربط سببية تعني نظراً لأن."
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إتس",
+          "note": "اختصار لعبارة it is في الإثبات أو الوصف."
+        },
+        {
+          "en": "not",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": "أداة نفي تُستخدم لنفي الصفة أو الفعل أو التخصيص."
+        },
+        {
+          "en": "limited to",
+          "ar": "مقتصرة على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ليميتِد تو",
+          "note": "تعبير صفة يعني محصورة في نطاق معيّن دون غيره."
+        },
+        {
+          "en": "humans",
+          "ar": "البشر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيومَنز",
+          "note": "جمع human، ويُقصد به الجنس البشري."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "applications",
+          "ar": "التطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبليكيشَنز",
+          "note": "جمع application، وتعني الاستخدامات العملية للتقنية."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": "فعل كينونة في المضارع للجمع."
+        },
+        {
+          "en": "almost",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولموست",
+          "note": "ظرف يدل على القرب الشديد من الكمال أو الشمول."
+        },
+        {
+          "en": "endless",
+          "ar": "لا حصر لها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إندلِس",
+          "note": "صفة تعني ممتدة بلا نهاية من كثرة الإمكانات.",
+          "arMatch": "لا حصر لها"
+        }
+      ]
+    },
+    {
+      "start": 263.31,
+      "end": 266.91,
+      "en": "CRISPR could create plants that yield larger fruit,",
+      "ar": "فيمكن لكريسبر إنتاج نباتات تُثمر ثماراً أكبر حجماً،",
+      "note": "الفعل «yield» يُستخدم في الزراعة بمعنى يُنتج محصولاً.",
+      "words": [
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "could",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": "فعل ناقص يعبّر عن إمكانية مستقبلية واعدة."
+        },
+        {
+          "en": "create",
+          "ar": "إنتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": "فعل يعني يُنتج أو يطوّر شيئاً جديداً."
+        },
+        {
+          "en": "plants",
+          "ar": "نباتات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلانتس",
+          "note": "جمع plant، وهي الكائنات النباتية."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": "اسم موصول أو أداة ربط تربط الجملة التابعة بالرئيسية."
+        },
+        {
+          "en": "yield",
+          "ar": "تُثمر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ييلد",
+          "note": "فعل زراعي وعلمي يعني تُثمر أو تعطي محصولاً.",
+          "arMatch": "تُثمر"
+        },
+        {
+          "en": "larger",
+          "ar": "أكبر حجماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لارجَر",
+          "note": "صيغة مقارنة من large تعني أضخم من المعتاد."
+        },
+        {
+          "en": "fruit",
+          "ar": "ثماراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروت",
+          "note": "اسم يُستخدم للجمع غير المعدود بمعنى الفاكهة أو الثمار."
+        }
+      ]
+    },
+    {
+      "start": 266.91,
+      "end": 269.26,
+      "en": "mosquitoes that can't transmit malaria,",
+      "ar": "أو بعوضاً لا يستطيع نقل الملاريا،",
+      "note": "",
+      "words": [
+        {
+          "en": "mosquitoes",
+          "ar": "بعوضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موسكيتوز",
+          "note": "جمع mosquito، وهي الحشرات الناقلة لبعض الأمراض كالملاريا."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": "اسم موصول أو أداة ربط تربط الجملة التابعة بالرئيسية."
+        },
+        {
+          "en": "can't",
+          "ar": "لا يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كانت",
+          "note": "اختصار لعبارة cannot للدلالة على العجز أو المنع."
+        },
+        {
+          "en": "transmit",
+          "ar": "نقل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترانزمِت",
+          "note": "فعل طبي يعني تنقل العدوى من كائن إلى آخر.",
+          "arMatch": "نقل"
+        },
+        {
+          "en": "malaria",
+          "ar": "الملاريا",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماليريا",
+          "note": "مرض طفيلي خطير ينتقل عبر لدغات البعوض.",
+          "arMatch": "الملاريا"
+        }
+      ]
+    },
+    {
+      "start": 269.26,
+      "end": 273.01,
+      "en": "or even reprogram drug-resistant cancer cells.",
+      "ar": "أو حتى إعادة برمجة الخلايا السرطانية المقاومة للأدوية.",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": "حرف عطف للتخيير أو تقديم اسم بديل."
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": "ظرف للتوكيد يبرز أمراً غير متوقّع أو لافتاً."
+        },
+        {
+          "en": "reprogram",
+          "ar": "إعادة برمجة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريبروگرام",
+          "note": "فعل علمي يعني تغيّر السلوك الوراثي للخلايا.",
+          "arMatch": "إعادة برمجة"
+        },
+        {
+          "en": "drug-resistant",
+          "ar": "المقاومة للأدوية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دراگ ريزِستَنت",
+          "note": "صفة طبية تصف خلايا لا تستجيب للعلاج الدوائي المعتاد.",
+          "arMatch": "المقاومة للأدوية"
+        },
+        {
+          "en": "cancer cells",
+          "ar": "الخلايا السرطانية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كانسَر سيلز",
+          "note": "خلايا تنمو وتنقسم بصورة غير منضبطة مسبّبة الأورام.",
+          "arMatch": "الخلايا السرطانية"
+        }
+      ]
+    },
+    {
+      "start": 273.01,
+      "end": 276.04,
+      "en": "It's also a powerful tool for studying the genome,",
+      "ar": "كما أنها أداة قوية لدراسة الجينوم،",
+      "note": "",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إتس",
+          "note": "اختصار لعبارة it is في الإثبات أو الوصف."
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": "ظرف للإضافة يربط فائدة جديدة بما سبقها."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "powerful",
+          "ar": "قوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوَرفول",
+          "note": "صفة تعني شديدة الفاعلية والتأثير."
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تول",
+          "note": "وسيلة أو تقنية تُستخدم لإنجاز مهمة علمية محدّدة."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": "حرف جر يدل على الغرض أو الفائدة أو المخصّص له."
+        },
+        {
+          "en": "studying",
+          "ar": "دراسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستاديِنگ",
+          "note": "مصدر من study يعني الفحص والبحث العلمي."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "genome",
+          "ar": "الجينوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جينوم",
+          "note": "مصطلح أحيائي يطلق على كامل المادة الوراثية في الكائن الحي."
+        }
+      ]
+    },
+    {
+      "start": 276.04,
+      "end": 278.29,
+      "en": "allowing scientists to watch what happens",
+      "ar": "مما يتيح للعلماء مراقبة ما يحدث",
+      "note": "",
+      "words": [
+        {
+          "en": "allowing",
+          "ar": "مما يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ألاوِنگ",
+          "note": "اسم فاعل يبيّن ما تمكّنه الأداة للباحثين."
+        },
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايَنتِستس",
+          "note": "جمع scientist، وهم الباحثون المتخصصون في العلوم."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "watch",
+          "ar": "مراقبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووتش",
+          "note": "فعل يعني يلاحظ عن كثب ما يطرأ من تغيرات."
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": "أداة استفهام تسأل عن الشيء أو الوظيفة."
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابِنز",
+          "note": "فعل في المضارع يعني يقع أو ينتج."
+        }
+      ]
+    },
+    {
+      "start": 278.29,
+      "end": 281.64,
+      "en": "when genes are turned off or changed within an organism.",
+      "ar": "عندما تُعطَّل الجينات أو تُغيَّر داخل كائن حي.",
+      "note": "",
+      "words": [
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وين",
+          "note": "أداة شرط زمني تربط الحدث بوقوعه."
+        },
+        {
+          "en": "genes",
+          "ar": "الجينات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جينز",
+          "note": "جمع gene، وهي الوحدات الوراثية التي تحمل تعليمات الصفات."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": "فعل كينونة في المضارع للجمع."
+        },
+        {
+          "en": "turned off",
+          "ar": "تُعطَّل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تيرند أوف",
+          "note": "فعل مركّب يعني مُوقَف عن العمل أو غير نشط وراثياً.",
+          "arMatch": "تُعطَّل"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": "حرف عطف للتخيير أو تقديم اسم بديل."
+        },
+        {
+          "en": "changed",
+          "ar": "تُغيَّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينجد",
+          "note": "تصريف ثالث في المبني للمجهول يعني يتم تعديلها."
+        },
+        {
+          "en": "within",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويذِن",
+          "note": "حرف جر يدل على الوجود في نطاق أو داخل كائن."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت علّة."
+        },
+        {
+          "en": "organism",
+          "ar": "كائن حي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورگَنيزِم",
+          "note": "مصطلح أحيائي يطلق على أي كائن حي من البكتيريا إلى الإنسان."
+        }
+      ]
+    },
+    {
+      "start": 281.64,
+      "end": 283.66,
+      "en": "CRISPR isn't perfect yet.",
+      "ar": "لكن كريسبر ليست مثالية بعد.",
+      "note": "",
+      "words": [
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "isn't",
+          "ar": "ليست",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إزِنت",
+          "note": "اختصار لعبارة is not لنفي الصفة أو الحالة."
+        },
+        {
+          "en": "perfect",
+          "ar": "مثالية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيرفِكت",
+          "note": "صفة تعني مكتملة وخالية من العيوب."
+        },
+        {
+          "en": "yet",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ييت",
+          "note": "ظرف يأتي مع النفي للدلالة على أن الأمر لم يكتمل حتى الآن."
+        }
+      ]
+    },
+    {
+      "start": 283.66,
+      "end": 287.02,
+      "en": "It doesn't always make just the intended changes.",
+      "ar": "فهي لا تُحدث دائماً التغييرات المقصودة فقط.",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إت",
+          "note": "ضمير يعود على غير العاقل المفرد."
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا يفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دازِنت",
+          "note": "اختصار لعبارة does not لنفي الفعل في المضارع."
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولويز",
+          "note": "ظرف تكرار يدل على الاستمرار في كل الحالات."
+        },
+        {
+          "en": "make",
+          "ar": "تُحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيك",
+          "note": "فعل يعني تُنتج أو تصنع تغييرات."
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاست",
+          "note": "ظرف للحصر يعني مجرد أو فحسب."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "intended",
+          "ar": "المقصودة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إنتِندِد",
+          "note": "صفة تصف التعديلات المخطّط لها بدقة دون آثار جانبية.",
+          "arMatch": "المقصودة"
+        },
+        {
+          "en": "changes",
+          "ar": "التغييرات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينجِز",
+          "note": "اسم جمع يعني التعديلات الوراثية الناتجة."
+        }
+      ]
+    },
+    {
+      "start": 287.02,
+      "end": 289.06,
+      "en": "And since it's difficult to predict",
+      "ar": "وبما أنه من الصعب التنبؤ",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سينس",
+          "note": "أداة ربط سببية تعني نظراً لأن."
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إتس",
+          "note": "اختصار لعبارة it is في الإثبات أو الوصف."
+        },
+        {
+          "en": "difficult",
+          "ar": "صعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديفيكَلت",
+          "note": "صفة تعني عسير ويحتاج جهداً كبيراً."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "predict",
+          "ar": "التنبؤ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بريدِكت",
+          "note": "فعل يعني توقّع النتائج المستقبلية مسبقاً.",
+          "arMatch": "التنبؤ"
+        }
+      ]
+    },
+    {
+      "start": 289.06,
+      "end": 291.67,
+      "en": "the long-term implications of a CRISPR edit,",
+      "ar": "بالتداعيات طويلة الأمد لأيّ تعديل بكريسبر،",
+      "note": "«implications» تشير إلى العواقب والتداعيات المستقبلية.",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "long-term implications",
+          "ar": "التداعيات طويلة الأمد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لونگ تيرم إمبليكيشَنز",
+          "note": "الآثار والنتائج البعيدة التي قد تظهر عبر الأجيال.",
+          "arMatch": "بالتداعيات طويلة الأمد"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤ",
+          "note": "حرف جر يدل على الإضافة أو الانتماء أو الجزء من الكل."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": "أداة تنكير تُستخدم قبل الاسم المفرد المبدوء بصوت ساكن."
+        },
+        {
+          "en": "CRISPR edit",
+          "ar": "تعديل كريسبر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كريسبَر إيدِت",
+          "note": "عملية تعديل وراثي محدّدة تُجرى باستخدام تقنية كريسبر."
+        }
+      ]
+    },
+    {
+      "start": 291.67,
+      "end": 294.78,
+      "en": "this technology raises big ethical questions.",
+      "ar": "تثير هذه التقنية أسئلة أخلاقية كبيرة.",
+      "note": "",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيس",
+          "note": "اسم إشارة للمفرد القريب."
+        },
+        {
+          "en": "technology",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تكنولَجي",
+          "note": "اسم يشير إلى التطبيق العملي للمعرفة العلمية."
+        },
+        {
+          "en": "raises",
+          "ar": "تثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيزِز",
+          "note": "فعل يُستخدم مع الأسئلة والقضايا بمعنى تطرح وتستدعي."
+        },
+        {
+          "en": "big",
+          "ar": "كبيرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيگ",
+          "note": "صفة تدل على الضخامة أو الأهمية البالغة."
+        },
+        {
+          "en": "ethical questions",
+          "ar": "أسئلة أخلاقية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إيثيكَل كويستشَنز",
+          "note": "تساؤلات جوهرية حول الحدود الأخلاقية والمجتمعية للعلم.",
+          "arMatch": "أسئلة أخلاقية"
+        }
+      ]
+    },
+    {
+      "start": 294.78,
+      "end": 298.21,
+      "en": "It's up to us to decide the best course forward",
+      "ar": "والأمر متروك لنا لنقرّر أفضل مسار مستقبلي",
+      "note": "تعبير «It's up to us» يضع مسؤولية القرار على البشرية.",
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إتس",
+          "note": "اختصار لعبارة it is في الإثبات أو الوصف."
+        },
+        {
+          "en": "up to us",
+          "ar": "الأمر متروك لنا",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أب تو أس",
+          "note": "تعبير اصطلاحي يعني أن المسؤولية والقرار يقعان على عاتقنا.",
+          "arMatch": "الأمر متروك لنا"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": "حرف جر يدل على الاتجاه أو الغاية، أو أداة مصدر قبل الفعل."
+        },
+        {
+          "en": "decide",
+          "ar": "نقرّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديسايد",
+          "note": "فعل يعني نتخذ قراراً حاسماً بشأن المسار."
+        },
+        {
+          "en": "the",
+          "ar": "أداة التعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": "أداة تعريف تُسبق بها الأسماء المحدّدة في السياق."
+        },
+        {
+          "en": "best",
+          "ar": "أفضل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيست",
+          "note": "صيغة تفضيل من good تعني الأمثل والأحسن."
+        },
+        {
+          "en": "course forward",
+          "ar": "مسار مستقبلي",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "كورس فوروارد",
+          "note": "تعبير اصطلاحي يعني الطريق أو التوجّه الذي ينبغي سلوكه مستقبلاً.",
+          "arMatch": "مسار مستقبلي"
+        }
+      ]
+    },
+    {
+      "start": 298.21,
+      "end": 301.24,
+      "en": "as CRISPR leaves single-celled organisms behind",
+      "ar": "بينما تغادر كريسبر الكائنات وحيدة الخلية خلفها",
+      "note": "الفعل المركّب المنفصل «leaves ... behind» يعني تتجاوز وتغادر.",
+      "words": [
+        {
+          "en": "as",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": "أداة تدل على الدور أو الوظيفة أو التزامن."
+        },
+        {
+          "en": "CRISPR",
+          "ar": "كريسبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريسبَر",
+          "note": "اسم التقنية الثورية لتعديل الجينات المشتق من نظام مناعي بكتيري."
+        },
+        {
+          "en": "leaves",
+          "ar": "تغادر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليڤز",
+          "note": "فعل من العبارة المنفصلة leave behind بمعنى تتجاوز وتغادر."
+        },
+        {
+          "en": "single-celled",
+          "ar": "وحيد الخلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگِل سيلد",
+          "note": "صفة علمية تصف الكائن المكوّن من خلية واحدة فقط."
+        },
+        {
+          "en": "organisms",
+          "ar": "الكائنات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورگَنيزِمز",
+          "note": "جمع organism، ويُقصد به مختلف الكائنات الحية."
+        },
+        {
+          "en": "behind",
+          "ar": "خلفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيهايند",
+          "note": "ظرف يكمّل الفعل المركّب المنفصل leaves ... behind."
+        }
+      ]
+    },
+    {
+      "start": 301.24,
+      "end": 308.19,
+      "en": "and heads into labs, farms, hospitals, and organisms around the world.",
+      "ar": "وتتجه إلى المختبرات والمزارع والمستشفيات والكائنات حول العالم.",
+      "note": "الفعل المركّب «heads into» يعبّر عن الانطلاق نحو مجالات جديدة.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "heads into",
+          "ar": "تتجه إلى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هيدز إنتو",
+          "note": "فعل مركّب حيوي يعني تنطلق وتنتشر نحو مجالات جديدة.",
+          "arMatch": "تتجه إلى"
+        },
+        {
+          "en": "labs",
+          "ar": "المختبرات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لابز",
+          "note": "جمع lab، وهي مراكز التجارب والأبحاث العلمية."
+        },
+        {
+          "en": "farms",
+          "ar": "المزارع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فارمز",
+          "note": "جمع farm، وتشير إلى الاستخدام الزراعي للتقنية."
+        },
+        {
+          "en": "hospitals",
+          "ar": "المستشفيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوسبيتَلز",
+          "note": "جمع hospital، وتشير إلى التطبيقات الطبية والسريرية."
+        },
+        {
+          "en": "and",
+          "ar": "وكذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": "حرف عطف يربط بين كلمتين أو جملتين متعاطفتين."
+        },
+        {
+          "en": "organisms",
+          "ar": "الكائنات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورگَنيزِمز",
+          "note": "جمع organism، ويُقصد به مختلف الكائنات الحية."
+        },
+        {
+          "en": "around the world",
+          "ar": "حول العالم",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أراوند ذَ وورلد",
+          "note": "تعبير شائع يعني في مختلف أنحاء الكرة الأرضية."
+        }
+      ]
+    }
+  ]
+}

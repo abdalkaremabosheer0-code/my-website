@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { CURATED } from '../data/videos.js'
-import { MUSIC_TRACKS } from '../data/music.js'
+import { CURATED, loadVideoById } from '../data/videos.js'
+import { MUSIC_TRACKS, loadMusicById } from '../data/music.js'
 import { SERIES_EPISODES } from '../data/series.js'
 import { VOCAB_WORDS } from '../data/vocabulary.js'
 import { EXPRESSIONS } from '../data/expressions.js'
@@ -33,56 +33,72 @@ const EMPTY = {
   srtText: '', lessonText: '', cardText: '',
 }
 
-const PROMPT_1 = `You are an expert English teacher for Arabic speakers learning American English. I will send you an SRT subtitle file. Turn it into a bilingual lesson.
+const PROMPT_1 = `You are an expert English teacher for Arabic speakers learning American English. I will send you an SRT/LRC subtitle file (for a YouTube video, a song/music track, or a series episode). Turn it into a complete bilingual lesson matching our library standard.
 
 Reply with ONLY valid JSON (no markdown, no comments, no text before or after) in exactly this shape:
-{"lines":[{"from":1,"to":2,"speaker":"","en":"...","ar":"...","note":"","words":[{"en":"...","ar":"...","hard":true,"kind":"word","ar_match":"..."}]}]}
+{"lines":[{"from":1,"to":2,"speaker":"","en":"...","ar":"...","note":"","words":[{"en":"...","ar":"...","hard":false,"kind":"word","ar_match":"","phonetic":"","note":""}]}]}
 
 Rules:
-1. ONE SPEAKER PER LINE (CRITICAL): NEVER combine two different speakers in the same line. Every time the speaker changes, ALWAYS start a new line — even if a turn is just 1 or 2 words (like "Okay." or "Sorry."). If the video has 2+ speakers, put a short label in "speaker" (e.g. "Guard", "Prisoner", or "Speaker 1", "Speaker 2"); for a single-speaker video or song leave "speaker": "".
-2. Group consecutive SRT blocks of the SAME speaker into natural sentences or lyric lines: about 2 to 6 seconds and at most about 12 words (about 70 characters), so each line fits on one or two lines of the screen. Split longer sentences at natural pauses. "from" and "to" are SRT block numbers, inclusive. Skip blocks that contain ONLY [Music] or transcription credits (never include them in from/to). Every spoken/sung block belongs to exactly one line, in order. NEVER write or change any times.
-3. "en": the spoken/sung text of those blocks, cleaned (fix obvious caption errors, remove [Music], transcription credits and similar). Keep the real words, including slang.
-4. "ar": a natural, simple Modern Standard Arabic translation of the whole line (meaning, not word by word).
-5. "words": include ONLY words and expressions with their own meaning (nouns, verbs, adjectives, adverbs, idioms, slang, fixed phrases). SKIP pronouns, articles, prepositions, auxiliaries, conjunctions, contractions like I'm/we're, and people's names. Use the exact surface form written in "en", without punctuation. For idioms, slang or fixed phrases use ONE entry with the full phrase.
-   - "ar": a standalone Arabic word or phrase (never a prefix or suffix such as ي, ه, بـ).
-   - "hard": true only if the word is B2 level or above, or uncommon or unfamiliar for a learner. Otherwise false. At most 4 true per line, the most useful ones.
-   - "kind": "slang" for slang, informal speech and idioms; otherwise "word".
-   - "ar_match": REQUIRED when hard is true: the exact Arabic substring inside this line's "ar" that matches the word. It must appear in "ar" character for character AND only once; if the same Arabic word appears twice, include a neighbouring word so it is unique.
-6. "note": optional short note IN ARABIC (never English) about connected speech or pronunciation in this line. Otherwise "".
+1. ONE SPEAKER PER LINE (CRITICAL): NEVER combine two different speakers in the same line. Every time the speaker changes, ALWAYS start a new line — even if a turn is just 1 or 2 words (like "Okay." or "Sorry."). If the video/episode has 2+ speakers, put a short label in "speaker" (e.g. "Guard", "Prisoner", or "Speaker 1", "Speaker 2"); for a single-speaker video or song leave "speaker": "".
+2. Group consecutive SRT/LRC blocks of the SAME speaker into natural sentences or lyric lines: about 2 to 6 seconds and at most about 12 words (about 70 characters), so each line fits on one or two lines of the screen. For songs, keep each sung lyric line natural. Split longer sentences at natural pauses. "from" and "to" are block numbers, inclusive. Skip blocks that contain ONLY [Music] or transcription credits (never include them in from/to). Every spoken/sung block belongs to exactly one line, in order. NEVER write or change any times.
+3. "en": the spoken/sung text of those blocks, cleaned (fix obvious caption errors, remove [Music], transcription credits and similar). Keep the real words, including slang and contractions.
+4. "ar": a natural, simple Modern Standard Arabic translation of the whole line (meaning, not word by word; keep the tone — casual stays casual, poetic lyrics stay expressive).
+5. "words" — COMPLETE CLICKABLE COVERAGE (CRITICAL):
+   - Include EVERY SINGLE word written in "en" (exact surface form without punctuation) so that ANY word the learner clicks on shows its Arabic translation. DO NOT skip pronouns (I, you, we...), articles (a, an, the), prepositions (in, on, at, of, to, for...), auxiliaries (is, are, was, do, have, will...), conjunctions (and, but, or...), contractions (I'm, we're, there's, could've, don't...), numbers, OR proper nouns (names of people, places, landmarks).
+   - For function words give a short clear Arabic meaning matching context (e.g. "in": "في", "and": "و", "of": "من / لـ", "the": "الـ (أداة تعريف)", "a": "أداة تنكير", "there's": "هناك").
+   - PHRASAL VERBS, IDIOMS, SLANG & FIXED PHRASES (SEPARATE ENTRIES): Whenever a line contains a phrasal verb (e.g. "bring out", "sell me out", "give up", "laid out", "broke out", "figure out", "look forward to", "put off"), idiom, slang expression, or fixed multi-word phrase (e.g. "fever pitch", "crystal clear", "under house arrest", "giving birth to", "had it all"), ALWAYS extract it as its OWN separate multi-word entry in "words" with the exact phrase as written in "en". Keep the individual words covered too so clicking either works.
+   - PROPER NOUNS (LANDMARKS, PLACES, PEOPLE): Include names of landmarks, cities, countries, historical events, monuments, artists, characters, or public/historical figures as entries (keep multi-word names together as one entry, e.g. "Taj Mahal", "Mumtaz Mahal", "Shah Jahan", "Fertile Crescent").
+   - "ar": a clear standalone Arabic word or phrase that fits this sentence's context.
+   - "hard": true only if the word/phrase is B2+, uncommon, an important phrasal verb, idiom, slang, or unfamiliar term for an Arabic learner. Otherwise false. At most 4 true per line, the most useful ones.
+   - "kind": "slang" for phrasal verbs, idioms, slang, and informal/figurative expressions; otherwise "word".
+   - "ar_match": REQUIRED when hard is true: the exact Arabic substring inside this line's "ar" that matches the word/phrase. It must appear in "ar" character for character AND only once; if the same Arabic word appears twice, include a neighbouring word so it is unique. When hard is false, set "ar_match": "".
+   - "phonetic": optional short phonetic hint (e.g. "bih-luv-id" or "كودَڤ") for tricky, contracted, or unfamiliar words/names; otherwise "".
+   - "note" (EXPLANATION BOX UNDER THE CLICKED WORD — IN ARABIC): ALWAYS write a short, helpful explanation in Arabic (never English) inside the word's "note" whenever anything could be unclear to an Arabic learner:
+     * Phrasal verbs, idioms, slang, metaphors, or non-literal expressions: explain the real meaning and nuance vs. the literal words.
+     * Landmarks, places, cities, monuments, historical figures, people's names, brands, or cultural references: briefly explain WHO/WHAT/WHERE it is and why it's mentioned here (e.g. "ممتاز محل: الزوجة المحبوبة للإمبراطور المغولي شاه جهان، وبُني تاج محل ضريحاً لتخليد ذكراها.", "برهانبور: مدينة في وسط الهند توفيت فيها ممتاز محل عام 1631.").
+     * Contractions, reductions, unusual grammar, or tricky pronunciation (e.g. "could've", "gonna", "ain't", "out the dark", "can't help + ing").
+     * Uncommon, formal, poetic, scientific, or context-specific words.
+     * For completely obvious basic words (like "day", "happy", "in"), leave "note": "".
+6. Line-level "note": optional short note IN ARABIC (never English) about connected speech, pronunciation, tone, or poetic/dialogue context of the whole line. Otherwise "".
 7. Never output CEFR levels.
-8. Before replying, check: valid JSON, never two speakers in one line, every spoken block covered exactly once, every ar_match found verbatim and only once in its line's "ar".`
+8. Before replying, check: valid JSON, never two speakers in one line, every spoken/sung block covered exactly once, EVERY word in "en" clickable with an Arabic meaning, every phrasal verb/idiom extracted on its own, landmarks/places/people explained in words[].note, every hard entry has a unique verbatim ar_match in "ar".`
 
-const PROMPT_2 = `Act as a senior English-Arabic translator and a careful JSON validator. I will send an SRT file and a lesson JSON made from it. Check and FIX the JSON, then reply with ONLY valid JSON in this shape:
+const PROMPT_2 = `Act as a senior English-Arabic translator and a careful JSON validator. I will send an SRT/LRC file and a lesson JSON made from it (video, song, or series episode). Check and FIX the JSON, then reply with ONLY valid JSON in this shape:
 {"lines":[ ...same line objects, corrected... ]}
 
 Check:
 1. ONE SPEAKER PER LINE: Split any line that merges two different speakers into separate lines with matching SRT block numbers. Keep "speaker" consistent for dialogues (or "" for single-speaker videos/songs).
-2. Every spoken SRT block appears in exactly one line, in order (from/to correct), no overlaps; credit-only or [Music]-only blocks are excluded.
-3. "en" matches what is said; no sound cues like [Music]; no transcription credits.
-4. "ar" is accurate and natural and keeps the tone (casual stays casual). Fix mistranslations.
-5. "words": only content words; no pronouns, articles, prepositions, auxiliaries, names; every "en" appears in the line's "en" exactly; every "ar" is a standalone Arabic word or phrase that fits the context (never a prefix or suffix); hard words are truly B2+ or uncommon; at most 4 hard per line; slang and idioms have kind "slang".
-6. Every hard entry has "ar_match" that appears character for character AND only once inside that line's "ar".
-7. "note" is in Arabic or empty.
-8. Never change or invent times.`
+2. Every spoken/sung block appears in exactly one line, in order (from/to correct), no overlaps; credit-only or [Music]-only blocks are excluded.
+3. "en" matches what is said/sung; no sound cues like [Music]; no transcription credits.
+4. "ar" is accurate and natural and keeps the tone (casual stays casual, lyrics stay expressive). Fix mistranslations.
+5. "words" — FULL COVERAGE: Verify EVERY clickable word in "en" has an entry with an accurate Arabic "ar" (DO NOT remove pronouns, articles, prepositions, auxiliaries, conjunctions, contractions, numbers, or proper nouns). Every "en" must appear in the line's "en" exactly.
+6. PHRASAL VERBS & IDIOMS: Ensure every phrasal verb, idiom, slang expression, and fixed multi-word phrase is ALSO extracted as its own separate entry with kind "slang" and a clear Arabic explanation in "note".
+7. "words[].note" (EXPLANATION BOX): Ensure ANY unclear word, non-literal/idiomatic meaning, contraction, tricky grammar, AND any name of a landmark, place, city, monument, person, historical figure, or cultural reference has a short, clear Arabic explanation in "note". Keep "note" in Arabic only (empty "" only for completely simple obvious words).
+8. Hard words: truly useful/B2+/uncommon/idiomatic; at most 4 hard per line. Every hard entry has "ar_match" that appears character for character AND only once inside that line's "ar".
+9. Line-level "note" is in Arabic or empty. Never output CEFR levels. Never change or invent times.`
 
-const PROMPT_3 = `I will send a lesson JSON (English lines). Reply with ONLY valid JSON:
-{"title_en":"...","title_ar":"...","summary_ar":"one or two simple Arabic sentences about what happens","you_will_learn_ar":["...","...","..."],"category":"one of: street, interviews, entertainment, humor, podcasts, biology, chemistry, physics, technology, health, sports, news, food, animals, daily-life, education, work, travel, opinions, social-life, storytelling","tags":["..."],"key_phrases":[{"en":"...","ar":"..."}],"connected_speech":[{"en":"...","ar":"..."}]}
+const PROMPT_3 = `I will send a lesson JSON (English lines from a video, song, or series episode). Reply with ONLY valid JSON:
+{"title_en":"...","title_ar":"...","summary_ar":"one or two simple, rich Arabic sentences about what happens","you_will_learn_ar":["...","...","..."],"category":"one of: street, interviews, entertainment, humor, podcasts, biology, chemistry, physics, technology, health, sports, news, food, animals, daily-life, education, work, travel, opinions, social-life, storytelling","tags":["..."],"key_phrases":[{"en":"...","ar":"..."}],"connected_speech":[{"en":"...","ar":"..."}]}
 
-Rules: key_phrases = the 5 most useful natural phrases in the video (3 to 6 words each). connected_speech = ONLY reductions, contractions or linking that actually appear in the text (for example I'm, there's, gonna if it is really said); max 5. Keep the Arabic simple.`
+Rules:
+1. "you_will_learn_ar": 3–4 short Arabic bullets mentioning key phrasal verbs/idioms, vocabulary, notable names/places/landmarks (if any), and the speaking/singing style.
+2. "key_phrases": the 5 to 8 most useful natural phrases, idioms, or phrasal verbs that actually appear in the text (2 to 6 words each) with their Arabic meaning.
+3. "connected_speech": ONLY real reductions, contractions, or linking that actually appear in the text; format "en" as "phrase → pronunciation" (e.g. "laid out → lay-dowt", "you're gonna → yor guh-nuh") with a short Arabic explanation in "ar"; max 6.
+4. Keep the Arabic clear and natural.`
 
-const VOCAB_PROMPT = `You are an expert American English lexicographer for Arabic speakers. I will give you a list of English words. Return ONLY a valid JSON array (no markdown, no comments, no text before or after) where each item has EXACTLY this shape:
+const VOCAB_PROMPT = `You are an expert American English lexicographer for Arabic speakers. I will give you a list of English words or phrasal verbs. Return ONLY a valid JSON array (no markdown, no comments, no text before or after) where each item has EXACTLY this shape:
 [
   {
     "slug": "lowercase-word",
     "word": "word",
     "level": "A2 | B1 | B2 | C1",
-    "pos": "noun | verb | adjective | adverb",
+    "pos": "noun | verb | adjective | adverb | phrasal verb",
     "topic": "daily | academic | work | mindset",
     "say": "SIMPLE-pronunciation",
     "ipa": "/.../",
     "ar": "المعنى بالعربية بشكل طبيعي وواضح",
     "definition": "Clear, concise English definition in one sentence.",
-    "nuanceAr": "ملاحظة استخدام قصيرة بالعربي توضّح متى تُستخدم الكلمة أو حرف الجر الشائع معها.",
+    "nuanceAr": "شرح واضح بالعربي يوضّح متى تُستخدم الكلمة أو الفعل المركّب، وأي لبس محتمل أو فرق عن المعنى الحرفي أو حرف الجر الشائع معها.",
     "family": [
       { "form": "...", "pos": "noun|verb|adjective|adverb", "ar": "..." }
     ],
@@ -101,20 +117,22 @@ const VOCAB_PROMPT = `You are an expert American English lexicographer for Arabi
 
 Rules:
 1. Give 3-4 collocations and 3 realistic examples per word.
-2. Keep Arabic natural and modern (Modern Standard Arabic).
-3. topic MUST be one of: daily, academic, work, mindset.`
+2. If an item is a phrasal verb, set "pos": "phrasal verb" and explain its real vs. literal meaning in "nuanceAr".
+3. If an item contains a cultural reference, landmark, or person name, explain who/what/where it is briefly in "nuanceAr".
+4. Keep Arabic natural and modern (Modern Standard Arabic).
+5. topic MUST be one of: daily, academic, work, mindset.`
 
-const EXP_PROMPT = `You are an expert American English teacher and Arabic translator. I will give you a list of idioms, proverbs, or quotes (or a topic to generate them). Return ONLY a valid JSON array (no markdown, no comments, no text before or after) where each item has EXACTLY this shape:
+const EXP_PROMPT = `You are an expert American English teacher and Arabic translator. I will give you a list of idioms, phrasal verbs, proverbs, or quotes (or a topic to generate them). Return ONLY a valid JSON array (no markdown, no comments, no text before or after) where each item has EXACTLY this shape:
 [
   {
     "slug": "short-lowercase-slug",
     "type": "idiom | proverb | quote",
-    "en": "The English idiom, proverb, or quote.",
+    "en": "The English idiom, phrasal verb, proverb, or quote.",
     "author": "Author name if type is quote, otherwise empty string",
     "ar": "المعنى المقصود بالعربية بشكل طبيعي وواضح",
     "arabicEq": "المثل أو التعبير العربي المقابل إن وجد وإلا نص فارغ",
     "literalAr": "الترجمة الحرفية بالعربي",
-    "whenAr": "شرح قصير بالعربي متى وفي أي موقف يُستخدم هذا التعبير.",
+    "whenAr": "شرح قصير وواضح بالعربي متى وفي أي موقف يُستخدم هذا التعبير، وتوضيح أي اسم علم أو مكان أو مرجع ثقافي إن وجد.",
     "example": {
       "en": "Natural everyday American English example sentence.",
       "ar": "الترجمة العربية للمثال."
@@ -124,7 +142,7 @@ const EXP_PROMPT = `You are an expert American English teacher and Arabic transl
 
 Rules:
 1. type MUST be one of: idiom, proverb, quote.
-2. Always include both "ar" (real meaning) and "literalAr" (literal translation) and "whenAr" (when to use it).`
+2. Always include "ar" (real meaning), "literalAr" (literal translation), and "whenAr" (clear explanation + any cultural/person/place reference).`
 
 function loadJson(key, fallback) {
   try {
@@ -351,7 +369,7 @@ export default function Studio() {
   const addWordAt = (lineIndex) => {
     updateLine(lineIndex, (ln) => ({
       ...ln,
-      words: [...ln.words, { en: '', ar: '', hard: true, kind: 'word', arMatch: '' }],
+      words: [...ln.words, { en: '', ar: '', hard: false, kind: 'word', arMatch: '', note: '' }],
     }))
   }
 
@@ -426,7 +444,14 @@ export default function Studio() {
     )
   }
 
-  const loadExistingForEdit = (v) => {
+  const loadExistingForEdit = async (item) => {
+    // الفهرس الخفيف لا يحتوي الجمل؛ نحمّل الدرس الكامل عند الحاجة
+    let v = item
+    if (!Array.isArray(v.lines)) {
+      const full = v.kind === 'music' ? await loadMusicById(v.id) : await loadVideoById(v.id)
+      if (!full) return
+      v = full
+    }
     const { stats: _ignored, ...clean } = v
     const enriched = enrichVideo(clean)
     setEditIdx(null)
@@ -1187,22 +1212,23 @@ export default function Studio() {
                                 const occ = w.hard ? countOcc(l.ar, w.arMatch) : 1
                                 return (
                                   <div className="st-wrow" key={wi}>
-                                    <input className="st-winput" placeholder="English word" value={w.en} onChange={(e) => updateWord(i, wi, { en: e.target.value })} />
-                                      <input className="st-winput" dir="rtl" placeholder="المعنى" value={w.ar} onChange={(e) => updateWord(i, wi, { ar: e.target.value })} />
-                                      <label className="st-wcheck">
-                                        <input type="checkbox" checked={!!w.hard} onChange={(e) => updateWord(i, wi, { hard: e.target.checked, kind: w.kind || 'word', arMatch: e.target.checked ? (w.arMatch || w.ar) : '' })} />
-                                        hard
-                                      </label>
-                                      {w.hard && (
-                                        <>
-                                          <select className="st-wselect" value={w.kind || 'word'} onChange={(e) => updateWord(i, wi, { kind: e.target.value })}>
-                                            <option value="word">yellow</option>
-                                            <option value="slang">pink</option>
-                                          </select>
-                                          <input className={`st-winput ${occ === 1 ? 'ok' : 'bad'}`} dir="rtl" placeholder="arMatch" value={w.arMatch || ''} onChange={(e) => updateWord(i, wi, { arMatch: e.target.value })} />
-                                          <span className={`st-wflag ${occ === 1 ? 'ok' : 'bad'}`}>{occ === 1 ? '✓' : occ}</span>
-                                        </>
-                                      )}
+                                    <input className="st-winput" placeholder="English word / phrase" value={w.en} onChange={(e) => updateWord(i, wi, { en: e.target.value })} />
+                                    <input className="st-winput" dir="rtl" placeholder="المعنى" value={w.ar} onChange={(e) => updateWord(i, wi, { ar: e.target.value })} />
+                                    <input className="st-winput" dir="rtl" placeholder="شرح / توضيح (اختياري)" value={w.note || ''} onChange={(e) => updateWord(i, wi, { note: e.target.value })} />
+                                    <label className="st-wcheck">
+                                      <input type="checkbox" checked={!!w.hard} onChange={(e) => updateWord(i, wi, { hard: e.target.checked, kind: w.kind || 'word', arMatch: e.target.checked ? (w.arMatch || w.ar) : '' })} />
+                                      hard
+                                    </label>
+                                    {w.hard && (
+                                      <>
+                                        <select className="st-wselect" value={w.kind || 'word'} onChange={(e) => updateWord(i, wi, { kind: e.target.value })}>
+                                          <option value="word">yellow</option>
+                                          <option value="slang">pink</option>
+                                        </select>
+                                        <input className={`st-winput ${occ === 1 ? 'ok' : 'bad'}`} dir="rtl" placeholder="arMatch" value={w.arMatch || ''} onChange={(e) => updateWord(i, wi, { arMatch: e.target.value })} />
+                                        <span className={`st-wflag ${occ === 1 ? 'ok' : 'bad'}`}>{occ === 1 ? '✓' : occ}</span>
+                                      </>
+                                    )}
                                     <button type="button" className="st-wdel" onClick={() => removeWordAt(i, wi)} aria-label="Remove word">×</button>
                                   </div>
                                 )
@@ -1214,7 +1240,9 @@ export default function Studio() {
                         {showWords && !isEditing && (
                           <div className="st-words">
                             {l.words.map((w, k) => (
-                              <span key={k} className={w.hard ? `hl-${w.kind === 'slang' ? 'slang' : 'word'}` : ''}>{w.en} = {w.ar}</span>
+                              <span key={k} className={w.hard ? `hl-${w.kind === 'slang' ? 'slang' : 'word'}` : ''} title={w.note || undefined}>
+                                {w.en} = {w.ar}{w.note ? ` (${w.note})` : ''}
+                              </span>
                             ))}
                           </div>
                         )}

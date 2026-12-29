@@ -1,0 +1,4622 @@
+{
+  "id": "how-does-binary-code-work",
+  "order": 163,
+  "ytId": "wgbV6DLVezo",
+  "title": "How exactly does binary code work?",
+  "titleAr": "كيف تعمل الشفرة الثنائية بالتحديد؟",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "technology",
+  "level": "medium",
+  "difficulty": "medium",
+  "duration": "4:40",
+  "durationSec": 280,
+  "description": "يشرح هذا الفيديو من TED-Ed كيف تعتمد الحواسيب على الشفرة الثنائية المكوّنة من 1 و0 لتخزين الأرقام والنصوص والصور والأصوات ونقلها، بدءاً من الترانزستورات ومستويات الجهد الكهربائي وصولاً إلى معيار UTF-8 وتعديل النبض المشفّر وتقنيات ضغط البيانات ومستقبل الحوسبة الكمومية.",
+  "summaryAr": "يشرح هذا الفيديو من TED-Ed كيف تعتمد الحواسيب على الشفرة الثنائية المكوّنة من 1 و0 لتخزين الأرقام والنصوص والصور والأصوات ونقلها، بدءاً من الترانزستورات ومستويات الجهد الكهربائي وصولاً إلى معيار UTF-8 وتعديل النبض المشفّر وتقنيات ضغط البيانات ومستقبل الحوسبة الكمومية.",
+  "thumbnail": "https://i.ytimg.com/vi/wgbV6DLVezo/hqdefault.jpg",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "learnAr": [
+    "إتقان مصطلحات تقنية دقيقة مثل transistors وoscillate وdecimal notation وamplitudes وcompression",
+    "استخدام تعبيرات الشرح والربط المنطقي مثل according to وon its own وcorresponds to وin isolation وfor instance",
+    "فهم كيفية نطق المصطلحات الحاسوبية المركّبة مثل UTF-8 وpulse code modulation وrun-length encoding",
+    "التدرّب على إيقاع الشرح العلمي المنظّم والربط الصوتي السلس في فيديوهات التكنولوجيا"
+  ],
+  "keyPhrases": [
+    {
+      "en": "binary code",
+      "ar": "الشفرة الثنائية"
+    },
+    {
+      "en": "made of",
+      "ar": "يتكوّن من"
+    },
+    {
+      "en": "on its own",
+      "ar": "بمفرده"
+    },
+    {
+      "en": "based on",
+      "ar": "وفقاً لقاعدة"
+    },
+    {
+      "en": "corresponds to",
+      "ar": "يقابل"
+    },
+    {
+      "en": "supposed to",
+      "ar": "يُفترض أن"
+    },
+    {
+      "en": "in isolation",
+      "ar": "بمعزل عن السياق"
+    },
+    {
+      "en": "for instance",
+      "ar": "على سبيل المثال"
+    },
+    {
+      "en": "in the form of",
+      "ar": "على هيئة"
+    },
+    {
+      "en": "end-all-be-all",
+      "ar": "غاية الغايات"
+    },
+    {
+      "en": "so far",
+      "ar": "حتى الآن"
+    }
+  ],
+  "connected": [
+    {
+      "en": "made of → may-duv",
+      "ar": "تخفيف of إلى uv وربطها مباشرةً بنهاية made"
+    },
+    {
+      "en": "on its own → o-nit-sown",
+      "ar": "وصل الكلمات الثلاث في نطق متدفق كأنها كلمة واحدة"
+    },
+    {
+      "en": "supposed to → suh-pohs-tuh",
+      "ar": "إدغام d في t وتخفيف to في المحادثة السريعة"
+    },
+    {
+      "en": "in isolation → in-eye-suh-lay-shun",
+      "ar": "ربط حرف n في in ببداية isolation بسلاسة"
+    },
+    {
+      "en": "as many as → az-men-ee-az",
+      "ar": "تخفيف كلمتي as في البداية والنهاية مع الحفاظ على الإيقاع"
+    },
+    {
+      "en": "instead of → in-ste-duv",
+      "ar": "وصل صوت d في instead مباشرةً بصوت uv المخفف"
+    }
+  ],
+  "tags": [
+    "technology",
+    "binary",
+    "computing",
+    "programming",
+    "computer-science",
+    "TED-Ed"
+  ],
+  "lines": [
+    {
+      "start": 6.78,
+      "end": 11.41,
+      "en": "Imagine trying to use words to describe every scene in a film,",
+      "ar": "تخيّل محاولة استخدام الكلمات لوصف كل مشهد في فيلم،",
+      "note": "حرف c في scene صامت تماماً وتُنطق «سين».",
+      "words": [
+        {
+          "en": "Imagine",
+          "ar": "تخيّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trying",
+          "ar": "محاولة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "words",
+          "ar": "الكلمات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "describe",
+          "ar": "تصف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scene",
+          "ar": "مشهد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "film",
+          "ar": "فيلم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 11.41,
+      "end": 16.04,
+      "en": "every note in your favorite song, or every street in your town.",
+      "ar": "أو كل نغمة في أغنيتك المفضّلة، أو كل شارع في مدينتك.",
+      "note": "",
+      "words": [
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "note",
+          "ar": "نغمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "favorite",
+          "ar": "المفضّلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "song",
+          "ar": "أغنيتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "street",
+          "ar": "شارع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "town",
+          "ar": "مدينتك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 16.04,
+      "end": 20.86,
+      "en": "Now imagine trying to do it using only the numbers 1 and 0.",
+      "ar": "والآن تخيّل محاولة فعل ذلك باستخدام الرقمين 1 و0 فقط.",
+      "note": "",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "والآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "imagine",
+          "ar": "تخيّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trying",
+          "ar": "محاولة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "numbers",
+          "ar": "الرقمين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 20.86,
+      "end": 23.75,
+      "en": "Every time you use the Internet to watch a movie,",
+      "ar": "في كل مرة تستخدم فيها الإنترنت لمشاهدة فيلم،",
+      "note": "",
+      "words": [
+        {
+          "en": "Every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "مرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Internet",
+          "ar": "الإنترنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "watch",
+          "ar": "تشاهد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "movie",
+          "ar": "فيلم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 23.75,
+      "end": 26.35,
+      "en": "listen to music, or check directions,",
+      "ar": "أو تستمع إلى الموسيقى، أو تتحقّق من الاتجاهات،",
+      "note": "حرف t في listen صامت وتُنطق «لِسِن».",
+      "words": [
+        {
+          "en": "listen to",
+          "ar": "تستمع إلى",
+          "kind": "expression",
+          "hard": false,
+          "note": "فعل مركّب شائع يعني الإنصات بانتباه إلى صوت أو موسيقى."
+        },
+        {
+          "en": "music",
+          "ar": "الموسيقى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "check",
+          "ar": "تتحقّق من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "directions",
+          "ar": "الاتجاهات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 26.35,
+      "end": 31.81,
+      "en": "that's exactly what your device is doing, using the language of binary code.",
+      "ar": "فهذا بالضبط ما يفعله جهازك، مستخدماً لغة الشفرة الثنائية.",
+      "note": "كلمة binary تُنطق «باينَري» بتشديد على المقطع الأول.",
+      "words": [
+        {
+          "en": "that's",
+          "ar": "فهذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exactly",
+          "ar": "بالضبط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "device",
+          "ar": "جهازك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "doing",
+          "ar": "يفعله",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "مستخدماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary code",
+          "ar": "الشفرة الثنائية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الشفرة الثنائية",
+          "phonetic": "باينَري كود",
+          "note": "نظام تمثيل بيانات يعتمد على رمزين فقط هما الصفر والواحد."
+        }
+      ]
+    },
+    {
+      "start": 31.81,
+      "end": 36.5,
+      "en": "Computers use binary because it's a reliable way of storing data.",
+      "ar": "تستخدم الحواسيب النظام الثنائي لأنه طريقة موثوقة لتخزين البيانات.",
+      "note": "",
+      "words": [
+        {
+          "en": "Computers",
+          "ar": "الحواسيب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "النظام الثنائي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "because",
+          "ar": "لأنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reliable",
+          "ar": "موثوقة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "موثوقة",
+          "phonetic": "رِلايَبِل",
+          "note": "يمكن الاعتماد عليها بثقة لأنها تؤدي عملها بدقة وثبات."
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "storing",
+          "ar": "تخزين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تخزين",
+          "phonetic": "ستورِنگ",
+          "note": "حفظ البيانات في الذاكرة أو وسائط التخزين للرجوع إليها لاحقاً."
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 36.5,
+      "end": 40.58,
+      "en": "For example, a computer's main memory is made of transistors",
+      "ar": "على سبيل المثال، تتكوّن الذاكرة الرئيسية للحاسوب من ترانزستورات",
+      "note": "التشديد في transistors يكون على المقطع الثاني «ترانزِستَرز».",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "note": "عبارة انتقالية شائعة لتقديم مثال يوضّح الفكرة السابقة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computer's",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "main",
+          "ar": "الرئيسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "made of",
+          "ar": "تتكوّن من",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يبيّن المادة أو المكوّنات التي يُبنى منها الشيء."
+        },
+        {
+          "en": "transistors",
+          "ar": "ترانزستورات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ترانزستورات",
+          "phonetic": "ترانزِستَرز",
+          "note": "مفاتيح إلكترونية دقيقة تتحكّم في مرور التيار الكهربائي داخل الشرائح."
+        }
+      ]
+    },
+    {
+      "start": 40.58,
+      "end": 44.15,
+      "en": "that switch between either high or low voltage levels,",
+      "ar": "تبدّل بين مستويات جهد كهربائي مرتفعة أو منخفضة،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "switch",
+          "ar": "تبدّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "either",
+          "ar": "إما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "high",
+          "ar": "مرتفعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "low",
+          "ar": "منخفضة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "voltage",
+          "ar": "جهد كهربائي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "جهد كهربائي",
+          "phonetic": "ڤولتِج",
+          "note": "فرق الجهد الكهربائي الذي يدفع التيار عبر الدائرة الكهربائية."
+        },
+        {
+          "en": "levels",
+          "ar": "مستويات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 44.15,
+      "end": 47.64,
+      "en": "such as 5 volts and 0 volts.",
+      "ar": "مثل 5 فولت و0 فولت.",
+      "note": "",
+      "words": [
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "expression",
+          "hard": false,
+          "note": "عبارة تُستخدم لإدراج أمثلة محددة داخل الجملة."
+        },
+        {
+          "en": "5",
+          "ar": "خمسة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "volts",
+          "ar": "فولت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "volts",
+          "ar": "فولت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 47.64,
+      "end": 51.75,
+      "en": "Voltages sometimes oscillate, but since there are only two options,",
+      "ar": "تتذبذب الفولتية أحياناً، لكن نظراً لوجود خيارين فقط،",
+      "note": "حرف c في oscillate صامت وتُنطق «أوسِلَيت».",
+      "words": [
+        {
+          "en": "Voltages",
+          "ar": "الفولتية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "oscillate",
+          "ar": "تتذبذب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تتذبذب",
+          "phonetic": "أوسِلَيت",
+          "note": "تتأرجح صعوداً وهبوطاً أو جيئةً وذهاباً بشكل متكرر."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "since",
+          "ar": "نظراً لأن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "خيارين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "options",
+          "ar": "خيارات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 51.75,
+      "end": 55.75,
+      "en": "a value of 1 volt would still be read as \"low.\"",
+      "ar": "فإن قيمة 1 فولت ستظلّ تُقرأ على أنها «منخفضة».",
+      "note": "كلمة read هنا في التصريف الثالث وتُنطق «رِد» مثل اللون الأحمر.",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "volt",
+          "ar": "فولت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "still",
+          "ar": "تظلّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "read",
+          "ar": "تُقرأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "على أنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "low",
+          "ar": "منخفضة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 55.75,
+      "end": 58.28,
+      "en": "That reading is done by the computer's processor,",
+      "ar": "وتتمّ هذه القراءة بواسطة معالج الحاسوب،",
+      "note": "",
+      "words": [
+        {
+          "en": "That",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reading",
+          "ar": "القراءة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تتمّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "done",
+          "ar": "منجزة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computer's",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "processor",
+          "ar": "معالج",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معالج",
+          "phonetic": "پروسِسَر",
+          "note": "العقل الإلكتروني للحاسوب الذي ينفّذ العمليات والتعليمات البرمجية."
+        }
+      ]
+    },
+    {
+      "start": 58.28,
+      "end": 62.59,
+      "en": "which uses the transistors' states to control other computer devices",
+      "ar": "الذي يستخدم حالات الترانزستورات للتحكّم في أجهزة الحاسوب الأخرى",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "uses",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "transistors'",
+          "ar": "الترانزستورات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "states",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "control",
+          "ar": "يتحكّم في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "devices",
+          "ar": "أجهزة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 62.59,
+      "end": 64.79,
+      "en": "according to software instructions.",
+      "ar": "وفقاً لتعليمات البرمجيات.",
+      "note": "",
+      "words": [
+        {
+          "en": "according to",
+          "ar": "وفقاً",
+          "kind": "expression",
+          "hard": false,
+          "note": "عبارة شائعة تعني بناءً على أو تبعاً لقواعد محددة."
+        },
+        {
+          "en": "software",
+          "ar": "البرمجيات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "instructions",
+          "ar": "تعليمات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تعليمات",
+          "phonetic": "إنستراكشِنز",
+          "note": "أوامر برمجية محدّدة يلتزم الحاسوب بتنفيذها خطوة بخطوة."
+        }
+      ]
+    },
+    {
+      "start": 64.79,
+      "end": 68.13,
+      "en": "The genius of this system is that a given binary sequence",
+      "ar": "وعبقرية هذا النظام تكمن في أن أي تسلسل ثنائي معيّن",
+      "note": "كلمة sequence تُنطق «سيكوَنس» بتشديد على المقطع الأول.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "genius",
+          "ar": "عبقرية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "عبقرية",
+          "phonetic": "جينيَس",
+          "note": "ذكاء فائق وابتكار مذهل في تصميم فكرة أو نظام."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكمن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "في أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "given",
+          "ar": "معيّن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "ثنائي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sequence",
+          "ar": "تسلسل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تسلسل",
+          "phonetic": "سيكوَنس",
+          "note": "مجموعة عناصر مرتّبة في تتابع محدّد ومنتظم."
+        }
+      ]
+    },
+    {
+      "start": 68.13,
+      "end": 71.52,
+      "en": "doesn't have a pre-determined meaning on its own.",
+      "ar": "لا يمتلك معنىً محدّداً مسبقاً بمفرده.",
+      "note": "العبارة on its own تُربط صوتياً كأنها كلمة واحدة «أونِتسون».",
+      "words": [
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "have",
+          "ar": "يمتلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pre-determined",
+          "ar": "محدّداً مسبقاً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "محدّداً مسبقاً",
+          "phonetic": "پري دِتيرمِند",
+          "note": "مقرّر وثابت سلفاً قبل النظر إلى السياق أو القواعد."
+        },
+        {
+          "en": "meaning",
+          "ar": "معنىً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on its own",
+          "ar": "بمفرده",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "بمفرده",
+          "phonetic": "أون إتس أون",
+          "note": "تعبير يعني وحده دون مساعدة أو سياق إضافي."
+        }
+      ]
+    },
+    {
+      "start": 71.52,
+      "end": 75.2,
+      "en": "Instead, each type of data is encoded in binary",
+      "ar": "بدلاً من ذلك، يُشفَّر كل نوع من البيانات بالنظام الثنائي",
+      "note": "",
+      "words": [
+        {
+          "en": "Instead",
+          "ar": "بدلاً من ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "type",
+          "ar": "نوع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "encoded",
+          "ar": "يُشفَّر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يُشفَّر",
+          "phonetic": "إنكودِد",
+          "note": "يُحوَّل إلى صيغة رمزية أو رقمية وفق قواعد معيّنة."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "النظام الثنائي",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 75.2,
+      "end": 79.5,
+      "en": "according to a separate set of rules. Let's take numbers.",
+      "ar": "وفقاً لمجموعة منفصلة من القواعد. لنأخذ الأرقام مثالاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "according to",
+          "ar": "وفقاً",
+          "kind": "expression",
+          "hard": false,
+          "note": "بناءً على قواعد أو معايير محددة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "separate",
+          "ar": "منفصلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "منفصلة",
+          "phonetic": "سِپَرَت",
+          "note": "مستقلة ومتميّزة عن غيرها وليست مدمجة معاً."
+        },
+        {
+          "en": "set",
+          "ar": "مجموعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rules",
+          "ar": "القواعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "take",
+          "ar": "نأخذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "numbers",
+          "ar": "الأرقام",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 79.5,
+      "end": 83.42,
+      "en": "In normal decimal notation, each digit is multiplied by 10",
+      "ar": "في الترميز العشري المعتاد، يُضرب كل رقم في 10",
+      "note": "كلمة decimal تُنطق «دِسِمَل» بتشديد على المقطع الأول.",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "normal",
+          "ar": "المعتاد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "decimal",
+          "ar": "العشري",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "العشري",
+          "phonetic": "دِسِمَل",
+          "note": "نظام عدّ يعتمد على الأساس عشرة والأرقام من 0 إلى 9."
+        },
+        {
+          "en": "notation",
+          "ar": "الترميز",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الترميز",
+          "phonetic": "نوتَيشِن",
+          "note": "نظام رموز وعلامات يُستخدم لتمثيل الأرقام أو المفاهيم العلمية."
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "digit",
+          "ar": "رقم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "رقم",
+          "phonetic": "دِجِت",
+          "note": "خانة رقمية واحدة من 0 إلى 9 في النظام العشري أو 0 و1 في الثنائي."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "multiplied",
+          "ar": "يُضرب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يُضرب",
+          "phonetic": "مالتِپلايد",
+          "note": "يُكرّر عدداً من المرات عبر عملية الضرب الحسابية."
+        },
+        {
+          "en": "by",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "10",
+          "ar": "عشرة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 83.42,
+      "end": 86.03,
+      "en": "raised to the value of its position,",
+      "ar": "مرفوعاً إلى قيمة منزلته الرقمية،",
+      "note": "",
+      "words": [
+        {
+          "en": "raised to",
+          "ar": "مرفوعاً إلى",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير رياضي يُستخدم للإشارة إلى الأسّ أو القوة العددية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "its",
+          "ar": "خاصته",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "position",
+          "ar": "منزلته",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 86.03,
+      "end": 88.48,
+      "en": "starting from zero on the right.",
+      "ar": "بدءاً من الصفر على اليمين.",
+      "note": "",
+      "words": [
+        {
+          "en": "starting",
+          "ar": "بدءاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "zero",
+          "ar": "الصفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "اليمين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 88.48,
+      "end": 94.16,
+      "en": "So 84 in decimal form is 4 times 10 to the 0",
+      "ar": "لذا فإن 84 بالصيغة العشرية تساوي 4 ضرب 10 أس 0",
+      "note": "تُقرأ القوة الأسية بالإنجليزية عادةً بصيغة 10 to the 0.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "84",
+          "ar": "أربعة وثمانون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "decimal",
+          "ar": "العشرية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "form",
+          "ar": "الصيغة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تساوي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "4",
+          "ar": "أربعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "times",
+          "ar": "ضرب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "10",
+          "ar": "عشرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 94.16,
+      "end": 95.04,
+      "en": "plus 8 times 10 to the 1.",
+      "ar": "زائد 8 ضرب 10 أس 1.",
+      "note": "",
+      "words": [
+        {
+          "en": "plus",
+          "ar": "زائد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "8",
+          "ar": "ثمانية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "times",
+          "ar": "ضرب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "10",
+          "ar": "عشرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 95.04,
+      "end": 97.75,
+      "en": "Binary number notation works similarly,",
+      "ar": "ويعمل ترميز الأرقام الثنائية بطريقة مشابهة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Binary",
+          "ar": "الثنائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "الأرقام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "notation",
+          "ar": "ترميز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "works",
+          "ar": "يعمل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "similarly",
+          "ar": "بطريقة مشابهة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بطريقة مشابهة",
+          "phonetic": "سِمِلَرلي",
+          "note": "بأسلوب مماثل يتّبع المنطق أو النمط نفسه."
+        }
+      ]
+    },
+    {
+      "start": 97.75,
+      "end": 101.56,
+      "en": "but with each position based on 2 raised to some power.",
+      "ar": "لكن مع اعتماد كل منزلة على الرقم 2 مرفوعاً إلى قوة معيّنة.",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "position",
+          "ar": "منزلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "based on",
+          "ar": "اعتماد على",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يعني مبنيّ على أساس أو قاعدة محددة."
+        },
+        {
+          "en": "2",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "raised to",
+          "ar": "مرفوعاً إلى",
+          "kind": "expression",
+          "hard": false,
+          "note": "مرفوعاً إلى أسّ رياضي معيّن."
+        },
+        {
+          "en": "some",
+          "ar": "معيّنة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "power",
+          "ar": "قوة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 101.56,
+      "end": 105.57,
+      "en": "So 84 would be written as follows:",
+      "ar": "لذلك تُكتب 84 على النحو التالي:",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "84",
+          "ar": "أربعة وثمانون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "written",
+          "ar": "تُكتب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as follows",
+          "ar": "على النحو التالي",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "على النحو التالي",
+          "phonetic": "آز فولوز",
+          "note": "عبارة رسمية تمهّد لعرض قائمة أو مثال مباشر."
+        }
+      ]
+    },
+    {
+      "start": 105.57,
+      "end": 110.38,
+      "en": "Meanwhile, letters are interpreted based on standard rules like UTF-8,",
+      "ar": "في غضون ذلك، تُفسَّر الحروف وفق قواعد قياسية مثل معيار UTF-8،",
+      "note": "معيار UTF-8 يُنطق بحروفه منفصلة «يو تي إف أيت».",
+      "words": [
+        {
+          "en": "Meanwhile",
+          "ar": "في غضون ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "letters",
+          "ar": "الحروف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "interpreted",
+          "ar": "تُفسَّر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تُفسَّر",
+          "phonetic": "إنتيرپرِتِد",
+          "note": "تُفهم وتُترجم إلى معنى محدّد بناءً على قواعد واضحة."
+        },
+        {
+          "en": "based on",
+          "ar": "وفق",
+          "kind": "expression",
+          "hard": false,
+          "note": "مبنية على معيار أو قاعدة معتمدة."
+        },
+        {
+          "en": "standard",
+          "ar": "قياسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rules",
+          "ar": "قواعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "UTF-8",
+          "ar": "معيار UTF-8",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "معيار UTF-8",
+          "phonetic": "يو تي إف أيت",
+          "note": "أكثر أنظمة ترميز النصوص انتشاراً على الإنترنت لتمثيل الحروف والرموز رقمياً."
+        }
+      ]
+    },
+    {
+      "start": 110.38,
+      "end": 115.48,
+      "en": "which assigns each character to a specific group of 8-digit binary strings.",
+      "ar": "الذي يخصّص كل حرف لمجموعة محدّدة من السلاسل الثنائية المكوّنة من 8 أرقام.",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "assigns",
+          "ar": "يخصّص",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يخصّص",
+          "phonetic": "أساينز",
+          "note": "يعيّن ويربط كل عنصر بقيمة أو رمز مقابل له."
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "character",
+          "ar": "حرف",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "حرف",
+          "phonetic": "كارَكتَر",
+          "note": "رمز نصّي واحد مثل حرف أو رقم أو علامة ترقيم في الحوسبة."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "specific",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "group",
+          "ar": "مجموعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "8-digit",
+          "ar": "المكوّنة من 8 أرقام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "الثنائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "strings",
+          "ar": "السلاسل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 115.48,
+      "end": 122.39,
+      "en": "In this case, 01010100 corresponds to the letter T.",
+      "ar": "في هذه الحالة، تقابل السلسلة 01010100 الحرف T.",
+      "note": "الفعل corresponds to يعني «يقابل» أو «يناظر» في نظام آخر.",
+      "words": [
+        {
+          "en": "In this case",
+          "ar": "في هذه الحالة",
+          "kind": "expression",
+          "hard": false,
+          "note": "عبارة تربط القاعدة العامة بالمثال المحدد أمامنا."
+        },
+        {
+          "en": "01010100",
+          "ar": "السلسلة الثنائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "corresponds to",
+          "ar": "تقابل",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "تقابل",
+          "phonetic": "كورِسپوندز تو",
+          "note": "تعبير يعني يناظر أو يمثّل قيمة مقابلة في نظام آخر."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "letter",
+          "ar": "الحرف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "T",
+          "ar": "تي",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 122.39,
+      "end": 126.15,
+      "en": "So, how can you know whether a given instance of this sequence",
+      "ar": "إذن، كيف يمكنك أن تعرف ما إذا كان ظهور معيّن لهذا التسلسل",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "know",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "whether",
+          "ar": "ما إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "given",
+          "ar": "معيّن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "instance",
+          "ar": "ظهور",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ظهور",
+          "phonetic": "إنستَنس",
+          "note": "حالة محدّدة أو مثال مفرد لشيء يتكرّر."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sequence",
+          "ar": "التسلسل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 126.15,
+      "end": 128.83,
+      "en": "is supposed to mean T or 84?",
+      "ar": "يُفترض أن يعني الحرف T أم الرقم 84؟",
+      "note": "في الكلام السريع تُنطق supposed to كأنها «سَپوستو».",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "supposed to",
+          "ar": "يُفترض أن",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "يُفترض أن",
+          "phonetic": "سَپوزد تو",
+          "note": "تعبير شائع يعني يُقصد به أو يُتوقّع منه."
+        },
+        {
+          "en": "mean",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "T",
+          "ar": "الحرف T",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "84",
+          "ar": "الرقم 84",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 128.83,
+      "end": 131.87,
+      "en": "Well, you can't from seeing the string alone,",
+      "ar": "حسناً، لا يمكنك ذلك من مجرّد رؤية السلسلة وحدها،",
+      "note": "",
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can't",
+          "ar": "لا يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "seeing",
+          "ar": "رؤية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "string",
+          "ar": "السلسلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "alone",
+          "ar": "وحدها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 131.87,
+      "end": 134.92,
+      "en": "just as you can't tell what the sound \"da\" means",
+      "ar": "تماماً كما لا يمكنك تمييز معنى الصوت «دا»",
+      "note": "",
+      "words": [
+        {
+          "en": "just as",
+          "ar": "تماماً كما",
+          "kind": "expression",
+          "hard": false,
+          "note": "أداة تشبيه تربط بين موقفين متماثلين في الفكرة."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can't",
+          "ar": "لا يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tell",
+          "ar": "تمييز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sound",
+          "ar": "الصوت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "da",
+          "ar": "دا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 134.92,
+      "end": 136.44,
+      "en": "from hearing it in isolation.",
+      "ar": "من مجرّد سماعه بمعزل عن السياق.",
+      "note": "كلمة isolation تُنطق «آيسولَيشِن» وتعني الانعزال التام.",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hearing",
+          "ar": "سماع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "إياه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in isolation",
+          "ar": "بمعزل عن السياق",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "بمعزل عن السياق",
+          "phonetic": "إن آيسولَيشِن",
+          "note": "تعبير يعني منفرداً بعيداً عن أي سياق يوضّح معناه."
+        }
+      ]
+    },
+    {
+      "start": 136.44,
+      "end": 141.28,
+      "en": "You need context to tell whether you're hearing Russian, Spanish, or English.",
+      "ar": "تحتاج إلى السياق لتعرف إن كنت تسمع الروسية أم الإسبانية أم الإنجليزية.",
+      "note": "",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "context",
+          "ar": "السياق",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "السياق",
+          "phonetic": "كونتِكست",
+          "note": "البيئة أو المعلومات المحيطة التي تحدّد معنى الكلمة أو البيانات."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tell",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "whether",
+          "ar": "إن كنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hearing",
+          "ar": "تسمع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Russian",
+          "ar": "الروسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Spanish",
+          "ar": "الإسبانية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "English",
+          "ar": "الإنجليزية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 141.28,
+      "end": 143.42,
+      "en": "And you need similar context to tell",
+      "ar": "وتحتاج إلى سياق مشابه لتعرف",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "تحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "similar",
+          "ar": "مشابه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "context",
+          "ar": "سياق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tell",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 143.42,
+      "end": 146.78,
+      "en": "whether you're looking at binary numbers or binary text.",
+      "ar": "إن كنت تنظر إلى أرقام ثنائية أم نصّ ثنائي.",
+      "note": "",
+      "words": [
+        {
+          "en": "whether",
+          "ar": "إن كنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "looking at",
+          "ar": "تنظر إلى",
+          "kind": "expression",
+          "hard": false,
+          "note": "فعل مركّب يعني توجيه النظر أو الفحص لشيء معيّن."
+        },
+        {
+          "en": "binary",
+          "ar": "ثنائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "numbers",
+          "ar": "أرقام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "ثنائي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "text",
+          "ar": "نصّ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 146.78,
+      "end": 151.15,
+      "en": "Binary code is also used for far more complex types of data.",
+      "ar": "تُستخدم الشفرة الثنائية أيضاً لأنواع أكثر تعقيداً بكثير من البيانات.",
+      "note": "",
+      "words": [
+        {
+          "en": "Binary code",
+          "ar": "الشفرة الثنائية",
+          "kind": "phrase",
+          "hard": false,
+          "note": "لغة الصفر والواحد التي تعتمد عليها الحواسيب."
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "far",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "complex",
+          "ar": "تعقيداً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تعقيداً",
+          "phonetic": "كومپلِكس",
+          "note": "مركّب من أجزاء متداخلة ومتعدّدة يصعب تبسيطها."
+        },
+        {
+          "en": "types",
+          "ar": "أنواع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 151.15,
+      "end": 153.49,
+      "en": "Each frame of this video, for instance,",
+      "ar": "فكل إطار في هذا الفيديو، على سبيل المثال،",
+      "note": "تُستخدم for instance كمرادف أنيق لعبارة for example.",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "frame",
+          "ar": "إطار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for instance",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "على سبيل المثال",
+          "phonetic": "فور إنستَنس",
+          "note": "عبارة مرادفة لقولنا for example وتأتي غالباً وسط الجملة."
+        }
+      ]
+    },
+    {
+      "start": 153.49,
+      "end": 155.96,
+      "en": "is made of hundreds of thousands of pixels.",
+      "ar": "يتكوّن من مئات الآلاف من البكسلات.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "made of",
+          "ar": "يتكوّن من",
+          "kind": "expression",
+          "hard": false,
+          "note": "مصنوع أو مؤلّف من عناصر أصغر."
+        },
+        {
+          "en": "hundreds",
+          "ar": "مئات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "thousands",
+          "ar": "الآلاف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pixels",
+          "ar": "البكسلات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "البكسلات",
+          "phonetic": "پِكسَلز",
+          "note": "أصغر نقاط ضوئية ملوّنة تتجمّع معاً لتشكيل الصورة الرقمية."
+        }
+      ]
+    },
+    {
+      "start": 155.96,
+      "end": 161.09,
+      "en": "In color images, every pixel is represented by three binary sequences",
+      "ar": "في الصور الملوّنة، يُمثَّل كل بكسل بثلاث سلاسل ثنائية",
+      "note": "",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "color",
+          "ar": "الملوّنة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "images",
+          "ar": "الصور",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pixel",
+          "ar": "بكسل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "represented",
+          "ar": "يُمثَّل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يُمثَّل",
+          "phonetic": "رِپرِزِنتِد",
+          "note": "يُعبَّر عنه برموز أو قيم رقمية بديلة داخل النظام."
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "three",
+          "ar": "ثلاث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "ثنائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sequences",
+          "ar": "سلاسل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 161.09,
+      "end": 163.7,
+      "en": "that correspond to the primary colors.",
+      "ar": "تقابل الألوان الأساسية.",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "correspond to",
+          "ar": "تقابل",
+          "kind": "expression",
+          "hard": false,
+          "note": "تناظر أو تمثّل عناصر مقابلة لها."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "primary",
+          "ar": "الأساسية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الأساسية",
+          "phonetic": "پرايمَري",
+          "note": "رئيسية وأوّلية تُشتق منها بقية الألوان أو العناصر."
+        },
+        {
+          "en": "colors",
+          "ar": "الألوان",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 163.7,
+      "end": 168.67,
+      "en": "Each sequence encodes a number that determines the intensity of that particular color.",
+      "ar": "يشفّر كل تسلسل رقماً يحدّد شدّة ذلك اللون تحديداً.",
+      "note": "كلمة intensity تُنطق «إنتِنسِتي» بتشديد على المقطع الثاني.",
+      "words": [
+        {
+          "en": "Each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sequence",
+          "ar": "تسلسل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "encodes",
+          "ar": "يشفّر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "رقماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "determines",
+          "ar": "يحدّد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يحدّد",
+          "phonetic": "دِتيرمِنز",
+          "note": "يقرّر ويضبط القيمة أو النتيجة النهائية بدقة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "intensity",
+          "ar": "شدّة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "شدّة",
+          "phonetic": "إنتِنسِتي",
+          "note": "درجة القوة أو السطوع أو التركيز في لون أو إشارة."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "particular",
+          "ar": "تحديداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "color",
+          "ar": "اللون",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 168.67,
+      "end": 172.6,
+      "en": "Then, a video driver program transmits this information",
+      "ar": "بعد ذلك، يرسل برنامج تشغيل الفيديو هذه المعلومات",
+      "note": "",
+      "words": [
+        {
+          "en": "Then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "driver",
+          "ar": "تشغيل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تشغيل",
+          "phonetic": "درايڤَر",
+          "note": "برنامج وسيط يمكّن نظام التشغيل من التواصل مع قطعة عتاد مثل الشاشة."
+        },
+        {
+          "en": "program",
+          "ar": "برنامج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "transmits",
+          "ar": "يرسل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يرسل",
+          "phonetic": "ترانزمِتس",
+          "note": "ينقل الإشارات أو البيانات إلكترونياً من مصدر إلى مستقبل."
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "information",
+          "ar": "المعلومات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 172.6,
+      "end": 175.31,
+      "en": "to the millions of liquid crystals in your screen",
+      "ar": "إلى ملايين البلّورات السائلة في شاشتك",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "millions",
+          "ar": "ملايين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "liquid crystals",
+          "ar": "البلّورات السائلة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "البلّورات السائلة",
+          "phonetic": "لِكوِد كرِستَلز",
+          "note": "مادة تجمع بين خصائص السائل والبلّور وتُستخدم في شاشات LCD لتكوين الصورة."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "screen",
+          "ar": "شاشتك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 175.31,
+      "end": 178.09,
+      "en": "to make all the different hues you see now.",
+      "ar": "لتشكّل كل التدرّجات اللونية المختلفة التي تراها الآن.",
+      "note": "كلمة hues تُنطق «هيوز» وتعني تدرّجات الألوان وظلالها.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "تشكّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "different",
+          "ar": "المختلفة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hues",
+          "ar": "التدرّجات اللونية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "التدرّجات اللونية",
+          "phonetic": "هيوز",
+          "note": "درجات اللون وظلاله المتنوعة التي تميّز الصور."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "تراها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 178.09,
+      "end": 181.4,
+      "en": "The sound in this video is also stored in binary,",
+      "ar": "والصوت في هذا الفيديو مخزّن أيضاً بالنظام الثنائي،",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sound",
+          "ar": "الصوت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "video",
+          "ar": "الفيديو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stored",
+          "ar": "مخزّن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "النظام الثنائي",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 181.4,
+      "end": 184.81,
+      "en": "with the help of a technique called pulse code modulation.",
+      "ar": "بمساعدة تقنية تُسمّى تعديل النبض المشفّر.",
+      "note": "كلمة modulation تُنطق «مودجولَيشِن» بتشديد على المقطع الثالث.",
+      "words": [
+        {
+          "en": "with the help of",
+          "ar": "بمساعدة",
+          "kind": "expression",
+          "hard": false,
+          "note": "عبارة تعني بالاستعانة بوسيلة أو أداة معيّنة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "technique",
+          "ar": "تقنية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pulse code modulation",
+          "ar": "تعديل النبض المشفّر",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تعديل النبض المشفّر",
+          "phonetic": "پالس كود مودجولَيشِن",
+          "note": "طريقة قياسية لتحويل الإشارات الصوتية التماثلية إلى بيانات رقمية."
+        }
+      ]
+    },
+    {
+      "start": 184.81,
+      "end": 188.65,
+      "en": "Continuous sound waves are digitized by taking \"snapshots\"",
+      "ar": "تُرقمن الموجات الصوتية المتصلة عبر التقاط «لقطات»",
+      "note": "في digitized يُنطق حرف g ناعماً «دِجِتايزد».",
+      "words": [
+        {
+          "en": "Continuous",
+          "ar": "المتصلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المتصلة",
+          "phonetic": "كونتِنيوَس",
+          "note": "مستمرة بلا انقطاع أو فجوات كما في الموجات الصوتية الطبيعية."
+        },
+        {
+          "en": "sound",
+          "ar": "الصوتية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "waves",
+          "ar": "الموجات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "digitized",
+          "ar": "تُرقمن",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تُرقمن",
+          "phonetic": "دِجِتايزد",
+          "note": "تُحوَّل من إشارات طبيعية مستمرة إلى أرقام يستطيع الحاسوب معالجتها."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "taking",
+          "ar": "التقاط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "snapshots",
+          "ar": "لقطات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "لقطات",
+          "phonetic": "سناپشوتس",
+          "note": "قياسات لحظية سريعة تُسجّل حالة الإشارة في نقطة زمنية محدّدة."
+        }
+      ]
+    },
+    {
+      "start": 188.65,
+      "end": 191.58,
+      "en": "of their amplitudes every few milliseconds.",
+      "ar": "لسعاتها الموجية كل بضعة أجزاء من الألف من الثانية.",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "amplitudes",
+          "ar": "سعاتها الموجية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "لسعاتها الموجية",
+          "phonetic": "آمپلِتودز",
+          "note": "أقصى ارتفاع أو قوة تصل إليها الموجة الصوتية عند لحظة معيّنة."
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "few",
+          "ar": "بضعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "milliseconds",
+          "ar": "أجزاء من الألف من الثانية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "أجزاء من الألف من الثانية",
+          "phonetic": "مِلِسِكَندز",
+          "note": "وحدة زمنية دقيقة للغاية تعادل جزءاً واحداً من ألف من الثانية."
+        }
+      ]
+    },
+    {
+      "start": 191.58,
+      "end": 195.25,
+      "en": "These are recorded as numbers in the form of binary strings,",
+      "ar": "تُسجَّل هذه القياسات كأرقام على هيئة سلاسل ثنائية،",
+      "note": "",
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "recorded",
+          "ar": "تُسجَّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "numbers",
+          "ar": "أرقام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in the form of",
+          "ar": "على هيئة",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "على هيئة",
+          "phonetic": "إن ذَ فورم أوڤ",
+          "note": "تعبير يبيّن الشكل أو القالب الذي يظهر به الشيء."
+        },
+        {
+          "en": "binary",
+          "ar": "ثنائية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "strings",
+          "ar": "سلاسل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 195.25,
+      "end": 199.16,
+      "en": "with as many as 44 thousand for every second of sound.",
+      "ar": "بمعدّل يصل إلى 44 ألف لقطة لكل ثانية من الصوت.",
+      "note": "العبارة as many as تبرز ضخامة العدد وتُربط سريعاً «أزمَنياز».",
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as many as",
+          "ar": "يصل إلى",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يُستخدم للتأكيد على أن العدد كبير ومرتفع."
+        },
+        {
+          "en": "44",
+          "ar": "أربعة وأربعين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "thousand",
+          "ar": "ألف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "second",
+          "ar": "ثانية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sound",
+          "ar": "الصوت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 199.16,
+      "end": 201.77,
+      "en": "When they're read by your computer's audio software,",
+      "ar": "وعندما تقرؤها برمجيات الصوت في حاسوبك،",
+      "note": "",
+      "words": [
+        {
+          "en": "When",
+          "ar": "وعندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they're",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "read",
+          "ar": "تقرؤها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computer's",
+          "ar": "حاسوبك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "audio",
+          "ar": "الصوت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "software",
+          "ar": "برمجيات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 201.77,
+      "end": 206.12,
+      "en": "the numbers determine how quickly the coils in your speakers should vibrate",
+      "ar": "تحدّد الأرقام مدى سرعة اهتزاز الملفّات داخل سمّاعاتك",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "numbers",
+          "ar": "الأرقام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "determine",
+          "ar": "تحدّد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "مدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "quickly",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "coils",
+          "ar": "الملفّات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الملفّات",
+          "phonetic": "كويلز",
+          "note": "أسلاك معدنية ملفوفة تولّد مجالاً مغناطيسياً يحرّك غشاء السمّاعة."
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speakers",
+          "ar": "سمّاعاتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vibrate",
+          "ar": "تهتزّ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "اهتزاز",
+          "phonetic": "ڤايبرَيت",
+          "note": "تتحرك ذهاباً وإياباً بسرعة عالية لتوليد الموجات الصوتية."
+        }
+      ]
+    },
+    {
+      "start": 206.12,
+      "end": 208.97,
+      "en": "to create sounds of different frequencies.",
+      "ar": "لتوليد أصوات بتردّدات مختلفة.",
+      "note": "كلمة frequencies تُنطق «فريكوَنسيز» وتعني التردّدات الصوتية.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "create",
+          "ar": "تولّد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "sounds",
+          "ar": "أصوات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "frequencies",
+          "ar": "بتردّدات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بتردّدات",
+          "phonetic": "فريكوَنسيز",
+          "note": "عدد الذبذبات التي تحدث في الثانية الواحدة وتحدّد طبقة الصوت."
+        }
+      ]
+    },
+    {
+      "start": 208.97,
+      "end": 212.66,
+      "en": "All of this requires billions and billions of bits.",
+      "ar": "يتطلّب كل هذا مليارات ومليارات من البتّات.",
+      "note": "",
+      "words": [
+        {
+          "en": "All",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "requires",
+          "ar": "يتطلّب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يتطلّب",
+          "phonetic": "رِكوايَرز",
+          "note": "يحتاج بشكل ضروري إلى قدر معيّن من الموارد أو الشروط."
+        },
+        {
+          "en": "billions",
+          "ar": "مليارات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "billions",
+          "ar": "مليارات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bits",
+          "ar": "البتّات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 212.66,
+      "end": 216.66,
+      "en": "But that amount can be reduced through clever compression formats.",
+      "ar": "لكن يمكن تقليص هذه الكمية عبر صيغ ضغط ذكية.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "amount",
+          "ar": "الكمية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reduced",
+          "ar": "تُقلَّص",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تقليص",
+          "phonetic": "رِديوست",
+          "note": "تُخفَّض وتُصغَّر كميتها أو حجمها لتصبح أقل."
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "clever",
+          "ar": "ذكية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "compression",
+          "ar": "ضغط",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ضغط",
+          "phonetic": "كومپرِشِن",
+          "note": "عملية تقليل حجم البيانات لتوفير مساحة التخزين وسرعة النقل."
+        },
+        {
+          "en": "formats",
+          "ar": "صيغ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 216.66,
+      "end": 221.17,
+      "en": "For example, if a picture has 30 adjacent pixels of green space,",
+      "ar": "على سبيل المثال، إذا احتوت صورة على 30 بكسلاً متجاوراً من اللون الأخضر،",
+      "note": "حرف d في adjacent صامت تقريباً وتُنطق «أجَيسَنت».",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "note": "لتقديم مثال عملي يوضّح فكرة الضغط."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "picture",
+          "ar": "صورة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "احتوت على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "30",
+          "ar": "ثلاثين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "adjacent",
+          "ar": "متجاوراً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متجاوراً",
+          "phonetic": "أجَيسَنت",
+          "note": "ملاصق ومجاور مباشرةً دون فاصل بينهما."
+        },
+        {
+          "en": "pixels",
+          "ar": "بكسلاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "green",
+          "ar": "الأخضر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "space",
+          "ar": "مساحة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 221.17,
+      "end": 226.02,
+      "en": "they can be recorded as \"30 green\" instead of coding each pixel separately,",
+      "ar": "يمكن تسجيلها بصيغة «30 أخضر» بدلاً من ترميز كل بكسل على حدة،",
+      "note": "",
+      "words": [
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "recorded",
+          "ar": "تُسجَّل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "30",
+          "ar": "ثلاثين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "green",
+          "ar": "أخضر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "بدلاً من",
+          "phonetic": "إنستِد أوڤ",
+          "note": "تعبير يُستخدم للمقارنة بين خيار وآخر بديل عنه."
+        },
+        {
+          "en": "coding",
+          "ar": "ترميز",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "pixel",
+          "ar": "بكسل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "separately",
+          "ar": "على حدة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "على حدة",
+          "phonetic": "سِپَرَتلي",
+          "note": "بشكل منفصل ومستقل عن بقية العناصر."
+        }
+      ]
+    },
+    {
+      "start": 226.02,
+      "end": 229.19,
+      "en": "a process known as run-length encoding.",
+      "ar": "وهي عملية تُعرف باسم ترميز طول التكرار.",
+      "note": "",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "process",
+          "ar": "عملية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "known as",
+          "ar": "تُعرف باسم",
+          "kind": "expression",
+          "hard": false,
+          "note": "عبارة شائعة لتقديم المصطلح الرسمي لظاهرة أو تقنية."
+        },
+        {
+          "en": "run-length encoding",
+          "ar": "ترميز طول التكرار",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "ترميز طول التكرار",
+          "phonetic": "ران لِنگث إنكودِنگ",
+          "note": "تقنية ضغط بيانات تختصر القيم المتكرّرة المتتالية بعددها وقيمتها فقط."
+        }
+      ]
+    },
+    {
+      "start": 229.19,
+      "end": 234.09,
+      "en": "These compressed formats are themselves written in binary code.",
+      "ar": "وهذه الصيغ المضغوطة مكتوبة بدورها بالشفرة الثنائية.",
+      "note": "",
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "compressed",
+          "ar": "المضغوطة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المضغوطة",
+          "phonetic": "كومپرِست",
+          "note": "التي جرى تصغير حجمها الرقمي لتشغل مساحة تخزين أقل."
+        },
+        {
+          "en": "formats",
+          "ar": "الصيغ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "themselves",
+          "ar": "بدورها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "written",
+          "ar": "مكتوبة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary code",
+          "ar": "الشفرة الثنائية",
+          "kind": "phrase",
+          "hard": false,
+          "note": "النظام الثنائي المعتمد من الصفر والواحد."
+        }
+      ]
+    },
+    {
+      "start": 234.09,
+      "end": 237.16,
+      "en": "So is binary the end-all-be-all of computing?",
+      "ar": "إذن هل النظام الثنائي هو غاية الغايات في عالم الحوسبة؟",
+      "note": "التعبير end-all-be-all يعني «الشيء الأهم والنهائي بلا بديل».",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "binary",
+          "ar": "النظام الثنائي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "end-all-be-all",
+          "ar": "غاية الغايات",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "غاية الغايات",
+          "phonetic": "إند أول بي أول",
+          "note": "تعبير اصطلاحي يصف الشيء النهائي والأمثل الذي لا يُستغنى عنه."
+        },
+        {
+          "en": "of",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "computing",
+          "ar": "الحوسبة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 237.16,
+      "end": 240.97,
+      "en": "Not necessarily. There's been research into ternary computers,",
+      "ar": "ليس بالضرورة. فقد أُجريت أبحاث حول الحواسيب الثلاثية،",
+      "note": "كلمة ternary تُنطق «تيرنَري» وتشير إلى نظام من ثلاث حالات.",
+      "words": [
+        {
+          "en": "Not necessarily",
+          "ar": "ليس بالضرورة",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "ليس بالضرورة",
+          "phonetic": "نوت نِسَسَريلي",
+          "note": "ردّ مهذّب ومتوازن يعني أن الأمر ليس حتمياً دائماً."
+        },
+        {
+          "en": "There's",
+          "ar": "قد كان هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "been",
+          "ar": "أُجريت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "research",
+          "ar": "أبحاث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "into",
+          "ar": "حول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ternary computers",
+          "ar": "الحواسيب الثلاثية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الحواسيب الثلاثية",
+          "phonetic": "تيرنَري كومپيوتَرز",
+          "note": "حواسيب تعتمد على ثلاث حالات منطقية بدلاً من حالتين فقط."
+        }
+      ]
+    },
+    {
+      "start": 240.97,
+      "end": 243.43,
+      "en": "with circuits in three possible states,",
+      "ar": "ذات الدوائر الكهربائية التي تعمل في ثلاث حالات ممكنة،",
+      "note": "كلمة circuits تُنطق «سيركِتس» بدون نطق حرف u.",
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "circuits",
+          "ar": "الدوائر الكهربائية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الدوائر الكهربائية",
+          "phonetic": "سيركِتس",
+          "note": "مسارات إلكترونية مغلقة يتدفّق خلالها التيار الكهربائي لتنفيذ العمليات."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "three",
+          "ar": "ثلاث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "possible",
+          "ar": "ممكنة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "states",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 243.43,
+      "end": 247.08,
+      "en": "and even quantum computers, whose circuits can be",
+      "ar": "وحتى الحواسيب الكمومية، التي يمكن لدوائرها أن تكون",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "quantum computers",
+          "ar": "الحواسيب الكمومية",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الحواسيب الكمومية",
+          "phonetic": "كوانتَم كومپيوتَرز",
+          "note": "حواسيب متقدمة تستفيد من فيزياء الكمّ لمعالجة حالات متعدّدة في وقت واحد."
+        },
+        {
+          "en": "whose",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "circuits",
+          "ar": "دوائرها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 247.08,
+      "end": 248.92,
+      "en": "in multiple states simultaneously.",
+      "ar": "في حالات متعدّدة في وقت واحد.",
+      "note": "كلمة simultaneously طويلة؛ قسّمها إيقاعياً «سايمَلتَينيَسلي».",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "multiple",
+          "ar": "متعدّدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "states",
+          "ar": "حالات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "simultaneously",
+          "ar": "في وقت واحد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "في وقت واحد",
+          "phonetic": "سايمَلتَينيَسلي",
+          "note": "بالتزامن التام في اللحظة نفسها دون فاصل زمني."
+        }
+      ]
+    },
+    {
+      "start": 248.92,
+      "end": 252.8,
+      "en": "But so far, none of these has provided as much physical stability",
+      "ar": "لكن حتى الآن، لم يوفّر أيّ منها القدر نفسه من الاستقرار الفيزيائي",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so far",
+          "ar": "حتى الآن",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "حتى الآن",
+          "phonetic": "سو فار",
+          "note": "تعبير زمني يعني منذ البداية وحتى اللحظة الحاضرة."
+        },
+        {
+          "en": "none",
+          "ar": "لم يوفّر أيّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "provided",
+          "ar": "وفّر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "much",
+          "ar": "القدر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physical",
+          "ar": "الفيزيائي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stability",
+          "ar": "الاستقرار",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الاستقرار",
+          "phonetic": "ستَبِلِتي",
+          "note": "الثبات والموثوقية المادية التي تمنع تداخل الإشارات أو تلف البيانات."
+        }
+      ]
+    },
+    {
+      "start": 252.8,
+      "end": 254.63,
+      "en": "for data storage and transmission.",
+      "ar": "لتخزين البيانات ونقلها.",
+      "note": "",
+      "words": [
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "storage",
+          "ar": "تخزين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "transmission",
+          "ar": "نقلها",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نقلها",
+          "phonetic": "ترانزمِشِن",
+          "note": "عملية إرسال البيانات أو الإشارات من جهاز إلى آخر."
+        }
+      ]
+    },
+    {
+      "start": 254.63,
+      "end": 259.46,
+      "en": "So for now, everything you see, hear, and read through your screen",
+      "ar": "لذا في الوقت الراهن، فإن كل ما تراه وتسمعه وتقرؤه عبر شاشتك",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for now",
+          "ar": "في الوقت الراهن",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "في الوقت الراهن",
+          "phonetic": "فور ناو",
+          "note": "تعبير يعني حالياً مع احتمال تغيّر الوضع مستقبلاً."
+        },
+        {
+          "en": "everything",
+          "ar": "كل ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "تراه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hear",
+          "ar": "تسمعه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "read",
+          "ar": "تقرؤه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "screen",
+          "ar": "شاشتك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 259.46,
+      "end": 263.1,
+      "en": "comes to you as the result of a simple \"true\" or \"false\" choice,",
+      "ar": "يصلك نتيجةً لاختيار بسيط بين «صواب» أو «خطأ»،",
+      "note": "",
+      "words": [
+        {
+          "en": "comes",
+          "ar": "يصل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "result",
+          "ar": "نتيجة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "simple",
+          "ar": "بسيط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "true",
+          "ar": "صواب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "false",
+          "ar": "خطأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "choice",
+          "ar": "اختيار",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 263.1,
+      "end": 265.45,
+      "en": "made billions of times over.",
+      "ar": "يتكرّر مليارات المرات.",
+      "note": "العبارة times over تعني «بشكل متكرّر مراراً وتكراراً».",
+      "words": [
+        {
+          "en": "made",
+          "ar": "يُتَّخذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "billions",
+          "ar": "مليارات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "times over",
+          "ar": "المرات المتكرّرة",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يؤكّد كثرة التكرار وضخامته."
+        }
+      ]
+    }
+  ]
+}

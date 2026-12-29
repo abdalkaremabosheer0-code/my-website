@@ -258,153 +258,149 @@ export const READING_WORD_DICT = {
   yet: 'ومع ذلك، إلا أن',
   you: 'أنت',
   your: 'ـك / خاصتك',
+  // Common function words, pronouns, and auxiliaries shared across stories
+  after: 'بعد',
+  again: 'مرّةً أخرى، مجدّداً',
+  all: 'كلّ، جميع',
+  along: 'على طول، مع',
+  also: 'أيضاً، كذلك',
+  am: 'أكون (مع الضمير I)',
+  any: 'أيّ',
+  anyone: 'أيّ شخص',
+  anything: 'أيّ شيء',
+  are: 'يكونون / تكون',
+  be: 'يكون',
+  been: 'كان (التصريف الثالث من be)',
+  being: 'كونه / الوجود',
+  both: 'كلاهما، الاثنان معاً',
+  by: 'بواسطة / بجانب / بحلول',
+  c: 'الحرف C',
+  came: 'جاءَ، أتى',
+  can: 'يستطيع، يمكن',
+  "can't": 'لا يستطيع، لا يمكن',
+  cannot: 'لا يستطيع، لا يمكن',
+  could: 'استطاع / كان يمكن',
+  did: 'فعلَ (أو أداة سؤال في الماضي)',
+  "didn't": 'لم يفعل',
+  do: 'يفعل',
+  does: 'يفعل (للمفرد الغائب)',
+  "don't": 'لا (للنفي)',
+  e: 'الحرف E',
+  "e's": 'حروف الـ E',
+  each: 'كلّ واحد',
+  else: 'آخر، غير ذلك (or else = وإلّا)',
+  ever: 'أبداً، على الإطلاق',
+  everything: 'كلّ شيء',
+  get: 'يحصل على / يصل / يصبح',
+  go: 'يذهب',
+  ha: 'ها! (صوت تعجّب أو استنباط)',
+  has: 'لديه / قد (للمضارع التام)',
+  have: 'لديه / يملك / قد',
+  having: 'امتلاك / بعد أن',
+  here: 'هنا',
+  herself: 'نفسها، بنفسها',
+  him: 'ـه / إيّاه',
+  himself: 'نفسه، بنفسه',
+  how: 'كيف / كم',
+  i: 'أنا',
+  "i'll": 'سوف (أنا)',
+  its: 'ـه / خاصّته (لغير العاقل)',
+  like: 'مثل / يحبّ / يودّ',
+  man: 'رجل',
+  many: 'كثير، العديد من',
+  may: 'قد، ربّما / يجوز',
+  me: 'ـني / لي / إيّاي',
+  might: 'ربّما، قد (للاحتمال)',
+  mine: 'ملكي، خاصّتي',
+  mr: 'السيّد (اختصار Mister)',
+  much: 'كثير، كثيراً',
+  must: 'يجب، لا بدّ أن',
+  my: 'ـي / خاصّتي',
+  myself: 'نفسي، بنفسي',
+  never: 'أبداً، قطّ',
+  no: 'لا / ليس هناك',
+  now: 'الآن',
+  off: 'بعيداً / خارجاً',
+  oh: 'آه! / يا إلهي',
+  on: 'على / في',
+  once: 'مرّةً واحدة / ذات مرّة / فور أن',
+  one: 'واحد / المرء',
+  ones: 'تلك / الأشياء أو الأشخاص',
+  only: 'فقط، فحسب / الوحيد',
+  others: 'الآخرون، غيرهم',
+  our: 'ـنا / خاصّتنا',
+  own: 'خاصّ بـ / يملك',
+  r: 'الحرف R',
+  "r's": 'حروف الـ R',
+  say: 'يقول',
+  see: 'يرى، يفهم',
+  shall: 'سوف (صيغة أدبية ورسمية للمستقبل)',
+  should: 'ينبغي / يودّ (في الصيغ الأدبية)',
+  since: 'منذ / بما أنّ',
+  so: 'لذلك / هكذا / جدّاً',
+  something: 'شيءٌ ما',
+  such: 'مثل هذا، كهذا',
+  them: 'ـهم / إيّاهم',
+  then: 'ثمّ / عندئذٍ / إذن',
+  there: 'هناك / يوجد (there is/was)',
+  these: 'هؤلاء، هذه (للجمع القريب)',
+  this: 'هذا، هذه',
+  through: 'عبر، من خلال',
+  too: 'أيضاً / أكثر من اللازم (too + صفة)',
+  'u.s.a': 'الولايات المتحدة الأمريكية',
+  until: 'حتّى، إلى أن',
+  us: 'ـنا / إيّانا',
+  very: 'جدّاً، للغاية',
+  was: 'كانَ / كانت',
+  we: 'نحن',
+  wearing: 'يرتدي، مرتدياً',
+  well: 'حسناً / جيّداً',
+  were: 'كانوا / كنّا / كنتَ',
+  what: 'ماذا، ما الذي',
+  which: 'الذي، التي (لغير العاقل أو الجملة)',
+  while: 'بينما / برهة من الوقت',
+  will: 'سوف / إرادة أو وصيّة',
+  woman: 'امرأة',
+  would: 'كان سـ / اعتاد أن',
+  yes: 'نعم',
+  yours: 'ملكك، خاصّتك',
+  yourself: 'نفسك، بنفسك',
 }
 
-const BASE_READINGS = [
-  {
-    id: 'the-quiet-train',
-    title: 'The Quiet Train',
-    arTitle: 'القطار الهادئ',
-    type: 'story',
-    level: 'B1',
-    accent: 'yellow',
-    cover: '/images/reading/the_quiet_train.webp',
-    audio: '/audio/reading/the_quiet_train.mp3',
-    duration: 43.09,
-    narrator: 'Gemini Studio · Aoede',
-    summaryAr: 'قصة قصيرة دافئة عن صباحٍ فاته فيه الباص المعتاد، فقاده ذلك إلى محادثة إنجليزية عفوية غير متوقعة.',
-    paragraphs: [
-      {
-        ar: 'كل صباح ثلاثاء، كان عمر يندفع خارج الباب وقهوته ما زالت يتصاعد منها البخار وبالكاد يلحق بباص السابعة والنصف. اليوم، مع ذلك، انطلق الباص مبتعداً تماماً لحظة وصوله إلى الزاوية. وبدلاً من الذعر، مشى شارعين نحو محطة قطار الضواحي الصغيرة التي كان يتجاهلها عادةً.',
-        sentences: [
-          { start: 0.0, end: 6.18, en: 'Every Tuesday morning, Omar rushed out the door with his coffee still steaming and barely caught the seven thirty bus.' },
-          { start: 6.76, end: 10.15, en: 'Today, however, the bus pulled away just as he reached the corner.' },
-          { start: 10.69, end: 15.57, en: 'Instead of panicking, he walked two blocks to the small commuter train station he usually ignored.' },
-        ],
-      },
-      {
-        ar: 'داخل العربة، امتد ضوء شمس الصباح فوق المقاعد الخشبية الفارغة، وبدت همهمة القضبان الإيقاعية هادئةً على نحو غريب. لاحظ مسافر أكبر سناً يجلس على الجانب الآخر من الممر أن عمر يلتقط أنفاسه، فابتسم وقال: «أحياناً يكون الباص الذي فاتك مجرد دعوة لتخفيف سرعتك». تحدثا لمدة عشرين دقيقة عن الكتب والسفر والمقاهي المفضلة، وأدرك عمر أنه تحدث الإنجليزية بسلاسة ودون جهد طوال الرحلة.',
-        sentences: [
-          { start: 16.05, end: 24.36, en: 'Inside the carriage, the morning sunlight stretched across empty wooden benches, and the rhythmic hum of the rails felt strangely peaceful.' },
-          { start: 24.81, end: 29.31, en: 'An older traveler sitting across the aisle noticed Omar catching his breath and smiled.' },
-          { start: 29.96, end: 33.6, en: 'Sometimes a missed bus is just an invitation to slow down, he said.' },
-          { start: 34.17, end: 42.9, en: 'They talked for twenty minutes about books, travel, and favorite cafés, and Omar realized he had spoken English effortlessly the entire ride.' },
-        ],
-      },
-    ],
-    glossary: {
-      steaming: { ar: 'يتصاعد منه البخار، ساخن جداً', note: 'صفة للمشروبات أو الطعام الساخن' },
-      barely: { ar: 'بالكاد، بصعوبة بالغة', note: 'ظرف يعني أنه نجح بفارق ضئيل جداً' },
-      panicking: { ar: 'الذعر، الارتباك الشديد', note: 'من الفعل panic' },
-      commuter: { ar: 'المتنقل يومياً للعمل أو الدراسة', note: 'commuter train = قطار الضواحي اليومي' },
-      carriage: { ar: 'عربة القطار', note: 'مقصورة الركاب داخل القطار' },
-      rhythmic: { ar: 'إيقاعي، منتظم النغمة', note: 'صوت متكرر بنمط مريح' },
-      aisle: { ar: 'الممر بين المقاعد', note: 'تُنطق (آيل) وحرف s صامت' },
-      effortlessly: { ar: 'بسلاسة، دون أي تكلّف أو جهد', note: 'من effortless' },
-    },
-  },
-  {
-    id: 'habit-of-showing-up',
-    title: 'The Habit of Showing Up',
-    arTitle: 'عادة الاستمرار اليومي',
-    type: 'article',
-    level: 'B2',
-    accent: 'pink',
-    cover: '/images/reading/habit_of_showing_up.webp',
-    audio: '/audio/reading/habit_of_showing_up.mp3',
-    duration: 49.9,
-    narrator: 'Gemini Studio · Puck',
-    summaryAr: 'مقال قصير يشرح لماذا تتفوق عشر دقائق يومية ثابتة على انتظار الحماس المفاجئ في إتقان الإنجليزية.',
-    paragraphs: [
-      {
-        ar: 'ينتظر معظم المتعلمين دفعة مفاجئة من الإلهام قبل أن يفتحوا كتاباً أو يتدربوا على التحدث بصوت عالٍ. ومع ذلك، نادراً ما تأتي الطلاقة من جلسات دراسة بطولية طويلة في عطلة نهاية الأسبوع. بدلاً من ذلك، تنمو بهدوء من الأيام العادية التي تحضر فيها لعشر دقائق مركزة حتى لو شعرت بالتعب.',
-        sentences: [
-          { start: 0.0, end: 6.12, en: 'Most learners wait for a sudden burst of inspiration before they open a book or practice speaking out loud.' },
-          { start: 6.87, end: 11.0, en: 'Yet fluency rarely comes from heroic weekend marathons.' },
-          { start: 11.69, end: 19.47, en: 'Instead, it grows quietly from ordinary days when you show up for ten focused minutes even if you feel tired.' },
-        ],
-      },
-      {
-        ar: 'عندما تقرأ فقرة قصيرة بصوت عالٍ، أو تردد فقرة واحدة، أو تبحث عن ثلاث عبارات غير مألوفة، يعامل عقلك الإنجليزية كجزء من الحياة اليومية لا كمادة امتحان. على مدار شهر، تتراكم تلك الجلسات المتواضعة لتتحول إلى ثقة حقيقية. تتوقف عن ترجمة كل جملة في رأسك وتبدأ بملاحظة الأنماط اللغوية بشكل طبيعي؛ فالاستمرارية ليست مبهرة، لكنها أكثر طريق مختصر موثوق لتبدو مرتاحاً وطبيعياً بلغة أخرى.',
-        sentences: [
-          { start: 20.39, end: 31.64, en: 'When you read a short passage aloud, shadow a single paragraph, or look up three unfamiliar phrases, your brain treats English as part of daily life rather than an exam subject.' },
-          { start: 32.45, end: 36.67, en: 'Over a month, those modest sessions compound into real confidence.' },
-          { start: 37.39, end: 41.99, en: 'You stop translating every sentence in your head and begin noticing patterns naturally.' },
-          { start: 43.03, end: 49.6, en: 'Consistency is not glamorous, but it is the most reliable shortcut to sounding comfortable in another language.' },
-        ],
-      },
-    ],
-    glossary: {
-      burst: { ar: 'دفعة مفاجئة، موجة قصيرة', note: 'burst of inspiration = دفعة إلهام' },
-      inspiration: { ar: 'إلهام، دافع إبداعي', note: 'الشعور المفاجئ بالحماس للبدء' },
-      fluency: { ar: 'الطلاقة اللغوية', note: 'القدرة على الكلام بانسيابية' },
-      heroic: { ar: 'بطولي، مبالغ فيه', note: 'تُستخدم هنا بوصف لطيف للجلسات الطويلة جداً' },
-      unfamiliar: { ar: 'غير مألوف، جديد عليك', note: 'عكس familiar' },
-      modest: { ar: 'متواضع، بسيط', note: 'قليل الحجم لكنه مؤثر' },
-      compound: { ar: 'يتراكم ويتضاعف أثره مع الوقت', note: 'فعل قوي جداً في سياق العادات' },
-      consistency: { ar: 'الاستمرارية، الانتظام الثابت', note: 'من consistent' },
-      glamorous: { ar: 'مبهر، برّاق', note: 'شيء يبدو مثيراً للانتباه' },
-      reliable: { ar: 'موثوق، يُعتمد عليه', note: 'من rely' },
-    },
-  },
-  {
-    id: 'lantern-by-the-sea',
-    title: 'The Lantern by the Sea',
-    arTitle: 'الفانوس عند البحر',
-    type: 'novel',
-    level: 'C1',
-    accent: 'cyan',
-    cover: '/images/reading/lantern_by_the_sea.webp',
-    audio: '/audio/reading/lantern_by_the_sea.mp3',
-    duration: 49.7,
-    narrator: 'Gemini Studio · Kore',
-    summaryAr: 'مقطع أدبي هادئ عن نادية التي تعلّق فانوسها النحاسي عند الميناء كل مساء وتترك بجانبه ورقة مكتوبة بخط اليد.',
-    paragraphs: [
-      {
-        ar: 'عند حافة الرصيف الحجري، حيث يلطّف رذاذ الملح أضواء المساء، علّقت نادية العجوز فانوسها النحاسي قبل أن يخيّم الغسق على الميناء. كل شتاء، كان الصيادون يمازحون بأن نورها يرشد أكثر من مجرد قوارب، لأنها كانت تترك دائماً بجانب الفانوس مرطباناً زجاجياً محكم الإغلاق يحوي صفحة واحدة مكتوبة بخط اليد.',
-        sentences: [
-          { start: 0.0, end: 10.37, en: 'At the edge of the stone pier, where salt mist softened the evening lamps, old Nadia hung her brass lantern before dusk settled over the harbor.' },
-          { start: 10.98, end: 23.16, en: 'Every winter, fishermen joked that her light guided more than boats, because beside the lantern she always left a sealed glass jar containing a single handwritten page.' },
-        ],
-      },
-      {
-        ar: 'في بعض الليالي كانت تحوي مثلاً تتذكره من الطفولة؛ وفي ليالٍ أخرى كانت تحمل ملاحظة هادئة عن الصبر، أو الطقس، أو الجمال العنيد للمدّ والجزر. نادراً ما كان المسافرون الذين يعثرون صدفةً على المرطبان يأخذون الورقة معهم إلى البيت؛ بل كانوا يقرؤونها ببطء تحت التوهج الدافئ، ويعيدون دسّها في الداخل، ثم يمضون وهم يشعرون وكأن الميناء نفسه همس في آذانهم بتذكير لطيف.',
-        sentences: [
-          { start: 23.76, end: 34.55, en: 'Some nights it held a proverb she remembered from childhood; other nights it carried a quiet observation about patience, weather, or the stubborn beauty of the tide.' },
-          { start: 35.29, end: 38.7, en: 'Travelers who stumbled upon the jar rarely took the paper home.' },
-          { start: 38.99, end: 49.4, en: 'Instead, they read it slowly beneath the warm glow, tucked it back inside, and walked away feeling as though the harbor itself had whispered a gentle reminder in their ear.' },
-        ],
-      },
-    ],
-    glossary: {
-      pier: { ar: 'رصيف بحري ممتد في الماء', note: 'مكان رسو القوارب والمشي فوق البحر' },
-      brass: { ar: 'نحاس أصفر', note: 'معدن ذهبي دافئ اللون' },
-      dusk: { ar: 'الغسق، أول الظلام بعد الغروب', note: 'عكس dawn (الفجر)' },
-      harbor: { ar: 'الميناء، المرفأ', note: 'مكان آمن للسفن والقوارب' },
-      sealed: { ar: 'محكم الإغلاق، مختوم', note: 'لا يدخله الهواء أو الماء' },
-      observation: { ar: 'ملاحظة تأملية دقيقة', note: 'من observe' },
-      stubborn: { ar: 'عنيد، لا يتراجع', note: 'وصف أدبي لقوة البحر' },
-      stumbled: { ar: 'عثر صدفةً (stumbled upon)', note: 'فعل مركّب شائع جداً في القصص' },
-      tucked: { ar: 'دسّها / أعاد وضعها برفق', note: 'tuck back inside' },
-      whispered: { ar: 'همس بصوت خافت', note: 'حرف h صامت في whisper' },
-    },
-  },
-]
+import { BASE_READINGS } from './baseReadings.js'
+import { READINGS_INDEX, READING_FILE_MAP } from './readingIndex.js'
 
-const extraModules = import.meta.glob('./reading/*.json', { eager: true })
-const EXTRA_READINGS = Object.values(extraModules).flatMap((m) => {
-  const payload = m?.default ?? m
-  if (Array.isArray(payload)) return payload
-  if (payload && typeof payload === 'object') return [payload]
-  return []
-})
+const extraLoaders = import.meta.glob('./reading/*.json')
 
-const seen = new Set()
-export const READINGS = [...BASE_READINGS, ...EXTRA_READINGS].filter((r) => {
-  if (!r || !r.id || seen.has(r.id)) return false
-  seen.add(r.id)
-  return true
-})
+// الفهرس الخفيف فقط (بدون النص الكامل)؛ النص الكامل يُحمَّل عند فتح القراءة عبر loadReadingById
+export const READINGS = READINGS_INDEX
+
+const cache = new Map()
+BASE_READINGS.forEach((r) => cache.set(r.id, r))
+const inflight = new Map()
+
+export function getCachedReading(id) {
+  return cache.get(id) || null
+}
+
+export function loadReadingById(id) {
+  if (cache.has(id)) return Promise.resolve(cache.get(id))
+  if (inflight.has(id)) return inflight.get(id)
+  const loader = extraLoaders[READING_FILE_MAP[id]]
+  if (!loader) return Promise.resolve(null)
+  const p = loader()
+    .then((m) => {
+      const payload = m?.default ?? m
+      const list = Array.isArray(payload) ? payload : payload && typeof payload === 'object' ? [payload] : []
+      list.forEach((r) => {
+        if (r && r.id) cache.set(r.id, r)
+      })
+      return cache.get(id) || null
+    })
+    .finally(() => inflight.delete(id))
+  inflight.set(id, p)
+  return p
+}
 
 export function readingTypeLabel(id) {
   return READING_TYPES.find((t) => t.id === id)?.label || id

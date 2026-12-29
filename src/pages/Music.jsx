@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { MUSIC_TRACKS } from '../data/music.js'
-import { CURATED } from '../data/videos.js'
+import { MUSIC_TRACKS, getCachedMusic, loadMusicById } from '../data/music.js'
+import { VIDEOS_INDEX } from 'virtual:sayit-videos-index'
 import { englishSegments, arabicSegments } from '../lib/highlight.js'
 import './Music.css'
 
@@ -12,8 +12,8 @@ const PROG_KEY = 'sayit-music-progress'
 const FAVS_KEY = 'sayit-music-favs'
 const DIFF_RANK = { easy: 0, medium: 1, hard: 2 }
 const SPEEDS = [0.5, 0.75, 1]
-const LEAD = 0.1
-const TAIL = 0.12
+const LEAD = 0.08
+const TAIL = 0.08
 const EQ_BARS = [0.4, 0.85, 0.6, 1, 0.5, 0.9, 0.7, 0.45, 0.95, 0.65, 0.8, 0.5, 0.9, 0.6, 0.75, 0.4]
 
 function loadJson(key, fallback) {
@@ -36,6 +36,13 @@ function saveJson(key, value) {
 function fmtClock(sec) {
   const s = Math.max(0, Math.floor(sec || 0))
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+}
+
+function lineStartTarget(list, i) {
+  const ln = list[i]
+  const prevEnd = i > 0 ? list[i - 1].end : 0
+  const safe = Math.max(0, Math.max(prevEnd + 0.02, ln.start + 0.02))
+  return Math.min(safe, ln.end)
 }
 
 function songStatus(song, progressMap) {
@@ -168,6 +175,44 @@ function Icon({ name }) {
   }
 }
 
+const MusicCardsGrid = memo(function MusicCardsGrid({ items, currentId, progress, favs, onSelect, onToggleFav }) {
+  return (
+    <div className="mu-cards">
+      {items.map((s) => {
+        const st = songStatus(s, progress)
+        const isActiveCard = s.id === currentId
+        return (
+          <button key={s.id} className={`mu-card ${isActiveCard ? 'on' : ''}`} onClick={() => onSelect(s.id)}>
+            <span className="mu-cover">
+              <img src={`https://i.ytimg.com/vi/${s.ytId}/mqdefault.jpg`} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none' }} />
+              <span className="mu-cover-scrim" />
+              {isActiveCard && <span className="mu-now">Playing</span>}
+              {st.label && <span className={`mu-card-state ${st.state}`}>{st.label}</span>}
+              <span
+                role="button"
+                tabIndex={0}
+                className={`mu-fav-badge ${favs.has(s.id) ? 'on' : ''}`}
+                aria-label="Toggle favorite"
+                onClick={(e) => { e.stopPropagation(); onToggleFav(s.id) }}
+                onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); onToggleFav(s.id) } }}
+              >
+                {favs.has(s.id) ? '♥' : '♡'}
+              </span>
+              <em className="mu-dur">{fmtClock(s.stats.durationSec)}</em>
+              {st.pct > 0 && <span className="mu-prog"><i style={{ width: `${st.pct}%` }} /></span>}
+            </span>
+            <span className="mu-card-body">
+              <span className="mu-card-title">{s.title}</span>
+              <span className="mu-card-artist">{s.artist}</span>
+              <span className="mu-card-meta">{s.genre || 'Music'} · {s.stats.sentences} lines</span>
+            </span>
+          </button>
+        )
+      })}
+    </div>
+  )
+})
+
 export default function Music() {
   const navigate = useNavigate()
   const songs = MUSIC_TRACKS
@@ -181,8 +226,23 @@ export default function Music() {
   const [statusFilter, setStatusFilter] = useState('all')
   const [sortBy, setSortBy] = useState('default')
   const [q, setQ] = useState('')
-  const current = songs.find((s) => s.id === currentId) || songs[0] || null
+  const currentMeta = songs.find((s) => s.id === currentId) || songs[0] || null
+  const [, setLessonTick] = useState(0)
+  const fullLesson = currentMeta ? getCachedMusic(currentMeta.id) : null
+  useEffect(() => {
+    if (!currentMeta || getCachedMusic(currentMeta.id)) return undefined
+    let cancelled = false
+    loadMusicById(currentMeta.id)
+      .catch(() => null)
+      .then(() => { if (!cancelled) setLessonTick((n) => n + 1) })
+    return () => { cancelled = true }
+  }, [currentMeta])
+  const current = useMemo(
+    () => (currentMeta ? fullLesson || { ...currentMeta, lines: [] } : null),
+    [currentMeta, fullLesson],
+  )
   const lines = current ? current.lines : []
+  const currentKey = current ? current.id : ''
 
   const [ready, setReady] = useState(false)
   const [playing, setPlaying] = useState(false)
@@ -213,6 +273,10 @@ export default function Music() {
   const readyRef = useRef(false)
   const liveRef = useRef({})
   const segRef = useRef(null)
+  const seekLockRef = useRef(null)
+  const seekTimerRef = useRef(null)
+  const ytClockRef = useRef({ raw: -1, at: 0 })
+  const lastUiTimeRef = useRef(-1)
   const activeRef = useRef(-1)
   const cursorRef = useRef(-1)
   const activeSongRef = useRef(current ? current.id : '')
@@ -228,23 +292,41 @@ export default function Music() {
   const line = displayIdx >= 0 ? lines[displayIdx] : null
   const isSilent = started && displayIdx === -1
 
-  const genres = Array.from(new Set(songs.map((s) => s.genre).filter(Boolean)))
+  const genres = useMemo(() => Array.from(new Set(songs.map((s) => s.genre).filter(Boolean))), [songs])
   const plain = (t) => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
   const needle = plain(q)
-  const filtered = songs.filter((s) => {
+  const filtered = useMemo(() => songs.filter((s) => {
     if (genre !== 'all' && s.genre !== genre) return false
     if (statusFilter === 'fav' && !favs.has(s.id)) return false
     if (statusFilter !== 'all' && statusFilter !== 'fav' && songStatus(s, progress).state !== statusFilter) return false
     if (!needle) return true
     return plain(`${s.title} ${s.titleAr || ''} ${s.artist || ''} ${s.genre || ''} ${(s.tags || []).join(' ')}`).includes(needle)
-  })
-  const shown = [...filtered].sort((a, b) => {
+  }), [songs, genre, statusFilter, favs, progress, needle])
+  const shown = useMemo(() => [...filtered].sort((a, b) => {
     if (sortBy === 'newest') return (b.order || 0) - (a.order || 0)
     if (sortBy === 'shortest') return a.stats.durationSec - b.stats.durationSec
     if (sortBy === 'easiest') return (DIFF_RANK[a.stats.difficulty] ?? 1) - (DIFF_RANK[b.stats.difficulty] ?? 1) || a.stats.wpm - b.stats.wpm
     if (sortBy === 'hardest') return (DIFF_RANK[b.stats.difficulty] ?? 1) - (DIFF_RANK[a.stats.difficulty] ?? 1) || b.stats.wpm - a.stats.wpm
     return 0
-  })
+  }), [filtered, sortBy])
+  // عرض تدريجي للبطاقات (36 ثم المزيد أثناء التمرير) بدون أي تغيير في الشكل
+  const filterKey = `${genre}|${statusFilter}|${sortBy}|${needle}`
+  const [limState, setLimState] = useState({ key: '', n: 36 })
+  const limit = limState.key === filterKey ? limState.n : 36
+  const visibleCards = useMemo(() => shown.slice(0, limit), [shown, limit])
+  const moreRef = useRef(null)
+  useEffect(() => {
+    const el = moreRef.current
+    if (!el || visibleCards.length >= shown.length || typeof IntersectionObserver === 'undefined') return undefined
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) setLimState({ key: filterKey, n: limit + 36 })
+      },
+      { rootMargin: '600px' },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [visibleCards.length, shown.length, filterKey, limit])
   const hasActiveFilter = genre !== 'all' || statusFilter !== 'all' || sortBy !== 'default' || Boolean(needle)
 
   liveRef.current = { lines, loopIdx, ytId, speed, songId: current ? current.id : '' }
@@ -352,6 +434,9 @@ export default function Music() {
 
   useEffect(() => {
     segRef.current = null
+    if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
+    seekLockRef.current = null
+    ytClockRef.current = { raw: -1, at: 0 }
     activeRef.current = -1
     cursorRef.current = -1
     activeSongRef.current = current ? current.id : ''
@@ -363,7 +448,7 @@ export default function Music() {
     setDuration(current ? current.stats.durationSec : 0)
     setLoopIdx(null)
     setPop(null)
-  }, [ytId, current])
+  }, [ytId, currentKey])
 
   useEffect(() => {
     const p = playerRef.current
@@ -371,7 +456,7 @@ export default function Music() {
   }, [speed, ready])
 
   useEffect(() => {
-    if (!ready || !jumpRef.current) return undefined
+    if (!ready || !jumpRef.current || !lines.length) return undefined
     const t = setTimeout(() => {
       const w = jumpRef.current
       jumpRef.current = null
@@ -383,39 +468,80 @@ export default function Music() {
         const p = playerRef.current
         const ln = L[i]
         if (p && p.loadVideoById && liveRef.current.ytId) {
+          const target = lineStartTarget(L, i)
           segRef.current = { idx: i, end: ln.end }
+          seekLockRef.current = { idx: i, target, start: ln.start, end: ln.end, pending: false, minUntil: Date.now() + 300, until: Date.now() + 2400 }
+          ytClockRef.current = { raw: -1, at: 0 }
           activeRef.current = i
           cursorRef.current = i
           activeSongRef.current = liveRef.current.songId
           setActive(i)
           setCursor(i)
           setStarted(true)
-          p.loadVideoById({ videoId: liveRef.current.ytId, startSeconds: Math.max(0, ln.start - LEAD) })
+          p.loadVideoById({ videoId: liveRef.current.ytId, startSeconds: target })
         } else {
           liveRef.current.playLine(i)
         }
       }
     }, 350)
     return () => clearTimeout(t)
-  }, [ready, ytId])
+  }, [ready, ytId, lines.length])
 
-  // المؤقت: تزامن الكلمات + شريط التقدم + الصمت الفارغ
+  // المؤقت: تزامن الكلمات بدقة (بدون وميض السطر السابق أو تأخر يوتيوب) + شريط التقدم
   useEffect(() => {
     const id = setInterval(() => {
       const p = playerRef.current
       const L = liveRef.current
       if (!readyRef.current || !p || !p.getCurrentTime || !L.lines.length) return
-      const t = p.getCurrentTime()
+      const rawT = p.getCurrentTime()
       const playingNow = p.getPlayerState && p.getPlayerState() === 1
-      setCurTime(t)
+      const now = performance.now()
+      const clk = ytClockRef.current
+      let t = rawT
+      if (playingNow) {
+        if (clk.raw < 0 || Math.abs(rawT - clk.raw) > 0.001) {
+          ytClockRef.current = { raw: rawT, at: now }
+        } else {
+          const dt = Math.min(0.28, Math.max(0, (now - clk.at) / 1000) * (L.speed || 1))
+          t = rawT + dt
+        }
+      } else {
+        ytClockRef.current = { raw: rawT, at: now }
+      }
+      const uiT = seekLockRef.current ? seekLockRef.current.target : t
+      if (Math.abs(uiT - lastUiTimeRef.current) >= (playingNow ? 0.12 : 0.02)) {
+        lastUiTimeRef.current = uiT
+        setCurTime(uiT)
+      }
       setPlaying(playingNow)
       if (playingNow || t > 0.05) setStarted(true)
 
+      const lock = seekLockRef.current
+      if (lock) {
+        const nowMs = Date.now()
+        if (lock.pending) return
+        const st = p.getPlayerState ? p.getPlayerState() : 1
+        const inTarget = rawT >= lock.start - 0.15 && rawT <= lock.end + 0.15
+        if ((nowMs >= lock.minUntil && st !== 3 && inTarget) || nowMs > lock.until) {
+          seekLockRef.current = null
+        } else {
+          return
+        }
+      }
+
       let idx = -1
       for (let i = 0; i < L.lines.length; i++) {
-        if (t >= L.lines[i].start - LEAD && t <= L.lines[i].end + TAIL) {
+        if (t >= L.lines[i].start && t <= L.lines[i].end) {
           idx = i
           break
+        }
+      }
+      if (idx === -1) {
+        for (let i = 0; i < L.lines.length; i++) {
+          if (t >= L.lines[i].start - LEAD && t <= L.lines[i].end + TAIL) {
+            idx = i
+            break
+          }
         }
       }
       let refIdx = idx
@@ -447,9 +573,14 @@ export default function Music() {
       }
       if (!seg && L.loopIdx != null && playingNow) {
         const ln = L.lines[L.loopIdx]
-        if (ln && t >= ln.end + TAIL) p.seekTo(Math.max(0, ln.start - LEAD), true)
+        if (ln && t >= ln.end + TAIL) {
+          const target = lineStartTarget(L.lines, L.loopIdx)
+          seekLockRef.current = { idx: L.loopIdx, target, start: ln.start, end: ln.end, pending: false, minUntil: Date.now() + 300, until: Date.now() + 2400 }
+          ytClockRef.current = { raw: -1, at: 0 }
+          p.seekTo(target, true)
+        }
       }
-    }, 100)
+    }, 50)
     return () => clearInterval(id)
   }, [])
 
@@ -502,19 +633,25 @@ export default function Music() {
   }, [])
 
   // ---------- التحكم ----------
+
   const playLine = (i) => {
+    if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
     const p = playerRef.current
-    const ln = liveRef.current.lines[i]
+    const list = liveRef.current.lines
+    const ln = list[i]
     if (!p || !readyRef.current || !ln) return
+    const target = lineStartTarget(list, i)
     setPop(null)
     segRef.current = { idx: i, end: ln.end }
+    seekLockRef.current = { idx: i, target, start: ln.start, end: ln.end, pending: false, minUntil: Date.now() + 300, until: Date.now() + 2400 }
+    ytClockRef.current = { raw: -1, at: 0 }
     activeRef.current = i
     cursorRef.current = i
     activeSongRef.current = liveRef.current.songId
     setActive(i)
     setCursor(i)
     setStarted(true)
-    p.seekTo(Math.max(0, ln.start - LEAD), true)
+    p.seekTo(target, true)
     p.playVideo()
   }
 
@@ -523,16 +660,30 @@ export default function Music() {
     if (i < 0 || i >= L.length) return
     const p = playerRef.current
     if (!p || !readyRef.current) return
+    const ln = L[i]
+    const target = lineStartTarget(L, i)
     segRef.current = null
+    if (seekTimerRef.current) clearTimeout(seekTimerRef.current)
+    seekLockRef.current = { idx: i, target, start: ln.start, end: ln.end, pending: true, minUntil: Date.now() + 500, until: Date.now() + 2600 }
+    ytClockRef.current = { raw: -1, at: 0 }
     setPop(null)
     activeRef.current = i
     cursorRef.current = i
     activeSongRef.current = liveRef.current.songId
     setActive(i)
     setCursor(i)
+    setCurTime(target)
     setStarted(true)
-    p.seekTo(Math.max(0, L[i].start - LEAD), true)
-    p.playVideo()
+    seekTimerRef.current = setTimeout(() => {
+      seekTimerRef.current = null
+      const pl = playerRef.current
+      if (!pl || !readyRef.current) return
+      const nowMs = Date.now()
+      seekLockRef.current = { idx: i, target, start: ln.start, end: ln.end, pending: false, minUntil: nowMs + 320, until: nowMs + 2400 }
+      ytClockRef.current = { raw: -1, at: 0 }
+      pl.seekTo(target, true)
+      pl.playVideo()
+    }, 180)
   }
 
   const replay = () => {
@@ -551,6 +702,10 @@ export default function Music() {
   const seekBy = (delta) => {
     const p = playerRef.current
     if (!p || !readyRef.current) return
+    segRef.current = null
+    if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
+    seekLockRef.current = null
+    ytClockRef.current = { raw: -1, at: 0 }
     const next = Math.max(0, Math.min(duration || 9999, (p.getCurrentTime ? p.getCurrentTime() : curTime) + delta))
     p.seekTo(next, true)
     setCurTime(next)
@@ -559,6 +714,10 @@ export default function Music() {
   const onSeekBar = (e) => {
     const p = playerRef.current
     if (!p || !readyRef.current || !duration) return
+    segRef.current = null
+    if (seekTimerRef.current) { clearTimeout(seekTimerRef.current); seekTimerRef.current = null }
+    seekLockRef.current = null
+    ytClockRef.current = { raw: -1, at: 0 }
     const rect = e.currentTarget.getBoundingClientRect()
     const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width))
     const next = ratio * duration
@@ -645,13 +804,13 @@ export default function Music() {
     setMyWords((list) => list.filter((w) => (target.id ? w.id !== target.id : w !== target)))
 
   const canJumpToWord = (w) =>
-    Boolean(w && w.videoId && (songs.some((s) => s.id === w.videoId) || CURATED.some((v) => v.id === w.videoId)))
+    Boolean(w && w.videoId && (songs.some((s) => s.id === w.videoId) || VIDEOS_INDEX.some((v) => v.id === w.videoId)))
 
   const jumpTo = (w) => {
     setDrawer(false)
     const inSongs = songs.some((s) => s.id === w.videoId)
     if (!inSongs) {
-      if (CURATED.some((v) => v.id === w.videoId)) {
+      if (VIDEOS_INDEX.some((v) => v.id === w.videoId)) {
         navigate(`/shadowing?v=${encodeURIComponent(w.videoId)}&at=${w.start}`)
       }
       return
@@ -671,6 +830,8 @@ export default function Music() {
     }
   }
 
+  const selectSongRef = useRef(null)
+  const onSelectCard = useCallback((id) => selectSongRef.current(id), [])
   const selectSong = (id) => {
     activeRef.current = -1
     cursorRef.current = -1
@@ -682,6 +843,7 @@ export default function Music() {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
+  selectSongRef.current = selectSong
   const surpriseSong = () => {
     const pool = shown.length > 0 ? shown : songs
     if (!pool.length) return
@@ -690,20 +852,20 @@ export default function Music() {
     if (pick) selectSong(pick.id)
   }
 
-  const enSegs = line ? englishSegments(line, known) : []
-  const arSegs = line ? arabicSegments(line, known) : []
+  const enSegs = useMemo(() => (line ? englishSegments(line, known) : []), [line, known])
+  const arSegs = useMemo(() => (line ? arabicSegments(line, known) : []), [line, known])
   const navBase = active >= 0 ? active : cursor
   const totalDur = duration || (current ? current.stats.durationSec : 0)
   const seekPct = totalDur > 0 ? Math.min(100, (curTime / totalDur) * 100) : 0
   const popClass = (kind) => (kind === 'slang' ? 'hl-slang' : 'hl-word')
-  const toggleFav = (id) => {
+  const toggleFav = useCallback((id) => {
     setFavs((prev) => {
       const next = new Set(prev)
       if (next.has(id)) next.delete(id)
       else next.add(id)
       return next
     })
-  }
+  }, [])
   const shareCurrent = async () => {
     try {
       await navigator.clipboard.writeText(window.location.href)
@@ -834,7 +996,7 @@ export default function Music() {
                   {displayIdx >= 0 && (
                     <span className="mu-line-idx">{displayIdx + 1} / {lines.length}</span>
                   )}
-                  <button className="mu-arrow" onClick={() => goTo(Math.max(0, navBase - 1))} disabled={navBase <= 0} aria-label="Previous line" title="Previous (←)"><Icon name="prev" /></button>
+                  <button className="mu-arrow" onClick={() => goTo(Math.max(0, (cursorRef.current >= 0 ? cursorRef.current : navBase) - 1))} disabled={navBase <= 0} aria-label="Previous line" title="Previous (←)"><Icon name="prev" /></button>
 
                   <div className={`mu-en ${hiddenEn ? 'blur' : ''}`} onClick={() => hiddenEn && setPeekEn(true)}>
                     {line ? (
@@ -863,7 +1025,7 @@ export default function Music() {
                     )}
                   </div>
 
-                  <button className="mu-arrow" onClick={() => goTo(navBase + 1)} disabled={navBase >= lines.length - 1} aria-label="Next line" title="Next (→)"><Icon name="next" /></button>
+                  <button className="mu-arrow" onClick={() => goTo((cursorRef.current >= 0 ? cursorRef.current : navBase) + 1)} disabled={navBase >= lines.length - 1} aria-label="Next line" title="Next (→)"><Icon name="next" /></button>
 
                   {pop && (
                     <div className="mu-pop" style={{ left: pop.left, top: pop.top }} role="dialog">
@@ -871,7 +1033,10 @@ export default function Music() {
                       <button className="mu-pop-x" onClick={() => setPop(null)} aria-label="Close"><Icon name="close" /></button>
                       <div className={`mu-pop-word ${pop.hard ? popClass(pop.kind) : ''}`}>{pop.text}</div>
                       {pop.entry ? (
-                        <div className="mu-pop-ar" dir="rtl">{pop.entry.ar}</div>
+                        <>
+                          <div className="mu-pop-ar" dir="rtl">{pop.entry.ar}</div>
+                          {pop.entry.note && <div className="mu-pop-note" dir="rtl">{pop.entry.note}</div>}
+                        </>
                       ) : (
                         <div className="mu-pop-none" dir="rtl">
                           لا يوجد معنى محفوظ لهذه الكلمة.{' '}
@@ -1005,39 +1170,8 @@ export default function Music() {
                 </div>
               </div>
 
-              <div className="mu-cards">
-                {shown.map((s) => {
-                  const st = songStatus(s, progress)
-                  const isActiveCard = current && s.id === current.id
-                  return (
-                    <button key={s.id} className={`mu-card ${isActiveCard ? 'on' : ''}`} onClick={() => selectSong(s.id)}>
-                      <span className="mu-cover">
-                        <img src={`https://i.ytimg.com/vi/${s.ytId}/mqdefault.jpg`} alt="" onError={(e) => { e.currentTarget.style.display = 'none' }} />
-                        <span className="mu-cover-scrim" />
-                        {isActiveCard && <span className="mu-now">Playing</span>}
-                        {st.label && <span className={`mu-card-state ${st.state}`}>{st.label}</span>}
-                        <span
-                          role="button"
-                          tabIndex={0}
-                          className={`mu-fav-badge ${favs.has(s.id) ? 'on' : ''}`}
-                          aria-label="Toggle favorite"
-                          onClick={(e) => { e.stopPropagation(); toggleFav(s.id) }}
-                          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); toggleFav(s.id) } }}
-                        >
-                          {favs.has(s.id) ? '♥' : '♡'}
-                        </span>
-                        <em className="mu-dur">{fmtClock(s.stats.durationSec)}</em>
-                        {st.pct > 0 && <span className="mu-prog"><i style={{ width: `${st.pct}%` }} /></span>}
-                      </span>
-                      <span className="mu-card-body">
-                        <span className="mu-card-title">{s.title}</span>
-                        <span className="mu-card-artist">{s.artist}</span>
-                        <span className="mu-card-meta">{s.genre || 'Music'} · {s.stats.sentences} lines</span>
-                      </span>
-                    </button>
-                  )
-                })}
-              </div>
+              <MusicCardsGrid items={visibleCards} currentId={current ? current.id : ''} progress={progress} favs={favs} onSelect={onSelectCard} onToggleFav={toggleFav} />
+              {visibleCards.length < shown.length && <div ref={moreRef} aria-hidden="true" style={{ height: 1 }} />}
               {shown.length === 0 && <p className="mu-none" dir="rtl">لا توجد أغانٍ تطابق بحثك.</p>}
             </section>
           </div>
@@ -1054,7 +1188,7 @@ export default function Music() {
           <button className="mu-pop-x" onClick={() => setLinesDrawer(false)} aria-label="Close"><Icon name="close" /></button>
         </div>
         <div className="mu-script-list">
-          {lines.map((ln, idx) => (
+          {linesDrawer && lines.map((ln, idx) => (
             <button
               key={idx}
               type="button"
@@ -1083,7 +1217,7 @@ export default function Music() {
           </div>
           <button className="mu-pop-x" onClick={() => setDrawer(false)} aria-label="Close"><Icon name="close" /></button>
         </div>
-        {myWords.length === 0 ? (
+        {!drawer ? null : myWords.length === 0 ? (
           <p className="mu-drawer-empty" dir="rtl">قائمتك فارغة. اضغط على أي كلمة ثم «Add to my words».</p>
         ) : (
           <div className="mu-drawer-list">

@@ -1,0 +1,4423 @@
+{
+  "id": "what-is-mcp-ai-agents",
+  "order": 414,
+  "ytId": "eur8dUO9mvE",
+  "title": "What is MCP? Integrate AI Agents with Databases & APIs",
+  "titleAr": "ما هو بروتوكول «MCP»؟ ربط وكلاء الذكاء الاصطناعي بقواعد البيانات والواجهات",
+  "channel": "IBM Technology",
+  "credit": "IBM Technology",
+  "category": "technology",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "3:28",
+  "durationSec": 208,
+  "description": "يشرح هذا الدرس من قناة «IBM Technology» بروتوكول سياق النموذج «MCP» بوصفه معياراً مفتوح المصدر يربط وكلاء الذكاء الاصطناعي بقواعد البيانات وواجهات «API» والملفات المحلّية، ويوضح مكوّناته الأساسية وهي المُضيف والعميل والخادم مع مثال عملي متكامل.",
+  "summaryAr": "يقدّم الدرس شرحاً مبسّطاً لبروتوكول «MCP» ومكوّناته الثلاثة: المُضيف والعميل والخادم، وكيف يعمل كطبقة نقل تربط الوكلاء بقواعد البيانات العلائقية وقواعد «NoSQL» والواجهات والشيفرات المحلّية، ثم يتتبّع خطوة بخطوة رحلة سؤال داخل تطبيق محادثة حتى الوصول للإجابة النهائية.",
+  "thumbnail": "https://i.ytimg.com/vi/eur8dUO9mvE/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم مصطلحات معمارية بروتوكول «MCP» مثل «MCP host» و«MCP client» و«MCP server» و«transport layer»",
+    "التمييز بين مصادر البيانات المختلفة مثل «relational database» و«NoSQL database» و«API standard»",
+    "تتبّع خطوات عمل الوكلاء الذكية مع «large language model» واسترجاع الأدوات عبر «retrieve» و«executing»",
+    "استخدام عبارات الربط والشرح العملي مثل «break it down» و«in practice» و«If all is well» و«subsequent calls»",
+    "توظيف التراكيب الشرطية والتباينية المتكرّرة في العروض التقنية مثل «Whenever» و«Once» و«Even though»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "Model Context Protocol",
+      "ar": "بروتوكول سياق النموذج",
+      "note": "الاسم الكامل لبروتوكول «MCP» المفتوح المصدر لربط وكلاء الذكاء الاصطناعي بالأدوات والبيانات."
+    },
+    {
+      "en": "open-source standard",
+      "ar": "معيار مفتوح المصدر",
+      "note": "مواصفة تقنية متاحة للعموم تتيح التوافق بين الأنظمة دون قيود احتكارية."
+    },
+    {
+      "en": "MCP host",
+      "ar": "مُضيف «MCP»",
+      "note": "التطبيق الرئيسي مثل تطبيق المحادثة أو بيئة التطوير الذي يحتضن عميل «MCP»."
+    },
+    {
+      "en": "transport layer",
+      "ar": "طبقة نقل",
+      "note": "الطبقة الوسيطة التي تتولّى تمرير الرسائل والأوامر بين المُضيف والخوادم."
+    },
+    {
+      "en": "relational database",
+      "ar": "قاعدة بيانات علائقية",
+      "note": "نظام لتخزين البيانات في جداول منظّمة ومترابطة مثل قواعد «SQL»."
+    },
+    {
+      "en": "code assistant",
+      "ar": "مساعد برمجي",
+      "note": "أداة ذكية داخل بيئة التطوير تساعد المبرمج في كتابة الشيفرة وفهمها."
+    },
+    {
+      "en": "break it down",
+      "ar": "نفصّل الأمر",
+      "note": "تعبير اصطلاحي شائع يعني تقسيم فكرة تقنية معقّدة إلى خطوات واضحة."
+    },
+    {
+      "en": "subsequent calls",
+      "ar": "استدعاءات لاحقة",
+      "note": "طلبات إضافية متتالية تُرسل إلى الخادم لاستكمال تنفيذ المهمّة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "break it down",
+      "spoken": "bray-kit-down",
+      "ar": "وصل صوت «k» في نهاية «break» مباشرة بكلمة «it» وتخفيف «t» قبل «down».",
+      "phonetic": "بريكِت داون"
+    },
+    {
+      "written": "such as",
+      "spoken": "suh-chaz",
+      "ar": "دمج نهاية «such» السريعة مع «as» في مقطع متّصل واحد.",
+      "phonetic": "سَتشاز"
+    },
+    {
+      "written": "going to",
+      "spoken": "gaw-nə",
+      "ar": "تخفيف «going to» في الحديث السريع مع ربطها بالفعل التالي مباشرة.",
+      "phonetic": "گونَ"
+    },
+    {
+      "written": "look at an example",
+      "spoken": "loo-ka-tən-ig-zam-pəl",
+      "ar": "وصل «look» و«at» و«an» و«example» بتدفّق متواصل دون توقّف.",
+      "phonetic": "لوكاتَن إِگزامبِل"
+    },
+    {
+      "written": "send over",
+      "spoken": "sen-doh-vər",
+      "ar": "ربط صوت «d» في نهاية «send» مباشرة ببداية «over» ككلمة واحدة.",
+      "phonetic": "سِندوڤَر"
+    },
+    {
+      "written": "in order to",
+      "spoken": "in-or-dər-tə",
+      "ar": "تخفيف «to» في النهاية إلى صوت قصير سريع متّصل بما بعده.",
+      "phonetic": "إِن أوردَرتَ"
+    }
+  ],
+  "tags": [
+    "technology",
+    "mcp",
+    "ai-agents",
+    "llm",
+    "databases",
+    "apis"
+  ],
+  "lines": [
+    {
+      "start": 0.4,
+      "end": 3.47,
+      "en": "If you're building AI agents, you probably heard about MCP,",
+      "ar": "إذا كنت تبني وكلاء الذكاء الاصطناعي، فربّما سمعت عن «MCP»،",
+      "note": "«AI agents» هم الوكلاء الأذكياء القادرون على تنفيذ المهام.",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "building",
+          "ar": "تبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "AI agents",
+          "ar": "وكلاء الذكاء الاصطناعي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إيه آي إيجِنتس",
+          "note": "برامج ذكية تنفّذ مهام متعدّدة الخطوات وتستخدم الأدوات تلقائياً.",
+          "arMatch": "وكلاء الذكاء الاصطناعي"
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "probably",
+          "ar": "ربّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروبَبلي",
+          "note": ""
+        },
+        {
+          "en": "heard",
+          "ar": "سمعتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِرد",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "MCP",
+          "ar": "إم سي بي (MCP)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي بي",
+          "note": "اختصار بروتوكول سياق النموذج (Model Context Protocol)، وهو معيار يربط وكلاء الذكاء الاصطناعي بالبيانات والأدوات الخارجية."
+        }
+      ]
+    },
+    {
+      "start": 3.47,
+      "end": 7.34,
+      "en": "or Model Context Protocol. MCP is a new open-source standard",
+      "ar": "أو بروتوكول سياق النموذج. يُعدّ «MCP» معياراً جديداً مفتوح المصدر",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "Model Context Protocol",
+          "ar": "بروتوكول سياق النموذج",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مودِل كونتِكست بروتوكول",
+          "note": "الاسم الكامل لبروتوكول «MCP» الذي يوحّد ربط الوكلاء بمصادر البيانات.",
+          "arMatch": "بروتوكول سياق النموذج"
+        },
+        {
+          "en": "MCP",
+          "ar": "إم سي بي (MCP)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي بي",
+          "note": "اختصار بروتوكول سياق النموذج (Model Context Protocol)، وهو معيار يربط وكلاء الذكاء الاصطناعي بالبيانات والأدوات الخارجية."
+        },
+        {
+          "en": "is",
+          "ar": "يُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "open-source standard",
+          "ar": "معيار مفتوح المصدر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبِن سورس ستاندَرد",
+          "note": "معيار تقني متاح للجميع لتطويره وتبنّيه دون قيود احتكارية.",
+          "arMatch": "مفتوح المصدر"
+        }
+      ]
+    },
+    {
+      "start": 7.34,
+      "end": 11.02,
+      "en": "to connect your agents to data sources such as databases or APIs.",
+      "ar": "لربط وكلائك بمصادر البيانات مثل قواعد البيانات أو واجهات «API».",
+      "note": "نطق «APIs» يكون حرفاً بحرف مع إضافة صوت «z» للجمع.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "ربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّين بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "agents",
+          "ar": "وكلائك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيجِنتس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "data sources",
+          "ar": "مصادر البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديتا سورسِز",
+          "note": "قواعد البيانات أو الملفات أو الواجهات التي يستمدّ منها النظام معلوماته.",
+          "arMatch": "مصادر البيانات"
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "عبارة شائعة لتقديم أمثلة توضيحية داخل الجملة."
+        },
+        {
+          "en": "databases",
+          "ar": "قواعد البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتَبيسِز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "APIs",
+          "ar": "واجهات «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيه بي آيز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 11.68,
+      "end": 13.68,
+      "en": "MCP consists of multiple components.",
+      "ar": "يتكوّن بروتوكول «MCP» من عدّة مكوّنات.",
+      "note": "",
+      "words": [
+        {
+          "en": "MCP",
+          "ar": "بروتوكول «MCP»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي بي",
+          "note": ""
+        },
+        {
+          "en": "consists of",
+          "ar": "يتكوّن من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كِنسِستس أَڤ",
+          "note": "فعل مركّب يعني يتألّف من عدّة أجزاء أو مكوّنات.",
+          "arMatch": "يتكوّن"
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "components",
+          "ar": "مكوّنات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبونِنتس",
+          "note": "الأجزاء الرئيسية التي يتألف منها النظام التقني.",
+          "arMatch": "مكوّنات"
+        }
+      ]
+    },
+    {
+      "start": 13.94,
+      "end": 17.1,
+      "en": "The most important ones are the host, the client, and the server.",
+      "ar": "وأهمّها هي المُضيف، والعميل، والخادم.",
+      "note": "ثلاثية «host / client / server» هي أساس معمارية «MCP».",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "important",
+          "ar": "أهمية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبورتَنت",
+          "note": ""
+        },
+        {
+          "en": "ones",
+          "ar": "العناصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَنز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "host",
+          "ar": "المُضيف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هوست",
+          "note": "التطبيق الرئيسي الذي يدير جلسة الذكاء الاصطناعي واتصالاتها.",
+          "arMatch": "المُضيف"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "client",
+          "ar": "العميل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايَنت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "server",
+          "ar": "الخادم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيرڤَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 17.22,
+      "end": 18.3,
+      "en": "So let's break it down.",
+      "ar": "لذا دعنا نفصّل الأمر.",
+      "note": "«break it down» تعبير عملي يعني تبسيط الشرح خطوة بخطوة.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "break it down",
+          "ar": "نفصّل الأمر",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "بريك إِت داون",
+          "note": "تعبير اصطلاحي يعني تقسيم فكرة معقّدة إلى أجزاء بسيطة لشرحها.",
+          "arMatch": "نفصّل الأمر"
+        }
+      ]
+    },
+    {
+      "start": 19.53,
+      "end": 22.07,
+      "en": "At the very top, you would have your MCP host.",
+      "ar": "في القمة تماماً، سيكون لديك مُضيف «MCP» الخاصّ بك.",
+      "note": "",
+      "words": [
+        {
+          "en": "At",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "top",
+          "ar": "القمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توب",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يكون لديك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّ بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات.",
+          "arMatch": "مُضيف «MCP»"
+        }
+      ]
+    },
+    {
+      "start": 22.57,
+      "end": 25.45,
+      "en": "Your MCP host will include an MCP client,",
+      "ar": "وسيتضمّن مُضيف «MCP» الخاصّ بك عميل «MCP»،",
+      "note": "",
+      "words": [
+        {
+          "en": "Your",
+          "ar": "الخاصّ بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "include",
+          "ar": "يتضمّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكلود",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "MCP client",
+          "ar": "عميل «MCP»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِم سي بي كلايَنت",
+          "note": "المكوّن الداخلي داخل المُضيف الذي يتواصل مباشرة مع خادم «MCP».",
+          "arMatch": "عميل «MCP»"
+        }
+      ]
+    },
+    {
+      "start": 25.91,
+      "end": 27.89,
+      "en": "and it could also include multiple clients.",
+      "ar": "كما يمكنه أيضاً أن يتضمّن عدّة عملاء.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "include",
+          "ar": "يتضمّن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكلود",
+          "note": "فعل رسمي يعني يشتمل على أو يحتوي ضمن مكوّناته.",
+          "arMatch": "يتضمّن"
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "clients",
+          "ar": "عملاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايَنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 28.37,
+      "end": 32.49,
+      "en": "The MCP host could be in a application, such as a chat app.",
+      "ar": "يمكن أن يكون مُضيف «MCP» داخل تطبيق، مثل تطبيق محادثة.",
+      "note": "المتحدّث يقول «a application» عفوياً في الحديث السريع.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "application",
+          "ar": "تطبيق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبلِكيشِن",
+          "note": ""
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "عبارة شائعة لتقديم أمثلة توضيحية داخل الجملة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "chat app",
+          "ar": "تطبيق محادثة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تشات آب",
+          "note": "برنامج دردشة يتيح للمستخدم التفاعل النصّي مع النموذج الذكي.",
+          "arMatch": "تطبيق محادثة"
+        }
+      ]
+    },
+    {
+      "start": 33.63,
+      "end": 37.79,
+      "en": "It could also be a code assistant in your IDE, and much more.",
+      "ar": "ويمكن أيضاً أن يكون مساعداً برمجياً في بيئة التطوير «IDE»، وغير ذلك الكثير.",
+      "note": "«IDE» هي بيئة التطوير المتكاملة التي يكتب فيها المبرمج الشيفرة.",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "code assistant",
+          "ar": "مساعد برمجي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كود أَسِستَنت",
+          "note": "أداة ذكية تساعد المبرمج في كتابة الشيفرة ومراجعتها داخل المحرّر.",
+          "arMatch": "مساعداً برمجياً"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "IDE",
+          "ar": "بيئة التطوير «IDE»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آي دي إي",
+          "note": "اختصار لبيئة التطوير المتكاملة المخصّصة لكتابة البرمجيات وتصحيحها.",
+          "arMatch": "بيئة التطوير «IDE»"
+        },
+        {
+          "en": "and much more",
+          "ar": "وغير ذلك الكثير",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آند مَتش مور",
+          "note": "تعبير شائع يُختتم به التعداد للإشارة إلى وجود أمثلة إضافية كثيرة."
+        }
+      ]
+    },
+    {
+      "start": 38.52,
+      "end": 41.1,
+      "en": "The MCP host will connect to an MCP server.",
+      "ar": "وسيتّصل مُضيف «MCP» بخادم «MCP».",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "يتّصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP».",
+          "arMatch": "بخادم «MCP»"
+        }
+      ]
+    },
+    {
+      "start": 41.6,
+      "end": 44.36,
+      "en": "It can actually connect to multiple MCP servers as well.",
+      "ar": "ويمكنه فعلياً الاتصال بعدّة خوادم «MCP» أيضاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آكتشوالي",
+          "note": "ظرف يُستخدم للتأكيد على إمكانية فعلية قد لا يتوقّعها المستمع.",
+          "arMatch": "فعلياً"
+        },
+        {
+          "en": "connect",
+          "ar": "الاتصال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "MCP servers",
+          "ar": "خوادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَرز",
+          "note": "عدّة خوادم وسيطة توفّر أدوات ومصادر بيانات متنوّعة للوكيل."
+        },
+        {
+          "en": "as well",
+          "ar": "أيضاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آز وِل",
+          "note": "عبارة شائعة تأتي في نهاية الجملة بمعنى كذلك أو بالإضافة إلى ذلك."
+        }
+      ]
+    },
+    {
+      "start": 48.8,
+      "end": 50.86,
+      "en": "It doesn't matter how many MCP servers you connect",
+      "ar": "لا يهمّ عدد خوادم «MCP» التي تصلها",
+      "note": "«It doesn't matter» تعبير يومي شائع بمعنى لا فرق أو لا يهمّ.",
+      "words": [
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "doesn't matter",
+          "ar": "لا يهمّ",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "دَزِنت ماتَر",
+          "note": "تعبير شائع يعني أنّ الاختلاف أو العدد لا يؤثّر على عمل النظام.",
+          "arMatch": "لا يهمّ"
+        },
+        {
+          "en": "how",
+          "ar": "كم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "MCP servers",
+          "ar": "خوادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَرز",
+          "note": "عدّة خوادم وسيطة توفّر أدوات ومصادر بيانات متنوّعة للوكيل."
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "تصلها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 50.86,
+      "end": 52.32,
+      "en": "to your MCP host or client.",
+      "ar": "بمُضيف «MCP» أو العميل الخاصّ بك.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّ بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "client",
+          "ar": "العميل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 53.19,
+      "end": 56.36,
+      "en": "The MCP host and servers will connect over each other",
+      "ar": "سيتّصل مُضيف «MCP» والخوادم بعضها ببعض",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "servers",
+          "ar": "الخوادم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيرڤَرز",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "يتّصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "each other",
+          "ar": "بعضها البعض",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيتش أَذَر",
+          "note": "عبارة تشير إلى التفاعل أو الاتصال المتبادل بين طرفين أو أكثر."
+        }
+      ]
+    },
+    {
+      "start": 56.36,
+      "end": 57.63,
+      "en": "through the MCP protocol.",
+      "ar": "من خلال بروتوكول «MCP».",
+      "note": "",
+      "words": [
+        {
+          "en": "through",
+          "ar": "من خلال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثرو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP protocol",
+          "ar": "بروتوكول «MCP»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِم سي بي بروتوكول",
+          "note": "القواعد التقنية الموحّدة التي تنظّم تبادل الرسائل بين المُضيف والخادم.",
+          "arMatch": "بروتوكول «MCP»"
+        }
+      ]
+    },
+    {
+      "start": 57.63,
+      "end": 60.81,
+      "en": "The MCP protocol is a transport layer in the middle.",
+      "ar": "فبروتوكول «MCP» عبارة عن طبقة نقل في المنتصف.",
+      "note": "«transport layer» تشير لطبقة التواصل التي تنقل الطلبات والردود.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP protocol",
+          "ar": "بروتوكول «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي بروتوكول",
+          "note": "القواعد التقنية الموحّدة التي تنظّم تبادل الرسائل بين المُضيف والخادم."
+        },
+        {
+          "en": "is",
+          "ar": "عبارة عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "transport layer",
+          "ar": "طبقة نقل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ترانسبورت ليَر",
+          "note": "الطبقة التقنية المسؤولة عن تمرير الرسائل والبيانات بين الأنظمة.",
+          "arMatch": "طبقة نقل"
+        },
+        {
+          "en": "in the middle",
+          "ar": "في المنتصف",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن ذَ مِدِل",
+          "note": "عبارة وصفية تشير إلى دور الوسيط الذي يربط بين طرفين.",
+          "arMatch": "في المنتصف"
+        }
+      ]
+    },
+    {
+      "start": 64.93,
+      "end": 67.09,
+      "en": "Whenever your MCP host or client needs a tool,",
+      "ar": "كلّما احتاج مُضيف «MCP» أو العميل إلى أداة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Whenever",
+          "ar": "كلّما",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "وِنِڤَر",
+          "note": "أداة ربط زمنية تعني في أيّ وقت يتحقّق فيه الشرط.",
+          "arMatch": "كلّما"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّ بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "client",
+          "ar": "العميل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايَنت",
+          "note": ""
+        },
+        {
+          "en": "needs",
+          "ar": "احتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 67.09,
+      "end": 69.09,
+      "en": "it's going to connect to the MCP server.",
+      "ar": "فإنّه سيتّصل بخادم «MCP».",
+      "note": "",
+      "words": [
+        {
+          "en": "it's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوينگ تو",
+          "note": "صيغة مستقبلية شائعة للتعبير عن إجراء مؤكد الحدوث تالياً."
+        },
+        {
+          "en": "connect",
+          "ar": "يتّصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        }
+      ]
+    },
+    {
+      "start": 69.29,
+      "end": 72.45,
+      "en": "The MCP server will then connect to, for example, a database.",
+      "ar": "بعد ذلك سيتّصل خادم «MCP»، على سبيل المثال، بقاعدة بيانات.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "يتّصل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "for example",
+          "ar": "على سبيل المثال",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فور إِگزامبِل",
+          "note": "عبارة ربط تُستخدم لتقديم مثال عملي يوضّح الفكرة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة بيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتَبيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 72.91,
+      "end": 75.55,
+      "en": "And it doesn't matter if this is a relational database",
+      "ar": "ولا يهمّ إن كانت هذه قاعدة بيانات علائقية",
+      "note": "قاعدة البيانات العلائقية تعتمد على الجداول والعلاقات مثل «SQL».",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "doesn't matter",
+          "ar": "لا يهمّ",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "دَزِنت ماتَر",
+          "note": "تعبير شائع يعني أنّ الاختلاف أو العدد لا يؤثّر على عمل النظام."
+        },
+        {
+          "en": "if",
+          "ar": "إن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "relational database",
+          "ar": "قاعدة بيانات علائقية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِليشِنَل ديتَبيس",
+          "note": "قاعدة بيانات تنظّم المعلومات في جداول مترابطة مثل «SQL».",
+          "arMatch": "قاعدة بيانات علائقية"
+        }
+      ]
+    },
+    {
+      "start": 75.55,
+      "end": 78.77,
+      "en": "or a NoSQL database. It could also connect to APIs,",
+      "ar": "أو قاعدة بيانات «NoSQL». كما يمكنه الاتصال بواجهات «API»،",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "NoSQL database",
+          "ar": "قاعدة بيانات «NoSQL»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نو إِس كيو إِل ديتَبيس",
+          "note": "قاعدة بيانات غير علائقية مرنة لتخزين البيانات غير المهيكلة.",
+          "arMatch": "قاعدة بيانات «NoSQL»"
+        },
+        {
+          "en": "It",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "الاتصال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "APIs",
+          "ar": "واجهات «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيه بي آيز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 80.5,
+      "end": 82.82,
+      "en": "and also the API standard doesn't really matter.",
+      "ar": "وكذلك لا يهمّ معيار واجهة «API» حقّاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "API standard",
+          "ar": "معيار واجهة «API»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إيه بي آي ستاندَرد",
+          "note": "الأسلوب التقني المعتمَد في الواجهة مثل «REST» أو «GraphQL».",
+          "arMatch": "معيار واجهة «API»"
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَزِنت",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "matter",
+          "ar": "يهمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماتَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 83.12,
+      "end": 85.69,
+      "en": "Finally, it could also connect to data sources",
+      "ar": "وأخيراً، يمكنه أيضاً الاتصال بمصادر البيانات",
+      "note": "",
+      "words": [
+        {
+          "en": "Finally",
+          "ar": "أخيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاينَلي",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "الاتصال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "data sources",
+          "ar": "مصادر البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ديتا سورسِز",
+          "note": "قواعد البيانات أو الملفات أو الواجهات التي يستمدّ منها النظام معلوماته.",
+          "arMatch": "بمصادر البيانات"
+        }
+      ]
+    },
+    {
+      "start": 85.69,
+      "end": 88.66,
+      "en": "such as a local file type or maybe code.",
+      "ar": "مثل نوع ملف محلّي أو ربّما شيفرة برمجية.",
+      "note": "",
+      "words": [
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "عبارة شائعة لتقديم أمثلة توضيحية داخل الجملة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "local file type",
+          "ar": "نوع ملف محلّي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لوكَل فايل تايب",
+          "note": "ملف محفوظ مباشرة على جهاز المستخدم وليس على خادم سحابي.",
+          "arMatch": "نوع ملف محلّي"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "maybe",
+          "ar": "ربّما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميبي",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرة برمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 90.59,
+      "end": 93.2,
+      "en": "This especially useful when you're building something",
+      "ar": "وهذا مفيد بشكل خاص عندما تبني شيئاً ما",
+      "note": "حذف المتحدّث «is» عفوياً في النطق السريع قبل «especially».",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "especially",
+          "ar": "بشكل خاص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِسبِشَلي",
+          "note": "ظرف يُستخدم لإبراز أنّ الميزة تظهر بوضوح أكبر في حالة محدّدة.",
+          "arMatch": "بشكل خاص"
+        },
+        {
+          "en": "useful",
+          "ar": "مفيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوسفِل",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "you're",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "building",
+          "ar": "تبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 93.2,
+      "end": 95.57,
+      "en": "like a code assistant in your IDE.",
+      "ar": "مثل مساعد برمجي داخل بيئة التطوير «IDE» الخاصّة بك.",
+      "note": "",
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "code assistant",
+          "ar": "مساعد برمجي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كود أَسِستَنت",
+          "note": "أداة ذكية تساعد المبرمج في كتابة الشيفرة ومراجعتها داخل المحرّر."
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "IDE",
+          "ar": "بيئة التطوير «IDE»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي دي إي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 96.58,
+      "end": 99.34,
+      "en": "Let's look at an example of how to use MCP in practice.",
+      "ar": "دعنا نلقِ نظرة على مثال لكيفية استخدام «MCP» عملياً.",
+      "note": "«in practice» تشير للتطبيق الفعلي مقابل الشرح النظري.",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "look at",
+          "ar": "نلقي نظرة على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوك آت",
+          "note": "فعل مركّب يعني فحص مثال أو موضوع معيّن عن قرب."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "example",
+          "ar": "مثال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِگزامبِل",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "حرف جرّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "MCP",
+          "ar": "إم سي بي (MCP)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِم سي بي",
+          "note": "اختصار بروتوكول سياق النموذج (Model Context Protocol)، وهو معيار يربط وكلاء الذكاء الاصطناعي بالبيانات والأدوات الخارجية."
+        },
+        {
+          "en": "in practice",
+          "ar": "عملياً",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن براكتِس",
+          "note": "تعبير يعني في التطبيق الواقعي الفعلي وليس على المستوى النظري فقط.",
+          "arMatch": "عملياً"
+        }
+      ]
+    },
+    {
+      "start": 100.12,
+      "end": 101.54,
+      "en": "We still have the three components.",
+      "ar": "ما زالت لدينا المكوّنات الثلاثة نفسها.",
+      "note": "",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "still",
+          "ar": "ما زالت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستِل",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "three",
+          "ar": "الثلاثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثري",
+          "note": ""
+        },
+        {
+          "en": "components",
+          "ar": "مكوّنات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبونِنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 101.6,
+      "end": 104.32,
+      "en": "We would have our MCP host and client.",
+      "ar": "سيكون لدينا مُضيف «MCP» والعميل الخاصّان بنا.",
+      "note": "",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يكون لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّان بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "client",
+          "ar": "العميل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايَنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 106.02,
+      "end": 108.66,
+      "en": "Of course, we also have a large language model.",
+      "ar": "وبالطبع، لدينا أيضاً نموذج لغوي كبير.",
+      "note": "«large language model» هو النموذج الذي يفهم السؤال ويختار الأداة.",
+      "words": [
+        {
+          "en": "Of course",
+          "ar": "بالطبع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَڤ كورس",
+          "note": "عبارة تأكيد شائعة بمعنى من البديهي أو بالتأكيد."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "large language model",
+          "ar": "نموذج لغوي كبير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لارج لانگويج مودِل",
+          "note": "نظام ذكاء اصطناعي مدرَّب على نصوص ضخمة لفهم اللغة وتوليدها.",
+          "arMatch": "نموذج لغوي كبير"
+        }
+      ]
+    },
+    {
+      "start": 113.17,
+      "end": 115.63,
+      "en": "And finally, we have our MCP servers,",
+      "ar": "وأخيراً، لدينا خوادم «MCP» الخاصّة بنا،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "finally",
+          "ar": "أخيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاينَلي",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "MCP servers",
+          "ar": "خوادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَرز",
+          "note": "عدّة خوادم وسيطة توفّر أدوات ومصادر بيانات متنوّعة للوكيل."
+        }
+      ]
+    },
+    {
+      "start": 116.03,
+      "end": 119.51,
+      "en": "and these could be multiple MCP servers or just a single one.",
+      "ar": "ويمكن أن تكون هذه عدّة خوادم «MCP» أو خادماً واحداً فقط.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "عدّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "MCP servers",
+          "ar": "خوادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَرز",
+          "note": "عدّة خوادم وسيطة توفّر أدوات ومصادر بيانات متنوّعة للوكيل."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگِل",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "خادماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 123.43,
+      "end": 126.41,
+      "en": "Let's assume our MCP client and host is a chat app,",
+      "ar": "لنفترض أنّ عميل «MCP» والمُضيف الخاصّين بنا هما تطبيق محادثة،",
+      "note": "«Let's assume» عبارة مثالية لبدء مثال افتراضي في الشرح.",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "assume",
+          "ar": "نفترض",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَسيوم",
+          "note": "فعل يعني الافتراض المؤقّت لتوضيح فكرة أو سيناريو عملي.",
+          "arMatch": "لنفترض"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصّين بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "MCP client",
+          "ar": "عميل «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي كلايَنت",
+          "note": "المكوّن الداخلي داخل المُضيف الذي يتواصل مباشرة مع خادم «MCP»."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "host",
+          "ar": "المُضيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوست",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "chat app",
+          "ar": "تطبيق محادثة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تشات آب",
+          "note": "برنامج دردشة يتيح للمستخدم التفاعل النصّي مع النموذج الذكي."
+        }
+      ]
+    },
+    {
+      "start": 127.02,
+      "end": 129.98,
+      "en": "and you ask a question, such as what is the weather like",
+      "ar": "وتطرح سؤالاً، مثل كيف هي حالة الطقس",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "ask",
+          "ar": "تطرح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آسك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "question",
+          "ar": "سؤال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِستشِن",
+          "note": ""
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَتش آز",
+          "note": "عبارة شائعة لتقديم أمثلة توضيحية داخل الجملة."
+        },
+        {
+          "en": "what",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وات",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "weather",
+          "ar": "الطقس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذَر",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "حالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 129.98,
+      "end": 132.77,
+      "en": "in a certain location, or how many customers do I have?",
+      "ar": "في موقع معيّن، أو كم عدد العملاء لديّ؟",
+      "note": "",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "certain",
+          "ar": "معيّن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سيرتِن",
+          "note": "صفة تعني محدّد أو معيّن دون تسميته صراحةً.",
+          "arMatch": "معيّن"
+        },
+        {
+          "en": "location",
+          "ar": "موقع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوكيشِن",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "customers",
+          "ar": "العملاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاستَمَرز",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لديّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 133.29,
+      "end": 137.03,
+      "en": "The MCP host will need to retrieve tools from the MCP server.",
+      "ar": "سيحتاج مُضيف «MCP» إلى استرجاع الأدوات من خادم «MCP».",
+      "note": "«retrieve» فعل تقني دقيق يعني جلب البيانات أو الأدوات من الخادم.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "يحتاج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "retrieve",
+          "ar": "استرجاع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِتريڤ",
+          "note": "فعل تقني يعني جلب البيانات أو قائمة الأدوات من الخادم.",
+          "arMatch": "استرجاع"
+        },
+        {
+          "en": "tools",
+          "ar": "الأدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        }
+      ]
+    },
+    {
+      "start": 138.72,
+      "end": 142.34,
+      "en": "The MCP server will then conclude and tell which tools are available.",
+      "ar": "ثمّ سيحدّد خادم «MCP» ويُخبر المُضيف بالأدوات المتاحة.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "conclude",
+          "ar": "يستنتج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَنكلود",
+          "note": "فعل يعني التوصّل إلى خلاصة أو تحديد النتيجة النهائية.",
+          "arMatch": "سيحدّد"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "tell",
+          "ar": "يُخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِل",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "tools",
+          "ar": "الأدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "available",
+          "ar": "متاحة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَڤيلَبِل",
+          "note": "صفة تعني جاهز للاستخدام ويمكن الوصول إليه حالياً.",
+          "arMatch": "المتاحة"
+        }
+      ]
+    },
+    {
+      "start": 143.32,
+      "end": 145.53,
+      "en": "From the MCP host, you would then have to connect",
+      "ar": "ومن مُضيف «MCP»، سيتعيّن عليك بعد ذلك الاتصال",
+      "note": "",
+      "words": [
+        {
+          "en": "From",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "have to",
+          "ar": "يتعيّن عليك",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هاڤ تو",
+          "note": "عبارة شائعة تعبّر عن ضرورة تنفيذ خطوة معيّنة في المسار.",
+          "arMatch": "سيتعيّن عليك"
+        },
+        {
+          "en": "connect",
+          "ar": "الاتصال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 145.53,
+      "end": 146.63,
+      "en": "to the large language model",
+      "ar": "بالنموذج اللغوي الكبير",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "large language model",
+          "ar": "نموذج لغوي كبير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لارج لانگويج مودِل",
+          "note": "نظام ذكاء اصطناعي مدرَّب على نصوص ضخمة لفهم اللغة وتوليدها."
+        }
+      ]
+    },
+    {
+      "start": 146.63,
+      "end": 149.64,
+      "en": "and send over your question plus the available tools.",
+      "ar": "وإرسال سؤالك إضافة إلى الأدوات المتاحة.",
+      "note": "«send over» تعني تمرير الطلب مع قائمة الأدوات إلى النموذج.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "send over",
+          "ar": "يرسل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِند أوڤَر",
+          "note": "فعل مركّب يعني تمرير البيانات أو الطلب إلى جهة أو نظام آخر.",
+          "arMatch": "إرسال"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّ بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "question",
+          "ar": "سؤالك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِستشِن",
+          "note": ""
+        },
+        {
+          "en": "plus",
+          "ar": "إضافة إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "available",
+          "ar": "المتاحة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤيلَبِل",
+          "note": ""
+        },
+        {
+          "en": "tools",
+          "ar": "الأدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 150.96,
+      "end": 153.01,
+      "en": "If all is well, the LLM will reply",
+      "ar": "وإذا سار كلّ شيء على ما يرام، فسيردّ النموذج اللغوي «LLM»",
+      "note": "«If all is well» عبارة مهذّبة وطبيعية قبل ذكر النتيجة المتوقّعة.",
+      "words": [
+        {
+          "en": "If all is well",
+          "ar": "إذا سار كلّ شيء على ما يرام",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِف أول إِز وِل",
+          "note": "تعبير اصطلاحي يعني في حال نجاح الخطوات السابقة دون أخطاء.",
+          "arMatch": "إذا سار كلّ شيء على ما يرام"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "النموذج اللغوي «LLM»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "reply",
+          "ar": "يردّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِبلاي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 153.01,
+      "end": 154.88,
+      "en": "and tell you which tools to use.",
+      "ar": "ويُخبرك بالأدوات التي ينبغي استخدامها.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "tell",
+          "ar": "يُخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِل",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "إيّاك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "tools",
+          "ar": "الأدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدامها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 158.28,
+      "end": 161.24,
+      "en": "Once the MCP host and client knows which tools to use,",
+      "ar": "بمجرد أن يعرف مُضيف «MCP» والعميل الأدوات التي يجب استخدامها،",
+      "note": "«Once» في بداية الجملة تعني فور حدوث الخطوة الأولى مباشرة.",
+      "words": [
+        {
+          "en": "Once",
+          "ar": "بمجرد أن",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "وَنس",
+          "note": "أداة ربط زمنية تشير إلى أنّ الحدث الثاني يقع فور اكتمال الأول.",
+          "arMatch": "بمجرد أن"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP host",
+          "ar": "مُضيف «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي هوست",
+          "note": "التطبيق الرئيسي الذي يستضيف وكيل الذكاء الاصطناعي ويدير الاتصالات."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "client",
+          "ar": "العميل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايَنت",
+          "note": ""
+        },
+        {
+          "en": "knows",
+          "ar": "يعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوز",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "tools",
+          "ar": "الأدوات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تولز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدامها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 161.24,
+      "end": 163.2,
+      "en": "it knows which MCP servers to call.",
+      "ar": "فإنّه يعرف خوادم «MCP» التي ينبغي استدعاؤها.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "knows",
+          "ar": "يعرف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوز",
+          "note": ""
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "MCP servers",
+          "ar": "خوادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَرز",
+          "note": "عدّة خوادم وسيطة توفّر أدوات ومصادر بيانات متنوّعة للوكيل."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "call",
+          "ar": "استدعاؤها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 163.6,
+      "end": 165.9,
+      "en": "So when it calls the MCP server",
+      "ar": "لذا عندما يستدعي خادم «MCP»",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "calls",
+          "ar": "يستدعي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        }
+      ]
+    },
+    {
+      "start": 165.9,
+      "end": 168.29,
+      "en": "in order to get a tool result,",
+      "ar": "من أجل الحصول على نتيجة الأداة،",
+      "note": "",
+      "words": [
+        {
+          "en": "in order to",
+          "ar": "من أجل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن أوردَر تو",
+          "note": "عبارة ربط رسمية توضّح الغاية أو الهدف من تنفيذ إجراء ما.",
+          "arMatch": "من أجل"
+        },
+        {
+          "en": "get",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "tool result",
+          "ar": "نتيجة الأداة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تول رِزَلت",
+          "note": "المخرجات أو البيانات التي يعيدها الخادم بعد تشغيل الأداة المطلوبة.",
+          "arMatch": "نتيجة الأداة"
+        }
+      ]
+    },
+    {
+      "start": 168.85,
+      "end": 172.36,
+      "en": "the MCP server will be responsible for executing something",
+      "ar": "فسيكون خادم «MCP» مسؤولاً عن تنفيذ أمر ما",
+      "note": "«executing» مصطلح برمجي شائع بمعنى تشغيل أو تنفيذ عملية.",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "responsible for",
+          "ar": "مسؤول عن",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِسبونسِبِل فور",
+          "note": "عبارة شائعة تحدّد الجهة المكلفة بتنفيذ مهمّة معيّنة.",
+          "arMatch": "مسؤولاً عن"
+        },
+        {
+          "en": "executing",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسِكيوتِنگ",
+          "note": "فعل تقني يعني تشغيل أمر أو استعلام أو شيفرة برمجية فعلياً.",
+          "arMatch": "تنفيذ"
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 172.36,
+      "end": 175.49,
+      "en": "that goes to a database, to an API,",
+      "ar": "يتّجه إلى قاعدة بيانات، أو إلى واجهة «API»،",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "goes",
+          "ar": "يتّجه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گوز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة بيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديتَبيس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "API",
+          "ar": "واجهة «API»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيه بي آي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 175.49,
+      "end": 177.91,
+      "en": "or a local piece of code.",
+      "ar": "أو إلى مقطع برمجي محلّي.",
+      "note": "",
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "local",
+          "ar": "محلّي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوكَل",
+          "note": ""
+        },
+        {
+          "en": "piece of code",
+          "ar": "مقطع برمجي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بيس أَڤ كود",
+          "note": "جزء صغير ومحدّد من الشيفرة البرمجية يؤدّي وظيفة معيّنة.",
+          "arMatch": "مقطع برمجي"
+        }
+      ]
+    },
+    {
+      "start": 179.07,
+      "end": 182.13,
+      "en": "And of course, it could be subsequent calls to MCP servers.",
+      "ar": "وبالطبع، قد تكون هناك استدعاءات لاحقة لخوادم «MCP».",
+      "note": "«subsequent» كلمة رسمية مهمّة بمعنى لاحق أو تالٍ في التسلسل.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "of course",
+          "ar": "بالطبع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَڤ كورس",
+          "note": "عبارة تأكيد شائعة بمعنى من البديهي أو بالتأكيد."
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "could",
+          "ar": "يمكن أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "subsequent calls",
+          "ar": "استدعاءات لاحقة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سَبسِكوَنت كولز",
+          "note": "طلبات متتالية تُرسل إلى الخادم بناءً على نتائج خطوات سابقة.",
+          "arMatch": "استدعاءات لاحقة"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "MCP servers",
+          "ar": "خوادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَرز",
+          "note": "عدّة خوادم وسيطة توفّر أدوات ومصادر بيانات متنوّعة للوكيل."
+        }
+      ]
+    },
+    {
+      "start": 182.89,
+      "end": 185.31,
+      "en": "The MCP server will reply with a response",
+      "ar": "سيردّ خادم «MCP» باستجابة",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "reply",
+          "ar": "يردّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِبلاي",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "بصحبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "response",
+          "ar": "استجابة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِسبونس",
+          "note": "البيانات أو النتيجة التي يعيدها الخادم بعد معالجة الطلب.",
+          "arMatch": "باستجابة"
+        }
+      ]
+    },
+    {
+      "start": 185.31,
+      "end": 187.81,
+      "en": "which you can send back to the LLM.",
+      "ar": "يمكنك إعادة إرسالها إلى النموذج اللغوي «LLM».",
+      "note": "",
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "send back",
+          "ar": "تُعيد إرسالها",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِند باك",
+          "note": "فعل مركّب يعني إرجاع الردّ أو النتيجة إلى الطرف الذي طلبها.",
+          "arMatch": "إعادة إرسالها"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "LLM",
+          "ar": "النموذج اللغوي «LLM»",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِل إِل إِم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 187.85,
+      "end": 190.69,
+      "en": "And finally, you should be able to get your final answer",
+      "ar": "وأخيراً، ينبغي أن تتمكّن من الحصول على إجابتك النهائية",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "finally",
+          "ar": "أخيراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاينَلي",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شود",
+          "note": ""
+        },
+        {
+          "en": "be able to",
+          "ar": "تتمكّن من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بي إيبِل تو",
+          "note": "عبارة شائعة تعبّر عن القدرة على إنجاز فعل أو الوصول لنتيجة.",
+          "arMatch": "تتمكّن من"
+        },
+        {
+          "en": "get",
+          "ar": "الحصول على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "final answer",
+          "ar": "الإجابة النهائية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فاينَل آنسَر",
+          "note": "الردّ الكامل الجاهز الذي يظهر للمستخدم بعد معالجة جميع الأدوات.",
+          "arMatch": "إجابتك النهائية"
+        }
+      ]
+    },
+    {
+      "start": 190.69,
+      "end": 193.61,
+      "en": "based on the question that you asked in the chat application.",
+      "ar": "بناءً على السؤال الذي طرحتَه في تطبيق المحادثة.",
+      "note": "",
+      "words": [
+        {
+          "en": "based on",
+          "ar": "بناءً على",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بيست أون",
+          "note": "عبارة ربط تعني بالاستناد إلى معلومة أو سؤال سابق.",
+          "arMatch": "بناءً على"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "question",
+          "ar": "السؤال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِستشِن",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "asked",
+          "ar": "طرحتَه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آسكت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "chat application",
+          "ar": "تطبيق المحادثة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تشات آبلِكيشِن",
+          "note": "الواجهة التفاعلية التي يكتب فيها المستخدم أسئلته للوكيل الذكي.",
+          "arMatch": "تطبيق المحادثة"
+        }
+      ]
+    },
+    {
+      "start": 195.06,
+      "end": 197.32,
+      "en": "If you are building agent, I would really advise you",
+      "ar": "إذا كنت تبني وكيلاً، فأنصحك حقّاً",
+      "note": "«advise» فعل رسمي للنصح ويُنطق بصوت «v» و«z» في النهاية.",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "كنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "building",
+          "ar": "تبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "agent",
+          "ar": "وكيل ذكاء اصطناعي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيجِنت",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "advise",
+          "ar": "أنصح",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَدڤايز",
+          "note": "فعل رسمي يعني تقديم نصيحة أو توصية مهنية لشخص ما.",
+          "arMatch": "فأنصحك"
+        },
+        {
+          "en": "you",
+          "ar": "إيّاك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 197.32,
+      "end": 198.66,
+      "en": "to look at MCP protocol.",
+      "ar": "بإلقاء نظرة على بروتوكول «MCP».",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "look at",
+          "ar": "إلقاء نظرة على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لوك آت",
+          "note": "فعل مركّب يعني فحص مثال أو موضوع معيّن عن قرب."
+        },
+        {
+          "en": "MCP protocol",
+          "ar": "بروتوكول «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي بروتوكول",
+          "note": "القواعد التقنية الموحّدة التي تنظّم تبادل الرسائل بين المُضيف والخادم."
+        }
+      ]
+    },
+    {
+      "start": 198.8,
+      "end": 201.79,
+      "en": "The MCP protocol is a new standard which will help you",
+      "ar": "فبروتوكول «MCP» معيار جديد سيساعدك",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "MCP protocol",
+          "ar": "بروتوكول «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي بروتوكول",
+          "note": "القواعد التقنية الموحّدة التي تنظّم تبادل الرسائل بين المُضيف والخادم."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "standard",
+          "ar": "معيار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستاندَرد",
+          "note": "مواصفة تقنية موحّدة تتّفق عليها الأنظمة لضمان التوافق.",
+          "arMatch": "معيار"
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "help",
+          "ar": "يساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِلب",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "إيّاك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 201.79,
+      "end": 204.86,
+      "en": "to connect your data sources via MCP server to any agent.",
+      "ar": "على ربط مصادر بياناتك عبر خادم «MCP» بأيّ وكيل.",
+      "note": "«via» حرف جرّ موجز وعملي في التقنية بمعنى عن طريق أو عبر.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "ربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنِكت",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصّة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "data sources",
+          "ar": "مصادر البيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ديتا سورسِز",
+          "note": "قواعد البيانات أو الملفات أو الواجهات التي يستمدّ منها النظام معلوماته."
+        },
+        {
+          "en": "via",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤايا",
+          "note": "حرف جرّ رسمي يُستخدم كثيراً في التقنية بمعنى عبر أو بواسطة.",
+          "arMatch": "عبر"
+        },
+        {
+          "en": "MCP server",
+          "ar": "خادم «MCP»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِم سي بي سيرڤَر",
+          "note": "خادم وسيط يكشف الأدوات وقواعد البيانات للوكيل وفق بروتوكول «MCP»."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أيّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِني",
+          "note": ""
+        },
+        {
+          "en": "agent",
+          "ar": "وكيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيجِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 205.28,
+      "end": 207.31,
+      "en": "Even though you might not be building agents,",
+      "ar": "وعلى الرغم من أنك قد لا تبني وكلاء،",
+      "note": "«Even though» أداة ربط قوية للتباين تعني على الرغم من أنّ.",
+      "words": [
+        {
+          "en": "Even though",
+          "ar": "على الرغم من أنّ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إيڤِن ذو",
+          "note": "أداة ربط للتناقض تعني بالرغم من وجود حالة معيّنة.",
+          "arMatch": "على الرغم من أنك"
+        },
+        {
+          "en": "you",
+          "ar": "أنتَ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "building",
+          "ar": "تبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "agents",
+          "ar": "وكلاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيجِنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 207.31,
+      "end": 208,
+      "en": "your client might be building agents.",
+      "ar": "فإنّ عميلك قد يكون يبني وكلاء.",
+      "note": "",
+      "words": [
+        {
+          "en": "your",
+          "ar": "الخاصّ بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "client",
+          "ar": "عميلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلايَنت",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "building",
+          "ar": "يبني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "agents",
+          "ar": "وكلاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيجِنتس",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3015 @@
+{
+  "id": "dns-explained-in-100-seconds",
+  "order": 73,
+  "ytId": "UVR9lhUGAyU",
+  "title": "DNS Explained in 100 Seconds",
+  "titleAr": "شرح نظام أسماء النطاقات (DNS) في 100 ثانية",
+  "category": "technology",
+  "credit": "Fireship",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "مقدمة سريعة ومكثّفة من قناة Fireship تشرح آلية عمل نظام أسماء النطاقات (DNS) الذي يحوّل روابط المواقع إلى عناوين IP رقمية في أجزاء من الثانية. يتناول الفيديو رحلة الاستعلام عبر الذاكرة المؤقتة والخوادم الجذرية والموثوقة، ثم يستعرض أهم سجلات DNS مثل A وCNAME وMX وTXT وNS.",
+  "learnAr": [
+    "فهم مصطلحات الشبكات الأساسية بالإنجليزية مثل IP address وrecursive resolver وauthoritative name server",
+    "إتقان أفعال مركّبة وتعابير شائعة في الشروحات التقنية مثل figure out وlook up وassociated with وin charge of",
+    "التعرّف على أنواع سجلات DNS الرئيسية (SOA وA وCNAME وMX وTXT وNS) ووظيفة كل منها",
+    "مواكبة السرد التقني السريع باللهجة الأمريكية مع تتبّع الربط الصوتي بين الكلمات"
+  ],
+  "keyPhrases": [
+    {
+      "en": "figure out",
+      "ar": "يكتشف أو يتوصّل إلى"
+    },
+    {
+      "en": "look up",
+      "ar": "يبحث عن معلومة في دليل"
+    },
+    {
+      "en": "associated with",
+      "ar": "مرتبط مع"
+    },
+    {
+      "en": "source of truth",
+      "ar": "مصدر الحقيقة المعتمد"
+    },
+    {
+      "en": "in charge of",
+      "ar": "المسؤول عن"
+    },
+    {
+      "en": "fraction of a second",
+      "ar": "جزء من الثانية"
+    },
+    {
+      "en": "third parties",
+      "ar": "أطراف ثالثة"
+    }
+  ],
+  "connected": [
+    {
+      "en": "figure out → fi-gyer-owt",
+      "ar": "ربط نهاية figure مباشرةً مع out في النطق السريع"
+    },
+    {
+      "en": "look up → lu-kup",
+      "ar": "وصل صوت k في look مباشرةً بحرف u في up"
+    },
+    {
+      "en": "known as → noh-naz",
+      "ar": "ربط n في known مع as لتبدو ككلمة واحدة متصلة"
+    },
+    {
+      "en": "in charge of → in char-juv",
+      "ar": "تخفيف of إلى uv وربطها مباشرةً بعد charge"
+    },
+    {
+      "en": "want to → wanna",
+      "ar": "اختصار want to إلى wanna في الكلام الأمريكي السريع"
+    }
+  ],
+  "tags": [
+    "DNS",
+    "networking",
+    "internet",
+    "web development",
+    "technology",
+    "Fireship"
+  ],
+  "lines": [
+    {
+      "start": 0.32,
+      "end": 3.6,
+      "en": "The Domain Name System, or DNS, is like the phone book",
+      "ar": "نظام أسماء النطاقات، أو DNS، يشبه دليل الهاتف",
+      "note": "DNS تُنطق كحروف منفصلة: دي-إن-إس.",
+      "words": [
+        {
+          "en": "Domain Name System",
+          "ar": "نظام أسماء النطاقات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نظام أسماء النطاقات",
+          "phonetic": "doh-mayn naym sis-tum",
+          "note": "النظام العالمي الذي يترجم أسماء المواقع إلى عناوين رقمية."
+        },
+        {
+          "en": "phone book",
+          "ar": "دليل الهاتف",
+          "hard": false,
+          "kind": "slang",
+          "note": "تشبيه شائع لقاعدة بيانات تربط الأسماء بأرقامها."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DNS",
+          "ar": "نظام أسماء النطاقات",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار Domain Name System."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "يشبه",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 3.6,
+      "end": 10.48,
+      "en": "of the internet. It maps human-readable URLs or hostnames like www.fireship.io",
+      "ar": "للإنترنت. فهو يربط الروابط المقروءة بشرياً أو أسماء المضيفين مثل www.fireship.io",
+      "note": "",
+      "words": [
+        {
+          "en": "human-readable",
+          "ar": "مقروءة بشرياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المقروءة بشرياً",
+          "phonetic": "hyoo-mun ree-duh-bul",
+          "note": "صفة تقنية تعني سهولة القراءة والفهم للإنسان."
+        },
+        {
+          "en": "hostnames",
+          "ar": "أسماء المضيفين",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أسماء المضيفين",
+          "phonetic": "hohst-naymz",
+          "note": "الاسم الذي يحدّد جهازاً أو خادماً معيناً على الشبكة."
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "internet",
+          "ar": "الإنترنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "It",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "maps",
+          "ar": "يربط",
+          "hard": false,
+          "kind": "word",
+          "note": "في البرمجة والشبكات تعني ربط قيمة بأخرى."
+        },
+        {
+          "en": "URLs",
+          "ar": "روابط المواقع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "www",
+          "ar": "الشبكة العنكبوتية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fireship",
+          "ar": "فايرشيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "io",
+          "ar": "نطاق io",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 10.48,
+      "end": 13.68,
+      "en": "to the IP address of the server that hosts that site.",
+      "ar": "بعنوان IP للخادم الذي يستضيف ذلك الموقع.",
+      "note": "",
+      "words": [
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "المعرّف الرقمي الفريد لأي جهاز متصل بالإنترنت."
+        },
+        {
+          "en": "hosts",
+          "ar": "يستضيف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يستضيف",
+          "phonetic": "hohsts",
+          "note": "فعل يعني تشغيل الموقع وتخزين ملفاته على خادم."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "server",
+          "ar": "الخادم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "site",
+          "ar": "الموقع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 13.68,
+      "end": 15.92,
+      "en": "When you type a URL into the browser, it makes",
+      "ar": "عندما تكتب رابطاً في المتصفح، فإنه يُجري",
+      "note": "",
+      "words": [
+        {
+          "en": "type",
+          "ar": "تكتب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفح",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المتصفح",
+          "phonetic": "brow-zer",
+          "note": "البرنامج المستخدم لتصفح مواقع الإنترنت مثل Chrome."
+        },
+        {
+          "en": "When",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "URL",
+          "ar": "رابط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "makes",
+          "ar": "يُجري",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 15.92,
+      "end": 17.68,
+      "en": "a DNS query to figure out",
+      "ar": "استعلام DNS لمعرفة",
+      "note": "في figure out تُربط r في figure مع out: fi-gyer-owt.",
+      "words": [
+        {
+          "en": "query",
+          "ar": "استعلام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "استعلام",
+          "phonetic": "kwee-ree",
+          "note": "طلب رسمي للحصول على معلومة من قاعدة بيانات أو خادم."
+        },
+        {
+          "en": "figure out",
+          "ar": "معرفة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "لمعرفة",
+          "phonetic": "fig-yer owt",
+          "note": "فعل مركّب شائع يعني اكتشاف الحل أو معرفة المعلومة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DNS",
+          "ar": "نظام DNS",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 17.68,
+      "end": 21.12,
+      "en": "which unique IP address is associated with that hostname.",
+      "ar": "أي عنوان IP فريد مرتبط باسم المضيف هذا.",
+      "note": "",
+      "words": [
+        {
+          "en": "unique",
+          "ar": "فريد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "فريد",
+          "phonetic": "yoo-neek",
+          "note": "صفة تعني وحيداً ولا مثيل له أو غير مكرر."
+        },
+        {
+          "en": "associated with",
+          "ar": "مرتبط مع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مرتبط",
+          "phonetic": "uh-soh-shee-ay-tid with",
+          "note": "تعبير شائع يعني متصل أو مقترن بشيء آخر."
+        },
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان الرقمي الذي يحدد موقع الخادم على الشبكة."
+        },
+        {
+          "en": "which",
+          "ar": "أي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hostname",
+          "ar": "اسم المضيف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 21.12,
+      "end": 23.52,
+      "en": "First, it'll attempt to look in the local browser",
+      "ar": "أولاً، سيحاول البحث في المتصفح المحلي",
+      "note": "it'll تُنطق بسرعة بصوت خفيف يشبه id-ul.",
+      "words": [
+        {
+          "en": "attempt",
+          "ar": "يحاول",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "سيحاول",
+          "phonetic": "uh-tempt",
+          "note": "فعل رسمي أكثر من try ويعني المحاولة أو السعي."
+        },
+        {
+          "en": "look in",
+          "ar": "البحث في",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني التفتيش أو التحقق داخل مكان معين."
+        },
+        {
+          "en": "First",
+          "ar": "أولاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it'll",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "local",
+          "ar": "المحلي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "browser",
+          "ar": "المتصفح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 23.52,
+      "end": 26.32,
+      "en": "or operating system cache, but if the cache is empty,",
+      "ar": "أو ذاكرة التخزين المؤقت لنظام التشغيل، لكن إذا كانت فارغة،",
+      "note": "cache تُنطق تماماً مثل كلمة cash.",
+      "words": [
+        {
+          "en": "operating system",
+          "ar": "نظام التشغيل",
+          "hard": false,
+          "kind": "word",
+          "note": "البرنامج الأساسي الذي يدير موارد الحاسوب مثل Windows."
+        },
+        {
+          "en": "cache",
+          "ar": "ذاكرة التخزين المؤقت",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ذاكرة التخزين المؤقت",
+          "phonetic": "kash",
+          "note": "مساحة تخزين سريعة تحفظ البيانات مؤقتاً لتسريع الوصول."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "كانت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "empty",
+          "ar": "فارغة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 26.32,
+      "end": 28.24,
+      "en": "then we need to look up the IP address",
+      "ar": "عندها نحتاج إلى البحث عن عنوان IP",
+      "note": "look up تعني البحث عن معلومة في مرجع أو دليل.",
+      "words": [
+        {
+          "en": "look up",
+          "ar": "البحث عن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "البحث عن",
+          "phonetic": "luk up",
+          "note": "فعل مركّب يعني البحث عن معلومة في دليل أو قاعدة بيانات."
+        },
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان الرقمي للخادم على الإنترنت."
+        },
+        {
+          "en": "then",
+          "ar": "عندها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 28.24,
+      "end": 30.48,
+      "en": "in the phone book, which is the job of a server",
+      "ar": "في دليل الهاتف، وهذه مهمة خادم",
+      "note": "",
+      "words": [
+        {
+          "en": "phone book",
+          "ar": "دليل الهاتف",
+          "hard": false,
+          "kind": "slang",
+          "note": "استعارة لنظام DNS الذي يجمع أسماء النطاقات وعناوينها."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "job",
+          "ar": "مهمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "server",
+          "ar": "خادم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 30.48,
+      "end": 33.04,
+      "en": "known as the DNS recursive resolver.",
+      "ar": "يُعرف بمحلّل DNS التكراري.",
+      "note": "التشديد في recursive على المقطع الثاني: ri-KER-siv.",
+      "words": [
+        {
+          "en": "known as",
+          "ar": "يُعرف باسم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع لتقديم الاسم أو المصطلح الرسمي لشيء ما."
+        },
+        {
+          "en": "recursive",
+          "ar": "التكراري",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التكراري",
+          "phonetic": "ri-ker-siv",
+          "note": "صفة تعني تنفيذ خطوات متتالية ومتكررة للوصول إلى النتيجة."
+        },
+        {
+          "en": "resolver",
+          "ar": "المحلّل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بمحلّل",
+          "phonetic": "ri-zol-ver",
+          "note": "خادم يتولى البحث عن عنوان IP وإعادته إلى جهازك."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DNS",
+          "ar": "نظام DNS",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 33.04,
+      "end": 35.76,
+      "en": "It's recursive because it needs to make multiple requests",
+      "ar": "هو تكراري لأنه يحتاج إلى تقديم طلبات متعددة",
+      "note": "",
+      "words": [
+        {
+          "en": "multiple",
+          "ar": "متعددة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متعددة",
+          "phonetic": "mul-tuh-pul",
+          "note": "صفة تعني أكثر من واحد أو عدة أشياء."
+        },
+        {
+          "en": "requests",
+          "ar": "طلبات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "It's",
+          "ar": "إنه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "recursive",
+          "ar": "تكراري",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "because",
+          "ar": "لأنه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "needs",
+          "ar": "يحتاج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "make",
+          "ar": "تقديم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 35.76,
+      "end": 38.56,
+      "en": "to other servers, starting with the root name server,",
+      "ar": "إلى خوادم أخرى، بدءاً من خادم الأسماء الجذري،",
+      "note": "",
+      "words": [
+        {
+          "en": "starting with",
+          "ar": "بدءاً من",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تُستخدم لتحديد نقطة البداية في سلسلة خطوات."
+        },
+        {
+          "en": "name server",
+          "ar": "خادم الأسماء",
+          "hard": false,
+          "kind": "word",
+          "note": "خادم متخصص في حفظ وتوجيه سجلات أسماء النطاقات."
+        },
+        {
+          "en": "root",
+          "ar": "الجذري",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الجذري",
+          "phonetic": "root",
+          "note": "أعلى مستوى في هرمية DNS ومنه تبدأ عملية البحث."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "other",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "servers",
+          "ar": "خوادم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 38.56,
+      "end": 40.56,
+      "en": "which itself will respond with the address",
+      "ar": "والذي سيردّ بدوره بعنوان",
+      "note": "",
+      "words": [
+        {
+          "en": "respond with",
+          "ar": "يردّ حاملاً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني الإجابة وتقديم معلومة محددة في الرد."
+        },
+        {
+          "en": "which",
+          "ar": "والذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "itself",
+          "ar": "بدوره",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "address",
+          "ar": "عنوان",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 40.56,
+      "end": 43.76,
+      "en": "of a top-level domain DNS server, which stores data",
+      "ar": "خادم DNS لنطاق المستوى الأعلى، الذي يخزّن بيانات",
+      "note": "",
+      "words": [
+        {
+          "en": "top-level domain",
+          "ar": "نطاق المستوى الأعلى",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لنطاق المستوى الأعلى",
+          "phonetic": "top lev-ul doh-mayn",
+          "note": "الجزء الأخير من اسم النطاق مثل .com أو .org."
+        },
+        {
+          "en": "stores",
+          "ar": "يخزّن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DNS",
+          "ar": "نظام DNS",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "server",
+          "ar": "خادم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 43.76,
+      "end": 46.72,
+      "en": "about top-level domains like .com or .io.",
+      "ar": "عن نطاقات المستوى الأعلى مثل .com أو .io.",
+      "note": "",
+      "words": [
+        {
+          "en": "top-level domains",
+          "ar": "نطاقات المستوى الأعلى",
+          "hard": false,
+          "kind": "word",
+          "note": "الامتدادات الرئيسية في نهاية العناوين مثل .com و.io."
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "com",
+          "ar": "نطاق com",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "io",
+          "ar": "نطاق io",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 46.72,
+      "end": 49.28,
+      "en": "The resolver makes a request there, which will respond",
+      "ar": "يرسل المحلّل طلباً إلى هناك، فيردّ",
+      "note": "",
+      "words": [
+        {
+          "en": "makes a request",
+          "ar": "يرسل طلباً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تقني شائع يعني إرسال طلب بيانات إلى خادم."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "resolver",
+          "ar": "المحلّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there",
+          "ar": "إلى هناك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "respond",
+          "ar": "يردّ",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 49.28,
+      "end": 52.24,
+      "en": "with the IP address of the authoritative name server.",
+      "ar": "بعنوان IP لخادم الأسماء الموثوق.",
+      "note": "authoritative كلمة طويلة؛ التشديد على THOR.",
+      "words": [
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان الرقمي الفريد للخادم المستضيف."
+        },
+        {
+          "en": "authoritative",
+          "ar": "الموثوق",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الموثوق",
+          "phonetic": "uh-thor-i-tay-tiv",
+          "note": "صفة تعني المعتمد أو صاحب الصلاحية الرسمية للمعلومة."
+        },
+        {
+          "en": "name server",
+          "ar": "خادم الأسماء",
+          "hard": false,
+          "kind": "word",
+          "note": "الخادم الذي يحتفظ بسجلات DNS الرسمية للنطاق."
+        },
+        {
+          "en": "with",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 52.24,
+      "end": 53.68,
+      "en": "That's the final source of truth",
+      "ar": "ذلك هو مصدر الحقيقة النهائي",
+      "note": "source of truth مصطلح شائع للمرجع الرسمي الوحيد.",
+      "words": [
+        {
+          "en": "source of truth",
+          "ar": "مصدر الحقيقة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "مصدر الحقيقة",
+          "phonetic": "sors uv trooth",
+          "note": "تعبير تقني يعني المرجع المعتمد والوحيد للبيانات الصحيحة."
+        },
+        {
+          "en": "That's",
+          "ar": "ذلك هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "final",
+          "ar": "النهائي",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 53.68,
+      "end": 56.32,
+      "en": "that contains the requested website's IP address.",
+      "ar": "الذي يحتوي على عنوان IP للموقع المطلوب.",
+      "note": "",
+      "words": [
+        {
+          "en": "contains",
+          "ar": "يحتوي على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "requested",
+          "ar": "المطلوب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المطلوب",
+          "phonetic": "ri-kwes-tid",
+          "note": "صفة من الفعل request وتعني الذي جرى طلبه."
+        },
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان الرقمي النهائي للموقع."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "website's",
+          "ar": "للموقع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 56.32,
+      "end": 58.0,
+      "en": "That gets sent back down to the client",
+      "ar": "ذلك يُرسل عائداً إلى جهاز العميل",
+      "note": "sent back down تصف عودة الرد عبر السلسلة إلى المستخدم.",
+      "words": [
+        {
+          "en": "sent back down",
+          "ar": "يُرسل عائداً",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "يُرسل عائداً",
+          "phonetic": "sent bak down",
+          "note": "تعبير حركي يعني إعادة النتيجة نزولاً من الخادم إلى المستخدم."
+        },
+        {
+          "en": "client",
+          "ar": "جهاز العميل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جهاز العميل",
+          "phonetic": "kly-unt",
+          "note": "الجهاز أو المتصفح الذي يطلب الخدمة من الخادم."
+        },
+        {
+          "en": "That",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "gets",
+          "ar": "يتم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 58.0,
+      "end": 59.68,
+      "en": "and is cached for future use.",
+      "ar": "ويُخزّن مؤقتاً للاستخدام المستقبلي.",
+      "note": "",
+      "words": [
+        {
+          "en": "cached",
+          "ar": "يُخزّن مؤقتاً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يُخزّن مؤقتاً",
+          "phonetic": "kasht",
+          "note": "يُحفظ في الذاكرة المؤقتة لتسريع الطلبات القادمة."
+        },
+        {
+          "en": "future use",
+          "ar": "الاستخدام المستقبلي",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني الاستفادة من البيانات لاحقاً دون إعادة البحث."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 59.68,
+      "end": 61.6,
+      "en": "That sounds complicated, but it all happens",
+      "ar": "يبدو ذلك معقّداً، لكن كل هذا يحدث",
+      "note": "",
+      "words": [
+        {
+          "en": "complicated",
+          "ar": "معقّداً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "معقّداً",
+          "phonetic": "kom-pli-kay-tid",
+          "note": "صفة تعني متشابكاً أو صعب الفهم لكثرة تفاصيله."
+        },
+        {
+          "en": "That",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sounds",
+          "ar": "يبدو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "كل هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 61.6,
+      "end": 63.2,
+      "en": "within a fraction of a second.",
+      "ar": "في جزء من الثانية.",
+      "note": "fraction of a second تعبير شائع للسرعة الفائقة.",
+      "words": [
+        {
+          "en": "fraction of a second",
+          "ar": "جزء من الثانية",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "جزء من الثانية",
+          "phonetic": "frak-shun uv uh sek-und",
+          "note": "تعبير شائع يصف وقتاً قصيراً جداً لا يُكاد يُلاحظ."
+        },
+        {
+          "en": "within",
+          "ar": "في غضون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 63.2,
+      "end": 65.76,
+      "en": "You can think of it as a globally distributed database",
+      "ar": "يمكنك اعتباره قاعدة بيانات موزّعة عالمياً",
+      "note": "",
+      "words": [
+        {
+          "en": "think of",
+          "ar": "تعتبر",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني النظر إلى شيء أو تصوّره بطريقة معينة."
+        },
+        {
+          "en": "distributed",
+          "ar": "موزّعة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "موزّعة",
+          "phonetic": "di-strib-yoo-tid",
+          "note": "صفة تقنية تعني أن النظام يعمل عبر خوادم منتشرة عالمياً."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إياه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "بصفته",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "globally",
+          "ar": "عالمياً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة بيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 65.76,
+      "end": 68.72,
+      "en": "that handles more requests than any other database in the world.",
+      "ar": "تعالج طلبات أكثر من أي قاعدة بيانات أخرى في العالم.",
+      "note": "",
+      "words": [
+        {
+          "en": "handles",
+          "ar": "تعالج",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تعالج",
+          "phonetic": "han-dulz",
+          "note": "فعل يعني التعامل مع المهام أو الطلبات وإدارتها."
+        },
+        {
+          "en": "in the world",
+          "ar": "في العالم",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة للمقارنة المطلقة على مستوى العالم."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "requests",
+          "ar": "طلبات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "other",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة بيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 68.72,
+      "end": 71.04,
+      "en": "When you register a domain name, it's handled by",
+      "ar": "عندما تسجّل اسم نطاق، تتولّى إدارته",
+      "note": "",
+      "words": [
+        {
+          "en": "domain name",
+          "ar": "اسم نطاق",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان النصي للموقع مثل google.com."
+        },
+        {
+          "en": "register",
+          "ar": "تسجّل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تسجّل",
+          "phonetic": "rej-i-ster",
+          "note": "فعل يعني حجز النطاق وتوثيقه رسمياً باسمك."
+        },
+        {
+          "en": "handled by",
+          "ar": "تتولّى إدارته",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة مبنية للمجهول تعني أن جهة معينة تدير المهمة."
+        },
+        {
+          "en": "When",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "فإنه",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 71.04,
+      "end": 74.96,
+      "en": "a registrar accredited by the non-profit organization ICANN.",
+      "ar": "جهة تسجيل معتمدة من المنظمة غير الربحية ICANN.",
+      "note": "ICANN تُنطق ككلمة واحدة: EYE-kan.",
+      "words": [
+        {
+          "en": "registrar",
+          "ar": "جهة تسجيل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جهة تسجيل",
+          "phonetic": "rej-i-strar",
+          "note": "شركة تبيع وتدير تسجيل أسماء النطاقات للجمهور."
+        },
+        {
+          "en": "accredited",
+          "ar": "معتمدة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "معتمدة",
+          "phonetic": "uh-kred-i-tid",
+          "note": "صفة تعني مرخّصة وموافقاً عليها رسمياً."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "non-profit",
+          "ar": "غير الربحية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "organization",
+          "ar": "المنظمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ICANN",
+          "ar": "منظمة ICANN",
+          "hard": false,
+          "kind": "word",
+          "note": "الهيئة الدولية المسؤولة عن تنسيق أسماء النطاقات."
+        }
+      ]
+    },
+    {
+      "start": 74.96,
+      "end": 77.76,
+      "en": "The record is then maintained by a registry operator",
+      "ar": "ثم يُحفظ السجل وتتم صيانته بواسطة مشغّل سجل",
+      "note": "",
+      "words": [
+        {
+          "en": "maintained by",
+          "ar": "تتم صيانته بواسطة",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تعني الحفظ والتحديث المستمر من قِبل جهة محددة."
+        },
+        {
+          "en": "registry operator",
+          "ar": "مشغّل سجل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مشغّل سجل",
+          "phonetic": "rej-i-stree op-uh-ray-ter",
+          "note": "الجهة التي تدير قاعدة البيانات الرئيسية لامتداد معين."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "record",
+          "ar": "السجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 77.76,
+      "end": 80.4,
+      "en": "who stores your DNS settings and propagates them",
+      "ar": "يخزّن إعدادات DNS الخاصة بك وينشرها",
+      "note": "propagates تعني نشر التحديثات تلقائياً عبر الشبكة.",
+      "words": [
+        {
+          "en": "propagates",
+          "ar": "ينشر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وينشرها",
+          "phonetic": "prop-uh-gayts",
+          "note": "فعل تقني يعني توزيع التغييرات على بقية الخوادم."
+        },
+        {
+          "en": "who",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "stores",
+          "ar": "يخزّن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DNS",
+          "ar": "نظام DNS",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "settings",
+          "ar": "إعدادات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 80.4,
+      "end": 82.56,
+      "en": "to other DNS servers around the world.",
+      "ar": "إلى خوادم DNS الأخرى حول العالم.",
+      "note": "",
+      "words": [
+        {
+          "en": "around the world",
+          "ar": "حول العالم",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تعني في جميع أنحاء الكرة الأرضية."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DNS",
+          "ar": "نظام DNS",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "servers",
+          "ar": "خوادم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 82.56,
+      "end": 85.12,
+      "en": "As the registrant, you'll be assigned a zone file",
+      "ar": "بصفتك المسجّل، سيُخصّص لك ملف منطقة",
+      "note": "",
+      "words": [
+        {
+          "en": "registrant",
+          "ar": "المسجّل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المسجّل",
+          "phonetic": "rej-i-strunt",
+          "note": "الشخص أو الجهة المالكة للنطاق بعد تسجيله."
+        },
+        {
+          "en": "assigned",
+          "ar": "يُخصّص",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "سيُخصّص",
+          "phonetic": "uh-synd",
+          "note": "فعل يعني تعيين مورد أو ملف معين لشخص ما."
+        },
+        {
+          "en": "zone file",
+          "ar": "ملف منطقة",
+          "hard": false,
+          "kind": "word",
+          "note": "ملف نصي يحتوي على كافة سجلات DNS الخاصة بالنطاق."
+        },
+        {
+          "en": "As",
+          "ar": "بصفتك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 85.12,
+      "end": 87.52,
+      "en": "where you can configure the settings of your domain.",
+      "ar": "حيث يمكنك تهيئة إعدادات نطاقك.",
+      "note": "",
+      "words": [
+        {
+          "en": "configure",
+          "ar": "تهيئة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تهيئة",
+          "phonetic": "kun-fig-yer",
+          "note": "فعل تقني يعني ضبط الإعدادات وتخصيصها للعمل."
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "settings",
+          "ar": "إعدادات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "domain",
+          "ar": "نطاق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 87.52,
+      "end": 89.84,
+      "en": "Every zone has a Start of Authority record",
+      "ar": "لكل منطقة سجل بداية السلطة",
+      "note": "يُختصر هذا السجل تقنياً إلى SOA.",
+      "words": [
+        {
+          "en": "Start of Authority",
+          "ar": "بداية السلطة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بداية السلطة",
+          "phonetic": "start uv uh-thor-i-tee",
+          "note": "سجل أساسي يحدد البيانات الإدارية والخادم الرئيسي للنطاق."
+        },
+        {
+          "en": "Every",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "zone",
+          "ar": "منطقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "لديها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "record",
+          "ar": "سجل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 89.84,
+      "end": 92.96,
+      "en": "to tell other DNS servers who's in charge of that domain.",
+      "ar": "لإخبار خوادم DNS الأخرى بمن المسؤول عن ذلك النطاق.",
+      "note": "in charge of تعني المسؤول عن أو المتولّي لإدارة شيء.",
+      "words": [
+        {
+          "en": "in charge of",
+          "ar": "المسؤول عن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "المسؤول عن",
+          "phonetic": "in charj uv",
+          "note": "تعبير شائع يعني صاحب الصلاحية أو الإدارة."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tell",
+          "ar": "إخبار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "DNS",
+          "ar": "نظام DNS",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "servers",
+          "ar": "خوادم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "who's",
+          "ar": "من هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "domain",
+          "ar": "النطاق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 92.96,
+      "end": 95.2,
+      "en": "But most importantly, we have the A record.",
+      "ar": "لكن الأهم من ذلك، لدينا سجل A.",
+      "note": "",
+      "words": [
+        {
+          "en": "most importantly",
+          "ar": "الأهم من ذلك",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة انتقالية تبرز النقطة الأساسية في الشرح."
+        },
+        {
+          "en": "A record",
+          "ar": "سجل A",
+          "hard": false,
+          "kind": "word",
+          "note": "أهم سجل DNS ويربط اسم النطاق بعنوان IP مباشرة."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 95.2,
+      "end": 98.24,
+      "en": "It means address, and maps a domain or subdomain",
+      "ar": "هو يعني العنوان، ويربط نطاقاً أو نطاقاً فرعياً",
+      "note": "",
+      "words": [
+        {
+          "en": "subdomain",
+          "ar": "نطاق فرعي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نطاقاً فرعياً",
+          "phonetic": "sub-doh-mayn",
+          "note": "قسم تابع للنطاق الرئيسي مثل blog.example.com."
+        },
+        {
+          "en": "It",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "address",
+          "ar": "العنوان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "maps",
+          "ar": "يربط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "domain",
+          "ar": "نطاق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 98.24,
+      "end": 99.84,
+      "en": "to the IP address of its host.",
+      "ar": "بعنوان IP الخاص بمضيفه.",
+      "note": "",
+      "words": [
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان الرقمي للخادم الذي يستضيف النطاق."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "host",
+          "ar": "مضيف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 99.84,
+      "end": 101.84,
+      "en": "In other cases, though, we may want to forward",
+      "ar": "مع ذلك، في حالات أخرى، قد نرغب في إعادة توجيه",
+      "note": "",
+      "words": [
+        {
+          "en": "In other cases",
+          "ar": "في حالات أخرى",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة لتقديم سيناريو أو حالة بديلة."
+        },
+        {
+          "en": "forward",
+          "ar": "إعادة توجيه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إعادة توجيه",
+          "phonetic": "for-werd",
+          "note": "فعل يعني تحويل الطلب أو الزائر من عنوان إلى آخر."
+        },
+        {
+          "en": "though",
+          "ar": "مع ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "want",
+          "ar": "نرغب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 101.84,
+      "end": 104.32,
+      "en": "a domain to another domain on the internet",
+      "ar": "نطاق إلى نطاق آخر على الإنترنت",
+      "note": "",
+      "words": [
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "domain",
+          "ar": "نطاق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "another",
+          "ar": "آخر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "internet",
+          "ar": "الإنترنت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 104.32,
+      "end": 106.4,
+      "en": "instead of an IP address, in which case",
+      "ar": "بدلاً من عنوان IP، وفي هذه الحالة",
+      "note": "",
+      "words": [
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط شائعة لتقديم بديل عن خيار سابق."
+        },
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان الرقمي للخادم."
+        },
+        {
+          "en": "in which case",
+          "ar": "وفي هذه الحالة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير رسمي يربط الشرط بالنتيجة المترتبة عليه."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 106.4,
+      "end": 109.12,
+      "en": "a canonical name, or CNAME record, would be used.",
+      "ar": "يُستخدم سجل الاسم المعياري، أو CNAME.",
+      "note": "CNAME تُنطق: SEE-naym.",
+      "words": [
+        {
+          "en": "canonical",
+          "ar": "معياري / قياسي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المعياري",
+          "phonetic": "kuh-non-i-kul",
+          "note": "صفة تعني الاسم الرسمي أو المعتمد في النظام."
+        },
+        {
+          "en": "CNAME record",
+          "ar": "سجل CNAME",
+          "hard": false,
+          "kind": "word",
+          "note": "سجل يربط نطاقاً فرعياً باسم نطاق آخر بدلاً من IP."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "name",
+          "ar": "الاسم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "used",
+          "ar": "يُستخدم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 109.12,
+      "end": 111.68,
+      "en": "We have MX records for email, and we can store",
+      "ar": "لدينا سجلات MX للبريد الإلكتروني، ويمكننا تخزين",
+      "note": "MX اختصار Mail Exchange الخاص بالبريد.",
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "MX",
+          "ar": "تبادل البريد",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار Mail Exchange لتوجيه البريد الإلكتروني."
+        },
+        {
+          "en": "records",
+          "ar": "سجلات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "email",
+          "ar": "البريد الإلكتروني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "store",
+          "ar": "تخزين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 111.68,
+      "end": 113.6,
+      "en": "arbitrary data with TXT records,",
+      "ar": "بيانات عشوائية باستخدام سجلات TXT،",
+      "note": "",
+      "words": [
+        {
+          "en": "arbitrary",
+          "ar": "عشوائية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عشوائية",
+          "phonetic": "ar-bi-trer-ee",
+          "note": "صفة تعني بيانات حرة أو غير مقيدة بتنسيق محدد."
+        },
+        {
+          "en": "TXT records",
+          "ar": "سجلات TXT",
+          "hard": false,
+          "kind": "word",
+          "note": "سجلات نصية تُستخدم لإثبات الملكية أو إعدادات البريد."
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 113.6,
+      "end": 116.16,
+      "en": "which is often used to communicate with third parties",
+      "ar": "والتي غالباً ما تُستخدم للتواصل مع أطراف ثالثة",
+      "note": "",
+      "words": [
+        {
+          "en": "communicate with",
+          "ar": "التواصل مع",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل يعني تبادل المعلومات أو البيانات مع جهة أخرى."
+        },
+        {
+          "en": "third parties",
+          "ar": "أطراف ثالثة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أطراف ثالثة",
+          "phonetic": "thurd par-teez",
+          "note": "جهات أو خدمات خارجية مستقلة عنك وعن مزوّدك."
+        },
+        {
+          "en": "which",
+          "ar": "والتي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 116.16,
+      "end": 118.16,
+      "en": "to verify ownership of the domain.",
+      "ar": "للتحقق من ملكية النطاق.",
+      "note": "",
+      "words": [
+        {
+          "en": "verify",
+          "ar": "التحقق من",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "للتحقق من",
+          "phonetic": "ver-uh-fy",
+          "note": "فعل يعني التأكد من صحة شيء أو إثباته رسمياً."
+        },
+        {
+          "en": "ownership",
+          "ar": "ملكية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ملكية",
+          "phonetic": "oh-ner-ship",
+          "note": "اسم يعني حق امتلاك شيء والتصرف فيه."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "domain",
+          "ar": "النطاق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 118.16,
+      "end": 120.96,
+      "en": "And finally, we have the NS, or name server record,",
+      "ar": "وأخيراً، لدينا سجل NS، أو سجل خادم الأسماء،",
+      "note": "",
+      "words": [
+        {
+          "en": "name server",
+          "ar": "خادم الأسماء",
+          "hard": false,
+          "kind": "word",
+          "note": "الخادم الذي يحدد أين توجد سجلات DNS الخاصة بالنطاق."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "finally",
+          "ar": "أخيراً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "NS",
+          "ar": "سجل NS",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار Name Server."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "record",
+          "ar": "سجل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 120.96,
+      "end": 124.08,
+      "en": "a URL that the internet can ping to find our IP address.",
+      "ar": "وهو رابط يمكن للإنترنت فحصه للعثور على عنوان IP الخاص بنا.",
+      "note": "ping في الشبكات تعني إرسال إشارة فحص سريعة لخادم.",
+      "words": [
+        {
+          "en": "ping",
+          "ar": "فحصه",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "فحصه",
+          "phonetic": "ping",
+          "note": "مصطلح شبكات يعني إرسال إشارة للتحقق من استجابة الخادم."
+        },
+        {
+          "en": "IP address",
+          "ar": "عنوان IP",
+          "hard": false,
+          "kind": "word",
+          "note": "العنوان الرقمي للخادم."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "URL",
+          "ar": "رابط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "internet",
+          "ar": "الإنترنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "find",
+          "ar": "العثور على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 124.08,
+      "end": 126.88,
+      "en": "And there's almost always two of them for better reliability.",
+      "ar": "وهناك دائماً اثنان منهما تقريباً لموثوقية أفضل.",
+      "note": "",
+      "words": [
+        {
+          "en": "almost always",
+          "ar": "دائماً تقريباً",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني في الغالبية العظمى من الحالات."
+        },
+        {
+          "en": "reliability",
+          "ar": "موثوقية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لموثوقية",
+          "phonetic": "ri-ly-uh-bil-i-tee",
+          "note": "اسم يعني الثبات والقدرة على العمل دون انقطاع."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "two",
+          "ar": "اثنان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "هما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better",
+          "ar": "أفضل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 126.88,
+      "end": 129.68,
+      "en": "This has been the Domain Name System in 100 seconds.",
+      "ar": "كان هذا شرح نظام أسماء النطاقات في 100 ثانية.",
+      "note": "This has been صيغة ختامية شائعة في نهاية الشروحات.",
+      "words": [
+        {
+          "en": "Domain Name System",
+          "ar": "نظام أسماء النطاقات",
+          "hard": false,
+          "kind": "word",
+          "note": "الاسم الكامل لاختصار DNS."
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "been",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "100",
+          "ar": "مئة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "seconds",
+          "ar": "ثانية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 129.68,
+      "end": 130.72,
+      "en": "Hit the like button if you want",
+      "ar": "اضغط على زر الإعجاب إذا كنت تريد",
+      "note": "Hit the like button عبارة يوتيوب شهيرة تعني اضغط إعجاب.",
+      "words": [
+        {
+          "en": "Hit the like button",
+          "ar": "اضغط على زر الإعجاب",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة دارجة في فيديوهات يوتيوب لدعوة المشاهد للإعجاب."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "want",
+          "ar": "تريد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 130.72,
+      "end": 132.16,
+      "en": "to see more short videos like this.",
+      "ar": "مشاهدة المزيد من الفيديوهات القصيرة مثل هذا.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "see",
+          "ar": "تشاهد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "المزيد من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "short",
+          "ar": "القصيرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "videos",
+          "ar": "الفيديوهات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 132.16,
+      "end": 135.84,
+      "en": "Thanks for watching, and I will see you in the next one.",
+      "ar": "شكراً للمشاهدة، وسأراكم في الفيديو القادم.",
+      "note": "in the next one تعبير ودي يقصد به الفيديو أو اللقاء القادم.",
+      "words": [
+        {
+          "en": "Thanks for watching",
+          "ar": "شكراً للمشاهدة",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شكر ختامية معتادة في الفيديوهات."
+        },
+        {
+          "en": "see you",
+          "ar": "أراكم",
+          "hard": false,
+          "kind": "slang",
+          "note": "تحية وداع شائعة وخفيفة."
+        },
+        {
+          "en": "in the next one",
+          "ar": "في الفيديو القادم",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير غير رسمي يشير إلى الحلقة أو الفيديو التالي."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    }
+  ]
+}

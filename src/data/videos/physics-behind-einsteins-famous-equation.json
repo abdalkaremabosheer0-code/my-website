@@ -1,0 +1,4625 @@
+{
+  "id": "physics-behind-einsteins-famous-equation",
+  "order": 175,
+  "ytId": "gkTVlYDB21g",
+  "title": "The Physics Behind Einstein's Most Famous Equation",
+  "titleAr": "الفيزياء وراء أشهر معادلة لأينشتاين",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed — Lindsay DeMarchi & Fabio Pacucci",
+  "category": "physics",
+  "level": "hard",
+  "difficulty": "hard",
+  "duration": "5:26",
+  "durationSec": 326,
+  "description": "يشرح هذا الدرس من TED-Ed المعنى الفيزيائي العميق وراء معادلة أينشتاين الشهيرة E = mc²، ولماذا تفرض حدّ سرعة الضوء في الفراغ، مستعرضاً عامل لورنتز ونسيج الزمكان وتمدد الزمن وظاهرة إشعاع شيرينكوف.",
+  "summaryAr": "يشرح هذا الدرس من TED-Ed المعنى الفيزيائي العميق وراء معادلة أينشتاين الشهيرة E = mc²، ولماذا تفرض حدّ سرعة الضوء في الفراغ، مستعرضاً عامل لورنتز ونسيج الزمكان وتمدد الزمن وظاهرة إشعاع شيرينكوف.",
+  "thumbnail": "https://i.ytimg.com/vi/gkTVlYDB21g/maxresdefault.jpg",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "learnAr": [
+    "إتقان تعبيرات الشرح العلمي والفيزيائي مثل stands for وresolves to وdrops to وbreak down",
+    "اكتساب مفردات علمية دقيقة مثل velocity وdenominator وspacetime وtime dilation وloopholes",
+    "فهم عبارات الربط والتقريب في المحاضرات العلمية مثل zip around وslows down وas far as we know",
+    "التدرّب على إيقاع الشرح العلمي المتسلسل في دروس TED-Ed الفيزيائية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "zip around",
+      "ar": "يتنقل بسرعة"
+    },
+    {
+      "en": "stands for",
+      "ar": "يرمز إلى"
+    },
+    {
+      "en": "make full use of",
+      "ar": "الاستفادة الكاملة من"
+    },
+    {
+      "en": "Lorentz factor",
+      "ar": "عامل لورنتز"
+    },
+    {
+      "en": "resolves to",
+      "ar": "يؤول إلى"
+    },
+    {
+      "en": "drops to",
+      "ar": "يهبط إلى"
+    },
+    {
+      "en": "break down",
+      "ar": "تنهار المعادلة"
+    },
+    {
+      "en": "time dilation",
+      "ar": "تمدد الزمن"
+    },
+    {
+      "en": "slows down",
+      "ar": "يتباطأ تدريجياً"
+    },
+    {
+      "en": "as far as we know",
+      "ar": "بحسب علمنا حتى الآن"
+    }
+  ],
+  "connected": [
+    {
+      "en": "zip around → zip-uh-rownd",
+      "ar": "وصل صوت p في نهاية zip ببداية around دون وقفة"
+    },
+    {
+      "en": "stands for → stanz-fur",
+      "ar": "تخفيف صوت d الساكن بين n وs ثم الانتقال إلى for"
+    },
+    {
+      "en": "drops to → drops-tuh",
+      "ar": "تخفيف كلمة to بعد الفعل drops في الكلام السريع"
+    },
+    {
+      "en": "break down → brayk-down",
+      "ar": "نطق الكلمتين كوحدة إيقاعية متصلة بتشديد down"
+    },
+    {
+      "en": "slows down → slohz-down",
+      "ar": "وصل صوت z في نهاية slows ببداية down بسلاسة"
+    },
+    {
+      "en": "as far as we know → uz-far-uz-wee-noh",
+      "ar": "تخفيف أداتي as إلى صوت خفيف يربط العبارة"
+    }
+  ],
+  "tags": [
+    "physics",
+    "Einstein",
+    "relativity",
+    "spacetime",
+    "light speed",
+    "TED-Ed"
+  ],
+  "lines": [
+    {
+      "start": 6.96,
+      "end": 12.16,
+      "en": "Ever since Albert Einstein published his Special Theory of Relativity in 1905,",
+      "ar": "منذ أن نشر ألبرت أينشتاين نظريته النسبية الخاصة عام 1905،",
+      "note": "",
+      "words": [
+        {
+          "en": "Ever since",
+          "ar": "منذ أن",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "Albert Einstein",
+          "ar": "ألبرت أينشتاين",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عالم الفيزياء النظري الشهير واضع نظرية النسبية."
+        },
+        {
+          "en": "published",
+          "ar": "نشر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "his",
+          "ar": "ه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Special Theory of Relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "نظرية أينشتاين عام 1905 حول العلاقة بين المكان والزمان والسرعة."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1905",
+          "ar": "1905",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 12.16,
+      "end": 17.12,
+      "en": "one equation has been the bane of humans hoping to explore the stars:",
+      "ar": "ظلّت معادلة واحدة شوكة في طريق البشر الطامحين لاستكشاف النجوم:",
+      "note": "كلمة bane تعني مصدر إزعاج أو عائق مستمر.",
+      "words": [
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معادلة",
+          "phonetic": "إِ-كْوَيْ-جَن",
+          "note": "صيغة رياضية تعبّر عن تساوي مقدارين."
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "been",
+          "ar": "ظلّت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bane",
+          "ar": "شوكة في طريق",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "شوكة في طريق",
+          "phonetic": "بَيْن",
+          "note": "مصدر إزعاج أو عائق مستمر يحول دون التقدم."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "humans",
+          "ar": "البشر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hoping",
+          "ar": "الطامحين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "explore",
+          "ar": "استكشاف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stars",
+          "ar": "النجوم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 17.12,
+      "end": 20.0,
+      "en": "E equals mc squared.",
+      "ar": "E = mc² (الطاقة تساوي الكتلة في مربع سرعة الضوء).",
+      "note": "",
+      "words": [
+        {
+          "en": "E equals mc squared",
+          "ar": "E = mc²",
+          "kind": "expression",
+          "hard": false,
+          "note": "المعادلة الأشهر لأينشتاين التي تربط الطاقة بالكتلة وسرعة الضوء."
+        }
+      ]
+    },
+    {
+      "start": 20.0,
+      "end": 24.48,
+      "en": "In addition to informing our understanding of gravity, space, and time,",
+      "ar": "إضافة إلى تعميق فهمنا للجاذبية والمكان والزمان،",
+      "note": "",
+      "words": [
+        {
+          "en": "In addition to",
+          "ar": "إضافة إلى",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "informing",
+          "ar": "تعميق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "نا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "understanding",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "gravity",
+          "ar": "الجاذبية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "للجاذبية",
+          "phonetic": "گرا-فِ-تي",
+          "note": "القوة الطبيعية التي تجذب الأجسام ذات الكتلة نحو بعضها."
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 24.48,
+      "end": 29.55,
+      "en": "this formula implies that traveling at or beyond light speed is impossible.",
+      "ar": "تشير هذه الصيغة إلى أن السفر بسرعة الضوء أو أسرع منها مستحيل.",
+      "note": "الفعل implies يعني يلمّح أو يستلزم منطقياً.",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "formula",
+          "ar": "الصيغة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الصيغة",
+          "phonetic": "فُور-مْيُ-لا",
+          "note": "عبارة أو معادلة رياضية تعبّر عن علاقة علمية."
+        },
+        {
+          "en": "implies",
+          "ar": "تشير إلى",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تشير",
+          "phonetic": "إِم-بْلايز",
+          "note": "يدلّ ضمنياً أو يستلزم نتيجة منطقية دون تصريح مباشر."
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "traveling",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "beyond",
+          "ar": "أسرع من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "light speed",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "impossible",
+          "ar": "مستحيل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مستحيل",
+          "phonetic": "إِم-بو-سِ-بُل",
+          "note": "أمر لا يمكن حدوثه أو تحقيقه إطلاقاً."
+        }
+      ]
+    },
+    {
+      "start": 30.64,
+      "end": 33.36,
+      "en": "And given how expansive the universe is,",
+      "ar": "وبالنظر إلى مدى اتساع هذا الكون،",
+      "note": "كلمة expansive تعني شاسع الاتساع وممتد الأرجاء.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "given",
+          "ar": "بالنظر إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "مدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "expansive",
+          "ar": "اتساع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "اتساع",
+          "phonetic": "إِكس-بان-سِف",
+          "note": "واسع الامتداد وشاسع الأرجاء."
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "universe",
+          "ar": "الكون",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الكون",
+          "phonetic": "يو-نِ-فَرس",
+          "note": "مجموع الفضاء والمادة والطاقة والزمن بأسره."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 33.36,
+      "end": 39.2,
+      "en": "this speed limit severely restricts our ability to zip around the cosmos.",
+      "ar": "فإن حدّ السرعة هذا يقيّد بشدة قدرتنا على التنقّل سريعاً في الكون.",
+      "note": "الفعل المركب zip around يعني ينطلق ويتنقل بسرعة خفيفة.",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed limit",
+          "ar": "حدّ السرعة",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "severely",
+          "ar": "بشدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "restricts",
+          "ar": "يقيّد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يقيّد",
+          "phonetic": "رِ-سْتْرِكتس",
+          "note": "يضع حدوداً صارمة أو يمنع الحركة الحرة."
+        },
+        {
+          "en": "our",
+          "ar": "نا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ability",
+          "ar": "قدرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "zip around",
+          "ar": "يتنقل بسرعة",
+          "kind": "phrase",
+          "hard": true,
+          "note": "فعل مركب يعني التحرك والتنقل بخفة وسرعة كبيرة.",
+          "arMatch": "التنقّل سريعاً",
+          "phonetic": "زِب أ-راوند"
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cosmos",
+          "ar": "الكون",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الكون",
+          "phonetic": "كوز-موس",
+          "note": "الكون الفسيح باعتباره نظاماً متكاملاً ومنظماً."
+        }
+      ]
+    },
+    {
+      "start": 39.2,
+      "end": 42.64,
+      "en": "But while most physics textbooks describe this speed limit,",
+      "ar": "لكن بينما تصف معظم كتب الفيزياء حدّ السرعة هذا،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "معظم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physics",
+          "ar": "الفيزياء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "textbooks",
+          "ar": "الكتب الدراسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "describe",
+          "ar": "تصف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed limit",
+          "ar": "حدّ السرعة",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 42.64,
+      "end": 46.16,
+      "en": "their explanations don't always tell the whole story.",
+      "ar": "فإن شروحاتها لا تروي القصة كاملة دائماً.",
+      "note": "",
+      "words": [
+        {
+          "en": "their",
+          "ar": "ها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "explanations",
+          "ar": "شروحات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tell",
+          "ar": "تروي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "whole",
+          "ar": "كاملة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "story",
+          "ar": "القصة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 46.16,
+      "end": 50.72,
+      "en": "In Einstein's equation, E stands for energy, m for mass,",
+      "ar": "في معادلة أينشتاين، يرمز E إلى الطاقة، وm إلى الكتلة،",
+      "note": "الفعل المركب stands for يعني يرمز إلى أو يمثّل.",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Einstein's",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معادلة",
+          "phonetic": "إِ-كْوَيْ-جَن",
+          "note": "صيغة رياضية تعبّر عن تساوي مقدارين."
+        },
+        {
+          "en": "E",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stands for",
+          "ar": "يرمز إلى",
+          "kind": "phrase",
+          "hard": true,
+          "note": "فعل مركب يعني يمثل أو يشير إلى معنى رمز معين.",
+          "arMatch": "يرمز",
+          "phonetic": "سْتاندز فُور"
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "m",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mass",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 50.72,
+      "end": 56.4,
+      "en": "and c for a constant, specifically the speed of light in a vacuum.",
+      "ar": "ويرمز c إلى ثابت، وتحديداً سرعة الضوء في الفراغ.",
+      "note": "كلمة vacuum تعني الفراغ التام الخالي من المادة.",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "c",
+          "ar": "ثابت سرعة الضوء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "constant",
+          "ar": "ثابت",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ثابت",
+          "phonetic": "كون-سْتَنت",
+          "note": "كمية فيزيائية أو رياضية لا تتغير قيمتها."
+        },
+        {
+          "en": "specifically",
+          "ar": "تحديداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vacuum",
+          "ar": "الفراغ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفراغ",
+          "phonetic": "فاك-يوم",
+          "note": "حيز خالٍ تماماً من المادة والهواء."
+        }
+      ]
+    },
+    {
+      "start": 56.4,
+      "end": 58.56,
+      "en": "c squared is a huge number,",
+      "ar": "مربع c رقم هائل،",
+      "note": "",
+      "words": [
+        {
+          "en": "c",
+          "ar": "ثابت سرعة الضوء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "squared",
+          "ar": "مربع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "huge",
+          "ar": "هائل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "رقم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 58.56,
+      "end": 61.92,
+      "en": "which means it requires enormous amounts of energy",
+      "ar": "مما يعني أنه يتطلب كميات ضخمة من الطاقة",
+      "note": "كلمة enormous تعني هائل أو ضخم للغاية.",
+      "words": [
+        {
+          "en": "which",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "requires",
+          "ar": "يتطلب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "enormous",
+          "ar": "ضخمة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ضخمة",
+          "phonetic": "إِ-نُور-مَس",
+          "note": "كبير جداً أو هائل في الحجم أو المقدار."
+        },
+        {
+          "en": "amounts",
+          "ar": "كميات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "energy",
+          "ar": "الطاقة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 61.92,
+      "end": 66.4,
+      "en": "to move even small amounts of mass close to the speed of light.",
+      "ar": "لتحريك حتى كميات صغيرة من الكتلة قرب سرعة الضوء.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "تحريك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "small",
+          "ar": "صغيرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "amounts",
+          "ar": "كميات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mass",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "close",
+          "ar": "قرب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 66.4,
+      "end": 71.28,
+      "en": "This relationship is why the only particles that can travel at light speed",
+      "ar": "وهذه العلاقة هي السبب في أن الجسيمات الوحيدة القادرة على السفر بسرعة الضوء",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "relationship",
+          "ar": "العلاقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "why",
+          "ar": "السبب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "only",
+          "ar": "الوحيدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "particles",
+          "ar": "الجسيمات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الجسيمات",
+          "phonetic": "بار-تِ-كُلز",
+          "note": "أجزاء دقيقة جداً من المادة أو الطاقة."
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "travel",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "light speed",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 71.28,
+      "end": 75.68,
+      "en": "are those with no mass at all, such as photons.",
+      "ar": "هي تلك التي لا تملك أي كتلة على الإطلاق، مثل الفوتونات.",
+      "note": "تُنطق photons: فُو-تونز بتشديد المقطع الأول.",
+      "words": [
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "ذات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mass",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at all",
+          "ar": "على الإطلاق",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "photons",
+          "ar": "الفوتونات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفوتونات",
+          "phonetic": "فُو-تونز",
+          "note": "جسيمات الضوء الأولية التي لا تمتلك كتلة سكون."
+        }
+      ]
+    },
+    {
+      "start": 75.68,
+      "end": 78.68,
+      "en": "That's the short answer for why objects with mass",
+      "ar": "تلك هي الإجابة المختصرة عن سبب عدم قدرة الأجسام ذات الكتلة",
+      "note": "",
+      "words": [
+        {
+          "en": "That's",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "short",
+          "ar": "المختصرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "answer",
+          "ar": "الإجابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "why",
+          "ar": "السبب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "objects",
+          "ar": "الأجسام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "ذات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mass",
+          "ar": "الكتلة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 78.88,
+      "end": 81.36,
+      "en": "can't reach or exceed light speed.",
+      "ar": "على بلوغ سرعة الضوء أو تجاوزها.",
+      "note": "",
+      "words": [
+        {
+          "en": "can't",
+          "ar": "لا تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reach",
+          "ar": "بلوغ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exceed",
+          "ar": "تجاوز",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تجاوزها",
+          "phonetic": "إِك-سيد",
+          "note": "يتخطى الحد أو يتجاوز المقدار المسموح به."
+        },
+        {
+          "en": "light speed",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 81.36,
+      "end": 84.08,
+      "en": "But to make full use of Einstein's equation,",
+      "ar": "لكن للاستفادة الكاملة من معادلة أينشتاين،",
+      "note": "التعبير make full use of يعني يستثمر بشكل كامل.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make full use of",
+          "ar": "الاستفادة الكاملة من",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يعني استثمار الشيء أو استخدامه بأقصى طاقته."
+        },
+        {
+          "en": "Einstein's",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معادلة",
+          "phonetic": "إِ-كْوَيْ-جَن",
+          "note": "صيغة رياضية تعبّر عن تساوي مقدارين."
+        }
+      ]
+    },
+    {
+      "start": 84.08,
+      "end": 87.25,
+      "en": "physicists often include one more variable.",
+      "ar": "غالباً ما يضيف الفيزيائيون متغيراً واحداً آخر.",
+      "note": "تُنطق physicists: فِ-زِ-سِستس.",
+      "words": [
+        {
+          "en": "physicists",
+          "ar": "الفيزيائيون",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفيزيائيون",
+          "phonetic": "فِ-زِ-سِستس",
+          "note": "العلماء المتخصصون في دراسة قوانين الطبيعة والطاقة والمادة."
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "include",
+          "ar": "يضيفون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "variable",
+          "ar": "متغير",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متغيراً",
+          "phonetic": "في-ري-أ-بُل",
+          "note": "رمز أو مقدار يمكن أن تتغير قيمته في المعادلة."
+        }
+      ]
+    },
+    {
+      "start": 88.08,
+      "end": 91.68,
+      "en": "This gamma represents the Lorentz factor,",
+      "ar": "يمثل حرف غاما هذا «عامل لورنتز»،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "gamma",
+          "ar": "غاما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "represents",
+          "ar": "يمثل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يمثل",
+          "phonetic": "رِ-بْرِ-زِنتس",
+          "note": "يقوم مقام شيء آخر أو يعبّر عنه رمزياً."
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Lorentz factor",
+          "ar": "عامل لورنتز",
+          "kind": "phrase",
+          "hard": false,
+          "note": "معامل رياضي في النسبية الخاصة يحسب تمدد الزمن وانكماش الطول."
+        }
+      ]
+    },
+    {
+      "start": 91.68,
+      "end": 96.64,
+      "en": "which models how an object's velocity changes the way that object",
+      "ar": "الذي ينمذج كيف تغيّر سرعة الجسم الطريقة التي يختبر بها ذلك الجسم",
+      "note": "كلمة velocity تعني السرعة المتجهة (المقدار والاتجاه).",
+      "words": [
+        {
+          "en": "which",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "models",
+          "ar": "ينمذج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "مدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "object's",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "velocity",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "سرعة",
+          "phonetic": "فِ-لو-سِ-تي",
+          "note": "السرعة المتجهة التي تحدد مقدار الحركة واتجاهها."
+        },
+        {
+          "en": "changes",
+          "ar": "تغيّر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "way",
+          "ar": "الطريقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "object",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 96.64,
+      "end": 101.44,
+      "en": "experiences time, length, and other physical properties.",
+      "ar": "الزمن والطول والخصائص الفيزيائية الأخرى.",
+      "note": "",
+      "words": [
+        {
+          "en": "experiences",
+          "ar": "يختبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "length",
+          "ar": "الطول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physical",
+          "ar": "الفيزيائية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفيزيائية",
+          "phonetic": "فِ-زِ-كُل",
+          "note": "متعلق بالطبيعة والمادة وقوانين الفيزياء الملموسة."
+        },
+        {
+          "en": "properties",
+          "ar": "الخصائص",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "والخصائص",
+          "phonetic": "بْرو-بَر-تِيز",
+          "note": "الصفات المميزة التي تصف مادة أو جسماً معيناً."
+        }
+      ]
+    },
+    {
+      "start": 101.52,
+      "end": 105.52,
+      "en": "Now, when an object's velocity is a very small percentage",
+      "ar": "الآن، عندما تكون سرعة الجسم نسبة ضئيلة جداً",
+      "note": "",
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "object's",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "velocity",
+          "ar": "سرعة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "سرعة",
+          "phonetic": "فِ-لو-سِ-تي",
+          "note": "السرعة المتجهة التي تحدد مقدار الحركة واتجاهها."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "small",
+          "ar": "صغيرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "percentage",
+          "ar": "نسبة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نسبة",
+          "phonetic": "بَر-سِن-تِج",
+          "note": "مقدار أو جزء من مئة يُعبّر عنه بالنسبة المئوية."
+        }
+      ]
+    },
+    {
+      "start": 105.52,
+      "end": 106.88,
+      "en": "of the speed of light,",
+      "ar": "من سرعة الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 106.88,
+      "end": 111.41,
+      "en": "this variable resolves to one, so it doesn't impact the equation.",
+      "ar": "يؤول هذا المتغير إلى واحد، فلا يؤثر على المعادلة.",
+      "note": "الفعل المركب resolves to يعني يؤول إلى أو يستقر عند قيمة.",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "variable",
+          "ar": "متغير",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المتغير",
+          "phonetic": "في-ري-أ-بُل",
+          "note": "رمز أو مقدار يمكن أن تتغير قيمته في المعادلة."
+        },
+        {
+          "en": "resolves to",
+          "ar": "يؤول إلى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "فعل مركب يعني يستقر عند قيمة محددة أو يتحول إليها."
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "impact",
+          "ar": "يؤثر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يؤثر",
+          "phonetic": "إِم-باكت",
+          "note": "يُحدث تأثيراً قوياً أو تغييراً ملموساً في شيء."
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معادلة",
+          "phonetic": "إِ-كْوَيْ-جَن",
+          "note": "صيغة رياضية تعبّر عن تساوي مقدارين."
+        }
+      ]
+    },
+    {
+      "start": 112.24,
+      "end": 115.6,
+      "en": "However, when an object is moving fast enough,",
+      "ar": "غير أنه عندما يتحرك جسم ما بسرعة كافية،",
+      "note": "",
+      "words": [
+        {
+          "en": "However",
+          "ar": "غير أنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "object",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving",
+          "ar": "يتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fast",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "enough",
+          "ar": "كافية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 115.6,
+      "end": 118.56,
+      "en": "this denominator drops to zero.",
+      "ar": "يهبط هذا المقام إلى الصفر.",
+      "note": "كلمة denominator تعني المقام في الكسر الرياضي.",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "denominator",
+          "ar": "المقام",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المقام",
+          "phonetic": "دِ-نو-مِ-نَيْ-تَر",
+          "note": "العدد أو التعبير الموجود أسفل خط الكسر الرياضي."
+        },
+        {
+          "en": "drops to",
+          "ar": "يهبط إلى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "فعل مركب يعني ينخفض تدريجياً أو فجأة إلى مستوى معين."
+        },
+        {
+          "en": "zero",
+          "ar": "الصفر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 118.56,
+      "end": 121.36,
+      "en": "Since dividing by 0 is impossible,",
+      "ar": "وبما أن القسمة على صفر مستحيلة رياضياً،",
+      "note": "",
+      "words": [
+        {
+          "en": "Since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dividing",
+          "ar": "القسمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "0",
+          "ar": "صفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "impossible",
+          "ar": "مستحيل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مستحيل",
+          "phonetic": "إِم-بو-سِ-بُل",
+          "note": "أمر لا يمكن حدوثه أو تحقيقه إطلاقاً."
+        }
+      ]
+    },
+    {
+      "start": 121.36,
+      "end": 126.72,
+      "en": "this breaks the equation and makes the variables therein mathematically impossible,",
+      "ar": "فإن ذلك يكسر المعادلة ويجعل متغيراتها مستحيلة رياضياً،",
+      "note": "كلمة therein تعني «فيها» وهي صيغة رسمية أنيقة.",
+      "words": [
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "breaks",
+          "ar": "يكسر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معادلة",
+          "phonetic": "إِ-كْوَيْ-جَن",
+          "note": "صيغة رياضية تعبّر عن تساوي مقدارين."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "variables",
+          "ar": "المتغيرات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "therein",
+          "ar": "فيها",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متغيراتها",
+          "phonetic": "ذير-إن",
+          "note": "ظرف رسمي يعني داخل ذلك الشيء أو في سياقه."
+        },
+        {
+          "en": "mathematically",
+          "ar": "رياضياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "impossible",
+          "ar": "مستحيل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مستحيل",
+          "phonetic": "إِم-بو-سِ-بُل",
+          "note": "أمر لا يمكن حدوثه أو تحقيقه إطلاقاً."
+        }
+      ]
+    },
+    {
+      "start": 126.72,
+      "end": 129.36,
+      "en": "hence the unbreakable speed limit.",
+      "ar": "ومن هنا ينشأ حدّ السرعة غير القابل للكسر.",
+      "note": "كلمة hence تعني ومن ثمّ أو ولذلك.",
+      "words": [
+        {
+          "en": "hence",
+          "ar": "ومن هنا",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ومن هنا",
+          "phonetic": "هِنْس",
+          "note": "رابط منطقي يعني ولذلك أو ومن ثمّ."
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "unbreakable",
+          "ar": "غير القابل للكسر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed limit",
+          "ar": "حدّ السرعة",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 129.36,
+      "end": 133.28,
+      "en": "But what does it actually mean for this math to break down?",
+      "ar": "لكن ماذا يعني فعلياً أن تنهار هذه الرياضيات؟",
+      "note": "الفعل المركب break down يعني ينهار أو يتعطل عن العمل.",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "does",
+          "ar": "يفعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mean",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "for",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "math",
+          "ar": "الرياضيات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "break down",
+          "ar": "تنهار",
+          "kind": "phrase",
+          "hard": true,
+          "note": "فعل مركب يعني يتعطل أو يفقد صلاحيته المنطقية.",
+          "arMatch": "تنهار",
+          "phonetic": "بْرَيْك داون"
+        }
+      ]
+    },
+    {
+      "start": 133.28,
+      "end": 138.69,
+      "en": "To answer that, we need to understand the physical system it's modeling: spacetime.",
+      "ar": "للإجابة عن ذلك، علينا فهم النظام الفيزيائي الذي تنمذجه: الزمكان.",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "answer",
+          "ar": "الإجابة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "understand",
+          "ar": "فهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "physical",
+          "ar": "الفيزيائية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفيزيائي",
+          "phonetic": "فِ-زِ-كُل",
+          "note": "متعلق بالطبيعة والمادة وقوانين الفيزياء الملموسة."
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "modeling",
+          "ar": "تنمذج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spacetime",
+          "ar": "الزمكان",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الزمكان",
+          "phonetic": "سْبَيْس-تايم",
+          "note": "النسيج الرباعي الأبعاد الذي يجمع المكان والزمان معاً."
+        }
+      ]
+    },
+    {
+      "start": 139.52,
+      "end": 142.88,
+      "en": "After Einstein published his theory of special relativity,",
+      "ar": "بعد أن نشر أينشتاين نظريته في النسبية الخاصة،",
+      "note": "",
+      "words": [
+        {
+          "en": "After",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "published",
+          "ar": "نشر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "his",
+          "ar": "ه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "theory",
+          "ar": "نظرية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "special relativity",
+          "ar": "النسبية الخاصة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "نظرية أينشتاين الفيزيائية حول حركة الأجسام بسرعات عالية."
+        }
+      ]
+    },
+    {
+      "start": 142.88,
+      "end": 147.92,
+      "en": "his mentor Hermann Minkowski realized that if his student was right,",
+      "ar": "أدرك أستاذه هيرمان مينكوفسكي أنه إذا كان تلميذه محقاً،",
+      "note": "كلمة mentor تعني المُرشد أو الأستاذ الموجه.",
+      "words": [
+        {
+          "en": "his",
+          "ar": "ه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mentor",
+          "ar": "أستاذه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "أستاذه",
+          "phonetic": "مِن-تُور",
+          "note": "المُرشد أو الأستاذ الخبير الذي يوجّه التلميذ."
+        },
+        {
+          "en": "Hermann Minkowski",
+          "ar": "هيرمان مينكوفسكي",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عالم رياضيات ألماني صاغ مفهوم الزمكان رباعي الأبعاد."
+        },
+        {
+          "en": "realized",
+          "ar": "أدرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "student",
+          "ar": "تلميذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "محقاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 147.92,
+      "end": 152.16,
+      "en": "it would mean space and time were not two separate entities,",
+      "ar": "فإن ذلك يعني أن المكان والزمان لم يعودا كيانين منفصلين،",
+      "note": "كلمة entities تعني كيانات أو وجودات مستقلة.",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mean",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "اثنين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "separate",
+          "ar": "منفصلين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "منفصلين",
+          "phonetic": "سِ-بَ-رَت",
+          "note": "غير متصل ببعضه البعض أو مستقل بذاته."
+        },
+        {
+          "en": "entities",
+          "ar": "كيانين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "كيانين",
+          "phonetic": "إِن-تِ-تِيز",
+          "note": "أشياء أو وجودات مستقلة بذاتها."
+        }
+      ]
+    },
+    {
+      "start": 152.16,
+      "end": 154.4,
+      "en": "but one connected system.",
+      "ar": "بل نظام واحد مترابط.",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "connected",
+          "ar": "مترابط",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مترابط",
+          "phonetic": "كَنِك-تِد",
+          "note": "مرتبط معاً ضمن شبكة أو نظام واحد."
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 154.4,
+      "end": 158.85,
+      "en": "And everything in the universe travels through space and time simultaneously.",
+      "ar": "وكل شيء في الكون يسافر عبر المكان والزمان في وقت واحد.",
+      "note": "الظرف simultaneously يعني في اللحظة نفسها أو بالتزامن.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "universe",
+          "ar": "الكون",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الكون",
+          "phonetic": "يو-نِ-فَرس",
+          "note": "مجموع الفضاء والمادة والطاقة والزمن بأسره."
+        },
+        {
+          "en": "travels",
+          "ar": "يسافر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "simultaneously",
+          "ar": "في وقت واحد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "في وقت واحد",
+          "phonetic": "ساي-مَل-تَيْ-ني-يَس-لي",
+          "note": "حدوث أمرين أو أكثر في اللحظة نفسها تماماً."
+        }
+      ]
+    },
+    {
+      "start": 160.0,
+      "end": 162.52,
+      "en": "However, traveling through one of these vectors",
+      "ar": "ومع ذلك، فإن السفر عبر أحد هذين المتجهين",
+      "note": "",
+      "words": [
+        {
+          "en": "However",
+          "ar": "غير أنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "traveling",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vectors",
+          "ar": "المتجهين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المتجهين",
+          "phonetic": "فِك-تَرز",
+          "note": "كميات فيزيائية لها مقدار واتجاه محدد."
+        }
+      ]
+    },
+    {
+      "start": 162.88,
+      "end": 166.72,
+      "en": "limits the speed at which we can travel through the other.",
+      "ar": "يقيّد السرعة التي يمكننا السفر بها عبر المتجه الآخر.",
+      "note": "",
+      "words": [
+        {
+          "en": "limits",
+          "ar": "يقيّد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "which",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "travel",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 166.72,
+      "end": 170.48,
+      "en": "To picture this, imagine moving north at a fixed speed.",
+      "ar": "ولتخيل ذلك، تصوّر أنك تتحرك شمالاً بسرعة ثابتة.",
+      "note": "",
+      "words": [
+        {
+          "en": "To",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "picture",
+          "ar": "لتخيل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "imagine",
+          "ar": "تصوّر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving",
+          "ar": "يتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "north",
+          "ar": "شمالاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fixed",
+          "ar": "ثابتة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 170.48,
+      "end": 173.36,
+      "en": "You could turn to travel east at the same speed,",
+      "ar": "يمكنك الانعطاف للسفر شرقاً بالسرعة نفسها،",
+      "note": "",
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "could",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "turn",
+          "ar": "الانعطاف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "travel",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "east",
+          "ar": "شرقاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 173.36,
+      "end": 178.64,
+      "en": "but moving northeast would mean you move in both directions more slowly.",
+      "ar": "لكن التحرك نحو الشمال الشرقي يعني أنك تتحرك في كلا الاتجاهين أبطأ.",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving",
+          "ar": "يتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "northeast",
+          "ar": "الشمال الشرقي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mean",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "تحريك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "both",
+          "ar": "كلا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "directions",
+          "ar": "الاتجاهين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "slowly",
+          "ar": "أبطأ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 178.64,
+      "end": 181.64,
+      "en": "The trade-offs are the same when we move through spacetime.",
+      "ar": "المقايضات نفسها تنطبق عندما نتحرك عبر الزمكان.",
+      "note": "كلمة trade-offs تعني التوازنات أو التنازلات المتبادلة.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trade-offs",
+          "ar": "المقايضات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المقايضات",
+          "phonetic": "تْرَيْد-أوفس",
+          "note": "موازنات تتطلب التضحية بجانب مقابل كسب جانب آخر."
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "تحريك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spacetime",
+          "ar": "الزمكان",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الزمكان",
+          "phonetic": "سْبَيْس-تايم",
+          "note": "النسيج الرباعي الأبعاد الذي يجمع المكان والزمان معاً."
+        }
+      ]
+    },
+    {
+      "start": 182.48,
+      "end": 185.76,
+      "en": "Since our typical movement through space is so much slower",
+      "ar": "وبما أن حركتنا المعتادة عبر المكان أبطأ بكثير",
+      "note": "",
+      "words": [
+        {
+          "en": "Since",
+          "ar": "بما أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "our",
+          "ar": "نا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "typical",
+          "ar": "المعتادة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المعتادة",
+          "phonetic": "تِ-بِ-كُل",
+          "note": "عادي ومألوف يمثل النمط السائد."
+        },
+        {
+          "en": "movement",
+          "ar": "حركة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "slower",
+          "ar": "أبطأ",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 185.76,
+      "end": 187.04,
+      "en": "than the speed of light,",
+      "ar": "من سرعة الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 187.04,
+      "end": 191.92,
+      "en": "we mostly perceive moving through time at a relatively steady speed.",
+      "ar": "فإننا ندرك غالباً أننا نتحرك عبر الزمن بسرعة ثابتة نسبياً.",
+      "note": "الفعل perceive يعني يدرك بالحواس أو الذهن.",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mostly",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "perceive",
+          "ar": "ندرك",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ندرك",
+          "phonetic": "بَر-سيف",
+          "note": "يلاحظ أو يدرك الشيء عبر الحواس أو العقل."
+        },
+        {
+          "en": "moving",
+          "ar": "يتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "relatively",
+          "ar": "نسبياً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نسبياً",
+          "phonetic": "رِ-لَ-تِف-لي",
+          "note": "بدرجة معقولة عند مقارنته بغيره."
+        },
+        {
+          "en": "steady",
+          "ar": "ثابتة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 191.92,
+      "end": 194.96,
+      "en": "But if an object managed to move through space",
+      "ar": "لكن إذا تمكن جسم ما من التحرك عبر المكان",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "object",
+          "ar": "الجسم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "managed",
+          "ar": "تمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "تحريك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "space",
+          "ar": "المكان",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 194.96,
+      "end": 196.8,
+      "en": "at the speed of light,",
+      "ar": "بسرعة الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 196.8,
+      "end": 199.6,
+      "en": "it would no longer move through time.",
+      "ar": "فلن يعود يتحرك عبر الزمن إطلاقاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "no longer",
+          "ar": "لم يعد",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "move",
+          "ar": "تحريك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 199.6,
+      "end": 203.68,
+      "en": "This is the kind of time dilation charted by the Lorentz factor,",
+      "ar": "هذا هو نوع تمدد الزمن الذي يرصده عامل لورنتز،",
+      "note": "المصطلح time dilation يعني تباطؤ الزمن نسبياً مع السرعة.",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "kind of",
+          "ar": "نوع من",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "time dilation",
+          "ar": "تمدد الزمن",
+          "kind": "phrase",
+          "hard": true,
+          "note": "ظاهرة نسبية يتباطأ فيها الزمن للأجسام المتحركة بسرعة هائلة.",
+          "arMatch": "تمدد الزمن",
+          "phonetic": "تايم داي-لَيْ-شَن"
+        },
+        {
+          "en": "charted",
+          "ar": "يرصده",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Lorentz factor",
+          "ar": "عامل لورنتز",
+          "kind": "phrase",
+          "hard": false,
+          "note": "معامل رياضي في النسبية الخاصة يحسب تمدد الزمن وانكماش الطول."
+        }
+      ]
+    },
+    {
+      "start": 203.68,
+      "end": 210.08,
+      "en": "which models how time slows down for objects moving at incredibly high velocities.",
+      "ar": "الذي ينمذج كيف يتباطأ الزمن للأجسام المتحركة بسرعات فائقة للغاية.",
+      "note": "الفعل المركب slows down يعني يتباطأ تدريجياً.",
+      "words": [
+        {
+          "en": "which",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "models",
+          "ar": "ينمذج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how",
+          "ar": "مدى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "الزمان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "slows down",
+          "ar": "يتباطأ",
+          "kind": "phrase",
+          "hard": true,
+          "note": "فعل مركب يعني يقلّ في سرعته أو وتيرته.",
+          "arMatch": "يتباطأ",
+          "phonetic": "سْلُوز داون"
+        },
+        {
+          "en": "for",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "objects",
+          "ar": "الأجسام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moving",
+          "ar": "يتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "incredibly",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "high",
+          "ar": "فائقة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "velocities",
+          "ar": "سرعات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بسرعات",
+          "phonetic": "فِ-لو-سِ-تِيز",
+          "note": "جمع سرعة متجهة في الفيزياء."
+        }
+      ]
+    },
+    {
+      "start": 210.08,
+      "end": 214.73,
+      "en": "This nuance is just one of several hiding in E equals mc squared.",
+      "ar": "هذا الفارق الدقيق هو مجرد واحد من عدة تفاصيل مخبأة في E = mc².",
+      "note": "كلمة nuance تعني فارقاً دقيقاً أو تفصيلاً لطيفاً.",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "nuance",
+          "ar": "الفارق الدقيق",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفارق الدقيق",
+          "phonetic": "نو-آنس",
+          "note": "تفصيل دقيق أو فرق طفيف يصنع معنى مهماً."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "several",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hiding",
+          "ar": "مخبأة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "E equals mc squared",
+          "ar": "E = mc²",
+          "kind": "expression",
+          "hard": false,
+          "note": "المعادلة الأشهر لأينشتاين التي تربط الطاقة بالكتلة وسرعة الضوء."
+        }
+      ]
+    },
+    {
+      "start": 215.12,
+      "end": 219.36,
+      "en": "For example, the c in Einstein's equation refers specifically",
+      "ar": "فعلى سبيل المثال، يشير الحرف c في معادلة أينشتاين تحديداً",
+      "note": "",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "c",
+          "ar": "ثابت سرعة الضوء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Einstein's",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "معادلة",
+          "phonetic": "إِ-كْوَيْ-جَن",
+          "note": "صيغة رياضية تعبّر عن تساوي مقدارين."
+        },
+        {
+          "en": "refers",
+          "ar": "يشير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "specifically",
+          "ar": "تحديداً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 219.36,
+      "end": 223.57,
+      "en": "to the speed of light in a vacuum, which outer space approximates.",
+      "ar": "إلى سرعة الضوء في الفراغ، وهو ما يقاربه الفضاء الخارجي.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed of light",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vacuum",
+          "ar": "الفراغ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفراغ",
+          "phonetic": "فاك-يوم",
+          "note": "حيز خالٍ تماماً من المادة والهواء."
+        },
+        {
+          "en": "which",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "outer space",
+          "ar": "الفضاء الخارجي",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "approximates",
+          "ar": "يقاربه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يقاربه",
+          "phonetic": "أ-بْروك-سِ-مَيْتس",
+          "note": "يقترب من القيمة الحقيقية إلى حد كبير."
+        }
+      ]
+    },
+    {
+      "start": 224.32,
+      "end": 229.36,
+      "en": "But light's speed is actually defined by what it's traveling through.",
+      "ar": "لكن سرعة الضوء تتحدد في الواقع بالوسط الذي ينتقل عبره.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "light's",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actually",
+          "ar": "فعلياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "defined",
+          "ar": "تتحدد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "traveling",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 229.36,
+      "end": 231.84,
+      "en": "For example, when light travels through water,",
+      "ar": "على سبيل المثال، عندما ينتقل الضوء عبر الماء،",
+      "note": "",
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "travels",
+          "ar": "يسافر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "water",
+          "ar": "الماء",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 231.84,
+      "end": 235.36,
+      "en": "its speed is reduced by about 25%.",
+      "ar": "تنخفض سرعته بنحو 25%.",
+      "note": "",
+      "words": [
+        {
+          "en": "its",
+          "ar": "ه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speed",
+          "ar": "السرعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reduced",
+          "ar": "تنخفض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "by",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "about",
+          "ar": "بنحو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "25",
+          "ar": "25",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 235.76,
+      "end": 241.28,
+      "en": "And scientists can propel low mass particles like charged electrons",
+      "ar": "ويمكن للعلماء دفع جسيمات خفيفة الكتلة كالإلكترونات المشحونة",
+      "note": "الفعل propel يعني يدفع بقوة إلى الأمام.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "propel",
+          "ar": "يدفع",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "دفع",
+          "phonetic": "بْرَ-بِل",
+          "note": "يدفع جسماً إلى الأمام بقوة."
+        },
+        {
+          "en": "low mass",
+          "ar": "خفيفة الكتلة",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "particles",
+          "ar": "الجسيمات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "charged",
+          "ar": "المشحونة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "electrons",
+          "ar": "الإلكترونات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "كالإلكترونات",
+          "phonetic": "إِ-لِك-تْرونز",
+          "note": "جسيمات دون ذرية تحمل شحنة كهربائية سالبة."
+        }
+      ]
+    },
+    {
+      "start": 241.28,
+      "end": 245.36,
+      "en": "through water at speeds faster than these photons.",
+      "ar": "عبر الماء بسرعات تفوق سرعة هذه الفوتونات.",
+      "note": "",
+      "words": [
+        {
+          "en": "through",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "water",
+          "ar": "الماء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "speeds",
+          "ar": "بسرعات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "photons",
+          "ar": "الفوتونات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفوتونات",
+          "phonetic": "فُو-تونز",
+          "note": "جسيمات الضوء الأولية التي لا تمتلك كتلة سكون."
+        }
+      ]
+    },
+    {
+      "start": 245.36,
+      "end": 250.56,
+      "en": "This means that underwater, some particles can travel faster than light,",
+      "ar": "وهذا يعني أنه تحت الماء، يمكن لبعض الجسيمات السفر أسرع من الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "underwater",
+          "ar": "تحت الماء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "particles",
+          "ar": "الجسيمات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الجسيمات",
+          "phonetic": "بار-تِ-كُلز",
+          "note": "أجزاء دقيقة جداً من المادة أو الطاقة."
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "travel",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 250.56,
+      "end": 257.2,
+      "en": "and doing so emits a ghostly blue glow known as Cherenkov radiation.",
+      "ar": "ويبعث هذا الفعل وهجاً أزرق شبحياً يُعرف بإشعاع شيرينكوف.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "doing",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "emits",
+          "ar": "يبعث",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يبعث",
+          "phonetic": "إِ-مِتس",
+          "note": "يُطلق أو يُصدر ضوءاً أو إشعاعاً أو حرارة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ghostly",
+          "ar": "شبحياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "blue",
+          "ar": "أزرق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "glow",
+          "ar": "وهجاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "known",
+          "ar": "يُعرف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Cherenkov radiation",
+          "ar": "إشعاع شيرينكوف",
+          "kind": "phrase",
+          "hard": false,
+          "note": "توهج أزرق ينبعث عندما تتجاوز جسيمات مشحونة سرعة الضوء في وسط كالماء."
+        }
+      ]
+    },
+    {
+      "start": 257.2,
+      "end": 263.76,
+      "en": "Despite these loopholes, the major takeaway of E equals mc squared remains true.",
+      "ar": "ورغم هذه الثغرات، تبقى الخلاصة الرئيسية لمعادلة E = mc² صحيحة.",
+      "note": "كلمة loopholes تعني ثغرات أو استثناءات غير متوقعة.",
+      "words": [
+        {
+          "en": "Despite",
+          "ar": "رغم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "loopholes",
+          "ar": "الثغرات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الثغرات",
+          "phonetic": "لوب-هُولز",
+          "note": "منافذ أو استثناءات غير متوقعة في قاعدة أو قانون."
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "major",
+          "ar": "الرئيسية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "takeaway",
+          "ar": "الخلاصة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الخلاصة",
+          "phonetic": "تَيْك-أَ-وَيْ",
+          "note": "الفكرة الأساسية أو الدرس الأهم المستفاد."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "E equals mc squared",
+          "ar": "E = mc²",
+          "kind": "expression",
+          "hard": false,
+          "note": "المعادلة الأشهر لأينشتاين التي تربط الطاقة بالكتلة وسرعة الضوء."
+        },
+        {
+          "en": "remains",
+          "ar": "تبقى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "true",
+          "ar": "صحيحة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 263.76,
+      "end": 265.12,
+      "en": "As far as we know,",
+      "ar": "وبحسب علمنا حتى الآن،",
+      "note": "التعبير as far as we know يعني على حد علمنا الحالي.",
+      "words": [
+        {
+          "en": "As far as we know",
+          "ar": "وبحسب علمنا حتى الآن",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير يعني وفقاً للمعرفة المتاحة حالياً دون جزم مطلق."
+        }
+      ]
+    },
+    {
+      "start": 265.12,
+      "end": 268.72,
+      "en": "we still can't travel faster than light in a vacuum.",
+      "ar": "ما زلنا عاجزين عن السفر أسرع من الضوء في الفراغ.",
+      "note": "",
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "still",
+          "ar": "ما زلنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can't",
+          "ar": "لا تستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "travel",
+          "ar": "السفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "light",
+          "ar": "الضوء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vacuum",
+          "ar": "الفراغ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الفراغ",
+          "phonetic": "فاك-يوم",
+          "note": "حيز خالٍ تماماً من المادة والهواء."
+        }
+      ]
+    },
+    {
+      "start": 268.72,
+      "end": 274.64,
+      "en": "But this hasn't stopped scientists from theorizing what might happen if we did.",
+      "ar": "لكن هذا لم يمنع العلماء من وضع نظريات عمّا قد يحدث لو فعلنا.",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hasn't",
+          "ar": "لم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stopped",
+          "ar": "يمنع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scientists",
+          "ar": "العلماء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "theorizing",
+          "ar": "وضع نظريات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "وضع نظريات",
+          "phonetic": "ثي-أَ-راي-زِنگ",
+          "note": "بناء فرضيات علمية لتفسير ظاهرة ما."
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "happen",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "did",
+          "ar": "فعلنا",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 274.64,
+      "end": 277.84,
+      "en": "If you were on a spacecraft approaching light speed,",
+      "ar": "لو كنت على متن مركبة فضائية تقترب من سرعة الضوء،",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "spacecraft",
+          "ar": "مركبة فضائية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مركبة فضائية",
+          "phonetic": "سْبَيْس-كْرافت",
+          "note": "مركبة مصممة للسفر والتحليق في الفضاء الخارجي."
+        },
+        {
+          "en": "approaching",
+          "ar": "تقترب من",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تقترب من",
+          "phonetic": "أ-بْرو-تْشِنگ",
+          "note": "يدنو أو يقترب تدريجياً من هدف أو سرعة معينة."
+        },
+        {
+          "en": "light speed",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 277.84,
+      "end": 280.42,
+      "en": "your vision would likely become kaleidoscopic.",
+      "ar": "لأصبحت رؤيتك على الأرجح متعددة الألوان كالمشكال.",
+      "note": "كلمة kaleidoscopic تعني متغيرة الألوان والأشكال باستمرار.",
+      "words": [
+        {
+          "en": "your",
+          "ar": "ك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "vision",
+          "ar": "رؤيتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "likely",
+          "ar": "على الأرجح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "become",
+          "ar": "تصبح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "kaleidoscopic",
+          "ar": "متعددة الألوان كالمشكال",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "متعددة الألوان كالمشكال",
+          "phonetic": "كَ-لاي-دَ-سْكو-بِك",
+          "note": "متغير الألوان والأنماط بشكل بصري مبهر ومستمر."
+        }
+      ]
+    },
+    {
+      "start": 280.72,
+      "end": 284.24,
+      "en": "The direction your ship moved would appear blue shifted,",
+      "ar": "سيبدو الاتجاه الذي تتحرك نحوه سفينتك منزاحاً نحو الأزرق،",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "direction",
+          "ar": "الاتجاه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "ك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ship",
+          "ar": "سفينتك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "moved",
+          "ar": "تتحرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "appear",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "blue shifted",
+          "ar": "منزاحاً نحو الأزرق",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 284.24,
+      "end": 288.32,
+      "en": "while the things next to and behind you would be redshifted.",
+      "ar": "بينما ستبدو الأشياء بجانبك وخلفك منزاحة نحو الأحمر.",
+      "note": "",
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "things",
+          "ar": "الأشياء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "next to",
+          "ar": "بجانب",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "behind",
+          "ar": "خلفك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "redshifted",
+          "ar": "منزاحة نحو الأحمر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "منزاحة نحو الأحمر",
+          "phonetic": "رِد-شِف-تِد",
+          "note": "تمدد موجات الضوء نحو الطيف الأحمر بسبب الابتعاد السريع."
+        }
+      ]
+    },
+    {
+      "start": 288.48,
+      "end": 293.04,
+      "en": "And if you were somehow able to reach or exceed light speed,",
+      "ar": "وإذا تمكنت بطريقة ما من بلوغ سرعة الضوء أو تجاوزها،",
+      "note": "",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "somehow",
+          "ar": "بطريقة ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "able",
+          "ar": "قادراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "ل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reach",
+          "ar": "بلوغ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exceed",
+          "ar": "تجاوز",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تجاوزها",
+          "phonetic": "إِك-سيد",
+          "note": "يتخطى الحد أو يتجاوز المقدار المسموح به."
+        },
+        {
+          "en": "light speed",
+          "ar": "سرعة الضوء",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 293.04,
+      "end": 296.8,
+      "en": "it might even manifest as some kind of time travel,",
+      "ar": "فقد يتجلّى ذلك على هيئة نوع من السفر عبر الزمن،",
+      "note": "الفعل manifest يعني يتجلّى أو يظهر بوضوح.",
+      "words": [
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "manifest",
+          "ar": "يتجلّى",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يتجلّى",
+          "phonetic": "ما-نِ-فِست",
+          "note": "يظهر بوضوح أو يتخذ شكلاً ملموساً."
+        },
+        {
+          "en": "as",
+          "ar": "ب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "kind of",
+          "ar": "نوع من",
+          "kind": "phrase",
+          "hard": false
+        },
+        {
+          "en": "time travel",
+          "ar": "السفر عبر الزمن",
+          "kind": "phrase",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 296.8,
+      "end": 299.92,
+      "en": "potentially letting you chat with Einstein himself.",
+      "ar": "مما يتيح لك ربما الدردشة مع أينشتاين نفسه.",
+      "note": "",
+      "words": [
+        {
+          "en": "potentially",
+          "ar": "ربما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "letting",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "chat",
+          "ar": "الدردشة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "ذات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Einstein",
+          "ar": "أينشتاين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "himself",
+          "ar": "نفسه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    }
+  ]
+}

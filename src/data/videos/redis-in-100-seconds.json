@@ -1,0 +1,3837 @@
+{
+  "id": "redis-in-100-seconds",
+  "order": 424,
+  "ytId": "G1rOthIU-uo",
+  "title": "Redis in 100 Seconds",
+  "titleAr": "شرح «Redis» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:16",
+  "durationSec": 136,
+  "description": "يشرح هذا الدرس السريع من قناة «Fireship» قاعدة البيانات «Redis» التي تعمل داخل الذاكرة بزمن استجابة يقلّ عن مللي ثانية، ودورها كمخزن مؤقت أو قاعدة بيانات أساسية متعددة النماذج.",
+  "summaryAr": "يستعرض الفيديو فكرة «Redis» بوصفها خادم قاموس بعيد يجمع بين سرعة الذاكرة والدوام على القرص، ثم يشرح أوامر «SET» و«GET» والوحدات الإضافية مثل «RedisGraph» والبحث النصي الكامل وطريقة البدء عبر «Redis CLI» و«RedisInsight».",
+  "thumbnail": "https://i.ytimg.com/vi/G1rOthIU-uo/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم معنى قاعدة بيانات تعمل داخل الذاكرة «in-memory» وزمن الاستجابة الذي يقلّ عن مللي ثانية",
+    "التعرّف على هياكل البيانات المدعومة في «Redis» مثل «string» و«list» و«hash» و«stream»",
+    "استخدام الأمرين الأساسيين «SET» و«GET» لإنشاء البيانات وقراءتها عبر المفاتيح",
+    "التمييز بين دور «Redis» كذاكرة تخزين مؤقت أو كقاعدة بيانات رئيسية متعددة النماذج",
+    "معرفة الوحدات الإضافية مثل «RedisGraph» و«JSON» والبحث النصي الكامل وبدء التجربة السحابية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "in-memory database",
+      "ar": "قاعدة بيانات في الذاكرة",
+      "note": "قاعدة بيانات تحتفظ ببياناتها في الذاكرة الرئيسية لتقديم استجابة فائقة السرعة."
+    },
+    {
+      "en": "sub-millisecond latency",
+      "ar": "زمن استجابة أقل من مللي ثانية",
+      "note": "تأخير زمني أقل من جزء من الألف من الثانية عند تنفيذ العمليات."
+    },
+    {
+      "en": "data store",
+      "ar": "مخزن بيانات",
+      "note": "نظام مخصّص لحفظ البيانات واسترجاعها بصورة موثوقة."
+    },
+    {
+      "en": "key-value store",
+      "ar": "مخزن مفتاح وقيمة",
+      "note": "نموذج تخزين يربط كل قيمة بيانات بمفتاح فريد يسهّل الوصول إليها."
+    },
+    {
+      "en": "at scale",
+      "ar": "عند التوسّع",
+      "note": "عبارة تقنية تصف تشغيل النظام بكفاءة مع ازدياد المستخدمين وحجم البيانات."
+    },
+    {
+      "en": "caching layer",
+      "ar": "طبقة تخزين مؤقت",
+      "note": "طبقة وسيطة تحفظ البيانات المتكرّرة لتخفيف العبء عن قاعدة البيانات الأساسية."
+    },
+    {
+      "en": "add-on modules",
+      "ar": "وحدات إضافية",
+      "note": "مكوّنات اختيارية تُضاف إلى «Redis» لتوسيع إمكاناتها بحسب الحاجة."
+    },
+    {
+      "en": "play around with",
+      "ar": "التجربة بحرية",
+      "note": "تعبير عملي شائع يعني استكشاف أداة أو تقنية وتجربتها بالتطبيق المباشر."
+    }
+  ],
+  "connected": [
+    {
+      "written": "based on the idea",
+      "spoken": "baysd awn thə ai-DEE-ə",
+      "ar": "وصل «based» و«on» وتخفيف «the» قبل الانتقال إلى الكلمة المنبورة «idea».",
+      "phonetic": "بَيسد أون ذَ آيديَ"
+    },
+    {
+      "written": "as opposed to",
+      "spoken": "əz ə-POHZD tə",
+      "ar": "تخفيف «as» و«to» ووصل الكلمات الثلاث في دفعة نطقية واحدة سلسة.",
+      "phonetic": "أَز أَبوزد تُو"
+    },
+    {
+      "written": "a bunch of",
+      "spoken": "ə bənch əv",
+      "ar": "تخفيف «a» و«of» ووصلهما بسرعة بكلمة «bunch» في الكلام الطبيعي.",
+      "phonetic": "أَ بَنتشَڤ"
+    },
+    {
+      "written": "in the first place",
+      "spoken": "in thə FƏRST plays",
+      "ar": "تخفيف «the» والتركيز الصوتي على «first» و«place» لتأكيد المعنى.",
+      "phonetic": "إِن ذَ فِيرست بلَيس"
+    },
+    {
+      "written": "play around with",
+      "spoken": "play ə-ROUND with",
+      "ar": "دمج «play» مع «around» وتخفيف المقطع الأول من «around» بسلاسة.",
+      "phonetic": "بلَاي أَراوند وِذ"
+    }
+  ],
+  "tags": [
+    "redis",
+    "database",
+    "caching",
+    "backend",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Redis, an in-memory multi-model database famous for its sub-millisecond latency.",
+      "ar": "«Redis»، قاعدة بيانات متعددة النماذج في الذاكرة تشتهر بزمن استجابة أقل من مللي ثانية.",
+      "note": "«in-memory» تعني تخزين البيانات مباشرة في ذاكرة «RAM» السريعة.",
+      "start": 1.16,
+      "end": 5.92,
+      "words": [
+        {
+          "en": "Redis",
+          "ar": "ريديس (Redis)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس",
+          "note": "نظام قاعدة بيانات مفتوح المصدر يعمل في الذاكرة العشوائية (In-memory) ويتميز بسرعته الفائقة."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "in-memory",
+          "ar": "في الذاكرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِن مَيمَري",
+          "note": "تصف قاعدة بيانات تحتفظ ببياناتها في الذاكرة الرئيسية لسرعة فائقة.",
+          "arMatch": "في الذاكرة"
+        },
+        {
+          "en": "multi-model",
+          "ar": "متعددة النماذج",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مَلتي مودَل",
+          "note": "تعني دعم عدّة نماذج لتخزين البيانات داخل النظام الواحد.",
+          "arMatch": "متعددة النماذج"
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "famous",
+          "ar": "تشتهر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيمَس",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "خاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "sub-millisecond",
+          "ar": "أقل من مللي ثانية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سَب مِلِسَكِند",
+          "note": "تصف زمناً أقصر من جزء من الألف من الثانية.",
+          "arMatch": "أقل من مللي ثانية"
+        },
+        {
+          "en": "latency",
+          "ar": "زمن استجابة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "لَيتَنسي",
+          "note": "الوقت المستغرق بين إرسال الطلب واستلام الاستجابة.",
+          "arMatch": "زمن استجابة"
+        }
+      ]
+    },
+    {
+      "en": "It was created in 2009 based on the idea",
+      "ar": "أُنشئت عام 2009 استناداً إلى فكرة",
+      "note": "",
+      "start": 5.92,
+      "end": 8.56,
+      "words": [
+        {
+          "en": "It",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "created",
+          "ar": "أُنشئت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "2009",
+          "ar": "2009",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو ثاوزَند آند ناين",
+          "note": ""
+        },
+        {
+          "en": "based on",
+          "ar": "استناداً إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَيسد أون",
+          "note": "عبارة توضّح المبدأ أو الأساس الذي قامت عليه الفكرة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "idea",
+          "ar": "فكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيديَ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that a cache can also be a durable data store.",
+      "ar": "أن ذاكرة التخزين المؤقت يمكن أن تكون مخزن بيانات دائماً.",
+      "note": "«durable data store» مخزن يحفظ البيانات ولا يفقدها عند التوقّف.",
+      "start": 8.56,
+      "end": 11.76,
+      "words": [
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "cache",
+          "ar": "ذاكرة تخزين مؤقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاش",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "durable",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديورَبَل",
+          "note": "قادر على حفظ البيانات بشكل مستقر دون فقدانها عند التوقّف.",
+          "arMatch": "دائماً"
+        },
+        {
+          "en": "data store",
+          "ar": "مخزن بيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَيتَ ستور",
+          "note": "مصطلح يشير إلى نظام يحفظ البيانات بصورة مستقرة ويمكن استرجاعها.",
+          "arMatch": "مخزن بيانات"
+        }
+      ]
+    },
+    {
+      "en": "Around this time, apps like Twitter were growing exponentially",
+      "ar": "في هذا الوقت تقريباً، كانت تطبيقات مثل «Twitter» تنمو بشكل أسي",
+      "note": "«growing exponentially» تعني نمواً سريعاً جداً بمعدّل متضاعف.",
+      "start": 11.76,
+      "end": 14.48,
+      "words": [
+        {
+          "en": "Around",
+          "ar": "حوالي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَراوند",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "apps",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Twitter",
+          "ar": "تويتر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توِتَر",
+          "note": "منصة تواصل اجتماعي للتدوينات القصيرة باتت تُعرف لاحقاً باسم إكس."
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِير",
+          "note": ""
+        },
+        {
+          "en": "growing",
+          "ar": "تنمو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرووِنگ",
+          "note": ""
+        },
+        {
+          "en": "exponentially",
+          "ar": "بشكل أسي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبونَنشَلي",
+          "note": "تصف نمواً متسارعاً جداً يتضاعف باستمرار مع الوقت.",
+          "arMatch": "بشكل أسي"
+        }
+      ]
+    },
+    {
+      "en": "and needed a way to deliver data to their end users",
+      "ar": "واحتاجت إلى طريقة لتوصيل البيانات إلى مستخدميها النهائيين",
+      "note": "",
+      "start": 14.48,
+      "end": 17.04,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "needed",
+          "ar": "احتاجت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدِد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَاي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "deliver",
+          "ar": "توصيل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِلِڤَر",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "خاصة بهم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "end users",
+          "ar": "مستخدميها النهائيين",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِند يُوزَرز",
+          "note": "الأشخاص الفعليون الذين يستخدمون التطبيق أو الخدمة.",
+          "arMatch": "مستخدميها النهائيين"
+        }
+      ]
+    },
+    {
+      "en": "faster than a relational database could handle.",
+      "ar": "بسرعة أكبر مما تستطيع قاعدة بيانات علائقية تحمّلها.",
+      "note": "",
+      "start": 17.04,
+      "end": 19.2,
+      "words": [
+        {
+          "en": "faster",
+          "ar": "بسرعة أكبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستَر",
+          "note": ""
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذان",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "relational database",
+          "ar": "قاعدة بيانات علائقية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِلَيشَنَل دَيتَبَيس",
+          "note": "قاعدة بيانات تنظّم البيانات في جداول مرتبطة بعلاقات محدّدة.",
+          "arMatch": "قاعدة بيانات علائقية"
+        },
+        {
+          "en": "could",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُود",
+          "note": ""
+        },
+        {
+          "en": "handle",
+          "ar": "تحمّلها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Redis, which means Remote Dictionary Server,",
+      "ar": "«Redis»، التي تعني خادم القاموس البعيد،",
+      "note": "",
+      "start": 19.2,
+      "end": 21.44,
+      "words": [
+        {
+          "en": "Redis",
+          "ar": "ريديس (Redis)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس",
+          "note": "نظام قاعدة بيانات مفتوح المصدر يعمل في الذاكرة العشوائية (In-memory) ويتميز بسرعته الفائقة."
+        },
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "تعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "Remote Dictionary Server",
+          "ar": "خادم القاموس البعيد",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِموت دِكشَنَري سِيرڤَر",
+          "note": "الاسم الكامل الذي اشتُقّ منه اسم «Redis» اختصاراً.",
+          "arMatch": "خادم القاموس البعيد"
+        }
+      ]
+    },
+    {
+      "en": "was adopted by some of the most heavily trafficked sites in the world",
+      "ar": "اعتمدتها بعض أكثر المواقع ازدحاماً بالزوار في العالم",
+      "note": "",
+      "start": 21.44,
+      "end": 24.56,
+      "words": [
+        {
+          "en": "was",
+          "ar": "تم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "adopted",
+          "ar": "اعتمدتها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَدوبتِد",
+          "note": "تبنّت أداة أو تقنية رسمياً واستخدمتها في مشاريعها.",
+          "arMatch": "اعتمدتها"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "heavily",
+          "ar": "بكثافة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَڤِلي",
+          "note": ""
+        },
+        {
+          "en": "trafficked",
+          "ar": "ازدحاماً بالزوار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترافِكت",
+          "note": "تشير إلى مواقع أو خوادم تستقبل عدداً كبيراً جداً من الزيارات.",
+          "arMatch": "ازدحاماً بالزوار"
+        },
+        {
+          "en": "sites",
+          "ar": "المواقع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايتس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "world",
+          "ar": "العالم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُورلد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "because it changed the database game by creating a system",
+      "ar": "لأنها غيّرت قواعد اللعبة في قواعد البيانات عبر إنشاء نظام",
+      "note": "«changed the game» تعبير مجازي يعني إحداث نقلة جذرية.",
+      "start": 24.56,
+      "end": 27.44,
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "changed",
+          "ar": "غيّرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينجد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "game",
+          "ar": "قواعد اللعبة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گَيم",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "creating",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "نظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستَم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "where data is always modified or read from the main computer memory,",
+      "ar": "تُعدّل فيه البيانات أو تُقرأ دائماً من ذاكرة الحاسوب الرئيسية،",
+      "note": "",
+      "start": 27.44,
+      "end": 31.2,
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَير",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولوايز",
+          "note": ""
+        },
+        {
+          "en": "modified",
+          "ar": "تُعدّل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مودَفايد",
+          "note": "تتغيّر قيمتها أو محتواها داخل النظام أو قاعدة البيانات.",
+          "arMatch": "تُعدّل"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "تُقرأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيد",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فروم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "main",
+          "ar": "الرئيسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَين",
+          "note": ""
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبيوتَر",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيمَري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "as opposed to the much slower disk.",
+      "ar": "على عكس القرص الأبطأ بكثير.",
+      "note": "«as opposed to» عبارة مقارنة معناها «على عكس» أو «مقابل».",
+      "start": 31.2,
+      "end": 33.36,
+      "words": [
+        {
+          "en": "as opposed to",
+          "ar": "على عكس",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَز أَبوزد تُو",
+          "note": "عبارة شائعة للمقارنة وإبراز الفرق بين خيارين متقابلين.",
+          "arMatch": "على عكس"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "much",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَتش",
+          "note": ""
+        },
+        {
+          "en": "slower",
+          "ar": "الأبطأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سلووَر",
+          "note": ""
+        },
+        {
+          "en": "disk",
+          "ar": "القرص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "But at the same time, it stores its data on the disk",
+      "ar": "لكن في الوقت نفسه، تخزّن بياناتها على القرص",
+      "note": "",
+      "start": 33.36,
+      "end": 35.92,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "at the same time",
+          "ar": "في الوقت نفسه",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَت ذَ سَيم تايم",
+          "note": "تعبير ربط يضيف فكرة مقابلة أو متزامنة مع السابقة."
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "stores",
+          "ar": "تخزّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستورز",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "خاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "disk",
+          "ar": "القرص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "so it can be reconstructed as needed,",
+      "ar": "حتى يمكن إعادة بنائها عند الحاجة،",
+      "note": "",
+      "start": 35.92,
+      "end": 38,
+      "words": [
+        {
+          "en": "so",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "reconstructed",
+          "ar": "إعادة بنائها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريكَنسترَكتِد",
+          "note": "استعادة البيانات وهيكل القاعدة مجدداً من القرص عند الحاجة.",
+          "arMatch": "إعادة بنائها"
+        },
+        {
+          "en": "as needed",
+          "ar": "عند الحاجة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَز نيدِد",
+          "note": "عبارة تعني تنفيذ الإجراء فقط متى دعت الضرورة إليه."
+        }
+      ]
+    },
+    {
+      "en": "which means the database is fully durable, supporting things like snapshots and backups.",
+      "ar": "مما يعني أن قاعدة البيانات دائمة بالكامل، وتدعم لقطات احتياطية ونسخاً احتياطية.",
+      "note": "",
+      "start": 38,
+      "end": 42.48,
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "means",
+          "ar": "تعني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مينز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "fully",
+          "ar": "بالكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فُلي",
+          "note": ""
+        },
+        {
+          "en": "durable",
+          "ar": "دائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ديورَبَل",
+          "note": ""
+        },
+        {
+          "en": "supporting",
+          "ar": "تدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورتِنگ",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "أشياء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "snapshots",
+          "ar": "لقطات احتياطية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سنابشوتس",
+          "note": "نسخ لحظية لحالة قاعدة البيانات في وقت محدّد لأغراض الحفظ.",
+          "arMatch": "لقطات احتياطية"
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "backups",
+          "ar": "نسخاً احتياطية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "باكأَبس",
+          "note": "نسخ إضافية محفوظة للبيانات تُستخدم للاسترجاع عند الأعطال.",
+          "arMatch": "نسخاً احتياطية"
+        }
+      ]
+    },
+    {
+      "en": "Every data point in the database is a key",
+      "ar": "كل نقطة بيانات في قاعدة البيانات عبارة عن مفتاح",
+      "note": "",
+      "start": 42.48,
+      "end": 44.8,
+      "words": [
+        {
+          "en": "Every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "data point",
+          "ar": "نقطة بيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دَيتَ بوينت",
+          "note": "وحدة بيانات مفردة مخزّنة داخل النظام أو الجدول."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "key",
+          "ar": "مفتاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "followed by one of many different data structures,",
+      "ar": "يتبعه أحد هياكل البيانات المتعددة والمختلفة،",
+      "note": "«data structures» هي طرق منظّمة لتمثيل البيانات وتخزينها.",
+      "start": 44.8,
+      "end": 47.44,
+      "words": [
+        {
+          "en": "followed",
+          "ar": "يتبعه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولود",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "المتعددة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَني",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "المختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "data structures",
+          "ar": "هياكل البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَيتَ سترَكتشَرز",
+          "note": "طرق برمجية منظّمة لتخزين البيانات وتسهيل الوصول إليها ومعالجتها.",
+          "arMatch": "هياكل البيانات"
+        }
+      ]
+    },
+    {
+      "en": "like a string, list, hash, or stream,",
+      "ar": "مثل نص أو قائمة أو خريطة تجزئة أو تدفق بيانات،",
+      "note": "",
+      "start": 47.44,
+      "end": 50.08,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "string",
+          "ar": "نص",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سترِنگ",
+          "note": "هيكل بيانات يخزّن سلسلة من الأحرف أو النصوص.",
+          "arMatch": "نص"
+        },
+        {
+          "en": "list",
+          "ar": "قائمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِست",
+          "note": ""
+        },
+        {
+          "en": "hash",
+          "ar": "خريطة تجزئة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاش",
+          "note": "هيكل بيانات يخزّن أزواجاً من الحقول والقيم داخل مفتاح واحد.",
+          "arMatch": "خريطة تجزئة"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "stream",
+          "ar": "تدفق بيانات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستريم",
+          "note": "هيكل بيانات يسجّل الأحداث المتسلسلة زمنياً باستمرار.",
+          "arMatch": "تدفق بيانات"
+        }
+      ]
+    },
+    {
+      "en": "so you can store data naturally,",
+      "ar": "فتتمكّن من تخزين البيانات بطبيعية،",
+      "note": "",
+      "start": 50.08,
+      "end": 51.6,
+      "words": [
+        {
+          "en": "so",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "store",
+          "ar": "تخزين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستور",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "naturally",
+          "ar": "بطبيعية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناتشَرَلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "just like you would with your favorite programming language,",
+      "ar": "كما تفعل في لغة البرمجة المفضّلة لديك،",
+      "note": "",
+      "start": 51.6,
+      "end": 53.76,
+      "words": [
+        {
+          "en": "just like",
+          "ar": "تماماً مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جَست لايك",
+          "note": "عبارة تشبيه لتقريب المعنى بسلوك مألوف للمتعلّم."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "ستفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُود",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "خاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "favorite",
+          "ar": "المفضّلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَيڤَرِت",
+          "note": ""
+        },
+        {
+          "en": "programming language",
+          "ar": "لغة البرمجة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بروگرامِنگ لَنگوِج",
+          "note": "لغة تُستخدم لكتابة الأوامر والتعليمات التي ينفّذها الحاسوب.",
+          "arMatch": "لغة البرمجة"
+        }
+      ]
+    },
+    {
+      "en": "as opposed to squeezing it into a bunch of tables or JSON documents.",
+      "ar": "على عكس حشرها داخل مجموعة من الجداول أو مستندات «JSON».",
+      "note": "",
+      "start": 53.76,
+      "end": 57.44,
+      "words": [
+        {
+          "en": "as opposed to",
+          "ar": "على عكس",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَز أَبوزد تُو",
+          "note": "عبارة مقارنة تبيّن البديل المختلف عن الفكرة السابقة."
+        },
+        {
+          "en": "squeezing",
+          "ar": "حشرها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكويزِنگ",
+          "note": "إجبار بيانات ذات بنية طبيعية على الدخول في جداول جامدة.",
+          "arMatch": "حشرها"
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتُو",
+          "note": ""
+        },
+        {
+          "en": "a bunch of",
+          "ar": "مجموعة من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَ بَنتش أَڤ",
+          "note": "تعبير غير رسمي شائع معناه عدد كبير من الأشياء."
+        },
+        {
+          "en": "tables",
+          "ar": "الجداول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَلز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "JSON",
+          "ar": "جيسون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَيسون",
+          "note": "صيغة نصية خفيفة ومنظمة لتبادل البيانات وتخزينها بين الأنظمة وتطبيقات الويب."
+        },
+        {
+          "en": "documents",
+          "ar": "مستندات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دوكيومَنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Interacting with the database is handled with a simple set of commands,",
+      "ar": "يتم التفاعل مع قاعدة البيانات عبر مجموعة بسيطة من الأوامر،",
+      "note": "",
+      "start": 57.44,
+      "end": 60.8,
+      "words": [
+        {
+          "en": "Interacting",
+          "ar": "التفاعل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرآكتِنگ",
+          "note": "التواصل مع قاعدة البيانات عبر إرسال الأوامر وقراءة النتائج.",
+          "arMatch": "التفاعل"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "handled",
+          "ar": "تتم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندَلد",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "set",
+          "ar": "مجموعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "commands",
+          "ar": "أوامر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَماندز",
+          "note": "تعليمات نصية تُرسل للنظام لتنفيذ عملية محدّدة.",
+          "arMatch": "الأوامر"
+        }
+      ]
+    },
+    {
+      "en": "like SET followed by a key and value to create data,",
+      "ar": "مثل الأمر «SET» متبوعاً بمفتاح وقيمة لإنشاء البيانات،",
+      "note": "الأمران «SET» و«GET» هما أبسط عمليتين في «Redis».",
+      "start": 60.8,
+      "end": 64.56,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "SET",
+          "ar": "أمر SET",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَت",
+          "note": "أمر أساسي في قاعدة بيانات ريديس يُستخدم لتخزين أو إنشاء قيمة مرتبطة بمفتاح معين."
+        },
+        {
+          "en": "followed",
+          "ar": "متبوعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولود",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "key",
+          "ar": "مفتاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤاليو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "then GET followed by a key to read data.",
+      "ar": "ثم الأمر «GET» متبوعاً بمفتاح لقراءة البيانات.",
+      "note": "",
+      "start": 64.56,
+      "end": 67.44,
+      "words": [
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "GET",
+          "ar": "أمر GET",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِت",
+          "note": "أمر أساسي في قاعدة بيانات ريديس يُستخدم لقراءة واسترجاع القيمة المخزنة لمفتاح معين."
+        },
+        {
+          "en": "followed",
+          "ar": "متبوعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولود",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "key",
+          "ar": "مفتاح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيد",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Historically, Redis has been described as a key-value store,",
+      "ar": "تاريخياً، وُصفت «Redis» بأنها مخزن مفتاح وقيمة،",
+      "note": "«key-value store» قاعدة تخزّن كل قيمة مربوطة بمفتاح فريد.",
+      "start": 67.44,
+      "end": 70.56,
+      "words": [
+        {
+          "en": "Historically",
+          "ar": "تاريخياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِستورِكلي",
+          "note": ""
+        },
+        {
+          "en": "Redis",
+          "ar": "ريديس (Redis)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس",
+          "note": "نظام قاعدة بيانات مفتوح المصدر يعمل في الذاكرة العشوائية (In-memory) ويتميز بسرعته الفائقة."
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "كونها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "described",
+          "ar": "وُصفت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِسكرايبد",
+          "note": "تمّ تصنيفها أو التعبير عن طبيعتها بمصطلح معيّن.",
+          "arMatch": "وُصفت"
+        },
+        {
+          "en": "as",
+          "ar": "بأنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "key-value store",
+          "ar": "مخزن مفتاح وقيمة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كي ڤاليو ستور",
+          "note": "نموذج بسيط يربط كل قيمة بيانات بمفتاح فريد لاسترجاعها بسرعة.",
+          "arMatch": "مخزن مفتاح وقيمة"
+        }
+      ]
+    },
+    {
+      "en": "and is often used as a cache",
+      "ar": "وغالباً تُستخدم ذاكرة تخزين مؤقت",
+      "note": "",
+      "start": 70.56,
+      "end": 72.24,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوفِن",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُوزد",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "cache",
+          "ar": "ذاكرة تخزين مؤقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كاش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to make relational databases faster at scale.",
+      "ar": "لتسريع قواعد البيانات العلائقية عند التوسّع.",
+      "note": "«at scale» تعني عند تضخّم عدد المستخدمين وحجم البيانات.",
+      "start": 72.24,
+      "end": 74.96,
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "make",
+          "ar": "تسريع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيك",
+          "note": ""
+        },
+        {
+          "en": "relational databases",
+          "ar": "قواعد البيانات العلائقية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رِلَيشَنَل دَيتَبَيسِز",
+          "note": "قواعد بيانات تنظّم المعلومات داخل جداول مترابطة."
+        },
+        {
+          "en": "faster",
+          "ar": "أسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاستَر",
+          "note": ""
+        },
+        {
+          "en": "at scale",
+          "ar": "عند التوسّع",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أَت سكيل",
+          "note": "تعبير تقني يصف أداء النظام عندما يكبر حجم الاستخدام والبيانات.",
+          "arMatch": "عند التوسّع"
+        }
+      ]
+    },
+    {
+      "en": "But here's where your mind is about to be blown.",
+      "ar": "لكن هنا ستندهش تماماً مما ستسمعه.",
+      "note": "«mind is about to be blown» تعبير مجازي يعني الإبهار الشديد.",
+      "start": 74.96,
+      "end": 77.04,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "here's",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيرز",
+          "note": ""
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَير",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "خاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "mind",
+          "ar": "ذهنك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايند",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "about to",
+          "ar": "على وشك",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَباوت تُو",
+          "note": "عبارة تدلّ على أن حدثاً ما سيقع بعد لحظات قليلة."
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "blown",
+          "ar": "ستندهش تماماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بلون",
+          "note": "جزء من التعبير المجازي الذي يعبّر عن الدهشة والإعجاب الكبيرين.",
+          "arMatch": "ستندهش تماماً"
+        }
+      ]
+    },
+    {
+      "en": "Redis is perfectly suitable as a primary database",
+      "ar": "«Redis» مناسبة تماماً لتكون قاعدة بيانات رئيسية",
+      "note": "",
+      "start": 77.04,
+      "end": 79.92,
+      "words": [
+        {
+          "en": "Redis",
+          "ar": "ريديس (Redis)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس",
+          "note": "نظام قاعدة بيانات مفتوح المصدر يعمل في الذاكرة العشوائية (In-memory) ويتميز بسرعته الفائقة."
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "perfectly",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِرفَكتلي",
+          "note": ""
+        },
+        {
+          "en": "suitable",
+          "ar": "مناسبة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سوتَبَل",
+          "note": "ملائمة وقادرة على أداء الغرض المطلوب بكفاءة.",
+          "arMatch": "مناسبة"
+        },
+        {
+          "en": "as",
+          "ar": "كذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "primary",
+          "ar": "رئيسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برايمَري",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and can dramatically reduce complexity,",
+      "ar": "ويمكنها تقليل التعقيد بشكل كبير،",
+      "note": "",
+      "start": 79.92,
+      "end": 81.92,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "dramatically",
+          "ar": "بشكل كبير",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "درَماتِكلي",
+          "note": "ظرف يعبّر عن تغيير واسع وملموس في الأداء أو التعقيد.",
+          "arMatch": "بشكل كبير"
+        },
+        {
+          "en": "reduce",
+          "ar": "تقليل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِديوس",
+          "note": ""
+        },
+        {
+          "en": "complexity",
+          "ar": "التعقيد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبلَكسَتي",
+          "note": "صعوبة تصميم النظام وصيانته بسبب كثرة الطبقات والمكوّنات.",
+          "arMatch": "التعقيد"
+        }
+      ]
+    },
+    {
+      "en": "because making things go fast at scale",
+      "ar": "لأن جعل الأنظمة تعمل بسرعة عند التوسّع",
+      "note": "",
+      "start": 81.92,
+      "end": 83.76,
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "making",
+          "ar": "جعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "الأنظمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "go",
+          "ar": "تعمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گو",
+          "note": ""
+        },
+        {
+          "en": "fast",
+          "ar": "بسرعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاست",
+          "note": ""
+        },
+        {
+          "en": "at scale",
+          "ar": "عند التوسّع",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَت سكيل",
+          "note": "تعبير تقني يقصد به العمل تحت ضغط وحجم بيانات كبيرين."
+        }
+      ]
+    },
+    {
+      "en": "is the primary cause of complexity in the first place.",
+      "ar": "هو السبب الرئيسي للتعقيد منذ البداية.",
+      "note": "«in the first place» تعبير شائع يعني «منذ البداية» أو «أصلاً».",
+      "start": 83.76,
+      "end": 86.4,
+      "words": [
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "primary",
+          "ar": "رئيسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برايمَري",
+          "note": ""
+        },
+        {
+          "en": "cause",
+          "ar": "سبب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "complexity",
+          "ar": "التعقيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبلَكسَتي",
+          "note": ""
+        },
+        {
+          "en": "in the first place",
+          "ar": "منذ البداية",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "إِن ذَ فِيرست بلَيس",
+          "note": "تعبير مجازي يوضّح أصل المشكلة أو السبب الأساسي لوقوعها.",
+          "arMatch": "منذ البداية"
+        }
+      ]
+    },
+    {
+      "en": "With Redis, your database is already fast,",
+      "ar": "مع «Redis»، قاعدة بياناتك سريعة مسبقاً،",
+      "note": "",
+      "start": 86.4,
+      "end": 89.04,
+      "words": [
+        {
+          "en": "With",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "Redis",
+          "ar": "ريديس (Redis)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس",
+          "note": "نظام قاعدة بيانات مفتوح المصدر يعمل في الذاكرة العشوائية (In-memory) ويتميز بسرعته الفائقة."
+        },
+        {
+          "en": "your",
+          "ar": "خاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "already",
+          "ar": "مسبقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولرَدي",
+          "note": ""
+        },
+        {
+          "en": "fast",
+          "ar": "سريعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فاست",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "no need for a complex caching layer.",
+      "ar": "فلا حاجة لطبقة تخزين مؤقت معقّدة.",
+      "note": "",
+      "start": 89.04,
+      "end": 91.36,
+      "words": [
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "need",
+          "ar": "حاجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيد",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلَكس",
+          "note": ""
+        },
+        {
+          "en": "caching layer",
+          "ar": "طبقة تخزين مؤقت",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كاشِنگ لَايَر",
+          "note": "طبقة وسيطة تحفظ البيانات المتكرّرة لتخفيف الضغط عن القاعدة الأساسية.",
+          "arMatch": "طبقة تخزين مؤقت"
+        }
+      ]
+    },
+    {
+      "en": "But you might be wondering, how do I model complex relationships?",
+      "ar": "لكنك ربما تتساءل: كيف أنمذج العلاقات المعقّدة؟",
+      "note": "",
+      "start": 91.36,
+      "end": 94.48,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "ربما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "wondering",
+          "ar": "تتساءل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَندَرِنگ",
+          "note": ""
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاو",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "تفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دُو",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "أنمذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودَل",
+          "note": ""
+        },
+        {
+          "en": "complex",
+          "ar": "معقّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كومبلَكس",
+          "note": ""
+        },
+        {
+          "en": "relationships",
+          "ar": "العلاقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلَيشَنشِبس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Today, Redis is what you would call a multi-model database,",
+      "ar": "اليوم، تُعدّ «Redis» ما يمكن تسميته قاعدة بيانات متعددة النماذج،",
+      "note": "",
+      "start": 94.48,
+      "end": 97.52,
+      "words": [
+        {
+          "en": "Today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُدَاي",
+          "note": ""
+        },
+        {
+          "en": "Redis",
+          "ar": "ريديس (Redis)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس",
+          "note": "نظام قاعدة بيانات مفتوح المصدر يعمل في الذاكرة العشوائية (In-memory) ويتميز بسرعته الفائقة."
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "ستفعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُود",
+          "note": ""
+        },
+        {
+          "en": "call",
+          "ar": "تسميته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كول",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "multi-model",
+          "ar": "متعددة النماذج",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَلتي مودَل",
+          "note": "نظام يدعم أنماطاً عدّة من قواعد البيانات في بيئة واحدة."
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "supporting a variety of different database paradigms with add-on modules",
+      "ar": "تدعم تشكيلة من أنماط قواعد البيانات المختلفة عبر وحدات إضافية",
+      "note": "«add-on modules» إضافات تُفعّل لإضافة قدرات جديدة عند الحاجة.",
+      "start": 97.52,
+      "end": 101.04,
+      "words": [
+        {
+          "en": "supporting",
+          "ar": "تدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورتِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "variety",
+          "ar": "تشكيلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَرايَتي",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "paradigms",
+          "ar": "أنماط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بارَدايمز",
+          "note": "أساليب ومناهج مختلفة لتنظيم البيانات وتمثيلها في قواعد البيانات.",
+          "arMatch": "أنماط"
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "add-on modules",
+          "ar": "وحدات إضافية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَد أون موديولز",
+          "note": "مكوّنات اختيارية تُضاف إلى «Redis» لتوسيع ميزاتها حسب المشروع.",
+          "arMatch": "وحدات إضافية"
+        }
+      ]
+    },
+    {
+      "en": "that you can opt into as needed.",
+      "ar": "يمكنك تفعيلها عند الحاجة إليها.",
+      "note": "«opt into» فعل مركّب يعني اختيار الانضمام أو التفعيل طوعاً.",
+      "start": 101.04,
+      "end": 102.88,
+      "words": [
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "opt into",
+          "ar": "تفعيلها",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبت إِنتُو",
+          "note": "فعل مركّب يعني اختيار استخدام ميزة أو خدمة اختيارية.",
+          "arMatch": "تفعيلها"
+        },
+        {
+          "en": "as needed",
+          "ar": "عند الحاجة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَز نيدِد",
+          "note": "تعبير يبيّن أن التفعيل يتم فقط متى استدعت المتطلبات ذلك."
+        }
+      ]
+    },
+    {
+      "en": "If your data contains relationships, bring in RedisGraph and query it with Cypher,",
+      "ar": "إذا احتوت بياناتك على علاقات، فأضف «RedisGraph» واستعلم عنها بلغة «Cypher»،",
+      "note": "",
+      "start": 102.88,
+      "end": 107.12,
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "خاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "contains",
+          "ar": "احتوت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَينز",
+          "note": ""
+        },
+        {
+          "en": "relationships",
+          "ar": "علاقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلَيشَنشِبس",
+          "note": ""
+        },
+        {
+          "en": "bring in",
+          "ar": "أضف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برِنگ إِن",
+          "note": "فعل مركّب شائع يعني إدخال أداة أو عنصر جديد إلى الحل."
+        },
+        {
+          "en": "RedisGraph",
+          "ar": "ريديس غراف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس گراف",
+          "note": "وحدة إضافية في ريديس كانت مخصصة لتمثيل والاستعلام عن قواعد البيانات البيانية (العلاقات) بكفاءة عالية."
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "query",
+          "ar": "تستعلم عنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كويري",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "عنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "Cypher",
+          "ar": "سايفر (Cypher)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سايفَر",
+          "note": "لغة استعلام تصريحية مخصصة للتعامل مع قواعد البيانات البيانية واسترجاع العلاقات بين العقد."
+        }
+      ]
+    },
+    {
+      "en": "or use the JSON module to structure your data as a hierarchy,",
+      "ar": "أو استخدم وحدة «JSON» لتنظيم بياناتك في تسلسل هرمي،",
+      "note": "",
+      "start": 107.12,
+      "end": 110.8,
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "JSON",
+          "ar": "جيسون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَيسون",
+          "note": "صيغة نصية خفيفة ومنظمة لتبادل البيانات وتخزينها بين الأنظمة وتطبيقات الويب."
+        },
+        {
+          "en": "module",
+          "ar": "وحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موديول",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "structure",
+          "ar": "تنظيم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سترَكتشَر",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "خاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hierarchy",
+          "ar": "تسلسل هرمي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هايَراركي",
+          "note": "تنظيم البيانات على شكل مستويات متداخلة تشبه الشجرة.",
+          "arMatch": "تسلسل هرمي"
+        }
+      ]
+    },
+    {
+      "en": "just like a document-oriented database.",
+      "ar": "تماماً مثل قاعدة بيانات موجهة للمستندات.",
+      "note": "«document-oriented» تخزّن البيانات كمستندات مثل «JSON» لا كجداول.",
+      "start": 110.8,
+      "end": 112.96,
+      "words": [
+        {
+          "en": "just like",
+          "ar": "تماماً مثل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "جَست لايك",
+          "note": "عبارة تشبيه لتقريب فكرة جديدة من نموذج مألوف."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "document-oriented",
+          "ar": "موجهة للمستندات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دوكيومَنت أورِيَنتِد",
+          "note": "نوع من قواعد البيانات يخزّن السجلات في هيئة مستندات مرنة.",
+          "arMatch": "موجهة للمستندات"
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Then use the search module to turn your database",
+      "ar": "ثم استخدم وحدة البحث لتحويل قاعدة بياناتك",
+      "note": "",
+      "start": 112.96,
+      "end": 115.2,
+      "words": [
+        {
+          "en": "Then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "search",
+          "ar": "البحث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِيرتش",
+          "note": ""
+        },
+        {
+          "en": "module",
+          "ar": "وحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موديول",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "turn",
+          "ar": "تحويل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيرن",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "خاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "into a full-text search engine.",
+      "ar": "إلى محرّك بحث نصي كامل.",
+      "note": "«full-text search» يبحث داخل كامل محتوى النصوص.",
+      "start": 115.2,
+      "end": 116.72,
+      "words": [
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتُو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "full-text search engine",
+          "ar": "محرّك بحث نصي كامل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فُل تَكست سِيرتش إِنجِن",
+          "note": "نظام يبحث بسرعة داخل النصوص الكاملة للمستندات والسجلات.",
+          "arMatch": "محرّك بحث نصي كامل"
+        }
+      ]
+    },
+    {
+      "en": "And it even has modules for AI workloads, time series data, and more.",
+      "ar": "وحتى إنها تمتلك وحدات لأحمال الذكاء الاصطناعي وبيانات السلاسل الزمنية وغيرها.",
+      "note": "",
+      "start": 116.72,
+      "end": 120.72,
+      "words": [
+        {
+          "en": "And",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤِن",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "modules",
+          "ar": "وحدات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موديولز",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "AI",
+          "ar": "الذكاء الاصطناعي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَي آي",
+          "note": ""
+        },
+        {
+          "en": "workloads",
+          "ar": "أحمال عمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وُوركلودز",
+          "note": ""
+        },
+        {
+          "en": "time series data",
+          "ar": "بيانات السلاسل الزمنية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تايم سيريز دَيتَ",
+          "note": "بيانات تُسجَّل بترتيب زمني متسلسل كالقراءات والمؤشرات الدورية.",
+          "arMatch": "بيانات السلاسل الزمنية"
+        },
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "غيرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The quickest way to get started",
+      "ar": "أسرع طريقة للبدء",
+      "note": "",
+      "start": 120.72,
+      "end": 121.92,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "quickest",
+          "ar": "الأسرع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوِكِست",
+          "note": ""
+        },
+        {
+          "en": "way",
+          "ar": "طريقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَاي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "get started",
+          "ar": "البدء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گِت ستارتِد",
+          "note": "عبارة شائعة جداً تعني الشروع في استخدام أداة أو مشروع جديد."
+        }
+      ]
+    },
+    {
+      "en": "is the free tier on Redis Enterprise Cloud.",
+      "ar": "هي الباقة المجانية في «Redis Enterprise Cloud».",
+      "note": "",
+      "start": 121.92,
+      "end": 124.56,
+      "words": [
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "free tier",
+          "ar": "الباقة المجانية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فري تير",
+          "note": "مستوى استخدام مجاني توفّره الخدمات السحابية للتجربة والمشاريع الصغيرة.",
+          "arMatch": "الباقة المجانية"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "Redis Enterprise Cloud",
+          "ar": "«Redis Enterprise Cloud»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رَيدِس إِنتَربرايز كلاود",
+          "note": "المنصة السحابية المُدارة لتشغيل قواعد بيانات «Redis» عبر الإنترنت."
+        }
+      ]
+    },
+    {
+      "en": "That'll give you a free database to play around with,",
+      "ar": "وهذا سيمنحك قاعدة بيانات مجانية لتجربتها بحرية،",
+      "note": "«play around with» فعل مركّب يعني التجربة والاستكشاف العملي.",
+      "start": 124.56,
+      "end": 126.72,
+      "words": [
+        {
+          "en": "That'll",
+          "ar": "هذا سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذاتِل",
+          "note": ""
+        },
+        {
+          "en": "give",
+          "ar": "تمنحك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤ",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "free",
+          "ar": "مجانية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فري",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "play around with",
+          "ar": "لتجربتها بحرية",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "بلَاي أَراوند وِذ",
+          "note": "تعبير غير رسمي يعني استكشاف أداة أو ميزة وتجربتها دون ضغوط.",
+          "arMatch": "لتجربتها بحرية"
+        }
+      ]
+    },
+    {
+      "en": "and you can attach one extra module to it.",
+      "ar": "ويمكنك إرفاق وحدة إضافية واحدة بها.",
+      "note": "",
+      "start": 126.72,
+      "end": 128.8,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "attach",
+          "ar": "إرفاق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَتاتش",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "extra",
+          "ar": "إضافية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكسترَ",
+          "note": ""
+        },
+        {
+          "en": "module",
+          "ar": "وحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موديول",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Then you can connect to it with the Redis CLI,",
+      "ar": "بعدها يمكنك الاتصال بها عبر «Redis CLI»،",
+      "note": "",
+      "start": 128.8,
+      "end": 130.96,
+      "words": [
+        {
+          "en": "Then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "الاتصال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنَكت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Redis CLI",
+          "ar": "«Redis CLI»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رَيدِس سي إِل آي",
+          "note": "واجهة سطر الأوامر الرسمية للتفاعل المباشر مع قاعدة بيانات «Redis».",
+          "arMatch": "«Redis CLI»"
+        }
+      ]
+    },
+    {
+      "en": "or with the RedisInsight tool,",
+      "ar": "أو عبر أداة «RedisInsight»،",
+      "note": "",
+      "start": 130.96,
+      "end": 132.48,
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "RedisInsight",
+          "ar": "ريديس إنسايت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيدِس إِنسايت",
+          "note": "أداة بصرية رسمية من ريديس تساعد المطورين على استعراض البيانات ومراقبة الأداء وتحليل الاستعلامات."
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which contains an interactive dashboard to manage your data.",
+      "ar": "التي تحتوي على لوحة تحكم تفاعلية لإدارة بياناتك.",
+      "note": "",
+      "start": 132.48,
+      "end": 135.68,
+      "words": [
+        {
+          "en": "which",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "contains",
+          "ar": "تحتوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَينز",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "interactive",
+          "ar": "تفاعلية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرآكتِڤ",
+          "note": "واجهة تتيح للمستخدم استعراض البيانات والتحكم بها مباشرة.",
+          "arMatch": "تفاعلية"
+        },
+        {
+          "en": "dashboard",
+          "ar": "لوحة تحكم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "داشبورد",
+          "note": "شاشة تجمع المؤشرات والأدوات لإدارة النظام ومراقبته.",
+          "arMatch": "لوحة تحكم"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تُو",
+          "note": ""
+        },
+        {
+          "en": "manage",
+          "ar": "لإدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِج",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "خاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يُور",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَ",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

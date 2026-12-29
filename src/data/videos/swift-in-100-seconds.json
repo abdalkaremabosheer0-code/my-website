@@ -1,0 +1,3636 @@
+{
+  "id": "swift-in-100-seconds",
+  "order": 418,
+  "ytId": "nAchMctX4YA",
+  "title": "Swift in 100 Seconds",
+  "titleAr": "لغة «Swift» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:14",
+  "durationSec": 134,
+  "description": "يشرح هذا الدرس السريع من قناة «Fireship» لغة «Swift» التي طوّرتها «Apple»، مستعرضاً مزاياها مثل أمان الذاكرة واستنتاج الأنواع والأنواع الاختيارية وبناء الدوال والأنماط الكائنية.",
+  "summaryAr": "يقدّم الدرس نظرة شاملة ومركّزة على لغة «Swift» بدءاً من إطلاقها عام 2014 وبنيتها فوق «LLVM»، وصولاً إلى المتغيّرات «var» و«let» والدوال «func» والأنواع الاختيارية والتسلسل الاختياري.",
+  "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "التعرّف على نشأة لغة «Swift» ودورها بوصفها خلفاً حديثاً للغة «Objective-C»",
+    "فهم مزايا أمان الذاكرة واستنتاج الأنواع والعدّ المرجعي التلقائي في «Swift»",
+    "التمييز بين «var» للمتغيّرات القابلة للتغيير و«let» للثوابت غير القابلة للتغيير",
+    "إتقان مفاهيم «optional type» و«optional chaining» والتعامل الآمن مع قيم «nil»",
+    "تطبيق صياغة الدوال باستخدام «func» والفرق بين المعاملات المسمّاة والوسائط الموضعية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "walled garden",
+      "ar": "المنظومة المغلقة",
+      "note": "تعبير مجازي يصف بيئة تقنية مغلقة تتحكّم فيها الشركة بنظامها وتطبيقاتها."
+    },
+    {
+      "en": "memory safety",
+      "ar": "أمان الذاكرة",
+      "note": "ميزة تمنع كتابة شيفرة قد تتسبّب بأخطاء أو ثغرات في الذاكرة."
+    },
+    {
+      "en": "type inference",
+      "ar": "استنتاج الأنواع",
+      "note": "قدرة المترجم على معرفة نوع المتغيّر تلقائياً من القيمة المُعطاة له."
+    },
+    {
+      "en": "machine code",
+      "ar": "شيفرة آلة",
+      "note": "التعليمات المنخفضة المستوى التي ينفّذها معالج الحاسوب مباشرة."
+    },
+    {
+      "en": "optional type",
+      "ar": "نوع اختياري",
+      "note": "نوع في «Swift» يُكتب مع علامة «?» ليسمح باحتواء قيمة أو «nil»."
+    },
+    {
+      "en": "optional chaining",
+      "ar": "التسلسل الاختياري",
+      "note": "آلية آمنة للوصول إلى خصائص ودوال القيم الاختيارية دون انهيار البرنامج."
+    },
+    {
+      "en": "named parameters",
+      "ar": "معاملات مسمّاة",
+      "note": "معاملات يُشترط ذكر أسمائها عند استدعاء الدالة لزيادة وضوح الشيفرة."
+    },
+    {
+      "en": "positional arguments",
+      "ar": "وسائط موضعية",
+      "note": "وسائط تُمرَّر للدالة اعتماداً على ترتيبها فقط باستخدام «_» قبل الاسم."
+    }
+  ],
+  "connected": [
+    {
+      "written": "inside of",
+      "spoken": "in-sai-dəv",
+      "ar": "تخفيف «of» ووصلها بسرعة بنهاية «inside» في الكلام السريع.",
+      "phonetic": "إِنسَيدَڤ"
+    },
+    {
+      "written": "on top of",
+      "spoken": "awn tah-pəv",
+      "ar": "دمج الكلمات الثلاث في إيقاع واحد مع تخفيف «of».",
+      "phonetic": "أون تابَڤ"
+    },
+    {
+      "written": "by default",
+      "spoken": "bai dɪ-fawlt",
+      "ar": "ربط «by» بكلمة «default» سريعاً مع نبر واضح على المقطع الثاني.",
+      "phonetic": "باي دِفولت"
+    },
+    {
+      "written": "on the other hand",
+      "spoken": "awn thee ə-thər hand",
+      "ar": "نطق «the» بصوت «thee» قبل علّة «other» مع وصل العبارة كاملة.",
+      "phonetic": "أون ذي أَذَر هَاند"
+    },
+    {
+      "written": "pull up the",
+      "spoken": "pʊ-ləp thə",
+      "ar": "وصل «pull» و«up» ثم تخفيف «the» بسلاسة في النطق المتّصل.",
+      "phonetic": "بُلَب ذَ"
+    }
+  ],
+  "tags": [
+    "swift",
+    "apple",
+    "ios",
+    "programming",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Swift, a multi-paradigm compiled language created by Apple,",
+      "ar": "«Swift»، لغة مترجمة متعدّدة الأنماط أنشأتها شركة «Apple»،",
+      "note": "«multi-paradigm» تصف لغة تدعم عدّة أنماط برمجية.",
+      "start": 0.24,
+      "end": 3.84,
+      "words": [
+        {
+          "en": "Swift",
+          "ar": "سويفت (Swift)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوِفت",
+          "note": "لغة برمجة حديثة وسريعة طورتها شركة أبل لبناء التطبيقات لأنظمة التشغيل الخاصة بها."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "multi-paradigm",
+          "ar": "متعدّدة الأنماط",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَلتي بَارَدايم",
+          "note": "لغة تدعم أكثر من أسلوب برمجة مثل الكائني والوظيفي.",
+          "arMatch": "متعدّدة الأنماط"
+        },
+        {
+          "en": "compiled",
+          "ar": "مترجمة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبايلد",
+          "note": "لغة تُحوَّل شيفرتها إلى تعليمات آلة قبل تشغيل البرنامج.",
+          "arMatch": "مترجمة"
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَنگوِج",
+          "note": ""
+        },
+        {
+          "en": "created",
+          "ar": "أنشأتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِد",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "Apple",
+          "ar": "أبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبَل",
+          "note": "شركة تقنية أمريكية كبرى معروفة بتطوير هواتف آيفون وحواسيب ماك وأنظمة التشغيل الخاصة بها."
+        }
+      ]
+    },
+    {
+      "en": "famous for building apps that grow inside of Apple's walled garden.",
+      "ar": "مشهورة ببناء التطبيقات التي تنمو داخل المنظومة المغلقة لشركة «Apple».",
+      "note": "«walled garden» مجاز شائع لوصف منظومة «Apple» المغلقة.",
+      "start": 3.84,
+      "end": 7.12,
+      "words": [
+        {
+          "en": "famous for",
+          "ar": "معروفة لأجل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فَيمَس فور",
+          "note": "تعبير شائع يُستخدم لذكر أبرز ما يُعرف به شخص أو تقنية."
+        },
+        {
+          "en": "building",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلدِنگ",
+          "note": ""
+        },
+        {
+          "en": "apps",
+          "ar": "التطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "grow",
+          "ar": "تنمو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرو",
+          "note": ""
+        },
+        {
+          "en": "inside of",
+          "ar": "داخل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِنسايد أَڤ",
+          "note": "تعبير مكاني يعني في داخل حدود نظام أو مكان معيّن."
+        },
+        {
+          "en": "Apple's",
+          "ar": "أبل (للملكية)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبَلز",
+          "note": "صيغة الملكية لشركة أبل التقنية، وتشير هنا إلى منظومتها المغلقة من الأجهزة والتطبيقات."
+        },
+        {
+          "en": "walled garden",
+          "ar": "المنظومة المغلقة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وولد گاردِن",
+          "note": "تعبير مجازي يصف بيئة تقنية مغلقة تتحكّم فيها الشركة بكل تطبيقاتها.",
+          "arMatch": "المنظومة المغلقة"
+        }
+      ]
+    },
+    {
+      "en": "It was first introduced in 2014",
+      "ar": "قُدّمت لأول مرة عام 2014",
+      "note": "",
+      "start": 7.12,
+      "end": 9.12,
+      "words": [
+        {
+          "en": "It",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "لأول مرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فِرست",
+          "note": ""
+        },
+        {
+          "en": "introduced",
+          "ar": "قُدّمت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنترَدوست",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في عام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "2014",
+          "ar": "2014",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو ثاوزِند فورتين",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "at the Worldwide Developers Conference,",
+      "ar": "في مؤتمر المطوّرين العالمي «Worldwide Developers Conference»،",
+      "note": "",
+      "start": 9.12,
+      "end": 10.88,
+      "words": [
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Worldwide Developers Conference",
+          "ar": "مؤتمر المطوّرين العالمي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وِرلدوايد دِڤِلَبَرز كونفرِنس",
+          "note": "المؤتمر السنوي الذي تعقد فيه شركة «Apple» إطلاق أحدث تقنياتها للمطوّرين.",
+          "arMatch": "مؤتمر المطوّرين العالمي"
+        }
+      ]
+    },
+    {
+      "en": "and was designed as a modern successor to Objective-C,",
+      "ar": "وصُمّمت بوصفها خلفاً حديثاً للغة «Objective-C»،",
+      "note": "",
+      "start": 10.88,
+      "end": 14,
+      "words": [
+        {
+          "en": "and",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "designed",
+          "ar": "صُمّمت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِزايند",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "modern",
+          "ar": "حديثاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِرن",
+          "note": ""
+        },
+        {
+          "en": "successor",
+          "ar": "خلفاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَكسِسَر",
+          "note": "اللغة أو النسخة الأحدث التي تحلّ محلّ سابقتها.",
+          "arMatch": "خلفاً"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "Objective-C",
+          "ar": "أوبجكتيف سي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتِڤ سي",
+          "note": "لغة برمجة كائنية التوجه كانت اللغة الأساسية لتطوير تطبيقات أبل قبل ظهور لغة سويفت."
+        }
+      ]
+    },
+    {
+      "en": "the original Apple platform language",
+      "ar": "اللغة الأصلية لمنصّة «Apple»",
+      "note": "",
+      "start": 14,
+      "end": 15.76,
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "original",
+          "ar": "الأصلية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَرِجِنَل",
+          "note": ""
+        },
+        {
+          "en": "Apple",
+          "ar": "أبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبَل",
+          "note": "شركة تقنية أمريكية كبرى معروفة بتطوير هواتف آيفون وحواسيب ماك وأنظمة التشغيل الخاصة بها."
+        },
+        {
+          "en": "platform",
+          "ar": "منصّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَاتفورم",
+          "note": ""
+        },
+        {
+          "en": "language",
+          "ar": "اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَنگوِج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that had been in use since the 1980s.",
+      "ar": "التي كانت قيد الاستخدام منذ الثمانينيات.",
+      "note": "",
+      "start": 15.76,
+      "end": 17.76,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "had",
+          "ar": "كانت قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاد",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "أصبحت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "in use",
+          "ar": "قيد الاستخدام",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن يوس",
+          "note": "تعبير شائع يعني أنها مستعملة ومتداولة فعلياً."
+        },
+        {
+          "en": "since",
+          "ar": "منذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "1980s",
+          "ar": "الثمانينيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين إَيتيز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Swift interops with Objective-C,",
+      "ar": "تتكامل «Swift» مع «Objective-C»،",
+      "note": "«interops» اختصار تقني لفعل «interoperates».",
+      "start": 17.76,
+      "end": 19.6,
+      "words": [
+        {
+          "en": "Swift",
+          "ar": "سويفت (Swift)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوِفت",
+          "note": "لغة برمجة حديثة وسريعة طورتها شركة أبل لبناء التطبيقات لأنظمة التشغيل الخاصة بها."
+        },
+        {
+          "en": "interops",
+          "ar": "تتكامل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرآبس",
+          "note": "فعل تقني مختصر يعني التوافق والتشغيل البيني مع لغة أخرى.",
+          "arMatch": "تتكامل"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "Objective-C",
+          "ar": "أوبجكتيف سي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتِڤ سي",
+          "note": "لغة برمجة كائنية التوجه كانت اللغة الأساسية لتطوير تطبيقات أبل قبل ظهور لغة سويفت."
+        }
+      ]
+    },
+    {
+      "en": "but provides a shorter, more readable syntax",
+      "ar": "لكنها توفّر صياغة أقصر وأكثر قابلية للقراءة",
+      "note": "",
+      "start": 19.6,
+      "end": 22,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "provides",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤَايدز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "shorter",
+          "ar": "أقصر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شورتَر",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "readable",
+          "ar": "قابلية للقراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريدَبَل",
+          "note": ""
+        },
+        {
+          "en": "syntax",
+          "ar": "صياغة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِنتَاكس",
+          "note": "قواعد كتابة الأوامر والعبارات في لغة البرمجة.",
+          "arMatch": "صياغة"
+        }
+      ]
+    },
+    {
+      "en": "and features like memory safety and type inference",
+      "ar": "ومزايا مثل أمان الذاكرة واستنتاج الأنواع",
+      "note": "",
+      "start": 22,
+      "end": 24.72,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "features",
+          "ar": "مزايا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيتشَرز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "memory safety",
+          "ar": "أمان الذاكرة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِمَري سَيفِتي",
+          "note": "حماية البرامج من الأخطاء والثغرات الناتجة عن سوء استخدام الذاكرة.",
+          "arMatch": "أمان الذاكرة"
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "type inference",
+          "ar": "استنتاج الأنواع",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تايب إِنفرِنس",
+          "note": "قدرة المترجم على تحديد نوع المتغيّر تلقائياً من قيمته.",
+          "arMatch": "استنتاج الأنواع"
+        }
+      ]
+    },
+    {
+      "en": "to improve developer productivity.",
+      "ar": "لتحسين إنتاجية المطوّرين.",
+      "note": "",
+      "start": 24.72,
+      "end": 26.48,
+      "words": [
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "improve",
+          "ar": "تحسين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِمبروڤ",
+          "note": ""
+        },
+        {
+          "en": "developer productivity",
+          "ar": "إنتاجية المطوّرين",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دِڤِلَبَر برودَكتِڤِتي",
+          "note": "مقدار الكفاءة والسرعة التي ينجز بها المبرمجون عملهم البرمجي.",
+          "arMatch": "إنتاجية المطوّرين"
+        }
+      ]
+    },
+    {
+      "en": "Today, it's used to build mobile apps on iOS,",
+      "ar": "اليوم، تُستخدم لبناء تطبيقات الهواتف على «iOS»،",
+      "note": "",
+      "start": 26.48,
+      "end": 29.04,
+      "words": [
+        {
+          "en": "Today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَدَيه",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "mobile apps",
+          "ar": "تطبيقات الهواتف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "موبَل آبس",
+          "note": "البرامج المخصّصة للعمل على الهواتف الذكية."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "iOS",
+          "ar": "آي أو إس (iOS)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي أو إِس",
+          "note": "نظام التشغيل الذي طورته شركة أبل لتشغيل هواتف آيفون والأجهزة المحمولة المرتبطة بها."
+        }
+      ]
+    },
+    {
+      "en": "desktop apps on macOS, wearable apps for watchOS,",
+      "ar": "وتطبيقات سطح المكتب على «macOS»، وتطبيقات الأجهزة القابلة للارتداء لنظام «watchOS»،",
+      "note": "",
+      "start": 29.04,
+      "end": 32.04,
+      "words": [
+        {
+          "en": "desktop apps",
+          "ar": "تطبيقات سطح المكتب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دِسكتاب آبس",
+          "note": "البرامج المصمّمة للحواسيب المكتبية والمحمولة."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "macOS",
+          "ar": "ماك أو إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَاك أو إِس",
+          "note": "نظام التشغيل الرسمي لأجهزة حواسيب ماك التي تطورها شركة أبل."
+        },
+        {
+          "en": "wearable apps",
+          "ar": "تطبيقات الأجهزة القابلة للارتداء",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وِيرَبَل آبس",
+          "note": "البرامج المخصّصة للساعات الذكية والأجهزة الملبوسة.",
+          "arMatch": "تطبيقات الأجهزة القابلة للارتداء"
+        },
+        {
+          "en": "for",
+          "ar": "لنظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "watchOS",
+          "ar": "ووتش أو إس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ووتش أو إِس",
+          "note": "نظام التشغيل الذي طورته شركة أبل لساعاتها الذكية (Apple Watch)."
+        }
+      ]
+    },
+    {
+      "en": "but is also open source, which means it can be used",
+      "ar": "لكنها أيضاً مفتوحة المصدر، مما يعني أنه يمكن استخدامها",
+      "note": "«open source» تعني أن الشيفرة متاحة للعموم.",
+      "start": 32.48,
+      "end": 34.96,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "open source",
+          "ar": "مفتوحة المصدر",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبِن سورس",
+          "note": "برمجيات شيفرتها المصدرية متاحة للجميع للاطّلاع والتطوير.",
+          "arMatch": "مفتوحة المصدر"
+        },
+        {
+          "en": "which means",
+          "ar": "مما يعني",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "وِتش مينز",
+          "note": "عبارة توضيحية تقدّم الأثر المترتّب على الفكرة السابقة."
+        },
+        {
+          "en": "it",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to build software outside of Apple platforms.",
+      "ar": "لبناء برمجيات خارج منصّات «Apple».",
+      "note": "",
+      "start": 34.96,
+      "end": 37.36,
+      "words": [
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "software",
+          "ar": "برمجيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوفتوِير",
+          "note": ""
+        },
+        {
+          "en": "outside of",
+          "ar": "خارج",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "آوتسايد أَڤ",
+          "note": "تعبير مكاني يعني خارج نطاق أو حدود شيء ما."
+        },
+        {
+          "en": "Apple",
+          "ar": "أبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آبَل",
+          "note": "شركة تقنية أمريكية كبرى معروفة بتطوير هواتف آيفون وحواسيب ماك وأنظمة التشغيل الخاصة بها."
+        },
+        {
+          "en": "platforms",
+          "ar": "منصّات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَاتفورمز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It compiles to native machine code",
+      "ar": "تُترجَم إلى شيفرة آلة أصلية",
+      "note": "",
+      "start": 37.36,
+      "end": 39.2,
+      "words": [
+        {
+          "en": "It",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "compiles",
+          "ar": "تُترجَم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبايلز",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "native",
+          "ar": "أصلية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نَيتِڤ",
+          "note": "شيفرة تعمل مباشرةً على المعالج دون طبقة تفسير إضافية.",
+          "arMatch": "أصلية"
+        },
+        {
+          "en": "machine code",
+          "ar": "شيفرة آلة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مَشين كود",
+          "note": "التعليمات الثنائية التي ينفّذها معالج الحاسوب مباشرة دون وسيط.",
+          "arMatch": "شيفرة آلة"
+        }
+      ]
+    },
+    {
+      "en": "and is built on top of the LLVM toolchain,",
+      "ar": "ومبنية فوق حزمة أدوات «LLVM toolchain»،",
+      "note": "«on top of» تعني البناء فوق بنية تحتية جاهزة.",
+      "start": 39.2,
+      "end": 41.76,
+      "words": [
+        {
+          "en": "and",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "built",
+          "ar": "مبنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلت",
+          "note": ""
+        },
+        {
+          "en": "on top of",
+          "ar": "فوق",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أون تاب أَڤ",
+          "note": "تعبير تقني يعني الاستناد أو البناء على طبقة أو أساس موجود."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "LLVM toolchain",
+          "ar": "حزمة أدوات «LLVM toolchain»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِل إِل ڤي إِم تولتشَين",
+          "note": "مجموعة المترجمات والأدوات البرمجية التي تحوّل الشيفرة إلى برامج قابلة للتنفيذ.",
+          "arMatch": "حزمة أدوات «LLVM toolchain»"
+        }
+      ]
+    },
+    {
+      "en": "like many other modern languages.",
+      "ar": "مثل العديد من اللغات الحديثة الأخرى.",
+      "note": "",
+      "start": 41.76,
+      "end": 43.36,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "العديد من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِني",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "modern",
+          "ar": "الحديثة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودِرن",
+          "note": ""
+        },
+        {
+          "en": "languages",
+          "ar": "اللغات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَنگوِجِز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "However, it also supports a read-eval-print loop,",
+      "ar": "مع ذلك، تدعم أيضاً حلقة القراءة والتقييم والطباعة،",
+      "note": "تُختصر هذه البيئة التفاعلية عادةً بالاختصار «REPL».",
+      "start": 43.36,
+      "end": 45.92,
+      "words": [
+        {
+          "en": "However",
+          "ar": "مع ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاوإِڤَر",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "supports",
+          "ar": "تدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "read-eval-print loop",
+          "ar": "حلقة القراءة والتقييم والطباعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ريد إِڤَال برِنت لوب",
+          "note": "بيئة تفاعلية تقرأ أمراً برمجياً وتنفّذه وتطبع نتيجته فوراً.",
+          "arMatch": "حلقة القراءة والتقييم والطباعة"
+        }
+      ]
+    },
+    {
+      "en": "allowing you to experiment with code in a playground",
+      "ar": "مما يتيح لك تجربة الشيفرة في ساحة تجربة",
+      "note": "",
+      "start": 45.92,
+      "end": 47.92,
+      "words": [
+        {
+          "en": "allowing",
+          "ar": "يتيح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوِنگ",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "experiment with",
+          "ar": "تجربة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِكسبِرِمِنت وِذ",
+          "note": "فعل مركّب يعني اختبار شيء ما عملياً لمعرفة كيف يعمل."
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "playground",
+          "ar": "ساحة تجربة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بلَيگراوند",
+          "note": "بيئة تفاعلية لاختبار الشيفرة ورؤية نتائجها فوراً.",
+          "arMatch": "ساحة تجربة"
+        }
+      ]
+    },
+    {
+      "en": "without needing to recompile,",
+      "ar": "دون الحاجة إلى إعادة الترجمة،",
+      "note": "",
+      "start": 47.92,
+      "end": 49.52,
+      "words": [
+        {
+          "en": "without",
+          "ar": "دون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذاوت",
+          "note": ""
+        },
+        {
+          "en": "needing",
+          "ar": "الحاجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدِنگ",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "recompile",
+          "ar": "إعادة الترجمة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ريكَمبايل",
+          "note": "تحويل الشيفرة المصدرية إلى برنامج تنفيذي من جديد بعد تعديلها.",
+          "arMatch": "إعادة الترجمة"
+        }
+      ]
+    },
+    {
+      "en": "making it a great language for beginners.",
+      "ar": "مما يجعلها لغة رائعة للمبتدئين.",
+      "note": "",
+      "start": 49.52,
+      "end": 51.52,
+      "words": [
+        {
+          "en": "making",
+          "ar": "مما يجعلها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "great",
+          "ar": "رائعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گرَيت",
+          "note": ""
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَنگوِج",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "beginners",
+          "ar": "المبتدئين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِگِنَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "In addition, it provides memory safety",
+      "ar": "بالإضافة إلى ذلك، توفّر أمان الذاكرة",
+      "note": "",
+      "start": 51.52,
+      "end": 53.52,
+      "words": [
+        {
+          "en": "In addition",
+          "ar": "بالإضافة إلى ذلك",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أَدِشِن",
+          "note": "عبارة انتقالية رسمية تُستخدم لإضافة ميزة أو نقطة أخرى."
+        },
+        {
+          "en": "it",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "provides",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برَڤَايدز",
+          "note": ""
+        },
+        {
+          "en": "memory safety",
+          "ar": "أمان الذاكرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مِمَري سَيفِتي",
+          "note": "خاصية تحمي البرنامج من أخطاء الوصول غير الآمن للذاكرة."
+        }
+      ]
+    },
+    {
+      "en": "by preventing you from writing unsafe code by default,",
+      "ar": "عبر منعك من كتابة شيفرة غير آمنة افتراضياً،",
+      "note": "«by default» من أكثر العبارات التقنية شيوعاً.",
+      "start": 53.52,
+      "end": 56.32,
+      "words": [
+        {
+          "en": "by",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "preventing",
+          "ar": "منعك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِڤِنتِنگ",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "إياك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "writing",
+          "ar": "كتابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايتِنگ",
+          "note": ""
+        },
+        {
+          "en": "unsafe",
+          "ar": "غير آمنة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنسَيف",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "by default",
+          "ar": "افتراضياً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "باي دِفولت",
+          "note": "تعبير تقني يعني السلوك التلقائي للنظام دون تغيير الإعدادات."
+        }
+      ]
+    },
+    {
+      "en": "and uses automatic reference counting to manage memory automatically.",
+      "ar": "وتستخدم العدّ المرجعي التلقائي لإدارة الذاكرة آلياً.",
+      "note": "تُختصر هذه التقنية في منظومة «Apple» بالاختصار «ARC».",
+      "start": 56.32,
+      "end": 60,
+      "words": [
+        {
+          "en": "and",
+          "ar": "كما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "uses",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": ""
+        },
+        {
+          "en": "automatic reference counting",
+          "ar": "العدّ المرجعي التلقائي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوتومَاتِك رِفرِنس كاونتِنگ",
+          "note": "تقنية لإدارة الذاكرة تحسب المراجع لكل كائن وتحرّره تلقائياً عند انتهاء استخدامه.",
+          "arMatch": "العدّ المرجعي التلقائي"
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "manage",
+          "ar": "إدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَانِج",
+          "note": ""
+        },
+        {
+          "en": "memory",
+          "ar": "الذاكرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِمَري",
+          "note": ""
+        },
+        {
+          "en": "automatically",
+          "ar": "آلياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوتومَاتِكلي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "To get started, install it, then create a file ending in .swift.",
+      "ar": "للبدء، ثبّتها، ثم أنشئ ملفاً ينتهي بالامتداد «.swift».",
+      "note": "",
+      "start": 60,
+      "end": 63.68,
+      "words": [
+        {
+          "en": "To get started",
+          "ar": "للبدء",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "تو گِت ستارتِد",
+          "note": "عبارة افتتاحية شائعة في الدروس العملية لشرح الخطوة الأولى."
+        },
+        {
+          "en": "install",
+          "ar": "ثبّتها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستول",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "أنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "file",
+          "ar": "ملفاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فايل",
+          "note": ""
+        },
+        {
+          "en": "ending in",
+          "ar": "ينتهي بالامتداد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِندِنگ إِن",
+          "note": "تعبير يحدّد الامتداد أو الحروف الأخيرة لاسم الملف."
+        },
+        {
+          "en": "swift",
+          "ar": "امتداد swift",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوِفت",
+          "note": "امتداد الملفات البرمجية (.swift) المكتوبة بلغة سويفت."
+        }
+      ]
+    },
+    {
+      "en": "Your code will start executing in the global scope.",
+      "ar": "ستبدأ شيفرتك بالتنفيذ في النطاق العام.",
+      "note": "",
+      "start": 63.68,
+      "end": 66.24,
+      "words": [
+        {
+          "en": "Your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "start",
+          "ar": "تبدأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارت",
+          "note": ""
+        },
+        {
+          "en": "executing",
+          "ar": "بالتنفيذ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسِكيوتِنگ",
+          "note": "عملية تشغيل أوامر البرنامج خطوةً بخطوة على الجهاز.",
+          "arMatch": "بالتنفيذ"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "global scope",
+          "ar": "النطاق العام",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گلوبَل سكوب",
+          "note": "المستوى الأعلى في الملف حيث تكون المتغيّرات والدوال متاحة في كل مكان.",
+          "arMatch": "النطاق العام"
+        }
+      ]
+    },
+    {
+      "en": "There's no need for a main function.",
+      "ar": "لا توجد حاجة إلى دالة رئيسية.",
+      "note": "",
+      "start": 66.24,
+      "end": 68.08,
+      "words": [
+        {
+          "en": "There's",
+          "ar": "لا توجد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِيرز",
+          "note": ""
+        },
+        {
+          "en": "no need for",
+          "ar": "حاجة إلى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "نو نيد فور",
+          "note": "عبارة تفيد بالاستغناء عن شيء غير ضروري."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "main function",
+          "ar": "دالة رئيسية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَين فَنكشِن",
+          "note": "نقطة البداية التقليدية لتشغيل البرامج في لغات مثل «C» و«Java»."
+        }
+      ]
+    },
+    {
+      "en": "Create a variable with the var keyword,",
+      "ar": "أنشئ متغيّراً باستخدام الكلمة المفتاحية «var»،",
+      "note": "",
+      "start": 68.08,
+      "end": 70.24,
+      "words": [
+        {
+          "en": "Create",
+          "ar": "أنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "variable",
+          "ar": "متغيّراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِيريَبَل",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "var",
+          "ar": "كلمة var",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤار",
+          "note": "كلمة مفتاحية في لغة سويفت (اختصار variable) تُستخدم لتعريف متغير يمكن تغيير قيمته لاحقاً."
+        },
+        {
+          "en": "keyword",
+          "ar": "الكلمة المفتاحية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي وِرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "followed by its name and value.",
+      "ar": "متبوعةً باسمه وقيمته.",
+      "note": "",
+      "start": 70.24,
+      "end": 72.08,
+      "words": [
+        {
+          "en": "followed by",
+          "ar": "يتبعها",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فولود باي",
+          "note": "تعبير ترتيبي يبيّن العنصر الذي يأتي مباشرة بعد العنصر الأول."
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "name",
+          "ar": "اسمه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَيم",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "var creates a mutable variable,",
+      "ar": "تنشئ «var» متغيّراً قابلاً للتغيير،",
+      "note": "«mutable» مقابل «immutable» من أهم ثنائيات البرمجة.",
+      "start": 72.08,
+      "end": 73.92,
+      "words": [
+        {
+          "en": "var",
+          "ar": "كلمة var",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤار",
+          "note": "كلمة مفتاحية في لغة سويفت (اختصار variable) تُستخدم لتعريف متغير يمكن تغيير قيمته لاحقاً."
+        },
+        {
+          "en": "creates",
+          "ar": "تنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "mutable",
+          "ar": "قابلاً للتغيير",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ميوتَبَل",
+          "note": "صفة برمجية تعني إمكانية تعديل القيمة بعد إنشائها.",
+          "arMatch": "قابلاً للتغيير"
+        },
+        {
+          "en": "variable",
+          "ar": "متغيّراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِيريَبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which means its value can change in the future.",
+      "ar": "مما يعني أن قيمته يمكن أن تتغيّر في المستقبل.",
+      "note": "",
+      "start": 73.92,
+      "end": 76.16,
+      "words": [
+        {
+          "en": "which means",
+          "ar": "مما يعني",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "وِتش مينز",
+          "note": "عبارة توضيحية تشرح المقصود بالمصطلح السابق."
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليو",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "change",
+          "ar": "تتغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تشَينج",
+          "note": ""
+        },
+        {
+          "en": "in the future",
+          "ar": "في المستقبل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن ذَ فيوتشَر",
+          "note": "تعبير زمني يشير إلى وقت لاحق أثناء تنفيذ البرنامج."
+        }
+      ]
+    },
+    {
+      "en": "let, on the other hand, creates an immutable variable or constant.",
+      "ar": "أما «let»، من ناحية أخرى، فتنشئ متغيّراً غير قابل للتغيير أو ثابتاً.",
+      "note": "استخدم «let» للقيم الثابتة و«var» للقيم المتغيّرة.",
+      "start": 76.16,
+      "end": 79.68,
+      "words": [
+        {
+          "en": "let",
+          "ar": "كلمة let",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِت",
+          "note": "كلمة مفتاحية في لغة سويفت تُستخدم هنا لتعريف ثابت أو متغير غير قابل للتغيير بعد إسناد قيمته."
+        },
+        {
+          "en": "on the other hand",
+          "ar": "من ناحية أخرى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أون ذَ أَذَر هَاند",
+          "note": "عبارة مقارنة تُستخدم لإبراز الفرق مع الفكرة السابقة."
+        },
+        {
+          "en": "creates",
+          "ar": "تنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتس",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "immutable",
+          "ar": "غير قابل للتغيير",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِميوتَبَل",
+          "note": "صفة تعني أن القيمة ثابتة ولا يُسمح بتغييرها بعد تعيينها.",
+          "arMatch": "غير قابل للتغيير"
+        },
+        {
+          "en": "variable",
+          "ar": "متغيّراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِيريَبَل",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "constant",
+          "ar": "ثابتاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كونستَنت",
+          "note": "قيمة لا تتغيّر بعد تعيينها لأول مرة باستخدام «let».",
+          "arMatch": "ثابتاً"
+        }
+      ]
+    },
+    {
+      "en": "It uses type inference to strongly type the value as a string,",
+      "ar": "تستخدم استنتاج الأنواع لتحديد نوع القيمة بصرامة كنصّ،",
+      "note": "",
+      "start": 79.68,
+      "end": 83.04,
+      "words": [
+        {
+          "en": "It",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "uses",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِز",
+          "note": ""
+        },
+        {
+          "en": "type inference",
+          "ar": "استنتاج الأنواع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تايب إِنفرِنس",
+          "note": "آلية تحدّد نوع المتغيّر تلقائياً من القيمة المُسنَدة إليه."
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "strongly",
+          "ar": "بصرامة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سترونگلي",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "تحديد نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "القيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليو",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "string",
+          "ar": "نصّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سترِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but we can explicitly type it",
+      "ar": "لكن يمكننا تحديد نوعها صراحةً",
+      "note": "",
+      "start": 83.04,
+      "end": 84.56,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "explicitly",
+          "ar": "صراحةً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسبلِسِتلي",
+          "note": "بشكل واضح ومباشر بدلاً من الاعتماد على الاستنتاج التلقائي.",
+          "arMatch": "صراحةً"
+        },
+        {
+          "en": "type",
+          "ar": "تحديد نوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "by adding a colon after the variable name.",
+      "ar": "بإضافة نقطتَين رأسيتَين بعد اسم المتغيّر.",
+      "note": "نضع علامة «:» بين اسم المتغيّر ونوعه الصريح.",
+      "start": 84.56,
+      "end": 87.2,
+      "words": [
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "adding",
+          "ar": "إضافة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آدِنگ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "colon",
+          "ar": "نقطتَين رأسيتَين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كولَن",
+          "note": "علامة الترقيم «:» التي تفصل بين اسم المتغيّر ونوعه.",
+          "arMatch": "نقطتَين رأسيتَين"
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آفتَر",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "variable name",
+          "ar": "اسم المتغيّر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "ڤِيريَبَل نَيم",
+          "note": "المعرّف الذي يُطلق على المتغيّر للإشارة إليه في الشيفرة."
+        }
+      ]
+    },
+    {
+      "en": "Every variable must be initialized with a value,",
+      "ar": "يجب تهيئة كل متغيّر بقيمة أولية،",
+      "note": "",
+      "start": 87.2,
+      "end": 89.6,
+      "words": [
+        {
+          "en": "Every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "variable",
+          "ar": "متغيّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِيريَبَل",
+          "note": ""
+        },
+        {
+          "en": "must",
+          "ar": "يجب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَست",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "initialized",
+          "ar": "مهيّأً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنِشَلايزد",
+          "note": "إسناد قيمة ابتدائية للمتغيّر قبل استخدامه في البرنامج.",
+          "arMatch": "تهيئة"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "unless the type has a question mark,",
+      "ar": "ما لم يتضمّن النوع علامة استفهام،",
+      "note": "",
+      "start": 89.6,
+      "end": 91.36,
+      "words": [
+        {
+          "en": "unless",
+          "ar": "ما لم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنلِس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "type",
+          "ar": "النوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايب",
+          "note": ""
+        },
+        {
+          "en": "has",
+          "ar": "يتضمّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "question mark",
+          "ar": "علامة استفهام",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كوِستشِن مارك",
+          "note": "علامة «?» التي تُضاف بعد النوع لجعل المتغيّر اختيارياً."
+        }
+      ]
+    },
+    {
+      "en": "which makes it an optional type,",
+      "ar": "مما يجعله نوعاً اختيارياً،",
+      "note": "",
+      "start": 91.36,
+      "end": 92.88,
+      "words": [
+        {
+          "en": "which",
+          "ar": "مما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "يجعله",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكس",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "إياه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "optional type",
+          "ar": "نوع اختياري",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبشِنَل تايب",
+          "note": "نوع في «Swift» قد يحمل قيمة فعلية أو يكون فارغاً «nil».",
+          "arMatch": "نوعاً اختيارياً"
+        }
+      ]
+    },
+    {
+      "en": "allowing it to also contain a nil value.",
+      "ar": "يسمح له أيضاً باحتواء قيمة فارغة «nil».",
+      "note": "إضافة «?» بعد النوع تسمح بتخزين «nil» بأمان.",
+      "start": 92.88,
+      "end": 95.28,
+      "words": [
+        {
+          "en": "allowing",
+          "ar": "يسمح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَلاوِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "له",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "contain",
+          "ar": "يحتوي على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَين",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "nil value",
+          "ar": "قيمة فارغة «nil»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نِل ڤَاليو",
+          "note": "قيمة تمثّل غياب أي بيانات في متغيّر اختياري.",
+          "arMatch": "قيمة فارغة «nil»"
+        }
+      ]
+    },
+    {
+      "en": "It also supports optional chaining,",
+      "ar": "كما تدعم التسلسل الاختياري،",
+      "note": "",
+      "start": 95.28,
+      "end": 97.04,
+      "words": [
+        {
+          "en": "It",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "supports",
+          "ar": "تدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورتس",
+          "note": ""
+        },
+        {
+          "en": "optional chaining",
+          "ar": "التسلسل الاختياري",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبشِنَل تشَينِنگ",
+          "note": "طريقة آمنة لاستدعاء خصائص أو دوال قد تكون قيمتها «nil» دون تعطّل التطبيق.",
+          "arMatch": "التسلسل الاختياري"
+        }
+      ]
+    },
+    {
+      "en": "making it really easy to work with nil values.",
+      "ar": "مما يجعل التعامل مع قيم «nil» سهلاً حقاً.",
+      "note": "",
+      "start": 97.04,
+      "end": 99.52,
+      "words": [
+        {
+          "en": "making",
+          "ar": "مما يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "really",
+          "ar": "حقاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريلي",
+          "note": ""
+        },
+        {
+          "en": "easy",
+          "ar": "سهلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيزي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "work with",
+          "ar": "التعامل مع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِرك وِذ",
+          "note": "فعل مركّب شائع يعني معالجة شيء ما أو استخدامه في الشيفرة."
+        },
+        {
+          "en": "nil values",
+          "ar": "قيم «nil»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نِل ڤَاليوز",
+          "note": "الحالات التي يكون فيها المتغيّر خالياً من أي قيمة."
+        }
+      ]
+    },
+    {
+      "en": "Functions are declared with the func keyword",
+      "ar": "تُعرَّف الدوال باستخدام الكلمة المفتاحية «func»",
+      "note": "",
+      "start": 99.52,
+      "end": 101.52,
+      "words": [
+        {
+          "en": "Functions",
+          "ar": "الدوال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَنكشِنز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "declared",
+          "ar": "مُعرَّفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِكلِيرد",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "func",
+          "ar": "كلمة func",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَنك",
+          "note": "كلمة مفتاحية في لغة سويفت (اختصار function) تُستخدم لتعريف الدوال البرمجية."
+        },
+        {
+          "en": "keyword",
+          "ar": "الكلمة المفتاحية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي وِرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and will use named parameters by default.",
+      "ar": "وستستخدم معاملات مسمّاة افتراضياً.",
+      "note": "في «Swift»، يُفضَّل ذكر اسم المعامل عند الاستدعاء.",
+      "start": 101.52,
+      "end": 103.52,
+      "words": [
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "تستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "named parameters",
+          "ar": "معاملات مسمّاة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نَيمد بَرَامِتَرز",
+          "note": "معاملات تتطلّب كتابة اسمها قبل القيمة عند استدعاء الدالة.",
+          "arMatch": "معاملات مسمّاة"
+        },
+        {
+          "en": "by default",
+          "ar": "افتراضياً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "باي دِفولت",
+          "note": "تعبير يعني القاعدة التلقائية المطبّقة ما لم تغيّرها."
+        }
+      ]
+    },
+    {
+      "en": "Place an underscore before the name",
+      "ar": "ضع شرطة سفلية قبل الاسم",
+      "note": "",
+      "start": 103.52,
+      "end": 104.96,
+      "words": [
+        {
+          "en": "Place",
+          "ar": "ضع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَيس",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آن",
+          "note": ""
+        },
+        {
+          "en": "underscore",
+          "ar": "شرطة سفلية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَندَرسكور",
+          "note": "رمز «_» يُستخدم قبل اسم المعامل لإخفائه عند الاستدعاء.",
+          "arMatch": "شرطة سفلية"
+        },
+        {
+          "en": "before",
+          "ar": "قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِفور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "name",
+          "ar": "الاسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَيم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to use positional arguments instead.",
+      "ar": "لاستخدام وسائط موضعية بدلاً من ذلك.",
+      "note": "الرمز «_» يُخفي تسمية المعامل عند الاستدعاء.",
+      "start": 104.96,
+      "end": 106.88,
+      "words": [
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "positional arguments",
+          "ar": "وسائط موضعية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بَزِشِنَل آرگيومِنتس",
+          "note": "قيم تُمرَّر إلى الدالة حسب ترتيبها فقط دون كتابة أسمائها.",
+          "arMatch": "وسائط موضعية"
+        },
+        {
+          "en": "instead",
+          "ar": "بدلاً من ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنستِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now, use a backslash with parentheses",
+      "ar": "الآن، استخدم شرطة مائلة عكسية مع أقواس دائرية",
+      "note": "",
+      "start": 106.88,
+      "end": 108.88,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "backslash",
+          "ar": "شرطة مائلة عكسية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَاكسلَاش",
+          "note": "رمز «\\» يُستخدم مع الأقواس لدمج القيم داخل النص.",
+          "arMatch": "شرطة مائلة عكسية"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "parentheses",
+          "ar": "أقواس دائرية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَرِنثِسيز",
+          "note": "الأقواس المستديرة «()» التي تُحيط بالتعبير المراد دمجه داخل النص.",
+          "arMatch": "أقواس دائرية"
+        }
+      ]
+    },
+    {
+      "en": "to interpolate these values into a string.",
+      "ar": "لدمج هذه القيم داخل نصّ.",
+      "note": "تُكتب هذه الصيغة في «Swift» هكذا: «\\(value)».",
+      "start": 108.88,
+      "end": 111.04,
+      "words": [
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "interpolate",
+          "ar": "دمج",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَربَلَيت",
+          "note": "إدراج قيمة متغيّر أو تعبير مباشرةً داخل سلسلة نصّية.",
+          "arMatch": "لدمج"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "values",
+          "ar": "القيم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤَاليوز",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "string",
+          "ar": "نصّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سترِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Functions in Swift are first-class objects.",
+      "ar": "الدوال في «Swift» هي كائنات من الدرجة الأولى.",
+      "note": "",
+      "start": 111.04,
+      "end": 113.28,
+      "words": [
+        {
+          "en": "Functions",
+          "ar": "الدوال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَنكشِنز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "Swift",
+          "ar": "سويفت (Swift)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوِفت",
+          "note": "لغة برمجة حديثة وسريعة طورتها شركة أبل لبناء التطبيقات لأنظمة التشغيل الخاصة بها."
+        },
+        {
+          "en": "are",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "first-class objects",
+          "ar": "كائنات من الدرجة الأولى",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فِرست كلَاس أوبجِكتس",
+          "note": "دوال يمكن التعامل معها كأي قيمة أخرى: تمريرها أو إرجاعها أو حفظها.",
+          "arMatch": "كائنات من الدرجة الأولى"
+        }
+      ]
+    },
+    {
+      "en": "They can be passed as arguments, used as return values,",
+      "ar": "يمكن تمريرها كوسائط واستخدامها كقيم إرجاع،",
+      "note": "هنا الضمير «They» يعود على الدوال غير العاقلة.",
+      "start": 113.28,
+      "end": 116,
+      "words": [
+        {
+          "en": "They",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "passed",
+          "ar": "تمريرها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَاست",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "arguments",
+          "ar": "وسائط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آرگيومِنتس",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "استخدامها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "as",
+          "ar": "بوصفها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آز",
+          "note": ""
+        },
+        {
+          "en": "return values",
+          "ar": "قيم إرجاع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "رِتِرن ڤَاليوز",
+          "note": "القيم أو النتائج التي تعيدها الدالة عند انتهاء تنفيذها."
+        }
+      ]
+    },
+    {
+      "en": "and nested to create closures.",
+      "ar": "وتداخلها لإنشاء الإغلاقات.",
+      "note": "",
+      "start": 116,
+      "end": 117.76,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "nested",
+          "ar": "تداخلها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نِستِد",
+          "note": "وضع دالة داخل أخرى لتشكيل بنية برمجية متداخلة.",
+          "arMatch": "تداخلها"
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "closures",
+          "ar": "الإغلاقات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كلوجَرز",
+          "note": "كتل برمجية مستقلّة يمكن تمريرها وتحتفظ بالقيم من محيطها.",
+          "arMatch": "الإغلاقات"
+        }
+      ]
+    },
+    {
+      "en": "It also supports object-oriented patterns,",
+      "ar": "كما تدعم الأنماط الكائنية التوجّه،",
+      "note": "",
+      "start": 117.76,
+      "end": 120.08,
+      "words": [
+        {
+          "en": "It",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "supports",
+          "ar": "تدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورتس",
+          "note": ""
+        },
+        {
+          "en": "object-oriented patterns",
+          "ar": "الأنماط الكائنية التوجّه",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أوبجِكت أورِيَنتِد بَاتِرنز",
+          "note": "أساليب تصميم برمجي تنظّم الشيفرة حول الكائنات والفئات والوراثة.",
+          "arMatch": "الأنماط الكائنية التوجّه"
+        }
+      ]
+    },
+    {
+      "en": "like classes and inheritance,",
+      "ar": "مثل الفئات والوراثة،",
+      "note": "",
+      "start": 120.08,
+      "end": 121.76,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "classes",
+          "ar": "الفئات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلَاسِز",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "inheritance",
+          "ar": "الوراثة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنهِرِتَنس",
+          "note": "آلية تسمح لفئة جديدة باكتساب خصائص ودوال فئة أخرى.",
+          "arMatch": "الوراثة"
+        }
+      ]
+    },
+    {
+      "en": "to encapsulate the var and func keywords that you just learned.",
+      "ar": "لتغليف الكلمتَين المفتاحيتَين «var» و«func» اللتَين تعلّمتهما للتو.",
+      "note": "«encapsulate» من المبادئ الأساسية للبرمجة الكائنية.",
+      "start": 121.76,
+      "end": 124.8,
+      "words": [
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "encapsulate",
+          "ar": "تغليف",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنكَابسولَيت",
+          "note": "جمع البيانات والدوال المرتبطة بها داخل وحدة أو فئة واحدة.",
+          "arMatch": "تغليف"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "var",
+          "ar": "كلمة var",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤار",
+          "note": "كلمة مفتاحية في لغة سويفت (اختصار variable) تُستخدم لتعريف متغير يمكن تغيير قيمته لاحقاً."
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "func",
+          "ar": "كلمة func",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فَنك",
+          "note": "كلمة مفتاحية في لغة سويفت (اختصار function) تُستخدم لتعريف الدوال البرمجية."
+        },
+        {
+          "en": "keywords",
+          "ar": "الكلمتَين المفتاحيتَين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي وِردز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "اللتَين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "للتو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "learned",
+          "ar": "تعلّمتهما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِيرند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now pull up the terminal and run the Swift compiler",
+      "ar": "الآن افتح الطرفية وشغّل مترجم «Swift»",
+      "note": "«pull up» عبارة يومية تعني افتح التطبيق أو النافذة.",
+      "start": 124.8,
+      "end": 127.04,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "pull up",
+          "ar": "افتح",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بُل أَب",
+          "note": "فعل مركّب شائع يعني فتح نافذة أو برنامج على الشاشة بسرعة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "terminal",
+          "ar": "الطرفية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تِرمِنَل",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آند",
+          "note": ""
+        },
+        {
+          "en": "run",
+          "ar": "شغّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Swift",
+          "ar": "سويفت (Swift)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سوِفت",
+          "note": "لغة برمجة حديثة وسريعة طورتها شركة أبل لبناء التطبيقات لأنظمة التشغيل الخاصة بها."
+        },
+        {
+          "en": "compiler",
+          "ar": "مترجم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَمبايلَر",
+          "note": "برنامج يحوّل الشيفرة المصدرية إلى ملف تنفيذي قابل للتشغيل.",
+          "arMatch": "مترجم"
+        }
+      ]
+    },
+    {
+      "en": "to convert your code into a high-performance executable.",
+      "ar": "لتحويل شيفرتك إلى ملف تنفيذي عالي الأداء.",
+      "note": "",
+      "start": 127.04,
+      "end": 130,
+      "words": [
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "convert",
+          "ar": "تحويل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنڤِرت",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "high-performance",
+          "ar": "عالي الأداء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هاي بَرفورمَنس",
+          "note": "سريع التنفيذ ويستغلّ موارد الجهاز بكفاءة عالية.",
+          "arMatch": "عالي الأداء"
+        },
+        {
+          "en": "executable",
+          "ar": "ملف تنفيذي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسِكيوتَبَل",
+          "note": "ملف برنامج جاهز للتشغيل المباشر على نظام التشغيل.",
+          "arMatch": "ملف تنفيذي"
+        }
+      ]
+    },
+    {
+      "en": "Congratulations! Your code is now ready to seek approval",
+      "ar": "تهانينا! شيفرتك جاهزة الآن لطلب الموافقة",
+      "note": "",
+      "start": 130,
+      "end": 132.88,
+      "words": [
+        {
+          "en": "Congratulations",
+          "ar": "تهانينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنگراتشولَيشِنز",
+          "note": ""
+        },
+        {
+          "en": "Your",
+          "ar": "الخاصة بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "ready",
+          "ar": "جاهزة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِدي",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "من أجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "seek",
+          "ar": "طلب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيك",
+          "note": ""
+        },
+        {
+          "en": "approval",
+          "ar": "الموافقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبروڤَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "on the Apple App Store.",
+      "ar": "على متجر تطبيقات «Apple App Store».",
+      "note": "خاتمة ساخرة تلمّح إلى مراجعة «Apple» الصارمة للتطبيقات.",
+      "start": 132.88,
+      "end": 134,
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Apple App Store",
+          "ar": "متجر تطبيقات «Apple App Store»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آبَل آب ستور",
+          "note": "المتجر الرسمي لنشر وتحميل تطبيقات أجهزة «Apple»."
+        }
+      ]
+    }
+  ]
+}

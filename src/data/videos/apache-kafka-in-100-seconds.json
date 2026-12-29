@@ -1,0 +1,4004 @@
+{
+  "id": "apache-kafka-in-100-seconds",
+  "order": 419,
+  "ytId": "uvb00oaa3k8",
+  "title": "Kafka in 100 Seconds",
+  "titleAr": "شرح «Apache Kafka» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "2:25",
+  "durationSec": 145,
+  "description": "يقدّم هذا الدرس السريع من قناة «Fireship» مدخلاً عملياً إلى منصة «Apache Kafka» لبثّ الأحداث ومعالجة البيانات الفورية، موضّحاً مفاهيم المواضيع والوسطاء والعناقيد وواجهة «Kafka Streams API» مع أمثلة من شركات مثل «Lyft» و«Spotify» و«Netflix».",
+  "summaryAr": "يشرح الفيديو كيف تعمل «Apache Kafka» كسجلّ موزّع ومقاوم للأعطال لإدارة تدفّقات البيانات الضخمة بالترتيب نفسه، ويستعرض خطوات تشغيلها عبر «ZooKeeper» أو «KRaft» ونشر الأحداث واستهلاكها.",
+  "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم معمارية «Apache Kafka» وأدوار «producer API» و«topic» و«broker» و«consumer»",
+    "التمييز بين «Kafka» ووسطاء الرسائل التقليديين مثل «RabbitMQ» من حيث معدّل النقل",
+    "إدارة العنقود عبر «ZooKeeper» أو «KRaft» وفهم مفهومي «offset» و«from-beginning»",
+    "التعرّف على الفرق بين «stateless transformation» و«stateful transformation» في «Kafka Streams API»",
+    "متابعة المصطلحات التقنية السريعة والتعابير مثل «get started» و«up and running» و«by default»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "event streaming platform",
+      "ar": "منصة لبثّ الأحداث",
+      "note": "نظام يلتقط البيانات ويعالجها كسلسلة مستمرة من الأحداث الفورية."
+    },
+    {
+      "en": "real-time data",
+      "ar": "البيانات الفورية",
+      "note": "بيانات تُجمَع وتُعالَج لحظة حدوثها دون تأخير ملحوظ."
+    },
+    {
+      "en": "producer API",
+      "ar": "واجهة المُنتِج",
+      "note": "واجهة برمجية تُرسل الأحداث والسجلات الجديدة إلى مواضيع «Kafka»."
+    },
+    {
+      "en": "fault-tolerant",
+      "ar": "متسامح مع الأعطال",
+      "note": "وصف للنظام القادر على مواصلة العمل رغم تعطّل أحد خوادمه."
+    },
+    {
+      "en": "message brokers",
+      "ar": "وسطاء الرسائل",
+      "note": "برمجيات تنقل الرسائل بين الخدمات والأنظمة المختلفة بشكل منظّم."
+    },
+    {
+      "en": "geolocation data",
+      "ar": "بيانات الموقع الجغرافي",
+      "note": "إحداثيات تحدّد موقع الأجهزة أو المركبات لحظياً على الخريطة."
+    },
+    {
+      "en": "Kafka Streams API",
+      "ar": "واجهة «Kafka Streams API»",
+      "note": "مكتبة لبناء تطبيقات تحويل وتجميع البيانات المتدفّقة داخل «Kafka»."
+    },
+    {
+      "en": "stateless transformation",
+      "ar": "التحويل عديم الحالة",
+      "note": "معالجة كل حدث باستقلالية دون تذكّر الأحداث السابقة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "optimized for writing",
+      "spoken": "op-ti-myzd fər ry-ting",
+      "ar": "تخفيف «for» إلى مقطع سريع والتركيز على نبر «writing».",
+      "phonetic": "أوبتِمايزد فَر رايتِنگ"
+    },
+    {
+      "written": "on the other side",
+      "spoken": "on thee u-thər syd",
+      "ar": "نطق «the» بصوت «thee» قبل الحرف الصوتي في «other».",
+      "phonetic": "أون ذي أَذَر سايد"
+    },
+    {
+      "written": "in real time",
+      "spoken": "in reel tym",
+      "ar": "دمج «real» و«time» بسلاسة في وتيرة سريعة متصلة.",
+      "phonetic": "إِن ريل تايم"
+    },
+    {
+      "written": "up and running",
+      "spoken": "u-pən ru-ning",
+      "ar": "تخفيف «and» ووصل نهاية «up» مباشرةً ببداية «and».",
+      "phonetic": "أَبَن رَنِنگ"
+    },
+    {
+      "written": "take things to another level",
+      "spoken": "tayk thingz tə ə-nu-thər le-vəl",
+      "ar": "تخفيف «to» ودمجها مع «another» في تعبير ختامي متدفق.",
+      "phonetic": "تَيك ثِنگز تو أَنَذَر لِڤِل"
+    }
+  ],
+  "tags": [
+    "apache-kafka",
+    "event-streaming",
+    "distributed-systems",
+    "data-engineering",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Apache Kafka: a distributed event streaming platform",
+      "ar": "«Apache Kafka»: منصة موزّعة لبثّ الأحداث",
+      "note": "منصة «Apache Kafka» تعالج تدفّق البيانات الضخمة لحظياً.",
+      "start": 0.28,
+      "end": 3.64,
+      "words": [
+        {
+          "en": "Apache Kafka",
+          "ar": "«Apache Kafka»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَباتشي كافكا",
+          "note": "منصة مفتوحة المصدر لتدفّق الأحداث ومعالجة البيانات الضخمة في الوقت الفعلي.",
+          "arMatch": "«Apache Kafka»"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "distributed",
+          "ar": "موزّعة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِستريبيوتِد",
+          "note": "نظام يعمل عبر عدة أجهزة مترابطة بدلاً من خادم واحد.",
+          "arMatch": "موزّعة"
+        },
+        {
+          "en": "event streaming platform",
+          "ar": "منصة لبثّ الأحداث",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِڤِنت ستريمِنگ بلاتفورم",
+          "note": "نظام يلتقط البيانات ويعالجها كسلسلة مستمرة من الأحداث.",
+          "arMatch": "لبثّ الأحداث"
+        }
+      ]
+    },
+    {
+      "en": "that can scale massive pipelines of real-time data.",
+      "ar": "تستطيع توسيع مسارات ضخمة من البيانات الفورية.",
+      "note": "المسارات «pipelines» تنقل البيانات الضخمة بين الأنظمة آلياً.",
+      "start": 3.64,
+      "end": 6.44,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "scale",
+          "ar": "توسيع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكَيل",
+          "note": "رفع قدرة النظام على استيعاب حجم بيانات أو مستخدمين أكبر.",
+          "arMatch": "توسيع"
+        },
+        {
+          "en": "massive",
+          "ar": "ضخمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماسِڤ",
+          "note": ""
+        },
+        {
+          "en": "pipelines",
+          "ar": "مسارات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بايبلاينز",
+          "note": "قنوات متسلسلة لنقل البيانات ومعالجتها بين الأنظمة المختلفة.",
+          "arMatch": "مسارات"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "real-time data",
+          "ar": "البيانات الفورية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ريل تايم دَيتا",
+          "note": "بيانات تُجمَع وتُعالَج لحظة حدوثها دون تأخير ملحوظ.",
+          "arMatch": "البيانات الفورية"
+        }
+      ]
+    },
+    {
+      "en": "It was created in 2011 at LinkedIn,",
+      "ar": "أُنشئت عام 2011 في شركة «LinkedIn»،",
+      "note": "",
+      "start": 6.44,
+      "end": 8.76,
+      "words": [
+        {
+          "en": "It",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "created",
+          "ar": "أُنشئت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِد",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "عام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "2011",
+          "ar": "2011",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو ثاوزَند إِلِڤِن",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَت",
+          "note": ""
+        },
+        {
+          "en": "LinkedIn",
+          "ar": "لينكدإن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِنكت إِن",
+          "note": "شبكة اجتماعية مهنية مملوكة لمايكروسوفت، طُور فيها نظام أباتشي كافكا عام 2011."
+        }
+      ]
+    },
+    {
+      "en": "written in Java and Scala, and named Kafka",
+      "ar": "وكُتبت بلُغتَي «Java» و«Scala» وسُمّيت «Kafka»",
+      "note": "لغة «Scala» تعمل فوق بيئة «Java» وتدعم البرمجة الوظيفية.",
+      "start": 8.76,
+      "end": 11.24,
+      "words": [
+        {
+          "en": "written",
+          "ar": "كُتبت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِتِن",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "بلُغتَي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "Java",
+          "ar": "جافا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤا",
+          "note": "لغة برمجة كائنية التوجه واسعة الاستخدام لتطوير التطبيقات والخوادم."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Scala",
+          "ar": "سكالا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكالا",
+          "note": "لغة برمجة حديثة تجمع بين البرمجة الكائنية والوظيفية وتعمل على منصة جافا."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "named",
+          "ar": "سُمّيت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَيمد",
+          "note": ""
+        },
+        {
+          "en": "Kafka",
+          "ar": "كافكا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كافكا",
+          "note": "منصة أباتشي كافكا مفتوحة المصدر لمعالجة تدفق البيانات والأحداث في الوقت الفعلي."
+        }
+      ]
+    },
+    {
+      "en": "because it's a system optimized for writing.",
+      "ar": "لأنّها نظام مُحسَّن لعمليات الكتابة.",
+      "note": "تسمية «Kafka» مستوحاة من الكاتب فرانز كافكا لتركيزها على الكتابة.",
+      "start": 11.24,
+      "end": 13.52,
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِكوز",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "system",
+          "ar": "نظام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِستِم",
+          "note": ""
+        },
+        {
+          "en": "optimized for",
+          "ar": "مُحسَّن لأجل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوبتِمايزد فور",
+          "note": "مُصمَّم ليقدّم أعلى أداء ممكن في مهمّة محدّدة."
+        },
+        {
+          "en": "writing",
+          "ar": "الكتابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايتِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "start": 13.52,
+      "end": 17.12,
+      "en": "Let's imagine using it to build a dashboard like Google Analytics.",
+      "ar": "لنتخيّل استخدامها لبناء لوحة تحكّم مثل «Google Analytics».",
+      "note": "",
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "imagine",
+          "ar": "نتخيّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِماجِن",
+          "note": ""
+        },
+        {
+          "en": "using",
+          "ar": "استخدامها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير عائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِلد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "dashboard",
+          "ar": "لوحة تحكّم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "داشبورد",
+          "note": "واجهة بصرية تعرض المؤشرات والإحصاءات الحية بوضوح.",
+          "arMatch": "لوحة تحكّم"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Google Analytics",
+          "ar": "«Google Analytics»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گوگِل أَنالِتِكس",
+          "note": "خدمة تحليلات الويب الشهيرة من «Google» لتتبّع زيارات المواقع."
+        }
+      ]
+    },
+    {
+      "en": "When an event occurs, like a website visit,",
+      "ar": "عندما يحدث حدث ما، مثل زيارة موقع ويب،",
+      "note": "",
+      "start": 17.12,
+      "end": 19.68,
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "event",
+          "ar": "حدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنت",
+          "note": ""
+        },
+        {
+          "en": "occurs",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَكيرز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "website visit",
+          "ar": "زيارة موقع ويب",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِبسايت ڤِزِت",
+          "note": "مثال تقليدي لحدث يُرسَل فور دخول مستخدم إلى صفحة."
+        }
+      ]
+    },
+    {
+      "en": "the producer API creates a new record.",
+      "ar": "تنشئ واجهة المُنتِج سجلاً جديداً.",
+      "note": "",
+      "start": 19.68,
+      "end": 22.16,
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "producer API",
+          "ar": "واجهة المُنتِج",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بروديوسَر إَي بي آي",
+          "note": "واجهة برمجية تُرسل الأحداث والبيانات الجديدة إلى نظام «Kafka».",
+          "arMatch": "واجهة المُنتِج"
+        },
+        {
+          "en": "creates",
+          "ar": "تنشئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "new",
+          "ar": "جديداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيو",
+          "note": ""
+        },
+        {
+          "en": "record",
+          "ar": "سجلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكورد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "These records are stored to disk",
+      "ar": "تُخزَّن هذه السجلات على القرص",
+      "note": "تخزين السجلات على القرص يمنح «Kafka» متانة واستمرارية عالية.",
+      "start": 22.16,
+      "end": 23.92,
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "records",
+          "ar": "السجلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوردز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "stored",
+          "ar": "تُخزَّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستورد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "disk",
+          "ar": "القرص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "in an ordered, immutable log called a topic,",
+      "ar": "في سجلّ مرتّب غير قابل للتغيير يُسمّى موضوعاً،",
+      "note": "السجلّ غير القابل للتغيير يمنع تعديل الأحداث بعد كتابتها.",
+      "start": 23.92,
+      "end": 26.72,
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "ordered",
+          "ar": "مرتّب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوردَرد",
+          "note": ""
+        },
+        {
+          "en": "immutable log",
+          "ar": "سجلّ غير قابل للتغيير",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِميوتَبِل لوگ",
+          "note": "ملف تُضاف إليه الأحداث بالتسلسل ولا يمكن تعديل ما كُتب فيه.",
+          "arMatch": "غير قابل للتغيير"
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "موضوعاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "توبِك",
+          "note": "قناة منطقية منظّمة تُجمَع فيها أحداث متشابهة في «Kafka».",
+          "arMatch": "موضوعاً"
+        }
+      ]
+    },
+    {
+      "en": "which can persist forever or disappear",
+      "ar": "ويمكن أن يبقى دائماً أو يختفي",
+      "note": "",
+      "start": 26.72,
+      "end": 28.72,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "persist",
+          "ar": "يبقى دائماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَرسِست",
+          "note": "استمرار بقاء البيانات محفوظة بعد انتهاء العملية أو إعادة التشغيل.",
+          "arMatch": "يبقى دائماً"
+        },
+        {
+          "en": "forever",
+          "ar": "إلى الأبد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورإِڤَر",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "disappear",
+          "ar": "يختفي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِسَأَبير",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "when no longer needed.",
+      "ar": "عندما لا تعود هناك حاجة إليه.",
+      "note": "",
+      "start": 28.72,
+      "end": 29.72,
+      "words": [
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "no longer",
+          "ar": "لا تعود",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "نو لونگَر",
+          "note": "تعبير يعني أنّ الشيء توقّف عن الحدوث أو الانتهاء منه."
+        },
+        {
+          "en": "needed",
+          "ar": "هناك حاجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيدِد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Topics are distributed and replicated in a cluster",
+      "ar": "تُوزَّع المواضيع وتُنسَخ احتياطياً ضمن عنقود",
+      "note": "النسخ الاحتياطي يضمن بقاء البيانات عند تعطّل أحد الخوادم.",
+      "start": 29.72,
+      "end": 32.76,
+      "words": [
+        {
+          "en": "Topics",
+          "ar": "المواضيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِكس",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "distributed",
+          "ar": "تُوزَّع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِستريبيوتِد",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "replicated",
+          "ar": "تُنسَخ احتياطياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِبلِكَيتِد",
+          "note": "تُكرَّر نسخ البيانات عبر عدة خوادم لحمايتها من الفقدان.",
+          "arMatch": "تُنسَخ احتياطياً"
+        },
+        {
+          "en": "in",
+          "ar": "ضمن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "cluster",
+          "ar": "عنقود",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كلَستَر",
+          "note": "مجموعة من الخوادم المترابطة التي تعمل معاً كنظام واحد.",
+          "arMatch": "عنقود"
+        }
+      ]
+    },
+    {
+      "en": "which contains multiple servers called brokers.",
+      "ar": "يضمّ عدة خوادم تُسمّى وسطاء.",
+      "note": "",
+      "start": 32.76,
+      "end": 35.36,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "contains",
+          "ar": "يضمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُنتَينز",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "servers",
+          "ar": "خوادم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيرڤَرز",
+          "note": ""
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولد",
+          "note": ""
+        },
+        {
+          "en": "brokers",
+          "ar": "وسطاء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بروكَرز",
+          "note": "خوادم داخل عنقود «Kafka» تخزّن البيانات وتنظّم تبادلها.",
+          "arMatch": "وسطاء"
+        }
+      ]
+    },
+    {
+      "en": "This makes Kafka fault-tolerant",
+      "ar": "وهذا يجعل «Kafka» متسامحة مع الأعطال",
+      "note": "",
+      "start": 35.36,
+      "end": 36.96,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكس",
+          "note": ""
+        },
+        {
+          "en": "Kafka",
+          "ar": "كافكا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كافكا",
+          "note": "منصة أباتشي كافكا مفتوحة المصدر لمعالجة تدفق البيانات والأحداث في الوقت الفعلي."
+        },
+        {
+          "en": "fault-tolerant",
+          "ar": "متسامحة مع الأعطال",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فولت تولَرَنت",
+          "note": "قدرة النظام على مواصلة العمل رغم تعطّل أحد أجزائه.",
+          "arMatch": "متسامحة مع الأعطال"
+        }
+      ]
+    },
+    {
+      "en": "and able to scale to any workload.",
+      "ar": "وقادرة على التوسّع لأي حجم عمل.",
+      "note": "",
+      "start": 36.96,
+      "end": 39.08,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "able",
+          "ar": "قادرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَيبِل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "scale",
+          "ar": "التوسّع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكَيل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَني",
+          "note": ""
+        },
+        {
+          "en": "workload",
+          "ar": "حجم عمل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ويركلود",
+          "note": "مقدار المهام والبيانات التي يُطلب من النظام معالجتها.",
+          "arMatch": "حجم عمل"
+        }
+      ]
+    },
+    {
+      "en": "On the other side, multiple consumers",
+      "ar": "وفي الجانب الآخر، يمكن لعدة مستهلكين",
+      "note": "المستهلك «consumer» هو التطبيق الذي يقرأ الأحداث من الموضوع.",
+      "start": 39.08,
+      "end": 41,
+      "words": [
+        {
+          "en": "On the other side",
+          "ar": "في الجانب الآخر",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أون ذي أَذَر سايد",
+          "note": "عبارة انتقالية تقارن بين طرفَي النظام: المُنتِجين والمستهلكين."
+        },
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "consumers",
+          "ar": "مستهلكين",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كُنسيومَرز",
+          "note": "تطبيقات أو خدمات تشترك في المواضيع لقراءة أحداثها.",
+          "arMatch": "مستهلكين"
+        }
+      ]
+    },
+    {
+      "en": "can subscribe to this data.",
+      "ar": "الاشتراك في هذه البيانات.",
+      "note": "",
+      "start": 41,
+      "end": 42.56,
+      "words": [
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "subscribe to",
+          "ar": "الاشتراك في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سَبسكرايب تو",
+          "note": "التسجيل لتلقّي البيانات الجديدة فور صدورها في موضوع معيّن."
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "They can read the most recent message like a queue,",
+      "ar": "يمكنها قراءة أحدث رسالة كما في طابور،",
+      "note": "الطابور «queue» يقرأ الرسائل بالتتابع (الأقدم أولاً تقليدياً).",
+      "start": 42.56,
+      "end": 44.88,
+      "words": [
+        {
+          "en": "They",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "most recent",
+          "ar": "أحدث",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "موست ريسِنت",
+          "note": "الأقرب زمنياً إلى اللحظة الحالية."
+        },
+        {
+          "en": "message",
+          "ar": "رسالة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مِسِج",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "كما في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "queue",
+          "ar": "طابور",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كيو",
+          "note": "بنية بيانات تعالج الرسائل بالتسلسل من الأقدم إلى الأحدث.",
+          "arMatch": "طابور"
+        }
+      ]
+    },
+    {
+      "en": "or read the entire topic log",
+      "ar": "أو قراءة سجلّ الموضوع بالكامل",
+      "note": "",
+      "start": 44.88,
+      "end": 46.6,
+      "words": [
+        {
+          "en": "or",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "entire",
+          "ar": "بالكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتايَر",
+          "note": ""
+        },
+        {
+          "en": "topic log",
+          "ar": "سجلّ الموضوع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توبِك لوگ",
+          "note": "كامل سلسلة الأحداث المحفوظة بالترتيب داخل موضوع واحد."
+        }
+      ]
+    },
+    {
+      "en": "and listen to updates in real time.",
+      "ar": "والاستماع إلى التحديثات في الوقت الفعلي.",
+      "note": "",
+      "start": 46.6,
+      "end": 48.48,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "listen to",
+          "ar": "الاستماع إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لِسِن تو",
+          "note": "فعل شائع هنا بمعنى ترقّب التحديثات القادمة تلقائياً."
+        },
+        {
+          "en": "updates",
+          "ar": "التحديثات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبدَيتس",
+          "note": ""
+        },
+        {
+          "en": "in real time",
+          "ar": "في الوقت الفعلي",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن ريل تايم",
+          "note": "أي لحظياً فور وقوع الحدث دون انتظار."
+        }
+      ]
+    },
+    {
+      "en": "In addition, it provides a very powerful Streams API",
+      "ar": "وبالإضافة إلى ذلك، توفّر واجهة «Streams API» القوية جداً",
+      "note": "واجهة «Streams API» تعالج البيانات قبل وصولها للمستهلك.",
+      "start": 48.48,
+      "end": 51.64,
+      "words": [
+        {
+          "en": "In addition",
+          "ar": "بالإضافة إلى ذلك",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِن أَدِشِن",
+          "note": "أداة ربط تضيف ميزة جديدة إلى ما سبق ذكره."
+        },
+        {
+          "en": "it",
+          "ar": "ضمير عائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "provides",
+          "ar": "توفّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برُڤايدز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤِري",
+          "note": ""
+        },
+        {
+          "en": "powerful",
+          "ar": "القوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باوُرفُل",
+          "note": ""
+        },
+        {
+          "en": "Streams API",
+          "ar": "واجهة «Streams API»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستريمز إَي بي آي",
+          "note": "مكتبة في «Kafka» لتحويل البيانات المتدفّقة وتجميعها أثناء عبورها.",
+          "arMatch": "واجهة «Streams API»"
+        }
+      ]
+    },
+    {
+      "en": "that can transform and aggregate these topics",
+      "ar": "والتي تستطيع تحويل هذه المواضيع وتجميعها",
+      "note": "",
+      "start": 51.64,
+      "end": 54.28,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "transform",
+          "ar": "تحويل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ترانسفورم",
+          "note": "تعديل شكل البيانات أو بنيتها أثناء انتقالها في المسار.",
+          "arMatch": "تحويل"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "aggregate",
+          "ar": "تجميع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَگرِگِيت",
+          "note": "دمج عدة سجلات أو قيم في نتيجة ملخّصة واحدة.",
+          "arMatch": "وتجميعها"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "topics",
+          "ar": "المواضيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِكس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "before they ever reach the consumer.",
+      "ar": "قبل أن تصل أصلاً إلى المستهلك.",
+      "note": "",
+      "start": 54.28,
+      "end": 56,
+      "words": [
+        {
+          "en": "before",
+          "ar": "قبل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِفور",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "ever",
+          "ar": "أصلاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤَر",
+          "note": ""
+        },
+        {
+          "en": "reach",
+          "ar": "تصل إلى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريتش",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "consumer",
+          "ar": "المستهلك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كُنسيومَر",
+          "note": "الطرف البرمجي الذي يستقبل الأحداث ويعالجها بعد نشرها.",
+          "arMatch": "المستهلك"
+        }
+      ]
+    },
+    {
+      "en": "This all may sound similar to message brokers like RabbitMQ,",
+      "ar": "قد يبدو هذا كلّه مشابهاً لوسطاء الرسائل مثل «RabbitMQ»،",
+      "note": "«RabbitMQ» وسيط رسائل تقليدي بينما «Kafka» لبثّ البيانات.",
+      "start": 56,
+      "end": 58.6,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "كلّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَي",
+          "note": ""
+        },
+        {
+          "en": "sound",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ساوند",
+          "note": ""
+        },
+        {
+          "en": "similar to",
+          "ar": "مشابهاً لأجل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سِمِلَر تو",
+          "note": "يعني التقارب في الفكرة أو آلية العمل."
+        },
+        {
+          "en": "message brokers",
+          "ar": "وسطاء الرسائل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مِسِج بروكَرز",
+          "note": "برمجيات تنقل الرسائل بين الأنظمة والخدمات المختلفة بشكل منظّم.",
+          "arMatch": "لوسطاء الرسائل"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "RabbitMQ",
+          "ar": "«RabbitMQ»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رابِت إِم كيو",
+          "note": "وسيط رسائل مفتوح المصدر شائع في الأنظمة التقليدية.",
+          "arMatch": "«RabbitMQ»"
+        }
+      ]
+    },
+    {
+      "en": "but Kafka can handle more throughput",
+      "ar": "لكنّ «Kafka» تستطيع تحمّل معدّل نقل أكبر",
+      "note": "معدّل النقل «throughput» يقيس حجم البيانات المعالجة في الثانية.",
+      "start": 59.24,
+      "end": 61.24,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "Kafka",
+          "ar": "كافكا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كافكا",
+          "note": "منصة أباتشي كافكا مفتوحة المصدر لمعالجة تدفق البيانات والأحداث في الوقت الفعلي."
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "handle",
+          "ar": "تحمّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاندِل",
+          "note": ""
+        },
+        {
+          "en": "more",
+          "ar": "أكبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مور",
+          "note": ""
+        },
+        {
+          "en": "throughput",
+          "ar": "معدّل نقل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ثروبوت",
+          "note": "كميّة البيانات التي يعالجها النظام أو ينقلها خلال وحدة زمنية.",
+          "arMatch": "معدّل نقل"
+        }
+      ]
+    },
+    {
+      "en": "and is ideal for streaming data applications.",
+      "ar": "وهي مثالية لتطبيقات تدفّق البيانات.",
+      "note": "",
+      "start": 61.24,
+      "end": 63.92,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "ideal for",
+          "ar": "مثالية لأجل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آيديَل فور",
+          "note": "الخيار الأنسب لحالة استخدام محدّدة."
+        },
+        {
+          "en": "streaming data",
+          "ar": "تدفّق البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستريمِنگ دَيتا",
+          "note": "بيانات متواصلة تُعالَج فوراً بدلاً من انتظار تجميعها.",
+          "arMatch": "تدفّق البيانات"
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبلِكَيشِنز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "For example, it's used today by companies like Lyft",
+      "ar": "على سبيل المثال، تستخدمها اليوم شركات مثل «Lyft»",
+      "note": "",
+      "start": 63.92,
+      "end": 66.76,
+      "words": [
+        {
+          "en": "For example",
+          "ar": "على سبيل المثال",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور إِگزامبِل",
+          "note": "عبارة لتقديم أمثلة عملية توضّح الفكرة."
+        },
+        {
+          "en": "it's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدَم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تودَي",
+          "note": ""
+        },
+        {
+          "en": "by",
+          "ar": "من قِبَل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "companies",
+          "ar": "شركات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَمبَنيز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "Lyft",
+          "ar": "ليفت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِفت",
+          "note": "شركة أمريكية لتطبيقات مشاركة الركوب والنقل الذكي."
+        }
+      ]
+    },
+    {
+      "en": "to collect and process geolocation data,",
+      "ar": "لجمع بيانات الموقع الجغرافي ومعالجتها،",
+      "note": "",
+      "start": 66.76,
+      "end": 69.24,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "collect",
+          "ar": "جمع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُلِكت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "process",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بروسِس",
+          "note": ""
+        },
+        {
+          "en": "geolocation data",
+          "ar": "بيانات الموقع الجغرافي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "جيولوكَيشِن دَيتا",
+          "note": "إحداثيات تحدّد موقع الأجهزة أو المركبات على الخريطة.",
+          "arMatch": "بيانات الموقع الجغرافي"
+        }
+      ]
+    },
+    {
+      "en": "Spotify and Netflix for log processing,",
+      "ar": "و«Spotify» و«Netflix» لمعالجة السجلات،",
+      "note": "",
+      "start": 69.24,
+      "end": 71.8,
+      "words": [
+        {
+          "en": "Spotify",
+          "ar": "سبوتيفاي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبوتِفاي",
+          "note": "منصة عالمية شهيرة لبث الموسيقى والبودكاست عبر الإنترنت."
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Netflix",
+          "ar": "نتفليكس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نِتفلِكس",
+          "note": "منصة بث رقمي عالمية للأفلام والمسلسلات والوثائقيات."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "log processing",
+          "ar": "معالجة السجلات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لوگ بروسِسِنگ",
+          "note": "تحليل ملفات سجلّات التشغيل والأخطاء لاكتشاف المشكلات ومتابعة الأداء.",
+          "arMatch": "لمعالجة السجلات"
+        }
+      ]
+    },
+    {
+      "en": "and Cloudflare for real-time analytics.",
+      "ar": "و«Cloudflare» للتحليلات الفورية.",
+      "note": "",
+      "start": 71.8,
+      "end": 74,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Cloudflare",
+          "ar": "كلاودفلير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلاودفلَير",
+          "note": "شركة أمريكية تقدم خدمات أمن الشبكات وتوصيل المحتوى وتحليل البيانات."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "real-time analytics",
+          "ar": "التحليلات الفورية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ريل تايم أَنالِتِكس",
+          "note": "استخلاص الإحصاءات والمؤشرات من البيانات لحظة وصولها.",
+          "arMatch": "للتحليلات الفورية"
+        }
+      ]
+    },
+    {
+      "en": "To get started, download it and use a tool",
+      "ar": "وللبدء، نزّلها واستخدم أداة",
+      "note": "",
+      "start": 74,
+      "end": 76.24,
+      "words": [
+        {
+          "en": "To",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "get started",
+          "ar": "البدء",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "گِت ستارتِد",
+          "note": "تعبير عملي يعني الشروع في خطوات الإعداد الأولى."
+        },
+        {
+          "en": "download",
+          "ar": "نزّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "داونلود",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير عائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "tool",
+          "ar": "أداة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تول",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "like ZooKeeper or KRaft to manage your cluster.",
+      "ar": "مثل «ZooKeeper» أو «KRaft» لإدارة عنقودك.",
+      "note": "«KRaft» بديل أحدث يغني «Kafka» عن الاعتماد على «ZooKeeper».",
+      "start": 76.24,
+      "end": 79.16,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "ZooKeeper",
+          "ar": "«ZooKeeper»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "زوكيبَر",
+          "note": "أداة تنسيق سابقة أدارت إعدادات عناقيد «Kafka» وخوادمها.",
+          "arMatch": "«ZooKeeper»"
+        },
+        {
+          "en": "or",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "KRaft",
+          "ar": "«KRaft»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كرافت",
+          "note": "بروتوكول إجماع مدمج في «Kafka» لإدارة البيانات الوصفية دون «ZooKeeper».",
+          "arMatch": "«KRaft»"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "manage",
+          "ar": "إدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِج",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "cluster",
+          "ar": "عنقودك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلَستَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Now, in one terminal, start ZooKeeper,",
+      "ar": "الآن، في نافذة طرفية واحدة، شغّل «ZooKeeper»،",
+      "note": "الطرفية «terminal» أداة سطر أوامر لتشغيل خوادم «Kafka» محلياً.",
+      "start": 79.16,
+      "end": 81,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "terminal",
+          "ar": "نافذة طرفية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تيرمِنَل",
+          "note": "واجهة نصّية لتنفيذ الأوامر وإدارة الخوادم مباشرةً.",
+          "arMatch": "نافذة طرفية"
+        },
+        {
+          "en": "start",
+          "ar": "شغّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارت",
+          "note": ""
+        },
+        {
+          "en": "ZooKeeper",
+          "ar": "زوكيبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "زوكيبَر",
+          "note": "خدمة أباتشي لإدارة التنسيق والإعدادات بين الأنظمة الموزعة مثل كافكا."
+        }
+      ]
+    },
+    {
+      "en": "then in the other, start the Kafka server.",
+      "ar": "ثم في الأخرى، شغّل خادم «Kafka».",
+      "note": "",
+      "start": 81,
+      "end": 83.16,
+      "words": [
+        {
+          "en": "then",
+          "ar": "ثم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِن",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَذَر",
+          "note": ""
+        },
+        {
+          "en": "start",
+          "ar": "شغّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Kafka server",
+          "ar": "خادم «Kafka»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كافكا سيرڤَر",
+          "note": "تشير «Kafka server» إلى خادم وسيط «Kafka» الذي يدير الرسائل."
+        }
+      ]
+    },
+    {
+      "en": "With the environment up and running,",
+      "ar": "ومع جاهزية البيئة للعمل،",
+      "note": "",
+      "start": 83.16,
+      "end": 84.64,
+      "words": [
+        {
+          "en": "With",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "environment",
+          "ar": "البيئة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنڤايرُنمِنت",
+          "note": ""
+        },
+        {
+          "en": "up and running",
+          "ar": "جاهزة للعمل",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَب أَند رَنِنگ",
+          "note": "مصطلح تقني يعني أنّ الخادم أو النظام يعمل دون أعطال."
+        }
+      ]
+    },
+    {
+      "en": "we can now create our first topic.",
+      "ar": "يمكننا الآن إنشاء أوّل موضوع لنا.",
+      "note": "",
+      "start": 84.64,
+      "end": 86.44,
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "first",
+          "ar": "أوّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيرست",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "موضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Remember, a topic is just a log of events kept in order.",
+      "ar": "تذكّر أنّ الموضوع مجرّد سجلّ أحداث محفوظ بالترتيب.",
+      "note": "",
+      "start": 86.44,
+      "end": 89.8,
+      "words": [
+        {
+          "en": "Remember",
+          "ar": "تذكّر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِمِمبَر",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "الموضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِك",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "just",
+          "ar": "مجرّد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَست",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "log",
+          "ar": "سجلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوگ",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "events",
+          "ar": "أحداث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنتس",
+          "note": ""
+        },
+        {
+          "en": "kept in order",
+          "ar": "محفوظ بالترتيب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كِبت إِن أوردَر",
+          "note": "تبقى السجلات متسلسلة وفق وقت إضافتها إلى الموضوع.",
+          "arMatch": "محفوظ بالترتيب"
+        }
+      ]
+    },
+    {
+      "en": "In an event will have a key, value, and timestamp,",
+      "ar": "حيث يحمل الحدث مفتاحاً وقيمةً وطابعاً زمنياً،",
+      "note": "يتكوّن كل حدث في «Kafka» من مفتاح وقيمة وطابع زمني.",
+      "start": 89.8,
+      "end": 92.76,
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "event",
+          "ar": "الحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنت",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يحمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "key",
+          "ar": "مفتاحاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمةً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤاليو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "timestamp",
+          "ar": "طابعاً زمنياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "تايم ستامب",
+          "note": "ختم رقمي يوثّق تاريخ الحدث ووقته الدقيق.",
+          "arMatch": "وطابعاً زمنياً"
+        }
+      ]
+    },
+    {
+      "en": "and may also contain optional metadata and headers.",
+      "ar": "وقد يتضمّن أيضاً بيانات وصفية وترويسات اختيارية.",
+      "note": "",
+      "start": 92.76,
+      "end": 95.4,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَي",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "contain",
+          "ar": "يتضمّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُنتَين",
+          "note": ""
+        },
+        {
+          "en": "optional",
+          "ar": "اختيارية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبشِنَل",
+          "note": ""
+        },
+        {
+          "en": "metadata",
+          "ar": "بيانات وصفية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مِتا دَيتا",
+          "note": "معلومات إضافية تصف بيانات الحدث مثل مصدره أو نوعه.",
+          "arMatch": "بيانات وصفية"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "headers",
+          "ar": "ترويسات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "هِدَرز",
+          "note": "حقول إضافية مرفقة بالحدث تحمل معلومات سياقية أو تنظيمية.",
+          "arMatch": "ترويسات"
+        }
+      ]
+    },
+    {
+      "en": "Now let's use this command to publish an event to the topic,",
+      "ar": "لنستخدم الآن هذا الأمر لنشر حدث في الموضوع،",
+      "note": "",
+      "start": 95.4,
+      "end": 98.6,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتس",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "نستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "command",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُماند",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "publish",
+          "ar": "نشر",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَبلِش",
+          "note": "إرسال حدث أو رسالة جديدة إلى موضوع محدد في «Kafka».",
+          "arMatch": "نشر"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "event",
+          "ar": "حدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنت",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "الموضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "where every line represents a different event.",
+      "ar": "حيث يمثّل كل سطر حدثاً مختلفاً.",
+      "note": "",
+      "start": 98.6,
+      "end": 100.96,
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "line",
+          "ar": "سطر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاين",
+          "note": ""
+        },
+        {
+          "en": "represents",
+          "ar": "يمثّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِبرِزِنتس",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلفاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "event",
+          "ar": "حدثاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "And now these events are written to a topic,",
+      "ar": "والآن تُكتَب هذه الأحداث في موضوع",
+      "note": "",
+      "start": 100.96,
+      "end": 103,
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذيز",
+          "note": ""
+        },
+        {
+          "en": "events",
+          "ar": "الأحداث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنتس",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "written",
+          "ar": "تُكتَب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِتِن",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "موضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "which is stored durably and partitioned in the cluster.",
+      "ar": "مخزَّن بشكل دائم ومُقسَّم داخل العنقود.",
+      "note": "التقسيم «partitioning» يسمح بمعالجة البيانات بالتوازي.",
+      "start": 103,
+      "end": 105.68,
+      "words": [
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِتش",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "stored",
+          "ar": "مخزَّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستورد",
+          "note": ""
+        },
+        {
+          "en": "durably",
+          "ar": "بشكل دائم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديورَبلي",
+          "note": "بطريقة تحفظ البيانات على القرص دون ضياعها عند إعادة التشغيل.",
+          "arMatch": "بشكل دائم"
+        },
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "partitioned",
+          "ar": "مُقسَّم",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بارتِشَند",
+          "note": "موزَّع إلى أجزاء أصغر تُسمّى أقساماً لرفع سرعة القراءة والكتابة.",
+          "arMatch": "ومُقسَّم"
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "cluster",
+          "ar": "العنقود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كلَستَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Kafka guarantees that any consumer of a given topic",
+      "ar": "تضمن «Kafka» أنّ أي مستهلك لموضوع معيّن",
+      "note": "",
+      "start": 105.68,
+      "end": 108.48,
+      "words": [
+        {
+          "en": "Kafka",
+          "ar": "كافكا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كافكا",
+          "note": "منصة أباتشي كافكا مفتوحة المصدر لمعالجة تدفق البيانات والأحداث في الوقت الفعلي."
+        },
+        {
+          "en": "guarantees",
+          "ar": "تضمن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گارَنتيز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَني",
+          "note": ""
+        },
+        {
+          "en": "consumer",
+          "ar": "مستهلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُنسيومَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "given",
+          "ar": "معيّن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤِن",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "لموضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "will always read the events in the exact same order.",
+      "ar": "سيقرأ الأحداث دائماً بالترتيب نفسه تماماً.",
+      "note": "",
+      "start": 108.48,
+      "end": 111.08,
+      "words": [
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولوَيز",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "يقرأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "events",
+          "ar": "الأحداث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنتس",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "وفق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "exact same order",
+          "ar": "الترتيب نفسه تماماً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "إِگزَكت سَيم أوردَر",
+          "note": "تأكيد على ثبات تسلسل القراءة لكل المستهلكين."
+        }
+      ]
+    },
+    {
+      "en": "Now, with this command, we're able to consume the topic.",
+      "ar": "الآن، عبر هذا الأمر، نستطيع استهلاك الموضوع.",
+      "note": "",
+      "start": 111.08,
+      "end": 113.68,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "عبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "command",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُماند",
+          "note": ""
+        },
+        {
+          "en": "we're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وير",
+          "note": ""
+        },
+        {
+          "en": "able",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَيبِل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "consume",
+          "ar": "استهلاك",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كُنسيوم",
+          "note": "قراءة الأحداث والسجلات من موضوع ما ومعالجتها.",
+          "arMatch": "استهلاك"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "topic",
+          "ar": "الموضوع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توبِك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "By default, it will give us the latest event,",
+      "ar": "بشكل افتراضي، سيعطينا أحدث حدث،",
+      "note": "الإعداد الافتراضي يقرأ الأحداث الجديدة فقط لا القديمة.",
+      "start": 113.68,
+      "end": 115.76,
+      "words": [
+        {
+          "en": "By default",
+          "ar": "بشكل افتراضي",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "باي دِفولت",
+          "note": "السلوك التلقائي للنظام ما لم يغيّره المستخدم بإعداد آخر."
+        },
+        {
+          "en": "it",
+          "ar": "ضمير عائد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِل",
+          "note": ""
+        },
+        {
+          "en": "give",
+          "ar": "يعطي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤ",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "ضمير مفعول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "latest",
+          "ar": "أحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَيتِست",
+          "note": ""
+        },
+        {
+          "en": "event",
+          "ar": "حدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "although we can use the from-beginning flag",
+      "ar": "مع أنّنا نستطيع استخدام خيار «from-beginning»",
+      "note": "الراية «flag» معامل إضافي يغيّر سلوك الأمر في الطرفية.",
+      "start": 115.76,
+      "end": 117.6,
+      "words": [
+        {
+          "en": "although",
+          "ar": "مع أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولذو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "from-beginning",
+          "ar": "«from-beginning»",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فروم بِگِنِنگ",
+          "note": "خيار يُلزم المستهلك بقراءة السجلّ من أوّل حدث محفوظ.",
+          "arMatch": "«from-beginning»"
+        },
+        {
+          "en": "flag",
+          "ar": "خيار",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلاگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to read the entire log.",
+      "ar": "لقراءة السجلّ بالكامل.",
+      "note": "",
+      "start": 117.6,
+      "end": 119.08,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "entire",
+          "ar": "بالكامل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتايَر",
+          "note": ""
+        },
+        {
+          "en": "log",
+          "ar": "السجلّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لوگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "It's also possible to provide an offset",
+      "ar": "ومن الممكن أيضاً تحديد إزاحة رقمية",
+      "note": "الإزاحة «offset» رقم تسلسلي يحدّد موقع السجلّ داخل القسم.",
+      "start": 119.08,
+      "end": 121.2,
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولسو",
+          "note": ""
+        },
+        {
+          "en": "possible",
+          "ar": "من الممكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوسِبِل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "provide",
+          "ar": "تحديد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برُڤايد",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "offset",
+          "ar": "إزاحة رقمية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أوفسِت",
+          "note": "مؤشّر رقمي يحدّد موضع الحدث الدقيق الذي تبدأ منه القراءة.",
+          "arMatch": "إزاحة رقمية"
+        }
+      ]
+    },
+    {
+      "en": "to read a subset of records.",
+      "ar": "لقراءة مجموعة فرعية من السجلات.",
+      "note": "",
+      "start": 121.2,
+      "end": 123.08,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "subset",
+          "ar": "مجموعة فرعية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سَبسِت",
+          "note": "جزء مختار من السجلات الكاملة وفق شرط أو نطاق محدد.",
+          "arMatch": "مجموعة فرعية"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "records",
+          "ar": "السجلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِكوردز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "At this point, we've achieved basic event streaming,",
+      "ar": "عند هذه النقطة، حقّقنا بثّ أحداث أساسياً،",
+      "note": "",
+      "start": 123.08,
+      "end": 125.56,
+      "words": [
+        {
+          "en": "At this point",
+          "ar": "عند هذه النقطة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَت ذِس بوينت",
+          "note": "تعبير انتقالي يشير إلى المرحلة الحالية من الشرح."
+        },
+        {
+          "en": "we've",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "achieved",
+          "ar": "حقّقنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَتشيڤد",
+          "note": ""
+        },
+        {
+          "en": "basic",
+          "ar": "أساسياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَيسِك",
+          "note": ""
+        },
+        {
+          "en": "event streaming",
+          "ar": "بثّ أحداث",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِڤِنت ستريمِنگ",
+          "note": "إرسال الأحداث واستقبالها بشكل متدفق ومستمر."
+        }
+      ]
+    },
+    {
+      "en": "but the Kafka Streams API can take things to another level.",
+      "ar": "لكنّ واجهة «Kafka Streams API» ترتقي بالأمر إلى مستوى آخر.",
+      "note": "",
+      "start": 125.56,
+      "end": 128.52,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "Kafka Streams API",
+          "ar": "واجهة «Kafka Streams API»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كافكا ستريمز إَي بي آي",
+          "note": "واجهة برمجية متقدّمة لبناء تطبيقات معالجة تدفّقات البيانات مباشرةً.",
+          "arMatch": "واجهة «Kafka Streams API»"
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "take things to another level",
+          "ar": "ترتقي بالأمر إلى مستوى آخر",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "تَيك ثِنگز تو أَنَذَر لِڤِل",
+          "note": "تعبير شائع يعني رفع القدرات أو الأداء بدرجة كبيرة.",
+          "arMatch": "ترتقي بالأمر إلى مستوى آخر"
+        }
+      ]
+    },
+    {
+      "en": "It's most well supported with Java,",
+      "ar": "وهي مدعومة بأفضل شكل مع لغة «Java»،",
+      "note": "",
+      "start": 128.52,
+      "end": 130.16,
+      "words": [
+        {
+          "en": "It's",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "most",
+          "ar": "بأفضل شكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "موست",
+          "note": ""
+        },
+        {
+          "en": "well supported",
+          "ar": "مدعومة جيداً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وِل سَبورتِد",
+          "note": "تحظى بتوافق وتوثيق ومكتبات متكاملة أكثر من غيرها."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "Java",
+          "ar": "جافا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جاڤا",
+          "note": "لغة برمجة كائنية التوجه واسعة الاستخدام لتطوير التطبيقات والخوادم."
+        }
+      ]
+    },
+    {
+      "en": "and can do things like stateless transformation,",
+      "ar": "ويمكنها تنفيذ عمليات مثل التحويل عديم الحالة،",
+      "note": "التحويل عديم الحالة يعالج كل حدث منفرداً دون حفظ سياق.",
+      "start": 130.16,
+      "end": 132.44,
+      "words": [
+        {
+          "en": "and",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "do",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دو",
+          "note": ""
+        },
+        {
+          "en": "things",
+          "ar": "عمليات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ثِنگز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "stateless transformation",
+          "ar": "التحويل عديم الحالة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستَيتلِس ترانسفورمَيشِن",
+          "note": "معالجة كل حدث باستقلالية تامة دون تذكّر الأحداث السابقة.",
+          "arMatch": "التحويل عديم الحالة"
+        }
+      ]
+    },
+    {
+      "en": "like filtering out a subset of events,",
+      "ar": "مثل تصفية مجموعة فرعية من الأحداث،",
+      "note": "",
+      "start": 132.44,
+      "end": 134.52,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "filtering out",
+          "ar": "تصفية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فِلتَرِنگ آوت",
+          "note": "فعل مركّب يعني استبعاد العناصر غير المطلوبة وإبقاء المهم منها."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "subset",
+          "ar": "مجموعة فرعية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبسِت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "events",
+          "ar": "الأحداث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "or stateful transformation, like an aggregation",
+      "ar": "أو التحويل ذي الحالة، مثل عملية التجميع",
+      "note": "التحويل ذو الحالة يتذكّر أحداثاً سابقة لإنتاج نتيجة مجمّعة.",
+      "start": 134.52,
+      "end": 137.52,
+      "words": [
+        {
+          "en": "or",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "stateful transformation",
+          "ar": "التحويل ذو الحالة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ستَيتفُل ترانسفورمَيشِن",
+          "note": "معالجة تعتمد على حفظ حالة الأحداث السابقة لربطها بالقادمة.",
+          "arMatch": "التحويل ذي الحالة"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "aggregation",
+          "ar": "التجميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَگرِگَيشِن",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that combines multiple events into a single value",
+      "ar": "التي تدمج عدة أحداث في قيمة واحدة",
+      "note": "",
+      "start": 137.52,
+      "end": 140.16,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "combines",
+          "ar": "تدمج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كُمباينز",
+          "note": ""
+        },
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَلتِبِل",
+          "note": ""
+        },
+        {
+          "en": "events",
+          "ar": "أحداث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤِنتس",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "single",
+          "ar": "واحدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنگِل",
+          "note": ""
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤاليو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "over a certain window of time.",
+      "ar": "خلال نافذة زمنية محدّدة.",
+      "note": "",
+      "start": 140.16,
+      "end": 141.8,
+      "words": [
+        {
+          "en": "over",
+          "ar": "خلال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "certain",
+          "ar": "محدّدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيرتِن",
+          "note": ""
+        },
+        {
+          "en": "window of time",
+          "ar": "نافذة زمنية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "وِندو أَڤ تايم",
+          "note": "فترة زمنية محدّدة تُجمَع فيها الأحداث وتُحسَب نتيجتها معاً.",
+          "arMatch": "نافذة زمنية"
+        }
+      ]
+    },
+    {
+      "en": "And at that point, you're able to manage",
+      "ar": "وعند تلك المرحلة، تصبح قادراً على إدارة",
+      "note": "",
+      "start": 141.8,
+      "end": 143.48,
+      "words": [
+        {
+          "en": "And",
+          "ar": "حرف عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "at that point",
+          "ar": "عند تلك المرحلة",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "أَت ذات بوينت",
+          "note": "تعبير ختامي يشير إلى اكتمال البنية والوصول للهدف."
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "able",
+          "ar": "قادراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَيبِل",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "manage",
+          "ar": "إدارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مانِج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "real-time streams of data at virtually any scale.",
+      "ar": "تدفّقات البيانات الفورية بأي حجم تقريباً.",
+      "note": "كلمة «virtually» تعني هنا عملياً أو تقريباً دون مبالغة.",
+      "start": 143.48,
+      "end": 145,
+      "words": [
+        {
+          "en": "real-time",
+          "ar": "الفورية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريل تايم",
+          "note": ""
+        },
+        {
+          "en": "streams",
+          "ar": "تدفّقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستريمز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَت",
+          "note": ""
+        },
+        {
+          "en": "virtually",
+          "ar": "تقريباً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤيرتشوَلي",
+          "note": "ظرف شائع يعني عملياً أو إلى حدٍّ كبير جداً.",
+          "arMatch": "تقريباً"
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَني",
+          "note": ""
+        },
+        {
+          "en": "scale",
+          "ar": "حجم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سكَيل",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

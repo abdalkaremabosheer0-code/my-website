@@ -1,0 +1,2770 @@
+{
+  "id": "machine-learning-in-100-seconds",
+  "order": 13,
+  "ytId": "PeMlggyqz0Y",
+  "title": "Machine Learning Explained in 100 Seconds — Fireship",
+  "titleAr": "شرح تعلّم الآلة في 100 ثانية — فايرشيب",
+  "category": "technology",
+  "credit": "Fireship",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "يشرح هذا المقطع السريع من قناة Fireship أساسيات تعلّم الآلة من الصفر في دقيقتين ونصف: كيف تتعلم الخوارزميات من البيانات، وما الفرق بين التصنيف والانحدار، وكيف يُبنى النموذج ويُنشر في منتجات حقيقية.",
+  "learnAr": [
+    "مصطلحات الذكاء الاصطناعي وهندسة البيانات الأساسية بالإنجليزية (مثل algorithm وfeature engineering وdeployed)",
+    "تعابير تقنية وعملية شائعة في بيئة العمل الأمريكية (مثل coin a term وmake predictions)",
+    "التدرّب على مجاراة السرد التقني السريع والربط الصوتي المكثّف"
+  ],
+  "keyPhrases": [
+    {
+      "en": "garbage in, garbage out",
+      "ar": "مدخلات رديئة تعني مخرجات رديئة"
+    },
+    {
+      "en": "feature engineering",
+      "ar": "هندسة الميزات"
+    },
+    {
+      "en": "get fancy",
+      "ar": "يتّجه لخيار متطوّر"
+    },
+    {
+      "en": "virtually impossible",
+      "ar": "شبه مستحيل عملياً"
+    },
+    {
+      "en": "language of choice",
+      "ar": "اللغة المفضّلة / الخيار الأول"
+    },
+    {
+      "en": "spits out",
+      "ar": "يُخرج النتيجة فوراً"
+    }
+  ],
+  "connected": [
+    {
+      "en": "want to → wanna",
+      "ar": "اختصار want to إلى wanna في الكلام الأمريكي السريع"
+    },
+    {
+      "en": "kind of → kinda",
+      "ar": "اختصار kind of إلى kinda في الكلام اليومي"
+    },
+    {
+      "en": "clean up → clee-nup",
+      "ar": "ربط الساكن n بالمتحرّك u بين الكلمتين"
+    },
+    {
+      "en": "fed into → fe-din-to",
+      "ar": "ربط الساكن d مباشرة مع into"
+    },
+    {
+      "en": "cat or a dog → ca-duh-ruh dog",
+      "ar": "Flap T على cat وتخفيف or وa إلى صوت «أَ» خفيف"
+    },
+    {
+      "en": "lots and lots of → lot-suhn lot-suh",
+      "ar": "تخفيف and إلى «أَن» وof إلى «أَ» خفيفة في الكلام السريع"
+    }
+  ],
+  "tags": [
+    "machine learning",
+    "AI",
+    "technology",
+    "Fireship",
+    "data science",
+    "algorithms",
+    "Python",
+    "neural networks"
+  ],
+  "lines": [
+    {
+      "start": 0.12,
+      "end": 6.68,
+      "en": "Machine learning: teach a computer how to perform a task without explicitly programming it to perform said task.",
+      "ar": "تعلّم الآلة: تعليم الحاسوب كيفية أداء مهمةٍ ما دون برمجته صراحةً لأداء تلك المهمة.",
+      "note": "كلمة explicitly تعني «صراحةً وبشكل مباشر»؛ وsaid task تعبير رسمي وتقني يعني «المهمة المذكورة».",
+      "words": [
+        {
+          "en": "machine learning",
+          "ar": "تعلّم الآلة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تعلّم الآلة"
+        },
+        {
+          "en": "explicitly",
+          "ar": "صراحةً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صراحةً"
+        },
+        {
+          "en": "said task",
+          "ar": "المهمة المذكورة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تلك المهمة"
+        },
+        {
+          "en": "how to",
+          "ar": "كيفية / كيف",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع يسبق الفعل المصدري لبيان طريقة أداء مهمة أو عمل ما."
+        },
+        {
+          "en": "teach",
+          "ar": "تعليم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "perform",
+          "ar": "أداء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "task",
+          "ar": "مهمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "without",
+          "ar": "دون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "programming",
+          "ar": "برمجة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إياه (الحاسوب)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أداة مصدر (لأجل)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 6.68,
+      "end": 11.52,
+      "en": "Instead, feed data into an algorithm to gradually improve outcomes with experience,",
+      "ar": "وبدلاً من ذلك، تُغذّى الخوارزمية بالبيانات لتحسين النتائج تدريجياً مع الخبرة،",
+      "note": "feed data into تعني «تُدخل أو تغذّي البيانات في»؛ وكلمة data تُنطق في الأمريكية غالباً بصوت Flap T «دَيدَ».",
+      "words": [
+        {
+          "en": "algorithm",
+          "ar": "خوارزمية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الخوارزمية"
+        },
+        {
+          "en": "gradually",
+          "ar": "تدريجياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تدريجياً"
+        },
+        {
+          "en": "outcomes",
+          "ar": "النتائج",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "النتائج"
+        },
+        {
+          "en": "feed data into",
+          "ar": "تغذية البيانات في",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تقني شائع يعني إدخال البيانات في خوارزمية أو نظام لمعالجتها."
+        },
+        {
+          "en": "instead",
+          "ar": "بدلاً من ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل صوت علّة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل (أداة تعليل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "improve",
+          "ar": "تحسين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "experience",
+          "ar": "الخبرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 11.52,
+      "end": 13.6,
+      "en": "similar to how organic life learns.",
+      "ar": "على نحوٍ يشبه الطريقة التي تتعلم بها الكائنات الحية.",
+      "note": "organic life تعني «الحياة العضوية / الكائنات الحية»؛ وتُخفَّف to في similar to إلى «تَ».",
+      "words": [
+        {
+          "en": "organic",
+          "ar": "حيّ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الحية"
+        },
+        {
+          "en": "similar to",
+          "ar": "يشبه / على نحو مشابه",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير ثابت يُستخدم للمقارنة وإظهار التشابه بين أمرين."
+        },
+        {
+          "en": "how",
+          "ar": "الطريقة التي / كيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "life",
+          "ar": "الكائنات / الحياة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "learns",
+          "ar": "تتعلم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 13.6,
+      "end": 17.4,
+      "en": "The term was coined in 1959 by Arthur Samuel at IBM,",
+      "ar": "وقد صِيغ هذا المصطلح عام 1959 على يد آرثر صامويل في شركة IBM،",
+      "note": "فعل coin a term تعبير أكاديمي وإعلامي رائع يعني «يبتكر أو يصوغ مصطلحاً جديداً».",
+      "words": [
+        {
+          "en": "coined",
+          "ar": "صِيغ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صِيغ"
+        },
+        {
+          "en": "Arthur Samuel",
+          "ar": "آرثر صامويل",
+          "hard": false,
+          "kind": "word",
+          "note": "عالم حاسوب أمريكي رائد في الذكاء الاصطناعي ابتكر مصطلح تعلّم الآلة عام 1959."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "term",
+          "ar": "المصطلح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان (فعل مساعد للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في (عام)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1959",
+          "ar": "عام 1959",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "على يد / بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "في (مؤسسة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "IBM",
+          "ar": "شركة IBM",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 17.4,
+      "end": 20.56,
+      "en": "who was developing artificial intelligence that could play checkers.",
+      "ar": "الذي كان يطوّر ذكاءً اصطناعياً يستطيع لعب الداما.",
+      "note": "checkers هي لعبة «الداما» بالأمريكية (وتُسمّى draughts في البريطانية).",
+      "words": [
+        {
+          "en": "artificial intelligence",
+          "ar": "الذكاء الاصطناعي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ذكاءً اصطناعياً"
+        },
+        {
+          "en": "checkers",
+          "ar": "لعبة الداما",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الداما"
+        },
+        {
+          "en": "who",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "developing",
+          "ar": "يطوّر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "could",
+          "ar": "يستطيع / كان قادراً على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "play",
+          "ar": "لعب",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 20.56,
+      "end": 25.16,
+      "en": "Half a century later, and predictive models are embedded in many of the products we use every day,",
+      "ar": "وبعد نصف قرن، أصبحت النماذج التنبؤية مدمجةً في كثير من المنتجات التي نستخدمها يومياً،",
+      "note": "embedded in تعني «مدمجة أو متأصّلة داخل»؛ وHalf a century تُربط وتُسمع «هافَ سِنتشُري».",
+      "words": [
+        {
+          "en": "predictive",
+          "ar": "تنبؤي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التنبؤية"
+        },
+        {
+          "en": "embedded",
+          "ar": "مدمجة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مدمجةً"
+        },
+        {
+          "en": "Half a century",
+          "ar": "نصف قرن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير زمني شائع يشير إلى مدة خمسين عاماً."
+        },
+        {
+          "en": "many of",
+          "ar": "كثير من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير كمّي يُستخدم قبل الأسماء المعرّفة للدلالة على عدد كبير منها."
+        },
+        {
+          "en": "every day",
+          "ar": "يومياً / كل يوم",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ظرفية ثابتة تعني بشكل يومي ومستمر."
+        },
+        {
+          "en": "later",
+          "ar": "لاحقاً / بعد ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "models",
+          "ar": "النماذج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون / أصبحت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في (داخل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "products",
+          "ar": "المنتجات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "use",
+          "ar": "نستخدمها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 25.16,
+      "end": 27.0,
+      "en": "which perform two fundamental jobs.",
+      "ar": "والتي تؤدي وظيفتين أساسيتين.",
+      "note": "fundamental صفة قوية تعني «أساسي وجوهري».",
+      "words": [
+        {
+          "en": "fundamental",
+          "ar": "أساسي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أساسيتين"
+        },
+        {
+          "en": "which",
+          "ar": "والتي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "perform",
+          "ar": "تؤدي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "jobs",
+          "ar": "وظيفتين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 27.0,
+      "end": 32.08,
+      "en": "One is to classify data, like: is there another car on the road, or does this patient have cancer?",
+      "ar": "الأولى هي تصنيف البيانات، مثل: هل توجد سيارة أخرى على الطريق، أو هل يعاني هذا المريض من السرطان؟",
+      "note": "فعل classify يعني «يصنّف ضمن فئات»؛ وكلمة patient تُنطق «پَيشَنت».",
+      "words": [
+        {
+          "en": "classify",
+          "ar": "يصنّف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تصنيف"
+        },
+        {
+          "en": "is there",
+          "ar": "هل يوجد / هل توجد",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة استفهام شائعة للسؤال عن وجود شيء ما في مكان محدد."
+        },
+        {
+          "en": "on the road",
+          "ar": "على الطريق",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مكاني ثابت يشير إلى الوجود أو السير على الشارع العام."
+        },
+        {
+          "en": "one",
+          "ar": "الأولى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (أداة مصدر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "another",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "car",
+          "ar": "سيارة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "does",
+          "ar": "هل (فعل مساعد للسؤال)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "patient",
+          "ar": "المريض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "يعاني من / لديه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cancer",
+          "ar": "السرطان",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 32.08,
+      "end": 35.12,
+      "en": "The other is to make predictions about future outcomes,",
+      "ar": "والثانية هي تقديم تنبؤات حول النتائج المستقبلية،",
+      "note": "make predictions تلازم لفظي طبيعي يعني «يضع أو يقدّم تنبؤات».",
+      "words": [
+        {
+          "en": "make predictions",
+          "ar": "يقدّم تنبؤات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تقديم تنبؤات"
+        },
+        {
+          "en": "The other",
+          "ar": "الأخرى / الثانية",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يُستخدم للإشارة إلى الخيار الثاني من بين اثنين."
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (أداة مصدر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "about",
+          "ar": "حول / بشأن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "future",
+          "ar": "المستقبلية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "outcomes",
+          "ar": "النتائج",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 35.12,
+      "end": 38.72,
+      "en": "like: will the stock go up, or which YouTube video do you want to watch next?",
+      "ar": "مثل: هل سيرتفع السهم، أو أي فيديو على يوتيوب تريد مشاهدته تالياً؟",
+      "note": "do you want to تُختصر في الأمريكية السريعة إلى «دِيَ وَنَ»؛ وgo up يعني «يرتفع سعره».",
+      "words": [
+        {
+          "en": "stock",
+          "ar": "السهم المالي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "السهم"
+        },
+        {
+          "en": "go up",
+          "ar": "يرتفع (سعره)",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب شائع يعني يزداد أو يرتفع في السعر أو القيمة."
+        },
+        {
+          "en": "want to",
+          "ar": "تريد أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير رغبة شائع يُختصر في الكلام الأمريكي السريع إلى wanna."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "هل سوف (للمستقبل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "أيّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "YouTube",
+          "ar": "يوتيوب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "video",
+          "ar": "فيديو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد للسؤال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "watch",
+          "ar": "مشاهدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "next",
+          "ar": "تالياً / القادم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 38.72,
+      "end": 43.44,
+      "en": "The first step in the process is to acquire and clean up data — lots and lots of data.",
+      "ar": "الخطوة الأولى في هذه العملية هي جمع البيانات وتنظيفها — الكثير والكثير من البيانات.",
+      "note": "فعل acquire يعني «يحصل على أو يجمع»، وclean up يعني «ينظّف أو ينقّح البيانات من الأخطاء».",
+      "words": [
+        {
+          "en": "acquire",
+          "ar": "يجمع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جمع"
+        },
+        {
+          "en": "clean up",
+          "ar": "ينظّف",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تنظيفها"
+        },
+        {
+          "en": "lots and lots of",
+          "ar": "الكثير والكثير من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير تأكيدي عفوي يدل على كمية ضخمة جداً من شيء ما."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "first",
+          "ar": "الأولى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "step",
+          "ar": "الخطوة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (أداة مصدر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 43.44,
+      "end": 47.88,
+      "en": "The better the data represents the problem, the better the results. Garbage in, garbage out.",
+      "ar": "فكلما عبّرت البيانات عن المشكلة بشكل أفضل، كانت النتائج أفضل. مدخلات رديئة تعني مخرجات رديئة.",
+      "note": "Garbage in, garbage out مثل تقني شهير جداً يعني أن جودة النتائج تعتمد كلياً على جودة البيانات المدخلة.",
+      "words": [
+        {
+          "en": "Garbage in, garbage out",
+          "ar": "مدخلات رديئة تعني مخرجات رديئة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "مدخلات رديئة تعني مخرجات رديئة"
+        },
+        {
+          "en": "represents",
+          "ar": "يعبّر عن",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عبّرت"
+        },
+        {
+          "en": "the better",
+          "ar": "كلما كان أفضل",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم في أسلوب التناسب الطردي لبيان أن تحسّن المدخلات يؤدي إلى نتائج أفضل."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "المشكلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "results",
+          "ar": "النتائج",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 47.88,
+      "end": 52.48,
+      "en": "The data needs to have some kind of signal to be valuable to the algorithm for making predictions.",
+      "ar": "تحتاج البيانات إلى أن تحمل نوعاً من الإشارة المفيدة لتكون ذات قيمة للخوارزمية في صناعة التنبؤات.",
+      "note": "kind of تُنطق في الأمريكية «كايندا»؛ وكلمة signal في علم البيانات تعني «نمطاً أو إشارة دالّة ذات معنى».",
+      "words": [
+        {
+          "en": "signal",
+          "ar": "إشارة مفيدة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الإشارة المفيدة"
+        },
+        {
+          "en": "valuable",
+          "ar": "ذات قيمة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ذات قيمة"
+        },
+        {
+          "en": "needs to",
+          "ar": "تحتاج إلى أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع يعبر عن الضرورة أو الحاجة قبل الفعل المصدري."
+        },
+        {
+          "en": "some kind of",
+          "ar": "نوعاً من",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة لوصف شيء بشكل عام، وتُخفف kind of في الأمريكية إلى kinda."
+        },
+        {
+          "en": "making predictions",
+          "ar": "صناعة التنبؤات",
+          "hard": false,
+          "kind": "word",
+          "note": "تلازم لفظي تقني يعني توليد توقعات مستقبلية اعتماداً على البيانات."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "تحمل / تمتلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "algorithm",
+          "ar": "الخوارزمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "في / لأجل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 52.48,
+      "end": 55.56,
+      "en": "And data scientists perform a job called feature engineering",
+      "ar": "ويؤدي علماء البيانات مهمةً تُسمّى هندسة الميزات",
+      "note": "feature engineering مصطلح محوري في تعلّم الآلة يعني «تحويل البيانات الخام إلى خصائص مفهومة للنموذج».",
+      "words": [
+        {
+          "en": "feature engineering",
+          "ar": "هندسة الميزات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "هندسة الميزات"
+        },
+        {
+          "en": "data scientists",
+          "ar": "علماء البيانات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "علماء البيانات"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "perform",
+          "ar": "يؤدي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "job",
+          "ar": "مهمة / وظيفة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "called",
+          "ar": "تُسمّى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 55.56,
+      "end": 60.16,
+      "en": "to transform raw data into features that better represent the underlying problem.",
+      "ar": "لتحويل البيانات الخام إلى ميزات تمثّل المشكلة الجوهرية بشكل أفضل.",
+      "note": "raw data تعني «البيانات الخام غير المعالَجة»، وunderlying تعني «الكامن أو الجوهري في الأساس».",
+      "words": [
+        {
+          "en": "raw data",
+          "ar": "البيانات الخام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "البيانات الخام"
+        },
+        {
+          "en": "underlying",
+          "ar": "الجوهري",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الجوهرية"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل (أداة تعليل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "transform",
+          "ar": "تحويل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "features",
+          "ar": "ميزات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better",
+          "ar": "بشكل أفضل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "represent",
+          "ar": "تمثّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "المشكلة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 60.16,
+      "end": 64.4,
+      "en": "The next step is to separate the data into a training set and a testing set.",
+      "ar": "الخطوة التالية هي تقسيم البيانات إلى مجموعة تدريب ومجموعة اختبار.",
+      "note": "separate كفعل تُنطق «سِپَريت» (بصوت «إيه» الطويل كما في day في المقطع الأخير)، بينما كصفة تُنطق «سِپْرِت».",
+      "words": [
+        {
+          "en": "training set",
+          "ar": "مجموعة التدريب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مجموعة تدريب"
+        },
+        {
+          "en": "testing set",
+          "ar": "مجموعة الاختبار",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مجموعة اختبار"
+        },
+        {
+          "en": "next step",
+          "ar": "الخطوة التالية",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع للانتقال إلى المرحلة اللاحقة عند شرح خطوات عملية ما."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (أداة مصدر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "separate",
+          "ar": "تقسيم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "into",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 64.4,
+      "end": 67.52,
+      "en": "The training data is fed into an algorithm to build a model.",
+      "ar": "تُدخل بيانات التدريب في خوارزمية لبناء نموذج.",
+      "note": "fed into (التصريف الثالث من feed) تُربط بسلاسة وتُسمع «فِدِنتو».",
+      "words": [
+        {
+          "en": "fed into",
+          "ar": "تُدخل في",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تُدخل"
+        },
+        {
+          "en": "training data",
+          "ar": "بيانات التدريب",
+          "hard": false,
+          "kind": "word",
+          "note": "الجزء من البيانات المخصّص لتعليم النموذج واكتشاف الأنماط."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "فعل مساعد للمجهول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل صوت علّة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "algorithm",
+          "ar": "خوارزمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل (أداة تعليل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "model",
+          "ar": "نموذج",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 67.52,
+      "end": 72.0,
+      "en": "Then the testing data is used to validate the accuracy or error of the model.",
+      "ar": "ثم تُستخدم بيانات الاختبار للتحقق من دقة النموذج أو نسبة خطئه.",
+      "note": "فعل validate يعني «يتحقق من صحة أو دقة شيء»، وaccuracy تعني «الدقة».",
+      "words": [
+        {
+          "en": "validate",
+          "ar": "يتحقق من صحة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "للتحقق"
+        },
+        {
+          "en": "accuracy",
+          "ar": "الدقة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دقة"
+        },
+        {
+          "en": "testing data",
+          "ar": "بيانات الاختبار",
+          "hard": false,
+          "kind": "word",
+          "note": "الجزء المنفصل من البيانات الذي يُستخدم لقياس أداء النموذج بعد تدريبه."
+        },
+        {
+          "en": "is used to",
+          "ar": "تُستخدم لأجل",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة مبني للمجهول شائعة لبيان الوظيفة أو الغرض من شيء ما."
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "error",
+          "ar": "الخطأ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من / الخاص بالنموذج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "model",
+          "ar": "النموذج",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 72.0,
+      "end": 77.92,
+      "en": "The next step is to choose an algorithm, which might be a simple statistical model like linear or logistic regression,",
+      "ar": "والخطوة التالية هي اختيار خوارزمية، قد تكون نموذجاً إحصائياً بسيطاً مثل الانحدار الخطي أو اللوجستي،",
+      "note": "linear or logistic regression مصطلحان أساسيان في الإحصاء وتعلّم الآلة: «الانحدار الخطي أو اللوجستي».",
+      "words": [
+        {
+          "en": "statistical",
+          "ar": "إحصائي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إحصائياً"
+        },
+        {
+          "en": "logistic",
+          "ar": "لوجستي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اللوجستي"
+        },
+        {
+          "en": "regression",
+          "ar": "الانحدار الإحصائي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الانحدار"
+        },
+        {
+          "en": "next step",
+          "ar": "الخطوة التالية",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع للانتقال إلى المرحلة اللاحقة في تسلسل العمل."
+        },
+        {
+          "en": "might be",
+          "ar": "قد تكون",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة للتعبير عن الاحتمال أو أحد الخيارات الممكنة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (أداة مصدر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choose",
+          "ar": "اختيار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل صوت علّة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "algorithm",
+          "ar": "خوارزمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "والتي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "model",
+          "ar": "نموذجاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "linear",
+          "ar": "الخطي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 77.92,
+      "end": 81.48,
+      "en": "or a decision tree that assigns different weights to features in the data.",
+      "ar": "أو شجرة قرار تُخصّص أوزاناً مختلفة لميزات البيانات.",
+      "note": "assigns weights تعني «يُخصّص أوزاناً أو درجات أهمية»؛ وحرف g في assigns صامت تماماً «أَساينز».",
+      "words": [
+        {
+          "en": "decision tree",
+          "ar": "شجرة قرار",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "شجرة قرار"
+        },
+        {
+          "en": "assigns",
+          "ar": "تُخصّص",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تُخصّص"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "weights",
+          "ar": "أوزاناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "features",
+          "ar": "ميزات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 81.48,
+      "end": 84.68,
+      "en": "Or you might get fancy with a convolutional neural network,",
+      "ar": "أو قد تختار نهجاً أكثر تطوراً باستخدام شبكة عصبية التفافية،",
+      "note": "get fancy تعبير أمريكي عفوي يعني «تتوسّع نحو خيار متقدّم أو متأنّق».",
+      "words": [
+        {
+          "en": "get fancy",
+          "ar": "يتّجه لخيار متقدّم أو متطوّر",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تختار نهجاً أكثر تطوراً"
+        },
+        {
+          "en": "convolutional neural network",
+          "ar": "شبكة عصبية التفافية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "شبكة عصبية التفافية"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "might",
+          "ar": "قد / ربما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام / مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 84.68,
+      "end": 87.76,
+      "en": "which is an algorithm that also assigns weights to features,",
+      "ar": "وهي خوارزمية تُخصّص أيضاً أوزاناً للميزات،",
+      "note": "which is an تُربط بسلاسة فتُسمع «وِتشِزَن».",
+      "words": [
+        {
+          "en": "which",
+          "ar": "والتي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي / تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل صوت علّة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "algorithm",
+          "ar": "خوارزمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "assigns",
+          "ar": "تُخصّص",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "weights",
+          "ar": "أوزاناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى / لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "features",
+          "ar": "الميزات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 87.76,
+      "end": 91.64,
+      "en": "but also takes the input data and creates additional features automatically.",
+      "ar": "ولكنها تأخذ أيضاً البيانات المدخلة وتُنشئ ميزات إضافية تلقائياً.",
+      "note": "automatically تُنطق في الأمريكية بصوت Flap T «أودَمادِكلي».",
+      "words": [
+        {
+          "en": "input data",
+          "ar": "البيانات المدخلة",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح برمجي يشير إلى البيانات الأولية التي تدخل إلى النموذج لمعالجتها."
+        },
+        {
+          "en": "but",
+          "ar": "ولكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "takes",
+          "ar": "تأخذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "creates",
+          "ar": "تُنشئ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "additional",
+          "ar": "إضافية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "features",
+          "ar": "ميزات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "automatically",
+          "ar": "تلقائياً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 91.64,
+      "end": 96.4,
+      "en": "And that's extremely useful for datasets that contain things like images or natural language,",
+      "ar": "وهذا مفيد للغاية لمجموعات البيانات التي تحتوي على أشياء مثل الصور أو اللغة الطبيعية،",
+      "note": "natural language في الذكاء الاصطناعي تشير إلى «اللغة البشرية الطبيعية».",
+      "words": [
+        {
+          "en": "datasets",
+          "ar": "مجموعات البيانات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لمجموعات البيانات"
+        },
+        {
+          "en": "natural language",
+          "ar": "اللغة الطبيعية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اللغة الطبيعية"
+        },
+        {
+          "en": "things like",
+          "ar": "أشياء مثل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم لتقديم أمثلة سريعة ومتنوعة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "هذا يكون / وهذا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار شائع للعبارة that is في الكلام اليومي والتقني."
+        },
+        {
+          "en": "extremely",
+          "ar": "للغاية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "useful",
+          "ar": "مفيد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل / في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "contain",
+          "ar": "تحتوي على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "images",
+          "ar": "الصور",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 96.4,
+      "end": 99.28,
+      "en": "where manual feature engineering is virtually impossible.",
+      "ar": "حيث تكون هندسة الميزات اليدوية شبه مستحيلة.",
+      "note": "virtually impossible تعبير قوي وأنيق يعني «مستحيل عملياً / شبه مستحيل».",
+      "words": [
+        {
+          "en": "manual",
+          "ar": "يدوية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اليدوية"
+        },
+        {
+          "en": "virtually impossible",
+          "ar": "شبه مستحيلة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "شبه مستحيلة"
+        },
+        {
+          "en": "feature engineering",
+          "ar": "هندسة الميزات",
+          "hard": false,
+          "kind": "word",
+          "note": "عملية استخلاص الخصائص المفيدة من البيانات الخام وتجهيزها للنموذج."
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 99.28,
+      "end": 104.16,
+      "en": "Every one of these algorithms learns to get better by comparing its predictions to an error function.",
+      "ar": "كل واحدة من هذه الخوارزميات تتعلم التحسّن عبر مقارنة تنبؤاتها بدالة خطأ.",
+      "note": "get better تُنطق بصوت Flap T على better «گِت بِدَر»؛ وerror function هي «دالة الخطأ».",
+      "words": [
+        {
+          "en": "error function",
+          "ar": "دالة الخطأ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بدالة خطأ"
+        },
+        {
+          "en": "Every one of",
+          "ar": "كل واحدة من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تأكيدي يشمل كل عنصر داخل المجموعة دون استثناء."
+        },
+        {
+          "en": "get better",
+          "ar": "تتحسّن / التحسّن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني يتحسّن الأداء تدريجياً مع الوقت أو التجربة."
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "algorithms",
+          "ar": "الخوارزميات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "learns",
+          "ar": "تتعلم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن / إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "عبر / من خلال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "comparing",
+          "ar": "مقارنة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "الخاصة بها (ضمير ملكية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "predictions",
+          "ar": "تنبؤاتها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل صوت علّة)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 104.16,
+      "end": 110.16,
+      "en": "If it's a classification problem, like is this animal a cat or a dog, the error function might be accuracy.",
+      "ar": "فإذا كانت المسألة مسألة تصنيف، مثل هل هذا الحيوان قطة أم كلب، فقد تكون دالة الخطأ هي الدقة.",
+      "note": "cat or a dog تُنطق بصوت Flap T سريعة فتُسمع «كادَرَ دوگ».",
+      "words": [
+        {
+          "en": "classification",
+          "ar": "تصنيف",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تصنيف"
+        },
+        {
+          "en": "error function",
+          "ar": "دالة الخطأ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دالة الخطأ"
+        },
+        {
+          "en": "might be",
+          "ar": "قد تكون",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة لبيان الاحتمال أو الخيار المناسب حسب نوع المسألة."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها تكون / كانت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار شائع للعبارة it is."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "مسألة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هل (فعل الكينونة للسؤال)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "animal",
+          "ar": "الحيوان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cat",
+          "ar": "قطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أم / أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dog",
+          "ar": "كلب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "accuracy",
+          "ar": "الدقة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 110.16,
+      "end": 114.04,
+      "en": "If it's a regression problem, like how much will a loaf of bread cost next year,",
+      "ar": "وإذا كانت مسألة انحدار، مثل كم سيكلف رغيف الخبز العام المقبل،",
+      "note": "a loaf of bread تعني «رغيف خبز»؛ وتُخفَّف of إلى «أَ» في الكلام السريع.",
+      "words": [
+        {
+          "en": "loaf of bread",
+          "ar": "رغيف خبز",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "رغيف الخبز"
+        },
+        {
+          "en": "how much",
+          "ar": "كم (للسعر أو الكمية)",
+          "hard": false,
+          "kind": "word",
+          "note": "أداة استفهام مركّبة تُستخدم للسؤال عن السعر أو المقدار غير المعدود."
+        },
+        {
+          "en": "next year",
+          "ar": "العام المقبل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير زمني شائع يعني السنة القادمة."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها تكون / كانت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار شائع للعبارة it is."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "regression",
+          "ar": "انحدار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "مسألة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف (للمستقبل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cost",
+          "ar": "سيكلف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 114.04,
+      "end": 116.28,
+      "en": "then it might be mean absolute error.",
+      "ar": "فقد تكون متوسط الخطأ المطلق.",
+      "note": "mean absolute error مقياس إحصائي شهير يعني «متوسط الخطأ المطلق».",
+      "words": [
+        {
+          "en": "mean absolute error",
+          "ar": "متوسط الخطأ المطلق",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متوسط الخطأ المطلق"
+        },
+        {
+          "en": "might be",
+          "ar": "قد تكون",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة للتعبير عن الاحتمال المناسب في هذا السياق."
+        },
+        {
+          "en": "then",
+          "ar": "عندئذٍ / إذن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إنها (دالة الخطأ)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 116.28,
+      "end": 121.92,
+      "en": "Python is the language of choice among data scientists, but R and Julia are also popular options.",
+      "ar": "تُعدّ بايثون اللغة المفضّلة لدى علماء البيانات، لكن لغتي R وجوليا خياران شائعان أيضاً.",
+      "note": "language of choice تعبير احترافي يعني «اللغة المختارة والمفضّلة لدى المختصين».",
+      "words": [
+        {
+          "en": "language of choice",
+          "ar": "اللغة المفضّلة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "اللغة المفضّلة"
+        },
+        {
+          "en": "data scientists",
+          "ar": "علماء البيانات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "علماء البيانات"
+        },
+        {
+          "en": "Python",
+          "ar": "لغة بايثون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تُعدّ / هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "among",
+          "ar": "لدى / بين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "R",
+          "ar": "لغة R الإحصائية",
+          "hard": false,
+          "kind": "word",
+          "note": "لغة برمجة متخصصة في الإحصاء وتحليل البيانات."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Julia",
+          "ar": "لغة جوليا",
+          "hard": false,
+          "kind": "word",
+          "note": "لغة برمجة حديثة وعالية السرعة تُستخدم في الحوسبة العلمية وعلوم البيانات."
+        },
+        {
+          "en": "are",
+          "ar": "تكونان / هما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "popular",
+          "ar": "شائعان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "options",
+          "ar": "خيارات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 121.92,
+      "end": 125.52,
+      "en": "And there are many supporting frameworks out there to make the process approachable.",
+      "ar": "وهناك كثير من أُطر العمل الداعمة المتاحة لجعل هذه العملية ميسّرة الفهم.",
+      "note": "out there تعبير أمريكي شائع يعني «متاح في السوق أو العالم»؛ وapproachable تعني «سهل الفهم والتناول».",
+      "words": [
+        {
+          "en": "frameworks",
+          "ar": "أُطر العمل البرمجية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أُطر العمل"
+        },
+        {
+          "en": "approachable",
+          "ar": "ميسّر الفهم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ميسّرة الفهم"
+        },
+        {
+          "en": "out there",
+          "ar": "متاحة في السوق",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "المتاحة"
+        },
+        {
+          "en": "there are",
+          "ar": "هناك / يوجد",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع للإخبار عن وجود أشياء بصيغة الجمع."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "many",
+          "ar": "كثير من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "supporting",
+          "ar": "الداعمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل (أداة تعليل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "make",
+          "ar": "جعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "process",
+          "ar": "العملية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 125.52,
+      "end": 129.6,
+      "en": "The end result of the machine learning process is a model, which is just a file",
+      "ar": "النتيجة النهائية لعملية تعلّم الآلة هي نموذج، وهو في جوهره مجرد ملف",
+      "note": "end result تعبير مباشر يعني «النتيجة النهائية أو المحصلة».",
+      "words": [
+        {
+          "en": "end result",
+          "ar": "النتيجة النهائية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "النتيجة النهائية"
+        },
+        {
+          "en": "machine learning",
+          "ar": "تعلّم الآلة",
+          "hard": false,
+          "kind": "word",
+          "note": "فرع من الذكاء الاصطناعي يمكّن الأنظمة من التعلّم من البيانات."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من / الخاص",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "process",
+          "ar": "عملية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي / يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "model",
+          "ar": "نموذج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "والذي / وهو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "مجرد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 129.6,
+      "end": 132.84,
+      "en": "that takes some input data in the same shape that it was trained on,",
+      "ar": "يستقبل بعض بيانات الإدخال بالشكل نفسه الذي دُرّب عليه،",
+      "note": "trained on تُربط بسلاسة وتُسمع «ترينْدان».",
+      "words": [
+        {
+          "en": "input data",
+          "ar": "بيانات الإدخال",
+          "hard": false,
+          "kind": "word",
+          "note": "البيانات التي تُقدَّم للنموذج ليُصدر تنبؤاً بناءً عليها."
+        },
+        {
+          "en": "in the same shape",
+          "ar": "بالشكل نفسه",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تقني يعني بنفس البنية والأبعاد التي دُرّب عليها النموذج."
+        },
+        {
+          "en": "trained on",
+          "ar": "دُرّب عليه",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مقترن بحرف جر يعني أن النموذج تعلّم أنماطه من هذه البيانات تحديداً."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "takes",
+          "ar": "يستقبل / يأخذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو (النموذج)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان (فعل مساعد للمجهول)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 132.84,
+      "end": 137.04,
+      "en": "then spits out a prediction that tries to minimize the error that it was optimized for.",
+      "ar": "ثم يُخرج تنبؤاً يحاول تقليل الخطأ الذي حُسّن لأجله إلى أدنى حد.",
+      "note": "spits out تعبير أمريكي حيوي يعني «يُخرج أو ينتج النتيجة فوراً»، وoptimized for تعني «مُحسَّن لأجل».",
+      "words": [
+        {
+          "en": "spits out",
+          "ar": "يُخرج",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "يُخرج"
+        },
+        {
+          "en": "optimized",
+          "ar": "مُحسَّن",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "حُسّن"
+        },
+        {
+          "en": "tries to",
+          "ar": "يحاول أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تركيب شائع يعبر عن المحاولة والسعي لتحقيق هدف محدد."
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "prediction",
+          "ar": "تنبؤاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "minimize",
+          "ar": "تقليل إلى أدنى حد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "error",
+          "ar": "الخطأ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو (النموذج)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان (فعل مساعد للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجله",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 137.04,
+      "end": 142.16,
+      "en": "It can then be embedded on an actual device or deployed to the cloud to build a real-world product.",
+      "ar": "ويمكن بعد ذلك دمجه في جهاز فعلي أو نشره على السحابة لبناء منتج حقيقي.",
+      "note": "deployed to the cloud مصطلح برمجي أساسي يعني «نشره وتشغيله على الحوسبة السحابية».",
+      "words": [
+        {
+          "en": "deployed",
+          "ar": "يُنشر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نشره"
+        },
+        {
+          "en": "real-world",
+          "ar": "حقيقي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "حقيقي"
+        },
+        {
+          "en": "embedded on",
+          "ar": "مدمجاً في (جهاز)",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تقني يعني تثبيت النموذج وتشغيله مباشرة داخل الجهاز الفعلي."
+        },
+        {
+          "en": "to the cloud",
+          "ar": "على السحابة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تقني يشير إلى رفع وتشغيل البرمجيات على خوادم الحوسبة السحابية."
+        },
+        {
+          "en": "it",
+          "ar": "هو (النموذج)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير (قبل صوت علّة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "actual",
+          "ar": "فعلي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "device",
+          "ar": "جهاز",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل (أداة تعليل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "product",
+          "ar": "منتج",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 142.16,
+      "end": 144.68,
+      "en": "This has been Machine Learning in 100 Seconds.",
+      "ar": "كان هذا تعلّم الآلة في مئة ثانية.",
+      "note": "عبارة This has been... أسلوب ختامي إعلامي أمريكي شهير يعني «كان هذا موضوعنا اليوم حول...».",
+      "words": [
+        {
+          "en": "This has been",
+          "ar": "كان هذا",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "كان هذا"
+        },
+        {
+          "en": "Machine Learning",
+          "ar": "تعلّم الآلة",
+          "hard": false,
+          "kind": "word",
+          "note": "عنوان الموضوع الرئيسي للمقطع، ويشير إلى مجال تعلّم الآلة."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "100",
+          "ar": "مئة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Seconds",
+          "ar": "ثانية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    }
+  ]
+}

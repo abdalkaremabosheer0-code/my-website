@@ -1,0 +1,2906 @@
+{
+  "id": "git-explained-in-100-seconds",
+  "order": 38,
+  "ytId": "hwP7WQkmECE",
+  "title": "Git Explained in 100 Seconds — Fireship",
+  "titleAr": "شرح Git في 100 ثانية — فايرشيب",
+  "category": "technology",
+  "credit": "Fireship",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "مقدمة سريعة ومكثّفة من قناة Fireship تشرح نظام Git للتحكم في الإصدارات في أقل من دقيقتين: إنشاء المستودع المحلي، وتجهيز الملفات وحفظ اللقطات (commits)، والتنقل عبر سجل التعديلات، والتفرّع (branching) ودمج الفروع في مشاريع البرمجيات.",
+  "learnAr": [
+    "مصطلحات نظام التحكم في الإصدارات الأساسية بالإنجليزية (مثل repository وcommit وstage وbranch وmerge conflict)",
+    "تعابير وأفعال مركّبة شائعة في لغة المطورين اليومية (مثل keeping track of وlit up وrun into وgo back)",
+    "متابعة السرد التقني السريع باللهجة الأمريكية وفهم أوامر Git الشائعة في سياقها العملي",
+    "فهم آلية عمل الفروع ودمج التعديلات البرمجية بلغة إنجليزية واضحة وسلسة"
+  ],
+  "keyPhrases": [
+    {
+      "en": "keeping track of",
+      "ar": "تتبّع ومراقبة"
+    },
+    {
+      "en": "command line",
+      "ar": "سطر الأوامر"
+    },
+    {
+      "en": "source control",
+      "ar": "التحكم في المصدر"
+    },
+    {
+      "en": "working directory",
+      "ar": "مجلد العمل"
+    },
+    {
+      "en": "nonlinear fashion",
+      "ar": "أسلوب غير خطي"
+    },
+    {
+      "en": "alternate universe",
+      "ar": "كون موازٍ"
+    },
+    {
+      "en": "merge conflict",
+      "ar": "تعارض الدمج"
+    }
+  ],
+  "connected": [
+    {
+      "en": "keeping track of → kee-ping tra-kuv",
+      "ar": "تخفيف of إلى uv وربطها مباشرةً بعد track في الكلام السريع"
+    },
+    {
+      "en": "lit up → li-dup",
+      "ar": "نطق t في lit بصوت خفيف يشبه الدال وربطها مباشرةً مع up"
+    },
+    {
+      "en": "run into → ru-nin-too",
+      "ar": "ربط حرف n في run مباشرةً مع into لتُسمع ككلمة واحدة"
+    },
+    {
+      "en": "want to → wanna",
+      "ar": "اختصار want to إلى wanna في الكلام الأمريكي السريع"
+    },
+    {
+      "en": "make sure to → make shur-da",
+      "ar": "تخفيف to بعد sure إلى صوت سريع وخفيف يشبه da"
+    },
+    {
+      "en": "what you → wha-choo",
+      "ar": "إدغام t في what مع y في you لإنتاج صوت تش خفيف"
+    }
+  ],
+  "tags": [
+    "Git",
+    "version control",
+    "programming",
+    "software development",
+    "technology",
+    "Fireship"
+  ],
+  "lines": [
+    {
+      "start": 0.29,
+      "end": 2.13,
+      "en": "Git, a system for keeping track of changes",
+      "ar": "Git، نظام لتتبّع التغييرات",
+      "note": "keeping track of تعبير شائع يعني المتابعة المستمرة.",
+      "words": [
+        {
+          "en": "keeping track of",
+          "ar": "تتبّع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "لتتبّع",
+          "note": "تعبير شائع يعني المتابعة المستمرة للتغييرات أو الأحداث."
+        },
+        {
+          "en": "Git",
+          "ar": "نظام Git",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "system",
+          "ar": "نظام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "changes",
+          "ar": "التغييرات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 2.13,
+      "end": 4.08,
+      "en": "that happen across a set of files.",
+      "ar": "التي تحدث عبر مجموعة من الملفات.",
+      "words": [
+        {
+          "en": "a set of",
+          "ar": "مجموعة من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يعني مجموعة متكاملة من العناصر أو الملفات."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happen",
+          "ar": "تحدث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "across",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "الملفات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 4.08,
+      "end": 6.57,
+      "en": "Open a directory on your local system with an editor",
+      "ar": "افتح مجلداً على جهازك المحلي باستخدام محرر أكواد",
+      "words": [
+        {
+          "en": "directory",
+          "ar": "مجلد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مجلداً"
+        },
+        {
+          "en": "local system",
+          "ar": "الجهاز المحلي",
+          "hard": false,
+          "kind": "word",
+          "note": "يشير إلى جهاز الحاسوب الشخصي الذي تعمل عليه مباشرةً بدلاً من الخادم البعيد."
+        },
+        {
+          "en": "Open",
+          "ar": "افتح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "editor",
+          "ar": "محرر أكواد",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 6.57,
+      "end": 9.33,
+      "en": "like VS Code, then run git init from the command line.",
+      "ar": "مثل محرر في إس كود، ثم شغّل أمر git init من سطر الأوامر.",
+      "note": "الأمر git init يهيّئ مستودعاً جديداً داخل المجلد الحالي.",
+      "words": [
+        {
+          "en": "command line",
+          "ar": "سطر الأوامر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "سطر الأوامر",
+          "note": "واجهة نصية تتيح تشغيل أوامر النظام وبرامج التطوير مباشرةً بالكتابة."
+        },
+        {
+          "en": "VS Code",
+          "ar": "محرر الأكواد في إس كود",
+          "hard": false,
+          "kind": "word",
+          "note": "محرر أكواد مجاني وشائع من مايكروسوفت يُستخدم لكتابة البرمجيات."
+        },
+        {
+          "en": "git init",
+          "ar": "أمر تهيئة المستودع",
+          "hard": false,
+          "kind": "word",
+          "note": "أمر في Git يُنشئ مستودعاً محلياً جديداً داخل المجلد الحالي."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "run",
+          "ar": "شغّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 9.33,
+      "end": 11.79,
+      "en": "You just created a git repository, or repo.",
+      "ar": "لقد أنشأت للتو مستودع Git، أو ما يُعرف اختصاراً بكلمة repo.",
+      "note": "repo اختصار دارج جداً لكلمة repository بين المطورين.",
+      "words": [
+        {
+          "en": "repository",
+          "ar": "مستودع برمجي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مستودع"
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "للتو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "created",
+          "ar": "أنشأت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "git",
+          "ar": "نظام Git",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "repo",
+          "ar": "اختصار لمستودع برمجي",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار دارج جداً لكلمة repository بين المطورين."
+        }
+      ]
+    },
+    {
+      "start": 11.79,
+      "end": 13.74,
+      "en": "It lives in this hidden .git directory",
+      "ar": "يعيش هذا المستودع داخل مجلد .git المخفي",
+      "note": "النقطة قبل اسم المجلد في أنظمة يونكس تعني أنه مخفي.",
+      "words": [
+        {
+          "en": ".git",
+          "ar": "مجلد بيانات Git المخفي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": ".git"
+        },
+        {
+          "en": "lives in",
+          "ar": "يُخزَّن داخل",
+          "hard": false,
+          "kind": "slang",
+          "note": "يُستخدم فعل live in مجازياً في البرمجة للإشارة إلى مكان وجود الملف أو المستودع."
+        },
+        {
+          "en": "It",
+          "ar": "إنه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hidden",
+          "ar": "مخفي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "directory",
+          "ar": "مجلد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 13.74,
+      "end": 16.23,
+      "en": "and keeps track of all the changes that happen to these files.",
+      "ar": "ويتتبّع جميع التغييرات التي تطرأ على هذه الملفات.",
+      "words": [
+        {
+          "en": "keeps track of",
+          "ar": "يتتبّع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "ويتتبّع",
+          "note": "تعبير يعني المراقبة والمتابعة المستمرة لكل ما يتغيّر."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "changes",
+          "ar": "التغييرات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happen",
+          "ar": "تطرأ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "الملفات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 16.23,
+      "end": 18.63,
+      "en": "As you work on a codebase, you take snapshots,",
+      "ar": "أثناء عملك على قاعدة الشيفرة، تلتقط صوراً لحظية،",
+      "words": [
+        {
+          "en": "codebase",
+          "ar": "قاعدة الشيفرة البرمجية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "قاعدة الشيفرة"
+        },
+        {
+          "en": "snapshots",
+          "ar": "لقطات حفظ لحظية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صوراً لحظية"
+        },
+        {
+          "en": "work on",
+          "ar": "تعمل على",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني العمل على تطوير مشروع أو شيفرة برمجية."
+        },
+        {
+          "en": "As",
+          "ar": "أثناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "take",
+          "ar": "تلتقط",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 18.63,
+      "end": 20.76,
+      "en": "or commits, of the current state of these files.",
+      "ar": "أو عمليات حفظ، للحالة الحالية لهذه الملفات.",
+      "words": [
+        {
+          "en": "commits",
+          "ar": "لقطات حفظ مسجّلة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عمليات حفظ"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "current",
+          "ar": "الحالية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "state",
+          "ar": "الحالة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "الملفات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 20.76,
+      "end": 23.61,
+      "en": "Every commit has a unique ID and is linked to its parent,",
+      "ar": "كل حفظ له مُعرّف فريد ومرتبط بالحفظ السابق له،",
+      "note": "parent هنا يعني الحفظ السابق الذي بُني عليه التعديل.",
+      "words": [
+        {
+          "en": "unique",
+          "ar": "فريد من نوعه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "فريد"
+        },
+        {
+          "en": "linked to",
+          "ar": "مرتبط مع",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يعني أنه موصول برمجياً بالحفظ السابق لتكوين سلسلة تاريخية."
+        },
+        {
+          "en": "Every",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "commit",
+          "ar": "عملية حفظ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "يمتلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ID",
+          "ar": "رمز تعريف فريد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "parent",
+          "ar": "الأصل السابق",
+          "hard": false,
+          "kind": "word",
+          "note": "في Git يشير parent إلى عملية الحفظ السابقة التي بُني عليها التعديل الحالي."
+        }
+      ]
+    },
+    {
+      "start": 23.61,
+      "end": 25.11,
+      "en": "and this means we can travel back in time",
+      "ar": "وهذا يعني أننا نستطيع العودة بالزمن إلى الوراء",
+      "words": [
+        {
+          "en": "travel back in time",
+          "ar": "العودة بالزمن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "العودة بالزمن",
+          "note": "تعبير مجازي يعني الرجوع إلى إصدارات قديمة محفوظة من الملفات."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "نستطيع",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 25.11,
+      "end": 27.0,
+      "en": "to a previous version of our files.",
+      "ar": "إلى إصدار سابق من ملفاتنا.",
+      "words": [
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "previous",
+          "ar": "سابق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "version",
+          "ar": "إصدار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "ملفات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 27.0,
+      "end": 29.31,
+      "en": "Notice how our source control icon is lit up.",
+      "ar": "لاحظ كيف أن أيقونة التحكم في المصدر قد أضاءت.",
+      "note": "lit up فعل مركّب يعني أضاء أو تنبّه بوجود إشعار جديد.",
+      "words": [
+        {
+          "en": "source control",
+          "ar": "التحكم في المصدر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التحكم في المصدر",
+          "note": "اسم شائع لأنظمة إدارة إصدارات الشيفرة البرمجية مثل Git داخل محررات الأكواد."
+        },
+        {
+          "en": "lit up",
+          "ar": "أضاءت",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "أضاءت",
+          "note": "فعل مركّب يعني أضاءت أو أظهرت إشعاراً بوجود تغييرات جديدة."
+        },
+        {
+          "en": "Notice",
+          "ar": "لاحظ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "icon",
+          "ar": "أيقونة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 29.31,
+      "end": 31.23,
+      "en": "Currently, all of our files are untracked",
+      "ar": "حالياً، جميع ملفاتنا غير متتبَّعة",
+      "words": [
+        {
+          "en": "untracked",
+          "ar": "غير متتبَّع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "غير متتبَّعة"
+        },
+        {
+          "en": "Currently",
+          "ar": "حالياً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "ملفات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 31.23,
+      "end": 33.09,
+      "en": "because we need to add them to the repo.",
+      "ar": "لأننا بحاجة إلى إضافتها إلى المستودع.",
+      "words": [
+        {
+          "en": "because",
+          "ar": "لأن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "need",
+          "ar": "نحتاج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "add",
+          "ar": "إضافة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "repo",
+          "ar": "المستودع",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 33.09,
+      "end": 36.3,
+      "en": "Run git add to include, or stage, these files in the repo,",
+      "ar": "شغّل أمر git add لتضمين هذه الملفات، أو تجهيزها، في المستودع،",
+      "note": "stage في Git تعني وضع الملفات في منطقة التجهيز قبل الحفظ.",
+      "words": [
+        {
+          "en": "stage",
+          "ar": "تجهيز للحفظ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تجهيزها"
+        },
+        {
+          "en": "git add",
+          "ar": "أمر تجهيز الملفات",
+          "hard": false,
+          "kind": "word",
+          "note": "أمر في Git يضيف الملفات إلى منطقة التجهيز استعداداً لحفظها في المستودع."
+        },
+        {
+          "en": "Run",
+          "ar": "شغّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "include",
+          "ar": "تضمين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "الملفات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "repo",
+          "ar": "المستودع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 36.3,
+      "end": 38.31,
+      "en": "then create a snapshot of their current state",
+      "ar": "ثم أنشئ لقطة حفظ لحالتها الحالية",
+      "words": [
+        {
+          "en": "snapshot",
+          "ar": "لقطة حفظ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لقطة حفظ"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "create",
+          "ar": "أنشئ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "current",
+          "ar": "الحالية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "state",
+          "ar": "حالة",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 38.31,
+      "end": 40.26,
+      "en": "by running git commit along with a message",
+      "ar": "عبر تشغيل أمر git commit مرفقاً برسالة",
+      "words": [
+        {
+          "en": "along with",
+          "ar": "مرفقاً مع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "مرفقاً",
+          "note": "تعبير يعني مصحوباً أو مرفقاً مع شيء آخر."
+        },
+        {
+          "en": "git commit",
+          "ar": "أمر حفظ التغييرات",
+          "hard": false,
+          "kind": "word",
+          "note": "أمر في Git يسجّل لقطة دائمة للتغييرات المجهّزة في سجل المستودع."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "running",
+          "ar": "تشغيل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "message",
+          "ar": "رسالة وصفية",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 40.26,
+      "end": 41.87,
+      "en": "about what you did to these files.",
+      "ar": "توضّح ما قمت به في هذه الملفات.",
+      "words": [
+        {
+          "en": "about",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "did",
+          "ar": "فعلت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "الملفات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 41.87,
+      "end": 44.25,
+      "en": "Congratulations, you just created the first commit",
+      "ar": "تهانينا، لقد أنشأت للتو أول عملية حفظ",
+      "words": [
+        {
+          "en": "Congratulations",
+          "ar": "تهانينا",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تهانينا"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "للتو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "created",
+          "ar": "أنشأت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "first",
+          "ar": "أول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "commit",
+          "ar": "عملية حفظ",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 44.25,
+      "end": 46.32,
+      "en": "on the head of the master branch in this repo.",
+      "ar": "على رأس الفرع الرئيسي في هذا المستودع.",
+      "note": "يُستخدم اسم main حالياً بدلاً من master في أغلب المستودعات.",
+      "words": [
+        {
+          "en": "master branch",
+          "ar": "الفرع الرئيسي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الفرع الرئيسي",
+          "note": "الفرع الأساسي للمشروع في Git، ويُسمّى حالياً main في أغلب المستودعات الجديدة."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "head",
+          "ar": "المؤشّر الأحدث",
+          "hard": false,
+          "kind": "word",
+          "note": "يشير HEAD في Git إلى أحدث عملية حفظ تقف عندها حالياً."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "repo",
+          "ar": "المستودع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 46.32,
+      "end": 49.47,
+      "en": "The changed files disappeared and you're now on a clean working directory.",
+      "ar": "اختفت الملفات المعدّلة وأصبحت الآن في مجلد عمل نظيف.",
+      "note": "clean working directory تعني عدم وجود تعديلات غير محفوظة.",
+      "words": [
+        {
+          "en": "working directory",
+          "ar": "مجلد العمل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مجلد عمل",
+          "note": "المجلد الذي تعدّل فيه ملفات مشروعك حالياً على جهازك."
+        },
+        {
+          "en": "disappeared",
+          "ar": "اختفت",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اختفت"
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "changed",
+          "ar": "المعدّلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "الملفات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "clean",
+          "ar": "نظيف دون تعديلات",
+          "hard": false,
+          "kind": "word",
+          "note": "في Git تعني clean عدم وجود أي تعديلات غير محفوظة في مجلد العمل."
+        }
+      ]
+    },
+    {
+      "start": 49.47,
+      "end": 51.54,
+      "en": "The head represents the most recent commit.",
+      "ar": "يمثّل الرأس أحدث عملية حفظ.",
+      "words": [
+        {
+          "en": "represents",
+          "ar": "يمثّل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يمثّل"
+        },
+        {
+          "en": "most recent",
+          "ar": "الأحدث",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يشير إلى آخر عملية حفظ أُجريت في السجل."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "head",
+          "ar": "الرأس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "commit",
+          "ar": "عملية حفظ",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 51.54,
+      "end": 53.88,
+      "en": "If we make some changes and commit them to the repo,",
+      "ar": "إذا أجرينا بعض التعديلات وحفظناها في المستودع،",
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "make",
+          "ar": "أجرينا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "changes",
+          "ar": "التعديلات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "commit",
+          "ar": "حفظنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "repo",
+          "ar": "المستودع",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 53.88,
+      "end": 56.37,
+      "en": "the head moves forward, but we still have a reference",
+      "ar": "الرأس يتقدّم للأمام، لكننا نحتفظ بمرجع",
+      "words": [
+        {
+          "en": "moves forward",
+          "ar": "يتقدّم للأمام",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "يتقدّم للأمام",
+          "note": "فعل مركّب يعني انتقال مؤشّر الرأس تلقائياً إلى الحفظ الجديد."
+        },
+        {
+          "en": "reference",
+          "ar": "مرجع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بمرجع"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "head",
+          "ar": "الرأس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "still",
+          "ar": "لا نزال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 56.37,
+      "end": 58.59,
+      "en": "to our previous commits so we can always go back to it.",
+      "ar": "إلى عمليات حفظنا السابقة لنتمكّن دائماً من العودة إليها.",
+      "words": [
+        {
+          "en": "go back",
+          "ar": "العودة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "العودة",
+          "note": "فعل مركّب يعني الرجوع إلى نقطة أو إصدار سابق في سجل التعديلات."
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "previous",
+          "ar": "السابقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "commits",
+          "ar": "عمليات الحفظ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "so",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "نتمكّن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "إليها",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 58.59,
+      "end": 60.09,
+      "en": "But the thing about software is",
+      "ar": "لكن الأمر المميّز في البرمجيات هو",
+      "words": [
+        {
+          "en": "the thing about",
+          "ar": "الأمر المميّز في",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير شائع يُستخدم للفت الانتباه إلى صفة مهمة أو خاصة في موضوع ما."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "software",
+          "ar": "البرمجيات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 60.09,
+      "end": 61.65,
+      "en": "that it's developed in a nonlinear fashion.",
+      "ar": "أنها تُطوَّر بأسلوب غير خطي.",
+      "note": "nonlinear fashion تعني العمل على مسارات متوازية معاً.",
+      "words": [
+        {
+          "en": "nonlinear",
+          "ar": "غير خطي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "غير خطي"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "developed",
+          "ar": "تُطوَّر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "على نحو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fashion",
+          "ar": "أسلوب",
+          "hard": false,
+          "kind": "word",
+          "note": "تأتي fashion هنا بمعنى طريقة أو أسلوب، لا بمعنى الموضة."
+        }
+      ]
+    },
+    {
+      "start": 61.65,
+      "end": 64.56,
+      "en": "You might have multiple teams working on different features",
+      "ar": "قد تكون لديك فرق متعددة تعمل على ميزات مختلفة",
+      "words": [
+        {
+          "en": "multiple",
+          "ar": "متعددة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متعددة"
+        },
+        {
+          "en": "working on",
+          "ar": "تعمل على",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني العمل على تطوير ميزة أو مشروع معيّن."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "have",
+          "ar": "يكون لديك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "teams",
+          "ar": "فرق عمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "features",
+          "ar": "ميزات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 64.56,
+      "end": 66.54,
+      "en": "for the same codebase simultaneously.",
+      "ar": "لقاعدة الشيفرة نفسها في الوقت نفسه.",
+      "note": "simultaneously تُنطق سايملتينيسلي وتعني في الوقت نفسه.",
+      "words": [
+        {
+          "en": "simultaneously",
+          "ar": "في الوقت نفسه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "في الوقت نفسه"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "codebase",
+          "ar": "قاعدة الشيفرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 66.54,
+      "end": 68.67,
+      "en": "Git makes that possible by branching.",
+      "ar": "يجعل Git ذلك ممكناً من خلال التفرّع.",
+      "note": "التفرّع يتيح تطوير ميزات جديدة دون لمس الكود الرئيسي.",
+      "words": [
+        {
+          "en": "branching",
+          "ar": "التفرّع البرمجي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التفرّع"
+        },
+        {
+          "en": "Git",
+          "ar": "نظام Git",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "possible",
+          "ar": "ممكناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "من خلال",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 68.67,
+      "end": 70.29,
+      "en": "Create one by running git branch,",
+      "ar": "أنشئ فرعاً بتشغيل أمر git branch،",
+      "words": [
+        {
+          "en": "git branch",
+          "ar": "أمر إنشاء فرع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "git branch",
+          "note": "أمر في Git يُنشئ فرعاً جديداً لتطوير تعديلات مستقلة عن الفرع الرئيسي."
+        },
+        {
+          "en": "Create",
+          "ar": "أنشئ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "فرعاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "running",
+          "ar": "تشغيل",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 70.29,
+      "end": 72.96,
+      "en": "and then run git checkout to move into that branch.",
+      "ar": "ثم شغّل أمر git checkout للانتقال إلى ذلك الفرع.",
+      "note": "الأمر git checkout ينقلك بين الفروع أو الإصدارات.",
+      "words": [
+        {
+          "en": "git checkout",
+          "ar": "أمر التبديل بين الفروع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "git checkout",
+          "note": "أمر في Git ينقلك إلى فرع آخر أو إصدار محدد داخل المستودع."
+        },
+        {
+          "en": "move into",
+          "ar": "الانتقال إلى",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني الدخول إلى ذلك الفرع وجعله الفرع النشط حالياً."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "run",
+          "ar": "شغّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "branch",
+          "ar": "الفرع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 72.96,
+      "end": 75.45,
+      "en": "You can now safely work on your feature in this branch",
+      "ar": "يمكنك الآن العمل بأمان على ميزتك داخل هذا الفرع",
+      "words": [
+        {
+          "en": "work on",
+          "ar": "العمل على",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني تطوير ميزة أو إنجاز مهمة محددة."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "safely",
+          "ar": "بأمان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاصة بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "feature",
+          "ar": "ميزة برمجية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "branch",
+          "ar": "فرع",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 75.45,
+      "end": 78.3,
+      "en": "without affecting the code or files in the master branch.",
+      "ar": "دون التأثير على الشيفرة أو الملفات في الفرع الرئيسي.",
+      "words": [
+        {
+          "en": "affecting",
+          "ar": "التأثير على",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التأثير على"
+        },
+        {
+          "en": "master branch",
+          "ar": "الفرع الرئيسي",
+          "hard": false,
+          "kind": "word",
+          "note": "الفرع الأساسي للمشروع في Git، ويُسمّى حالياً main في أغلب المستودعات."
+        },
+        {
+          "en": "without",
+          "ar": "دون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "files",
+          "ar": "الملفات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 78.3,
+      "end": 79.41,
+      "en": "The commits you make here",
+      "ar": "عمليات الحفظ التي تجريها هنا",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "commits",
+          "ar": "عمليات الحفظ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "make",
+          "ar": "تجريها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 79.41,
+      "end": 81.81,
+      "en": "live in an alternate universe with its own unique history.",
+      "ar": "تعيش في كون موازٍ له تاريخه الفريد الخاص به.",
+      "note": "تشبيه طريف من Fireship لوصف استقلالية الفروع عن بعضها.",
+      "words": [
+        {
+          "en": "alternate universe",
+          "ar": "كون موازٍ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كون موازٍ",
+          "note": "تشبيه مجازي لوصف استقلالية الفرع ومساره البرمجي عن بقية الفروع."
+        },
+        {
+          "en": "live in",
+          "ar": "تعيش في",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير مجازي يشير هنا إلى وجود التعديلات داخل مسار مستقل خاص بها."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "له",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "own",
+          "ar": "الخاص",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "unique",
+          "ar": "فريد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "history",
+          "ar": "تاريخ",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 81.81,
+      "end": 83.88,
+      "en": "At some point, though, you'll likely want to merge",
+      "ar": "في مرحلة ما، سترغب غالباً في دمج",
+      "words": [
+        {
+          "en": "merge",
+          "ar": "دمج التعديلات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دمج"
+        },
+        {
+          "en": "At some point",
+          "ar": "في مرحلة ما",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يعني في وقت لاحق غير محدد أثناء سير العمل."
+        },
+        {
+          "en": "though",
+          "ar": "ومع ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "likely",
+          "ar": "غالباً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "want",
+          "ar": "ترغب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 83.88,
+      "end": 86.01,
+      "en": "this history with the history in the master branch.",
+      "ar": "هذا التاريخ مع التاريخ الموجود في الفرع الرئيسي.",
+      "words": [
+        {
+          "en": "master branch",
+          "ar": "الفرع الرئيسي",
+          "hard": false,
+          "kind": "word",
+          "note": "الفرع الأساسي للمشروع الذي تُدمج إليه التعديلات النهائية."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "history",
+          "ar": "تاريخ التعديلات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 86.01,
+      "end": 87.93,
+      "en": "When you're ready, go back to the master branch",
+      "ar": "عندما تكون جاهزاً، عُد إلى الفرع الرئيسي",
+      "words": [
+        {
+          "en": "go back",
+          "ar": "عُد",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني الرجوع إلى الفرع السابق."
+        },
+        {
+          "en": "master branch",
+          "ar": "الفرع الرئيسي",
+          "hard": false,
+          "kind": "word",
+          "note": "الفرع الأساسي للمشروع في Git."
+        },
+        {
+          "en": "When",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ready",
+          "ar": "جاهز",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 87.93,
+      "end": 92.04,
+      "en": "by running git checkout, then run git merge on your alternate universe.",
+      "ar": "بتشغيل git checkout، ثم شغّل أمر git merge على كونك الموازي.",
+      "words": [
+        {
+          "en": "git merge",
+          "ar": "أمر دمج الفروع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "git merge",
+          "note": "أمر في Git يدمج تعديلات فرع آخر داخل الفرع الذي تقف عليه حالياً."
+        },
+        {
+          "en": "git checkout",
+          "ar": "أمر التبديل بين الفروع",
+          "hard": false,
+          "kind": "word",
+          "note": "أمر في Git ينقلك إلى الفرع المطلوب قبل تنفيذ الدمج."
+        },
+        {
+          "en": "alternate universe",
+          "ar": "الكون الموازي",
+          "hard": false,
+          "kind": "word",
+          "note": "تشبيه مجازي لفرع الميزة المستقل الذي كنت تعمل عليه."
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "running",
+          "ar": "تشغيل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "run",
+          "ar": "شغّل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 92.04,
+      "end": 93.63,
+      "en": "The tip of your feature branch now becomes",
+      "ar": "تُصبح قمة فرع ميزتك الآن",
+      "note": "tip هنا تشير إلى أحدث حفظ في نهاية الفرع.",
+      "words": [
+        {
+          "en": "tip",
+          "ar": "طرف الفرع الأحدث",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "قمة"
+        },
+        {
+          "en": "feature branch",
+          "ar": "فرع الميزة",
+          "hard": false,
+          "kind": "word",
+          "note": "فرع مخصّص لتطوير ميزة جديدة بمعزل عن الفرع الرئيسي."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "becomes",
+          "ar": "تُصبح",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 93.63,
+      "end": 94.77,
+      "en": "the head of the master branch,",
+      "ar": "رأس الفرع الرئيسي،",
+      "words": [
+        {
+          "en": "master branch",
+          "ar": "الفرع الرئيسي",
+          "hard": false,
+          "kind": "word",
+          "note": "الفرع الأساسي للمشروع في Git."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "head",
+          "ar": "المؤشّر الأحدث",
+          "hard": false,
+          "kind": "word",
+          "note": "يمثّل أحدث عملية حفظ في الفرع."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 94.77,
+      "end": 98.04,
+      "en": "or in other words, our fragmented universe has become one.",
+      "ar": "أو بعبارة أخرى، أصبح كوننا المُجزّأ واحداً.",
+      "words": [
+        {
+          "en": "in other words",
+          "ar": "بعبارة أخرى",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "بعبارة أخرى",
+          "note": "تعبير يُستخدم لإعادة صياغة الفكرة بطريقة أبسط أو أوضح."
+        },
+        {
+          "en": "fragmented",
+          "ar": "مُجزّأ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المُجزّأ"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "universe",
+          "ar": "كون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "become",
+          "ar": "أصبح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "واحداً",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 98.04,
+      "end": 99.81,
+      "en": "Unless you run into a merge conflict,",
+      "ar": "إلا إذا واجهت تعارضاً في الدمج،",
+      "note": "run into تعبير شائع يعني تصادف أو تواجه مشكلة فجأة.",
+      "words": [
+        {
+          "en": "run into",
+          "ar": "تواجه فجأة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "واجهت",
+          "note": "فعل مركّب يعني أن تصادف مشكلة أو عائقاً بشكل غير متوقع."
+        },
+        {
+          "en": "merge conflict",
+          "ar": "تعارض الدمج",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تعارضاً في الدمج",
+          "note": "مشكلة تحدث عندما يُعدّل فرعان السطور نفسها في ملف واحد ويعجز Git عن دمجها تلقائياً."
+        },
+        {
+          "en": "Unless",
+          "ar": "إلا إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 99.81,
+      "end": 102.51,
+      "en": "in which case you'll just have to wait for the sequel.",
+      "ar": "وفي هذه الحالة عليك فقط انتظار الجزء الثاني.",
+      "note": "sequel تعني الجزء الثاني من فيلم أو فيديو سابق.",
+      "words": [
+        {
+          "en": "sequel",
+          "ar": "الجزء الثاني",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الجزء الثاني"
+        },
+        {
+          "en": "in which case",
+          "ar": "وفي هذه الحالة",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يُستخدم لبيان ما يحدث إذا تحقّق الشرط المذكور للتو."
+        },
+        {
+          "en": "have to",
+          "ar": "عليك أن",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يفيد الضرورة أو الاضطرار لفعل أمر ما."
+        },
+        {
+          "en": "wait for",
+          "ar": "انتظار",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني الترقّب والانتظار لشيء قادم."
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 102.51,
+      "end": 105.03,
+      "en": "This has been Git Explained in 100 Seconds.",
+      "ar": "كان هذا شرح Git في 100 ثانية.",
+      "words": [
+        {
+          "en": "This has been",
+          "ar": "كان هذا",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة ختامية شائعة في الفيديوهات والبودكاست لتوديع المشاهدين عند نهاية العرض."
+        },
+        {
+          "en": "Git",
+          "ar": "نظام Git",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Explained",
+          "ar": "مشروحاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "100",
+          "ar": "مئة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Seconds",
+          "ar": "ثانية",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 105.03,
+      "end": 106.89,
+      "en": "If you want to see more short videos like this,",
+      "ar": "إذا أردت مشاهدة المزيد من الفيديوهات القصيرة كهذا،",
+      "words": [
+        {
+          "en": "like this",
+          "ar": "كهذا",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يعني مشابه لهذا النوع أو الأسلوب."
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "want",
+          "ar": "أردت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "see",
+          "ar": "مشاهدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "المزيد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "short",
+          "ar": "قصيرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "videos",
+          "ar": "فيديوهات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 106.89,
+      "end": 108.45,
+      "en": "make sure to hit the like button, subscribe,",
+      "ar": "احرص على الضغط على زر الإعجاب، والاشتراك،",
+      "note": "hit the like button تعبير يوتيوب دارج للضغط على الإعجاب.",
+      "words": [
+        {
+          "en": "make sure",
+          "ar": "احرص على",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "احرص على",
+          "note": "تعبير يعني التأكّد والحرص على القيام بشيء معيّن."
+        },
+        {
+          "en": "hit the like button",
+          "ar": "اضغط على زر الإعجاب",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "الضغط على زر الإعجاب",
+          "note": "تعبير يوتيوب دارج يُستخدم لحثّ المشاهدين على الإعجاب بالفيديو."
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "subscribe",
+          "ar": "الاشتراك",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 108.45,
+      "end": 110.52,
+      "en": "and let me know what you think in the comments.",
+      "ar": "وأخبرني برأيك في التعليقات.",
+      "words": [
+        {
+          "en": "let me know",
+          "ar": "أخبرني",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "وأخبرني",
+          "note": "تعبير شائع يعني أطلعني أو أخبرني برأيك أو بالمستجدات."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "think",
+          "ar": "تعتقد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "comments",
+          "ar": "التعليقات",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "start": 110.52,
+      "end": 113.3,
+      "en": "Thanks for watching, and I will see you in the next one.",
+      "ar": "شكراً على المشاهدة، وسأراك في الفيديو القادم.",
+      "words": [
+        {
+          "en": "see you",
+          "ar": "أراك",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة وداع ودّية تعني نلتقي لاحقاً."
+        },
+        {
+          "en": "next one",
+          "ar": "الفيديو القادم",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يشير هنا إلى الحلقة أو الفيديو التالي في القناة."
+        },
+        {
+          "en": "Thanks",
+          "ar": "شكراً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "watching",
+          "ar": "المشاهدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

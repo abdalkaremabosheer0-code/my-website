@@ -1,0 +1,4389 @@
+{
+  "id": "how-to-spot-a-misleading-graph",
+  "order": 238,
+  "ytId": "E91bGT9BjYk",
+  "title": "How to spot a misleading graph - Lea Gaslowitz",
+  "titleAr": "كيف تكتشف الرسم البياني المضلّل؟",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "education",
+  "level": "medium",
+  "difficulty": "medium",
+  "duration": "4:10",
+  "durationSec": 250,
+  "description": "يشرح هذا الدرس المرئي من TED-Ed أبرز الحيل التي تجعل الرسوم البيانية مضلّلة رغم اعتمادها على أرقام حقيقية، مثل تشويه مقياس المحورين الصادي والسيني، والانتقاء المتحيز للبيانات، وإغفال السياق والنمو السكاني، ليمنحك أدوات عملية لقراءة أي مخطط بوعي نقدي.",
+  "summaryAr": "يشرح هذا الدرس المرئي من TED-Ed أبرز الحيل التي تجعل الرسوم البيانية مضلّلة رغم اعتمادها على أرقام حقيقية، مثل تشويه مقياس المحورين الصادي والسيني، والانتقاء المتحيز للبيانات، وإغفال السياق والنمو السكاني، ليمنحك أدوات عملية لقراءة أي مخطط بوعي نقدي.",
+  "thumbnail": "https://i.ytimg.com/vi/E91bGT9BjYk/maxresdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان التعبيرات النقدية والأفعال المركّبة مثل bat an eye وas it turns out وlook out for وtake a closer look وleaving out",
+    "اكتساب مصطلحات تحليل البيانات والرسوم البيانية مثل y-axis وx-axis وproportional وcherry-picking وvariation",
+    "فهم أساليب وصف التغيّر والثبات في الإحصاء مثل tapering off وaccounting for وheld steady",
+    "التدرّب على إيقاع الشرح التعليمي المنظّم والدقيق في دروس TED-Ed"
+  ],
+  "keyPhrases": [
+    {
+      "en": "bat an eye",
+      "ar": "يرفّ له جفن"
+    },
+    {
+      "en": "as it turns out",
+      "ar": "كما يتضح"
+    },
+    {
+      "en": "look out for",
+      "ar": "ينتبه إلى"
+    },
+    {
+      "en": "take a closer look",
+      "ar": "يلقي نظرةً أقرب"
+    },
+    {
+      "en": "zooming in on",
+      "ar": "التكبير على"
+    },
+    {
+      "en": "bar graphs",
+      "ar": "الرسوم البيانية بالأعمدة"
+    },
+    {
+      "en": "line graphs",
+      "ar": "الرسوم البيانية الخطية"
+    },
+    {
+      "en": "tapering off",
+      "ar": "يتراجع تدريجياً"
+    },
+    {
+      "en": "cherry-picking",
+      "ar": "الانتقاء المتحيز"
+    },
+    {
+      "en": "leaving out",
+      "ar": "إغفال"
+    },
+    {
+      "en": "accounting for",
+      "ar": "الأخذ في الحسبان"
+    },
+    {
+      "en": "held steady",
+      "ar": "ظلّ ثابتاً"
+    }
+  ],
+  "connected": [
+    {
+      "en": "used to → yoos-tuh",
+      "ar": "دمج نهاية used مع to وتخفيفها في الكلام المتصل"
+    },
+    {
+      "en": "bat an eye → bat-n-eye",
+      "ar": "اختصار an إلى صوت n سريع ووصل الكلمات الثلاث معاً"
+    },
+    {
+      "en": "as it turns out → az-it turnz-out",
+      "ar": "ربط نهاية turns ببداية out بسلاسة في نبرة واحدة"
+    },
+    {
+      "en": "look out for → loo-kout fer",
+      "ar": "وصل صوت k في look ببداية out وتخفيف for"
+    },
+    {
+      "en": "zooming in on → zoo-ming in-on",
+      "ar": "ربط حروف الجر in وon مباشرة دون وقفة فاصلة"
+    },
+    {
+      "en": "leaving out → lee-ving-out",
+      "ar": "وصل نهاية leaving ببداية out بانسيابية طبيعية"
+    }
+  ],
+  "tags": [
+    "data literacy",
+    "graphs",
+    "statistics",
+    "critical thinking",
+    "media",
+    "TED-Ed"
+  ],
+  "lines": [
+    {
+      "start": 7.68,
+      "end": 10.88,
+      "en": "A toothpaste brand claims their product will destroy more plaque",
+      "ar": "تدّعي علامة معجون أسنان أن منتجها سيقضي على طبقة جير أكثر",
+      "note": "كلمة plaque تُنطق «بلاك» بحرفَي ue صامتين في النهاية.",
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "toothpaste",
+          "ar": "معجون أسنان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "brand",
+          "ar": "علامة تجارية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "claims",
+          "ar": "تدّعي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تدّعي",
+          "phonetic": "كلايمز",
+          "note": "فعل يعني الزعم بصحة أمر ما دون تقديم دليل قاطع بالضرورة."
+        },
+        {
+          "en": "their",
+          "ar": "خاصتهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "product",
+          "ar": "منتجها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "destroy",
+          "ar": "يقضي على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "plaque",
+          "ar": "طبقة جير",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "طبقة جير",
+          "phonetic": "بلاك",
+          "note": "الطبقة اللزجة التي تتراكم على الأسنان وتسبب التسوس."
+        }
+      ]
+    },
+    {
+      "start": 10.88,
+      "end": 13.84,
+      "en": "than any product ever made. A politician tells you",
+      "ar": "من أي منتج صُنع على الإطلاق. ويخبرك سياسي",
+      "note": "",
+      "words": [
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "any",
+          "ar": "أي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "product",
+          "ar": "منتج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ever",
+          "ar": "على الإطلاق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "made",
+          "ar": "صُنع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "politician",
+          "ar": "سياسي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tells",
+          "ar": "يخبرك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 13.84,
+      "end": 16.2,
+      "en": "their plan will create the most jobs.",
+      "ar": "أن خطته ستوفر أكبر عدد من الوظائف.",
+      "note": "",
+      "words": [
+        {
+          "en": "their",
+          "ar": "خاصته",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "plan",
+          "ar": "خطته",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "create",
+          "ar": "توفر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "أكبر عدد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "jobs",
+          "ar": "الوظائف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 16.2,
+      "end": 18.8,
+      "en": "We're so used to hearing these kinds of exaggerations",
+      "ar": "لقد اعتدنا كثيراً سماع هذا النوع من المبالغات",
+      "note": "عبارة used to + فعل-ing تعني الاعتياد على أمر مألوف.",
+      "words": [
+        {
+          "en": "We're",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "so",
+          "ar": "كثيراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "used to",
+          "ar": "اعتدنا",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة شائعة متبوعة باسم أو فعل منتهٍ بلاحقة ing تفيد الاعتياد."
+        },
+        {
+          "en": "hearing",
+          "ar": "سماع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "kinds of",
+          "ar": "أنواع من",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة شائعة لتصنيف أمثلة أو أنماط متشابهة."
+        },
+        {
+          "en": "exaggerations",
+          "ar": "المبالغات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المبالغات",
+          "phonetic": "إگ-زاجَ-راي-شِنز",
+          "note": "جمع exaggeration، ويعني تضخيم الحقائق وجعلها أكبر من الواقع."
+        }
+      ]
+    },
+    {
+      "start": 18.8,
+      "end": 22.32,
+      "en": "in advertising and politics that we might not even bat an eye.",
+      "ar": "في الإعلانات والسياسة حتى إننا قد لا يرفّ لنا جفن.",
+      "note": "المثل المجازي bat an eye يُستخدم غالباً في سياق النفي.",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "advertising",
+          "ar": "الإعلانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "politics",
+          "ar": "السياسة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "حتى إن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bat an eye",
+          "ar": "يرفّ لنا جفن",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "يرفّ لنا جفن",
+          "phonetic": "بات أن آي",
+          "note": "تعبير مجازي شائع يعني إظهار أدنى دهشة أو رد فعل، ويكثر مع النفي."
+        }
+      ]
+    },
+    {
+      "start": 22.92,
+      "end": 25.92,
+      "en": "But what about when the claim is accompanied by a graph?",
+      "ar": "لكن ماذا عندما يكون الادعاء مصحوباً برسم بياني؟",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what about",
+          "ar": "ماذا عن",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة استفهامية شائعة لطرح حالة مقابلة أو سؤال جديد."
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "claim",
+          "ar": "الادعاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "accompanied by",
+          "ar": "مصحوباً مع",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "مصحوباً",
+          "phonetic": "أ-كَم-بَ-نيد باي",
+          "note": "عبارة رسمية تعني مقترناً بشيء يظهر معه في الوقت نفسه."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "رسم بياني",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 25.92,
+      "end": 28.36,
+      "en": "After all, a graph isn't an opinion;",
+      "ar": "ففي نهاية المطاف، الرسم البياني ليس مجرد رأي؛",
+      "note": "",
+      "words": [
+        {
+          "en": "After all",
+          "ar": "في نهاية المطاف",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة ربط تُستخدم لتذكير المستمع بحقيقة أساسية تدعم الحجة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "الرسم البياني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "isn't",
+          "ar": "ليس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "opinion",
+          "ar": "رأي",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 28.36,
+      "end": 32.44,
+      "en": "it represents cold hard numbers, and who can argue with those?",
+      "ar": "إنه يمثل أرقاماً مجردة وقاطعة، ومن يستطيع الجدال معها؟",
+      "note": "عبارة cold hard numbers تصف الأرقام بوصفها حقائق جامدة.",
+      "words": [
+        {
+          "en": "it",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "represents",
+          "ar": "يمثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cold hard",
+          "ar": "مجردة وقاطعة",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "مجردة وقاطعة",
+          "phonetic": "كولد هارد",
+          "note": "تعبير وصفي يُستخدم قبل الحقائق أو الأرقام للتأكيد على صرامتها وموضوعيتها."
+        },
+        {
+          "en": "numbers",
+          "ar": "أرقاماً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "who",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "argue",
+          "ar": "الجدال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 32.44,
+      "end": 35.12,
+      "en": "Yet, as it turns out, there are plenty of ways",
+      "ar": "ومع ذلك، كما يتضح، هناك الكثير من الطرق",
+      "note": "تعبير as it turns out يمهّد لنتيجة تخالف التوقع الأولي.",
+      "words": [
+        {
+          "en": "Yet",
+          "ar": "ومع ذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as it turns out",
+          "ar": "كما يتضح",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "كما يتضح",
+          "phonetic": "أز إت تِرنز آوت",
+          "note": "تعبير شائع يُستخدم لتقديم حقيقة مفاجئة أو مختلفة عما كان متوقعاً."
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "توجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "plenty of",
+          "ar": "الكثير من",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة كمية طبيعية تعني عدداً وفيراً أو كافياً من شيء ما."
+        },
+        {
+          "en": "ways",
+          "ar": "الطرق",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 35.12,
+      "end": 37.92,
+      "en": "graphs can mislead and outright manipulate.",
+      "ar": "التي يمكن للرسوم البيانية أن تضلّل بها بل وتتلاعب صراحةً.",
+      "note": "",
+      "words": [
+        {
+          "en": "graphs",
+          "ar": "الرسوم البيانية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "mislead",
+          "ar": "تضلّل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تضلّل",
+          "phonetic": "مِس-ليد",
+          "note": "فعل يعني إعطاء انطباع خاطئ أو قيادة الآخرين لاستنتاج غير دقيق."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "outright",
+          "ar": "صراحةً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "صراحةً",
+          "phonetic": "آوت-رايت",
+          "note": "ظرف يعني تماماً وبشكل سافر لا لبس فيه."
+        },
+        {
+          "en": "manipulate",
+          "ar": "تتلاعب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تتلاعب",
+          "phonetic": "مَ-نِب-يو-لايت",
+          "note": "فعل يعني التحكم ببيانات أو أشخاص بأساليب خادعة لخدمة غرض معين."
+        }
+      ]
+    },
+    {
+      "start": 37.92,
+      "end": 40.52,
+      "en": "Here are some things to look out for.",
+      "ar": "إليك بعض الأمور التي ينبغي أن تنتبه لها.",
+      "note": "الفعل المركّب look out for يعني التحذّر والانتباه لشيء.",
+      "words": [
+        {
+          "en": "Here",
+          "ar": "إليك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "things",
+          "ar": "الأمور",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "look out for",
+          "ar": "تنتبه لها",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تنتبه لها",
+          "phonetic": "لوك آوت فور",
+          "note": "فعل مركّب يعني اليقظة والانتباه لاكتشاف خطر أو خدعة محتملة."
+        }
+      ]
+    },
+    {
+      "start": 40.52,
+      "end": 43.48,
+      "en": "In this 1992 ad, Chevy claimed to make",
+      "ar": "في إعلان عام 1992 هذا، ادّعت شفروليه أنها تصنع",
+      "note": "",
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1992",
+          "ar": "1992",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ad",
+          "ar": "إعلان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Chevy",
+          "ar": "شفروليه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "claimed",
+          "ar": "ادّعت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "make",
+          "ar": "تصنع",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 43.48,
+      "end": 47.32,
+      "en": "the most reliable trucks in America using this graph.",
+      "ar": "أكثر الشاحنات موثوقيةً في أمريكا باستخدام هذا الرسم البياني.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "reliable",
+          "ar": "موثوقيةً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "موثوقيةً",
+          "phonetic": "رِ-لايَ-بِل",
+          "note": "صفة تعني جدير بالثقة ويمكن الاعتماد عليه باستمرار دون أعطال."
+        },
+        {
+          "en": "trucks",
+          "ar": "الشاحنات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "America",
+          "ar": "أمريكا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "الرسم البياني",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 47.32,
+      "end": 50.56,
+      "en": "Not only does it show that 98% of all Chevy trucks",
+      "ar": "فهو لا يُظهر فحسب أن 98% من جميع شاحنات شفروليه",
+      "note": "عند البدء بعبارة Not only نقدم الفعل المساعد does على الفاعل.",
+      "words": [
+        {
+          "en": "Not only",
+          "ar": "لا فحسب",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة ربط للتأكيد تُتبع بقلب ترتيب الفعل والفاعل وتقترن عادةً بعبارة but also."
+        },
+        {
+          "en": "does",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "show",
+          "ar": "يُظهر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "98",
+          "ar": "98",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Chevy",
+          "ar": "شفروليه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trucks",
+          "ar": "شاحنات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 50.56,
+      "end": 53.36,
+      "en": "sold in the last 10 years are still on the road,",
+      "ar": "المبيعة في السنوات العشر الأخيرة ما تزال تسير على الطريق،",
+      "note": "",
+      "words": [
+        {
+          "en": "sold",
+          "ar": "المبيعة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "last",
+          "ar": "الأخيرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "10",
+          "ar": "10",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "years",
+          "ar": "سنوات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "still",
+          "ar": "ما تزال",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "on the road",
+          "ar": "تسير على الطريق",
+          "kind": "phrase",
+          "hard": false,
+          "note": "تعبير شائع للسيارات يعني أنها ما زالت صالحة للقيادة وتعمل."
+        }
+      ]
+    },
+    {
+      "start": 53.36,
+      "end": 57.2,
+      "en": "but it looks like they're twice as dependable as Toyota trucks.",
+      "ar": "بل يبدو أيضاً أنها أكثر اعتماديةً بمرتين من شاحنات تويوتا.",
+      "note": "",
+      "words": [
+        {
+          "en": "but",
+          "ar": "بل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "looks like",
+          "ar": "يبدو أن",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة يومية تعني يظهر على نحو يوحي بأمر معين."
+        },
+        {
+          "en": "they're",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "twice",
+          "ar": "بمرتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dependable",
+          "ar": "اعتماديةً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "اعتماديةً",
+          "phonetic": "دِ-بِن-دَ-بِل",
+          "note": "صفة قريبة من reliable وتعني يمكن الاعتماد عليه بثقة."
+        },
+        {
+          "en": "as",
+          "ar": "مقارنة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Toyota",
+          "ar": "تويوتا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trucks",
+          "ar": "شاحنات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 57.2,
+      "end": 59.48,
+      "en": "That is, until you take a closer look at the numbers",
+      "ar": "هذا بالطبع، إلى أن تلقي نظرةً أقرب على الأرقام",
+      "note": "تعبير take a closer look شائع للحث على التدقيق والفحص.",
+      "words": [
+        {
+          "en": "That is",
+          "ar": "هذا بالطبع",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة توضيحية أو استدراكية تمهّد لاستثناء يغيّر الفهم السابق."
+        },
+        {
+          "en": "until",
+          "ar": "إلى أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "take a closer look",
+          "ar": "تلقي نظرةً أقرب",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "تلقي نظرةً أقرب",
+          "phonetic": "تايك أ كلو-سَر لوك",
+          "note": "تعبير شائع يعني فحص التفاصيل بعناية أكبر لاكتشاف الحقيقة."
+        },
+        {
+          "en": "at",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "numbers",
+          "ar": "الأرقام",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 59.48,
+      "end": 62.32,
+      "en": "on the left and see that the figure for Toyota",
+      "ar": "على اليسار وترى أن الرقم الخاص بشركة تويوتا",
+      "note": "",
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "left",
+          "ar": "اليسار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "figure",
+          "ar": "الرقم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الرقم",
+          "phonetic": "فِگ-يَر",
+          "note": "اسم يُستخدم في البيانات والإحصاء بمعنى قيمة عددية أو رقم محدد."
+        },
+        {
+          "en": "for",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Toyota",
+          "ar": "تويوتا",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 62.32,
+      "end": 69.12,
+      "en": "is about 96.5%. The scale only goes between 95 and 100%.",
+      "ar": "يبلغ نحو 96.5%. فالمقياس يمتد فقط بين 95 و100%.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "يبلغ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "about 96.5",
+          "ar": "نحو 96.5",
+          "kind": "phrase",
+          "hard": false,
+          "note": "قيمة مئوية قريبة جداً من 98 بالمئة، مما يكشف ضآلة الفارق الحقيقي."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scale",
+          "ar": "المقياس",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "فالمقياس",
+          "phonetic": "سكايل",
+          "note": "التدرج الرقمي على محاور الرسم البياني الذي يحدد حجم القيم."
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "goes",
+          "ar": "يمتد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "95",
+          "ar": "95",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "100",
+          "ar": "100",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 69.12,
+      "end": 72.8,
+      "en": "If it went from 0 to 100, it would look like this.",
+      "ar": "ولو امتد من 0 إلى 100، لبدا بهذا الشكل.",
+      "note": "",
+      "words": [
+        {
+          "en": "If",
+          "ar": "لو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "went",
+          "ar": "امتد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "0",
+          "ar": "0",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "100",
+          "ar": "100",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "would",
+          "ar": "كان سوف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "look like",
+          "ar": "يبدو مثل",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة وصفية تعني يظهر بشكل مشابه لصورة أو نموذج معين."
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 72.8,
+      "end": 76.08,
+      "en": "This is one of the most common ways graphs misrepresent data:",
+      "ar": "وهذه إحدى أكثر الطرق شيوعاً التي تشوّه بها الرسوم البيانية البيانات:",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "one of",
+          "ar": "إحدى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تقديم شائعة للإشارة إلى عنصر واحد ضمن مجموعة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "most",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "common",
+          "ar": "شيوعاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ways",
+          "ar": "الطرق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graphs",
+          "ar": "الرسوم البيانية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "misrepresent",
+          "ar": "تشوّه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تشوّه",
+          "phonetic": "مِس-رِب-رِ-زِنت",
+          "note": "فعل رسمي يعني عرض المعلومات بصورة مغلوطة أو غير أمينة للواقع."
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 76.08,
+      "end": 79.68,
+      "en": "by distorting the scale. Zooming in on a small portion",
+      "ar": "عن طريق تشويه المقياس. فالتكبير على جزء صغير",
+      "note": "الفعل المركّب zooming in on يعني التركيز والتكبير على جزء محدد.",
+      "words": [
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "distorting",
+          "ar": "تشويه",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تشويه",
+          "phonetic": "دِس-تور-تِنگ",
+          "note": "فعل يعني تحريف الشكل أو المقياس بما يغيّر الصورة الحقيقية."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scale",
+          "ar": "المقياس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Zooming in on",
+          "ar": "التكبير على",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "فالتكبير على",
+          "phonetic": "زومِنگ إن أون",
+          "note": "فعل مركّب يعني تقريب العدسة أو الرسم البياني نحو نطاق ضيق جداً."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "small",
+          "ar": "صغير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "portion",
+          "ar": "جزء",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 79.68,
+      "end": 83.2,
+      "en": "of the y-axis exaggerates a barely detectable difference",
+      "ar": "من المحور الصادي يضخّم فرقاً يكاد لا يُلاحظ",
+      "note": "تُشدَّد كلمة exaggerates في مقطعها الثاني بسلاسة.",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "y-axis",
+          "ar": "المحور الصادي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المحور الصادي",
+          "phonetic": "واي-أكسِس",
+          "note": "المحور الرأسي في الرسم البياني الذي يعرض القيم المقاسة عادةً."
+        },
+        {
+          "en": "exaggerates",
+          "ar": "يضخّم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يضخّم",
+          "phonetic": "إگ-زاجَ-رايتس",
+          "note": "فعل يعني جعل الشيء يبدو أكبر أو أهم مما هو عليه في الواقع."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "barely",
+          "ar": "يكاد لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "detectable",
+          "ar": "يُلاحظ",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يُلاحظ",
+          "phonetic": "دِ-تِك-تَ-بِل",
+          "note": "صفة تعني قابل للاكتشاف أو الملاحظة بصعوبة أو دقة."
+        },
+        {
+          "en": "difference",
+          "ar": "فرقاً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 83.2,
+      "end": 86.92,
+      "en": "between the things being compared, and it's especially misleading",
+      "ar": "بين الأشياء التي تجري مقارنتها، وهو أمر مضلّل خصوصاً",
+      "note": "",
+      "words": [
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "things",
+          "ar": "الأشياء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "being",
+          "ar": "التي تجري",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "compared",
+          "ar": "مقارنتها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "especially",
+          "ar": "خصوصاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "misleading",
+          "ar": "مضلّل",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مضلّل",
+          "phonetic": "مِس-ليدِنگ",
+          "note": "صفة تعني موهِم أو يقود القارئ إلى استنتاج غير صحيح."
+        }
+      ]
+    },
+    {
+      "start": 86.92,
+      "end": 89.28,
+      "en": "with bar graphs, since we assume the difference",
+      "ar": "في الرسوم البيانية بالأعمدة، لأننا نفترض أن الفرق",
+      "note": "",
+      "words": [
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bar graphs",
+          "ar": "الرسوم البيانية بالأعمدة",
+          "kind": "phrase",
+          "hard": false,
+          "note": "نوع شائع من الرسوم البيانية يستخدم أعمدة مستطيلة لمقارنة القيم."
+        },
+        {
+          "en": "since",
+          "ar": "لأننا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "assume",
+          "ar": "نفترض",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نفترض",
+          "phonetic": "أ-سوم",
+          "note": "فعل يعني اعتبار أمر ما صحيحاً تلقائياً دون التحقق منه."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "difference",
+          "ar": "الفرق",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 89.28,
+      "end": 93.0,
+      "en": "in the size of the bars is proportional to the values.",
+      "ar": "في حجم الأعمدة يتناسب طردياً مع القيم.",
+      "note": "كلمة proportional مصطلح رياضي مهم يعني «متناسب طردياً».",
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "size",
+          "ar": "حجم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "bars",
+          "ar": "الأعمدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "proportional",
+          "ar": "يتناسب طردياً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يتناسب طردياً",
+          "phonetic": "برو-بور-شَ-نِل",
+          "note": "صفة رياضية تعني أن نسبة التغير بين كميتين تبقى ثابتة ومتكافئة."
+        },
+        {
+          "en": "to",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "values",
+          "ar": "القيم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 93.0,
+      "end": 96.36,
+      "en": "But the scale can also be distorted along the x-axis,",
+      "ar": "لكن يمكن أيضاً تشويه المقياس على امتداد المحور السيني،",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scale",
+          "ar": "المقياس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "distorted",
+          "ar": "مشوّهاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "along",
+          "ar": "على امتداد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "x-axis",
+          "ar": "المحور السيني",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المحور السيني",
+          "phonetic": "إكس-أكسِس",
+          "note": "المحور الأفقي في الرسم البياني ويمثل الزمن أو الفئات غالباً."
+        }
+      ]
+    },
+    {
+      "start": 96.36,
+      "end": 100.28,
+      "en": "usually in line graphs showing something changing over time.",
+      "ar": "عادةً في الرسوم البيانية الخطية التي تعرض شيئاً يتغير بمرور الوقت.",
+      "note": "",
+      "words": [
+        {
+          "en": "usually",
+          "ar": "عادةً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "line graphs",
+          "ar": "الرسوم البيانية الخطية",
+          "kind": "phrase",
+          "hard": false,
+          "note": "رسوم بيانية تربط نقاط البيانات بخطوط لإظهار التغير عبر الزمن."
+        },
+        {
+          "en": "showing",
+          "ar": "تعرض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "something",
+          "ar": "شيئاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "changing",
+          "ar": "يتغير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "over time",
+          "ar": "بمرور الوقت",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة زمنية شائعة تعني تدريجياً خلال فترة زمنية ممتدة."
+        }
+      ]
+    },
+    {
+      "start": 100.28,
+      "end": 102.72,
+      "en": "This chart showing the rise in American unemployment",
+      "ar": "هذا المخطط الذي يظهر ارتفاع البطالة الأمريكية",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "chart",
+          "ar": "المخطط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "showing",
+          "ar": "الذي يظهر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rise",
+          "ar": "ارتفاع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "American",
+          "ar": "الأمريكية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "unemployment",
+          "ar": "البطالة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "البطالة",
+          "phonetic": "أن-إم-بلوي-مِنت",
+          "note": "مصطلح اقتصادي يشير إلى نسبة القادرين على العمل دون وظيفة."
+        }
+      ]
+    },
+    {
+      "start": 102.72,
+      "end": 107.92,
+      "en": "from 2008 to 2010 manipulates the x-axis in two ways.",
+      "ar": "من 2008 إلى 2010 يتلاعب بالمحور السيني بطريقتين.",
+      "note": "",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2008",
+          "ar": "2008",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2010",
+          "ar": "2010",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "manipulates",
+          "ar": "يتلاعب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "x-axis",
+          "ar": "المحور السيني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "two",
+          "ar": "اثنتين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ways",
+          "ar": "طريقتين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 107.92,
+      "end": 110.16,
+      "en": "First of all, the scale is inconsistent,",
+      "ar": "أولاً وقبل كل شيء، المقياس غير متسق،",
+      "note": "البادئة in في inconsistent تقلب المعنى إلى «غير متسق».",
+      "words": [
+        {
+          "en": "First of all",
+          "ar": "أولاً وقبل كل شيء",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تنظيمية لبدء سرد النقاط أو الأسباب بوضوح."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scale",
+          "ar": "المقياس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "inconsistent",
+          "ar": "غير متسق",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "غير متسق",
+          "phonetic": "إن-كِن-سِس-تِنت",
+          "note": "صفة تعني غير منتظم أو متضارب في الفواصل والمعايير."
+        }
+      ]
+    },
+    {
+      "start": 110.16,
+      "end": 113.52,
+      "en": "compressing the 15-month span after March 2009",
+      "ar": "إذ يضغط مدة 15 شهراً التي تلت مارس 2009",
+      "note": "",
+      "words": [
+        {
+          "en": "compressing",
+          "ar": "يضغط",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يضغط",
+          "phonetic": "كَم-برِسِنگ",
+          "note": "فعل يعني تقليص المساحة أو ضغط مدة زمنية في حيز أصغر."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "15-month",
+          "ar": "15 شهراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "span",
+          "ar": "مدة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مدة",
+          "phonetic": "سبان",
+          "note": "اسم يعني امتداداً زمنياً أو مسافة بين نقطتين."
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "March",
+          "ar": "مارس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2009",
+          "ar": "2009",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 113.52,
+      "end": 116.52,
+      "en": "to look shorter than the preceding 6 months.",
+      "ar": "لتبدو أقصر من الأشهر الستة السابقة لها.",
+      "note": "كلمة preceding رسمية وتعني «السابق مباشرة».",
+      "words": [
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "look",
+          "ar": "تبدو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "shorter",
+          "ar": "أقصر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "preceding",
+          "ar": "السابقة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "السابقة",
+          "phonetic": "برِ-سي-دِنگ",
+          "note": "صفة رسمية تعني الذي يسبق مباشرة في الزمن أو الترتيب."
+        },
+        {
+          "en": "6",
+          "ar": "6",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "months",
+          "ar": "أشهر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 116.52,
+      "end": 119.92,
+      "en": "Using more consistent data points gives a different picture,",
+      "ar": "واستخدام نقاط بيانات أكثر اتساقاً يعطي صورةً مختلفة،",
+      "note": "",
+      "words": [
+        {
+          "en": "Using",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "consistent",
+          "ar": "اتساقاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data points",
+          "ar": "نقاط بيانات",
+          "kind": "phrase",
+          "hard": false,
+          "note": "مصطلح إحصائي يعني القيم الفردية المرصودة والمرسومة على المخطط."
+        },
+        {
+          "en": "gives",
+          "ar": "يعطي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "different",
+          "ar": "مختلفة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "picture",
+          "ar": "صورةً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 119.92,
+      "end": 123.68,
+      "en": "with job losses tapering off by the end of 2009.",
+      "ar": "مع تراجع فقدان الوظائف تدريجياً بحلول نهاية عام 2009.",
+      "note": "الفعل المركّب tapering off يصف التناقص التدريجي الهادئ.",
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "job losses",
+          "ar": "فقدان الوظائف",
+          "kind": "phrase",
+          "hard": false,
+          "note": "مصطلح اقتصادي يشير إلى أعداد الوظائف التي خسرها سوق العمل."
+        },
+        {
+          "en": "tapering off",
+          "ar": "تراجع تدريجياً",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "تراجع",
+          "phonetic": "تاي-بَرِنگ أوف",
+          "note": "فعل مركّب يعني التناقص التدريجي في المعدل أو الشدة حتى يستقر."
+        },
+        {
+          "en": "by",
+          "ar": "بحلول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "end",
+          "ar": "نهاية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2009",
+          "ar": "2009",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 123.68,
+      "end": 126.68,
+      "en": "And if you wonder why they were increasing in the first place,",
+      "ar": "وإذا تساءلت لماذا كانت ترتفع في المقام الأول،",
+      "note": "تعبير in the first place يُستخدم للعودة إلى أصل المسألة.",
+      "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wonder",
+          "ar": "تساءلت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "increasing",
+          "ar": "ترتفع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in the first place",
+          "ar": "في المقام الأول",
+          "kind": "expression",
+          "hard": false,
+          "note": "تعبير شائع يعني منذ البداية أو أصلاً عند البحث في جذر المشكلة."
+        }
+      ]
+    },
+    {
+      "start": 126.68,
+      "end": 129.6,
+      "en": "the timeline starts immediately after the US's biggest",
+      "ar": "فإن الخط الزمني يبدأ مباشرةً بعد أكبر",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "timeline",
+          "ar": "الخط الزمني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "starts",
+          "ar": "يبدأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "immediately",
+          "ar": "مباشرةً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "after",
+          "ar": "بعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "US's",
+          "ar": "الولايات المتحدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "biggest",
+          "ar": "أكبر",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 129.6,
+      "end": 132.32,
+      "en": "financial collapse since the Great Depression.",
+      "ar": "انهيار مالي في الولايات المتحدة منذ الكساد الكبير.",
+      "note": "",
+      "words": [
+        {
+          "en": "financial",
+          "ar": "مالي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "collapse",
+          "ar": "انهيار",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "انهيار",
+          "phonetic": "كَ-لابس",
+          "note": "اسم يعني سقوطاً أو تدهوراً حاداً ومفاجئاً في نظام اقتصادي أو مالي."
+        },
+        {
+          "en": "since",
+          "ar": "منذ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Great Depression",
+          "ar": "الكساد الكبير",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "الكساد الكبير",
+          "phonetic": "گرايت دِ-برِشِن",
+          "note": "الأزمة الاقتصادية العالمية الكبرى التي بدأت عام 1929."
+        }
+      ]
+    },
+    {
+      "start": 132.32,
+      "end": 135.04,
+      "en": "These techniques are known as cherry-picking.",
+      "ar": "وتُعرف هذه الأساليب بالانتقاء المتحيز للبيانات.",
+      "note": "مصطلح cherry-picking مجاز شائع لانتقاء الأدلة التي تخدم رأيك.",
+      "words": [
+        {
+          "en": "These",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "techniques",
+          "ar": "الأساليب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "known as",
+          "ar": "تُعرف باسم",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تعريفية شائعة لتقديم اسم مصطلح متداول."
+        },
+        {
+          "en": "cherry-picking",
+          "ar": "الانتقاء المتحيز",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "بالانتقاء المتحيز",
+          "phonetic": "تشِري-بِكِنگ",
+          "note": "مصطلح مجازي يعني اختيار البيانات التي تؤيد وجهة نظر معينة وتجاهل ما سواها."
+        }
+      ]
+    },
+    {
+      "start": 135.04,
+      "end": 137.48,
+      "en": "A time range can be carefully chosen to exclude",
+      "ar": "إذ يمكن اختيار نطاق زمني بعناية لاستبعاد",
+      "note": "",
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time range",
+          "ar": "نطاق زمني",
+          "kind": "phrase",
+          "hard": false,
+          "note": "مصطلح يعني الفترة المحددة بين تاريخ بداية ونهاية على الرسم البياني."
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "carefully",
+          "ar": "بعناية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "chosen",
+          "ar": "مختاراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exclude",
+          "ar": "استبعاد",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "لاستبعاد",
+          "phonetic": "إكس-كلود",
+          "note": "فعل رسمي يعني إخراج عنصر أو حدث عمداً من نطاق الحساب أو العرض."
+        }
+      ]
+    },
+    {
+      "start": 137.48,
+      "end": 140.36,
+      "en": "the impact of a major event right outside it,",
+      "ar": "أثر حدث كبير وقع خارج هذا النطاق مباشرةً،",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "impact",
+          "ar": "أثر",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "أثر",
+          "phonetic": "إم-باكت",
+          "note": "اسم يعني التأثير القوي والمباشر لحدث أو عامل معين."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "major",
+          "ar": "كبير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "event",
+          "ar": "حدث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "right",
+          "ar": "مباشرةً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "outside",
+          "ar": "خارج",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 140.36,
+      "end": 144.92,
+      "en": "and picking specific data points can hide important changes in between.",
+      "ar": "كما أن انتقاء نقاط بيانات محددة قد يخفي تغيرات مهمة فيما بينها.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "picking",
+          "ar": "انتقاء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "specific",
+          "ar": "محددة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data points",
+          "ar": "نقاط بيانات",
+          "kind": "phrase",
+          "hard": false,
+          "note": "القيم الفردية المختارة للتمثيل على المحور البياني."
+        },
+        {
+          "en": "can",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "hide",
+          "ar": "يخفي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "important",
+          "ar": "مهمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "changes",
+          "ar": "تغيرات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in between",
+          "ar": "فيما بينها",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة مكانية أو زمنية تعني في الفاصل الواقع بين نقطتين."
+        }
+      ]
+    },
+    {
+      "start": 144.92,
+      "end": 147.4,
+      "en": "Even when there's nothing wrong with the graph itself,",
+      "ar": "وحتى عندما لا يكون هناك أي خطأ في الرسم البياني نفسه،",
+      "note": "",
+      "words": [
+        {
+          "en": "Even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "there's",
+          "ar": "يوجد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "nothing",
+          "ar": "لا شيء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "wrong",
+          "ar": "خطأ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "with",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "الرسم البياني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "itself",
+          "ar": "نفسه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 147.4,
+      "end": 151.12,
+      "en": "leaving out relevant data can give a misleading impression.",
+      "ar": "فإن إغفال بيانات ذات صلة يمكن أن يعطي انطباعاً مضللاً.",
+      "note": "الفعل المركّب leaving out يعني الحذف أو الإغفال المتعمّد.",
+      "words": [
+        {
+          "en": "leaving out",
+          "ar": "إغفال",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "إغفال",
+          "phonetic": "ليڤِنگ آوت",
+          "note": "فعل مركّب شائع يعني استبعاد معلومة أو عدم إدراجها ضمن العرض."
+        },
+        {
+          "en": "relevant",
+          "ar": "ذات صلة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ذات صلة",
+          "phonetic": "رِلَ-ڤِنت",
+          "note": "صفة رسمية تعني وثيق الصلة بالموضوع وضروري لفهمه."
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "give",
+          "ar": "يعطي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "misleading",
+          "ar": "مضللاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "impression",
+          "ar": "انطباعاً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "انطباعاً",
+          "phonetic": "إم-برِشِن",
+          "note": "اسم يعني الفكرة أو الشعور العام الذي يتكوّن لدى المشاهد."
+        }
+      ]
+    },
+    {
+      "start": 151.12,
+      "end": 154.08,
+      "en": "This chart of how many people watch the Super Bowl each year",
+      "ar": "فهذا المخطط لعدد الأشخاص الذين يشاهدون السوبر بول كل عام",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "chart",
+          "ar": "المخطط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "how many",
+          "ar": "كم عدد",
+          "kind": "phrase",
+          "hard": false,
+          "note": "أداة استفهام كمية للأشياء المعدودة."
+        },
+        {
+          "en": "people",
+          "ar": "الأشخاص",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "watch",
+          "ar": "يشاهدون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Super Bowl",
+          "ar": "السوبر بول",
+          "kind": "phrase",
+          "hard": false,
+          "note": "المباراة النهائية السنوية لبطولة كرة القدم الأمريكية والأكثر مشاهدةً."
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "year",
+          "ar": "عام",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 154.08,
+      "end": 157.4,
+      "en": "makes it look like the event's popularity is exploding,",
+      "ar": "يجعل الأمر يبدو وكأن شعبية الحدث تنفجر صعوداً،",
+      "note": "",
+      "words": [
+        {
+          "en": "makes",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "look like",
+          "ar": "يبدو وكأن",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة يومية تعني يظهر بصورة توحي بحدوث أمر معين."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "event's",
+          "ar": "الحدث",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "popularity",
+          "ar": "شعبية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "exploding",
+          "ar": "تنفجر صعوداً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تنفجر صعوداً",
+          "phonetic": "إكس-بلودِنگ",
+          "note": "فعل يُستخدم مجازياً هنا بمعنى الارتفاع السريع والهائل في الأرقام."
+        }
+      ]
+    },
+    {
+      "start": 157.4,
+      "end": 160.08,
+      "en": "but it's not accounting for population growth.",
+      "ar": "لكنه لا يأخذ في الحسبان النمو السكاني.",
+      "note": "الفعل المركّب accounting for يعني «الأخذ في الحسبان» هنا.",
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "accounting for",
+          "ar": "يأخذ في الحسبان",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "يأخذ في الحسبان",
+          "phonetic": "أ-كاون-تِنگ فور",
+          "note": "فعل مركّب رسمي يعني إدراج عامل مؤثر ضمن الحسابات أو التفسير."
+        },
+        {
+          "en": "population growth",
+          "ar": "النمو السكاني",
+          "kind": "phrase",
+          "hard": false,
+          "note": "مصطلح ديموغرافي يعني الزيادة المستمرة في عدد السكان عبر الزمن."
+        }
+      ]
+    },
+    {
+      "start": 160.08,
+      "end": 162.72,
+      "en": "The ratings have actually held steady because while",
+      "ar": "والواقع أن نسب المشاهدة ظلّت ثابتةً، لأنه بينما",
+      "note": "تعبير held steady شائع في الأخبار الاقتصادية لوصف الثبات.",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ratings",
+          "ar": "نسب المشاهدة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "نسب المشاهدة",
+          "phonetic": "راي-تِنگز",
+          "note": "مصطلح إعلامي يقيس نسبة الجمهور الذي يتابع برنامجاً تلفزيونياً."
+        },
+        {
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "actually",
+          "ar": "في الواقع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "held steady",
+          "ar": "ظلّت ثابتةً",
+          "kind": "expression",
+          "hard": true,
+          "arMatch": "ظلّت ثابتةً",
+          "phonetic": "هِلد ستِدي",
+          "note": "تعبير شائع في الإحصاء والأخبار يعني البقاء عند المستوى نفسه دون صعود أو هبوط."
+        },
+        {
+          "en": "because",
+          "ar": "لأنه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 162.72,
+      "end": 165.12,
+      "en": "the number of football fans has increased,",
+      "ar": "ازداد عدد مشجعي كرة القدم الأمريكية،",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "football",
+          "ar": "كرة القدم الأمريكية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "fans",
+          "ar": "مشجعي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "increased",
+          "ar": "ازداد",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 165.12,
+      "end": 167.84,
+      "en": "their share of overall viewership has not.",
+      "ar": "فإن حصتهم من إجمالي المشاهدة لم تزدد.",
+      "note": "",
+      "words": [
+        {
+          "en": "their",
+          "ar": "خاصتهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "share",
+          "ar": "حصتهم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "overall",
+          "ar": "إجمالي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "إجمالي",
+          "phonetic": "أو-ڤَر-أول",
+          "note": "صفة تعني الكلي أو الشامل عند النظر إلى المجموع كاملاً."
+        },
+        {
+          "en": "viewership",
+          "ar": "المشاهدة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "المشاهدة",
+          "phonetic": "ڤيو-وَر-شِب",
+          "note": "اسم إعلامي يشير إلى جمهور المشاهدين لبرنامج أو قناة معينة."
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "لم",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 167.84,
+      "end": 170.32,
+      "en": "Finally, a graph can't tell you much if you don't know",
+      "ar": "أخيراً، لا يستطيع الرسم البياني إخبارك بالكثير إذا كنت لا تعرف",
+      "note": "",
+      "words": [
+        {
+          "en": "Finally",
+          "ar": "أخيراً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "الرسم البياني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can't",
+          "ar": "لا يستطيع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tell",
+          "ar": "إخبارك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "much",
+          "ar": "بالكثير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "know",
+          "ar": "تعرف",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 170.32,
+      "end": 173.36,
+      "en": "the full significance of what's being presented.",
+      "ar": "الأهمية الكاملة لما يُعرض أمامك.",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "full",
+          "ar": "الكاملة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "significance",
+          "ar": "الأهمية",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "الأهمية",
+          "phonetic": "سِگ-نِفِ-كِنس",
+          "note": "اسم رسمي يعني المغزى العميق والأهمية الفعلية لبيانات أو حدث."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what's",
+          "ar": "لما هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "being",
+          "ar": "يجري",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "presented",
+          "ar": "يُعرض",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 173.36,
+      "end": 176.28,
+      "en": "Both of the following graphs use the same ocean temperature data",
+      "ar": "يستخدم كلا الرسمين البيانيين التاليين بيانات درجة حرارة المحيطات نفسها",
+      "note": "",
+      "words": [
+        {
+          "en": "Both",
+          "ar": "كلا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "following",
+          "ar": "التاليين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graphs",
+          "ar": "الرسمين البيانيين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "يستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ocean",
+          "ar": "المحيطات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "temperature",
+          "ar": "درجة حرارة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "بيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 176.28,
+      "end": 179.52,
+      "en": "from the National Centers for Environmental Information.",
+      "ar": "الصادرة عن المراكز الوطنية للمعلومات البيئية.",
+      "note": "اسم جهة علمية رسمية تابعة للإدارة الوطنية للمحيطات والغلاف الجوي.",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "National Centers for Environmental Information",
+          "ar": "المراكز الوطنية للمعلومات البيئية",
+          "kind": "phrase",
+          "hard": false,
+          "note": "هيئة أمريكية رسمية تجمع وتنشر البيانات المناخية والبيئية العالمية."
+        }
+      ]
+    },
+    {
+      "start": 179.52,
+      "end": 182.32,
+      "en": "So why do they seem to give opposite impressions?",
+      "ar": "إذن لماذا يبدو أنهما يعطيان انطباعين متعاكسين؟",
+      "note": "",
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they",
+          "ar": "هما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "seem",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "give",
+          "ar": "يعطيان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "opposite",
+          "ar": "متعاكسين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "impressions",
+          "ar": "انطباعين",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 182.32,
+      "end": 185.36,
+      "en": "The first graph plots the average annual ocean temperature",
+      "ar": "يرسم المخطط الأول متوسط درجة حرارة المحيطات السنوي",
+      "note": "الفعل plots في الرسوم البيانية يعني «يرسم النقاط على المحور».",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "first",
+          "ar": "الأول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "المخطط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "plots",
+          "ar": "يرسم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "يرسم",
+          "phonetic": "بلوتس",
+          "note": "فعل إحصائي يعني تمثيل القيم العددية بنقاط أو خطوط على رسم بياني."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "annual",
+          "ar": "السنوي",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "السنوي",
+          "phonetic": "آن-يو-وَل",
+          "note": "صفة رسمية تعني يحدث أو يُقاس مرة واحدة كل عام."
+        },
+        {
+          "en": "ocean",
+          "ar": "المحيطات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "temperature",
+          "ar": "درجة حرارة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 185.36,
+      "end": 190.0,
+      "en": "from 1880 to 2016, making the change look insignificant.",
+      "ar": "من 1880 إلى 2016، مما يجعل التغير يبدو غير مهم.",
+      "note": "",
+      "words": [
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "1880",
+          "ar": "1880",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "2016",
+          "ar": "2016",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "making",
+          "ar": "مما يجعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "change",
+          "ar": "التغير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "look",
+          "ar": "يبدو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "insignificant",
+          "ar": "غير مهم",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "غير مهم",
+          "phonetic": "إن-سِگ-نِفِ-كِنت",
+          "note": "صفة رسمية تعني ضئيل جداً بحيث يبدو بلا أثر يُذكر."
+        }
+      ]
+    },
+    {
+      "start": 190.0,
+      "end": 192.92,
+      "en": "But in fact, a rise of even half a degree Celsius",
+      "ar": "لكن في الواقع، فإن ارتفاعاً ولو بمقدار نصف درجة مئوية",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in fact",
+          "ar": "في الواقع",
+          "kind": "phrase",
+          "hard": false,
+          "note": "عبارة تأكيدية تُستخدم لتصحيح انطباع خاطئ أو إبراز الحقيقة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "rise",
+          "ar": "ارتفاعاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "بمقدار",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "even",
+          "ar": "ولو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "half",
+          "ar": "نصف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "degree Celsius",
+          "ar": "درجة مئوية",
+          "kind": "phrase",
+          "hard": false,
+          "note": "وحدة قياس الحرارة المئوية المعتمدة علمياً في معظم دول العالم."
+        }
+      ]
+    },
+    {
+      "start": 192.92,
+      "end": 196.12,
+      "en": "can cause massive ecological disruption. This is why",
+      "ar": "يمكن أن يسبب اضطراباً بيئياً هائلاً. ولهذا السبب",
+      "note": "عبارة ecological disruption مصطلح بيئي قوي ومترابط.",
+      "words": [
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "cause",
+          "ar": "أن يسبب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "massive",
+          "ar": "هائلاً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "هائلاً",
+          "phonetic": "ماسِڤ",
+          "note": "صفة تعني ضخم جداً وذو حجم أو أثر بالغ."
+        },
+        {
+          "en": "ecological",
+          "ar": "بيئياً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "بيئياً",
+          "phonetic": "إي-كُ-لو-جِ-كِل",
+          "note": "صفة علمية تتعلق بالأنظمة البيئية وتوازن الكائنات الحية."
+        },
+        {
+          "en": "disruption",
+          "ar": "اضطراباً",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "اضطراباً",
+          "phonetic": "دِس-رَب-شِن",
+          "note": "اسم يعني خللاً كبيراً يربك التوازن الطبيعي لنظام معين."
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "why",
+          "ar": "السبب",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 196.12,
+      "end": 198.96,
+      "en": "the second graph, which shows the average temperature variation",
+      "ar": "فإن المخطط الثاني، الذي يعرض تباين متوسط درجة الحرارة",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "second",
+          "ar": "الثاني",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "المخطط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "which",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "shows",
+          "ar": "يعرض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "average",
+          "ar": "متوسط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "temperature",
+          "ar": "درجة الحرارة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "variation",
+          "ar": "تباين",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تباين",
+          "phonetic": "ڤير-ي-اي-شِن",
+          "note": "اسم إحصائي يعني مقدار التغيّر أو التفاوت عن المعدل الطبيعي."
+        }
+      ]
+    },
+    {
+      "start": 198.96,
+      "end": 202.32,
+      "en": "each year, is far more significant.",
+      "ar": "كل عام، أكثر دلالةً بكثير.",
+      "note": "كلمة far قبل صيغة المقارنة more تقوّي المعنى بمعنى «بكثير».",
+      "words": [
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "year",
+          "ar": "عام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "far",
+          "ar": "بكثير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "significant",
+          "ar": "دلالةً",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 202.32,
+      "end": 207.2,
+      "en": "When they're used well, graphs can help us intuitively grasp complex data.",
+      "ar": "وعندما تُستخدم جيداً، تساعدنا الرسوم البيانية على استيعاب البيانات المعقدة ببداهة.",
+      "note": "الفعل grasp يعني هنا الفهم الذهني العميق، لا الإمساك باليد.",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they're",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "used",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "well",
+          "ar": "جيداً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graphs",
+          "ar": "الرسوم البيانية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "help",
+          "ar": "تساعدنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "us",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "intuitively",
+          "ar": "ببداهة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "ببداهة",
+          "phonetic": "إن-تو-إ-تِڤ-لي",
+          "note": "ظرف يعني بفهم تلقائي سريع دون الحاجة إلى تفكير مطوّل."
+        },
+        {
+          "en": "grasp",
+          "ar": "استيعاب",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "استيعاب",
+          "phonetic": "گراسب",
+          "note": "فعل يعني إدراك فكرة معقدة وفهمها فهماً واضحاً."
+        },
+        {
+          "en": "complex",
+          "ar": "المعقدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 207.2,
+      "end": 210.04,
+      "en": "But as visual software has enabled more usage of graphs",
+      "ar": "لكن مع إتاحة البرمجيات البصرية مزيداً من استخدام الرسوم البيانية",
+      "note": "",
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "visual",
+          "ar": "البصرية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "software",
+          "ar": "البرمجيات",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "enabled",
+          "ar": "أتاحت",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "إتاحة",
+          "phonetic": "إ-ناي-بِلد",
+          "note": "فعل رسمي يعني جعل أمر ما ممكناً أو أسهل تنفيذاً."
+        },
+        {
+          "en": "more",
+          "ar": "مزيداً من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "usage",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graphs",
+          "ar": "الرسوم البيانية",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 210.04,
+      "end": 212.84,
+      "en": "throughout all media, it's also made them easier",
+      "ar": "في جميع وسائل الإعلام، جعلت أيضاً من الأسهل",
+      "note": "",
+      "words": [
+        {
+          "en": "throughout",
+          "ar": "في جميع أنحاء",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "في جميع",
+          "phonetic": "ثرو-آوت",
+          "note": "حرف جر يعني في كل أرجاء مكان أو مجال معين دون استثناء."
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "media",
+          "ar": "وسائل الإعلام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "it's",
+          "ar": "إنها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "made",
+          "ar": "جعلت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "them",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "easier",
+          "ar": "أسهل",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 212.84,
+      "end": 215.68,
+      "en": "to use in a careless or dishonest way.",
+      "ar": "استخدامها بطريقة مهملة أو غير نزيهة.",
+      "note": "",
+      "words": [
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "use",
+          "ar": "تُستخدم",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "careless",
+          "ar": "مهملة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "مهملة",
+          "phonetic": "كير-لِس",
+          "note": "صفة تعني يفتقر إلى الدقة والانتباه اللازم."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "dishonest",
+          "ar": "غير نزيهة",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "غير نزيهة",
+          "phonetic": "دِس-أو-نِست",
+          "note": "صفة تعني خادع أو يفتقر إلى الصدق والأمانة."
+        },
+        {
+          "en": "way",
+          "ar": "بطريقة",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 215.68,
+      "end": 218.24,
+      "en": "So the next time you see a graph, don't be swayed",
+      "ar": "لذا في المرة القادمة التي ترى فيها رسماً بيانياً، لا تنجرف",
+      "note": "الفعل be swayed يصف التأثر والانجراف وراء الانطباع الأولي.",
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "next",
+          "ar": "القادمة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "time",
+          "ar": "المرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "see",
+          "ar": "ترى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "graph",
+          "ar": "رسماً بيانياً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "be",
+          "ar": "تكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "swayed",
+          "ar": "تنجرف",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "تنجرف",
+          "phonetic": "سوايد",
+          "note": "صفة من الفعل sway تعني متأثراً أو منجرفاً عاطفياً نحو رأي ما."
+        }
+      ]
+    },
+    {
+      "start": 218.24,
+      "end": 221.2,
+      "en": "by the lines and curves. Look at the labels,",
+      "ar": "وراء الخطوط والمنحنيات. انظر إلى التسميات،",
+      "note": "",
+      "words": [
+        {
+          "en": "by",
+          "ar": "بسبب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "lines",
+          "ar": "الخطوط",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "curves",
+          "ar": "المنحنيات",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "والمنحنيات",
+          "phonetic": "كِرڤز",
+          "note": "جمع curve، ويعني الخطوط المنحنية التي تمثل اتجاه البيانات."
+        },
+        {
+          "en": "Look at",
+          "ar": "انظر إلى",
+          "kind": "phrase",
+          "hard": false,
+          "note": "فعل مركّب أساسي يعني توجيه الانتباه والفحص نحو عنصر معين."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "labels",
+          "ar": "التسميات",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 221.2,
+      "end": 224.08,
+      "en": "the numbers, the scale, and the context,",
+      "ar": "والأرقام، والمقياس، والسياق،",
+      "note": "",
+      "words": [
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "numbers",
+          "ar": "الأرقام",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "scale",
+          "ar": "المقياس",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "context",
+          "ar": "السياق",
+          "kind": "word",
+          "hard": true,
+          "arMatch": "والسياق",
+          "phonetic": "كون-تِكست",
+          "note": "اسم يعني الظروف والمعلومات المحيطة التي تمنح البيانات معناها الحقيقي."
+        }
+      ]
+    },
+    {
+      "start": 224.08,
+      "end": 227.4,
+      "en": "and ask what story the picture is trying to tell.",
+      "ar": "واسأل ما القصة التي تحاول الصورة أن ترويها.",
+      "note": "تنتهي الجملة بعبارة tell a story بمعنى «يروي قصة».",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "ask",
+          "ar": "اسأل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "story",
+          "ar": "القصة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "picture",
+          "ar": "الصورة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "trying",
+          "ar": "تحاول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "tell",
+          "ar": "ترويها",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    }
+  ]
+}

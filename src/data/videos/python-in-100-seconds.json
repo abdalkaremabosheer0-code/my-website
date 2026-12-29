@@ -1,0 +1,2884 @@
+{
+  "id": "python-in-100-seconds",
+  "order": 22,
+  "ytId": "x7X9w_GIm1s",
+  "title": "Python in 100 Seconds — Fireship",
+  "titleAr": "بايثون في 100 ثانية — فايرشيب",
+  "category": "technology",
+  "credit": "Fireship",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "مقدمة سريعة ومكثّفة من قناة Fireship تشرح لغة بايثون في دقيقتين ونصف: نشأتها وفلسفة «زين بايثون»، ونظام المتغيرات والمسافات البادئة، ودعمها للبرمجة الوظيفية والكائنية، ومكتباتها الضخمة في الذكاء الاصطناعي وتعلّم الآلة.",
+  "learnAr": [
+    "مصطلحات البرمجة وهندسة البرمجيات الأساسية بالإنجليزية (مثل interpreted وindentation وmulti-paradigm وinheritance)",
+    "تعابير تقنية دارجة في مجتمع المطورين الأمريكي (مثل language of choice وzen-like وPythonic)",
+    "مواكبة السرد التقني السريع والربط الصوتي المكثّف في شروحات التكنولوجيا",
+    "فهم الفروق الدقيقة بين الأنماط البرمجية وكيفية التعبير عنها بسلاسة بالإنجليزية"
+  ],
+  "keyPhrases": [
+    {
+      "en": "language of choice",
+      "ar": "اللغة المفضّلة"
+    },
+    {
+      "en": "emphasis on readability",
+      "ar": "التركيز على سهولة القراءة"
+    },
+    {
+      "en": "strongly typed",
+      "ar": "صارمة الأنواع"
+    },
+    {
+      "en": "literal syntax",
+      "ar": "صيغة كتابة حرفية مباشرة"
+    },
+    {
+      "en": "eliminates the need for",
+      "ar": "يلغي الحاجة إلى"
+    },
+    {
+      "en": "third-party libraries",
+      "ar": "مكتبات الطرف الثالث"
+    }
+  ],
+  "connected": [
+    {
+      "en": "easy to learn → ee-zee-duh learn",
+      "ar": "تخفيف to إلى صوت «دَ» خفيف بين الكلمتين في الكلام السريع"
+    },
+    {
+      "en": "instead of → in-ste-duv",
+      "ar": "ربط حرف d في instead مباشرةً مع of المخفّفة"
+    },
+    {
+      "en": "used to → yoos-tuh",
+      "ar": "إدغام d مع t وتخفيف to إلى صوت «تَ» خفيف"
+    },
+    {
+      "en": "get started → geh-star-did",
+      "ar": "حبس t في get ثم نطق t في started بصوت Flap T خفيف"
+    },
+    {
+      "en": "want to → wanna",
+      "ar": "اختصار want to إلى wanna في الكلام الأمريكي اليومي"
+    },
+    {
+      "en": "most often → mohs-toh-fen",
+      "ar": "ربط t في most مع بداية often بانسيابية دون توقّف"
+    }
+  ],
+  "tags": [
+    "Python",
+    "programming",
+    "technology",
+    "Fireship",
+    "coding"
+  ],
+  "lines": [
+    {
+      "start": 0.16,
+      "end": 5.28,
+      "en": "Python: a high-level, interpreted programming language famous for its zen-like code.",
+      "ar": "بايثون: لغة برمجة عالية المستوى ومفسَّرة، تشتهر بشيفرتها الهادئة البسيطة.",
+      "note": "interpreted تعني أن الشيفرة تُنفَّذ سطراً بسطر عبر مفسّر.",
+      "words": [
+        {
+          "en": "high-level",
+          "ar": "عالية المستوى",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عالية المستوى",
+          "note": "صفة للغة برمجة قريبة من لغة البشر وتخفي تفاصيل العتاد المعقدة."
+        },
+        {
+          "en": "interpreted",
+          "ar": "مفسَّرة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مفسَّرة",
+          "note": "صفة للغة تُنفَّذ شيفرتها سطراً بسطر عبر مفسّر دون ترجمة مسبقة كاملة."
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "hard": false,
+          "kind": "word",
+          "note": "اسم لغة البرمجة الشهيرة التي ابتكرها غيدو فان روسوم."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "programming language",
+          "ar": "لغة برمجة",
+          "hard": false,
+          "kind": "word",
+          "note": "لغة رسمية تُستخدم لكتابة تعليمات ينفّذها الحاسوب."
+        },
+        {
+          "en": "famous for",
+          "ar": "تشتهر به",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني «مشهور بأمر ما» ويتبعه السبب أو السمة المميّزة."
+        },
+        {
+          "en": "its",
+          "ar": "ضمير ملكية (خاصتها)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "zen-like",
+          "ar": "هادئة بسيطة",
+          "hard": false,
+          "kind": "word",
+          "note": "صفة مجازية تعني «متّزنة وشديدة البساطة والوضوح» مستوحاة من فلسفة الزين."
+        },
+        {
+          "en": "code",
+          "ar": "شيفرة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 5.28,
+      "end": 7.84,
+      "en": "It's arguably the most popular language in the world",
+      "ar": "وهي على الأرجح اللغة الأكثر شعبية في العالم",
+      "note": "arguably تعني «على الأرجح» وتُنطق «آرگْيوبلي».",
+      "words": [
+        {
+          "en": "arguably",
+          "ar": "على الأرجح",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "على الأرجح",
+          "note": "ظرف يُستخدم لتقديم رأي قوي يمكن الدفاع عنه بالأدلة."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها (اختصار It is)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "popular",
+          "ar": "شعبية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "اللغة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in the world",
+          "ar": "في العالم",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تُستخدم مع صيغ التفضيل للدلالة على المستوى العالمي."
+        }
+      ]
+    },
+    {
+      "start": 7.84,
+      "end": 11.52,
+      "en": "because it's easy to learn yet practical for serious projects.",
+      "ar": "لأنها سهلة التعلّم، ومع ذلك عملية للمشاريع الجادة.",
+      "note": "",
+      "words": [
+        {
+          "en": "practical",
+          "ar": "عملية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "عملية",
+          "note": "صفة تعني «مفيدة وفعّالة في التطبيق الواقعي» وليست نظرية فقط."
+        },
+        {
+          "en": "because",
+          "ar": "لأن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "إنها (اختصار it is)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "easy to learn",
+          "ar": "سهلة التعلّم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع لوصف مهارة أو أداة يسهل على المبتدئ إتقانها."
+        },
+        {
+          "en": "yet",
+          "ar": "ومع ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "serious",
+          "ar": "الجادة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "projects",
+          "ar": "للمشاريع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 11.52,
+      "end": 13.44,
+      "en": "In fact, you're watching this YouTube video",
+      "ar": "في الواقع، أنت تشاهد مقطع يوتيوب هذا",
+      "note": "",
+      "words": [
+        {
+          "en": "In fact",
+          "ar": "في الواقع",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة انتقالية تُستخدم لتأكيد الكلام السابق بحقيقة ملموسة."
+        },
+        {
+          "en": "you're",
+          "ar": "أنت (اختصار you are)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "watching",
+          "ar": "تشاهد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "YouTube",
+          "ar": "يوتيوب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "video",
+          "ar": "مقطع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 13.44,
+      "end": 15.56,
+      "en": "in a Python web application right now.",
+      "ar": "داخل تطبيق ويب مبني ببايثون الآن.",
+      "note": "",
+      "words": [
+        {
+          "en": "web application",
+          "ar": "تطبيق ويب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تطبيق ويب",
+          "note": "برنامج تفاعلي يعمل عبر متصفح الإنترنت ويُدار من خادم ويب."
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "right now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير زمني شائع يعني «في هذه اللحظة بالذات»."
+        }
+      ]
+    },
+    {
+      "start": 15.56,
+      "end": 19.04,
+      "en": "It was created by Guido van Rossum and released in 1991,",
+      "ar": "ابتكرها غيدو فان روسوم وأُطلقت عام 1991،",
+      "note": "",
+      "words": [
+        {
+          "en": "released",
+          "ar": "أُطلقت",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أُطلقت",
+          "note": "فعل يُستخدم في التقنية بمعنى «نُشرت رسمياً للاستخدام العام»."
+        },
+        {
+          "en": "It",
+          "ar": "إنها (تعود على بايثون)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كانت / تَمّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "created by",
+          "ar": "ابتكرها",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة مبني للمجهول مع by لبيان الشخص أو الجهة التي ابتكرت العمل."
+        },
+        {
+          "en": "Guido van Rossum",
+          "ar": "غيدو فان روسوم",
+          "hard": false,
+          "kind": "word",
+          "note": "مبرمج هولندي وهو مبتكر لغة البرمجة بايثون."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في عام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1991",
+          "ar": "1991",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 19.04,
+      "end": 21.84,
+      "en": "who named it after Monty Python's Flying Circus,",
+      "ar": "وقد سمّاها تيمّناً ببرنامج «السيرك الطائر لمونتي بايثون»،",
+      "note": "named it after تعني «سمّاها تيمّناً باسم».",
+      "words": [
+        {
+          "en": "named it after",
+          "ar": "سمّاها تيمّناً باسم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "سمّاها تيمّناً",
+          "note": "فعل مركّب يعني «أطلق عليها اسماً مستوحىً من شخص أو عمل آخر»."
+        },
+        {
+          "en": "who",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Monty Python's Flying Circus",
+          "ar": "السيرك الطائر لمونتي بايثون",
+          "hard": false,
+          "kind": "word",
+          "note": "برنامج كوميدي بريطاني شهير استلهم منه مبتكر بايثون اسم اللغة."
+        }
+      ]
+    },
+    {
+      "start": 21.84,
+      "end": 24.08,
+      "en": "which is why you'll sometimes find spam and eggs",
+      "ar": "وهذا هو السبب في أنك ستجد أحياناً «سبام وبيض»",
+      "note": "",
+      "words": [
+        {
+          "en": "which is why",
+          "ar": "وهذا هو السبب في أن",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط شائعة تُستخدم لتقديم النتيجة المباشرة لما ذُكر قبلها."
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف (اختصار you will)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "find",
+          "ar": "تجد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spam and eggs",
+          "ar": "سبام وبيض",
+          "hard": false,
+          "kind": "word",
+          "note": "اسمان طريفان مقتبسان من عرض مونتي بايثون يُستخدمان في أمثلة بايثون البرمجية."
+        }
+      ]
+    },
+    {
+      "start": 24.08,
+      "end": 26.32,
+      "en": "instead of foo and bar in code samples.",
+      "ar": "بدلاً من «فو وبار» في أمثلة الشيفرة البرمجية.",
+      "note": "spam and eggs بديل طريف لعبارة foo and bar في أمثلة بايثون.",
+      "words": [
+        {
+          "en": "code samples",
+          "ar": "أمثلة الشيفرة البرمجية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أمثلة الشيفرة البرمجية",
+          "note": "مقاطع برمجية قصيرة تُعرض لتوضيح فكرة أو شرح كيفية عمل أداة ما."
+        },
+        {
+          "en": "instead of",
+          "ar": "بدلاً من",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بدلاً من",
+          "note": "تعبير شائع يُستخدم لطرح بديل عمّا ذُكر سابقاً."
+        },
+        {
+          "en": "foo and bar",
+          "ar": "فو وبار",
+          "hard": false,
+          "kind": "word",
+          "note": "اسمان افتراضيان تقليديان في البرمجة لتمثيل متغيرات تجريبية."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 26.32,
+      "end": 28.88,
+      "en": "It's commonly used to build server-side applications",
+      "ar": "تُستخدم عادةً لبناء تطبيقات جهة الخادم",
+      "note": "",
+      "words": [
+        {
+          "en": "server-side",
+          "ar": "جهة الخادم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جهة الخادم",
+          "note": "مصطلح تقني يصف البرمجيات التي تعمل على الخادم وليس على جهاز المستخدم."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها (اختصار It is)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "commonly",
+          "ar": "عادةً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "used to",
+          "ar": "تُستخدم لأجل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مبني للمجهول يعني «مُستعملة لغرض معيّن» ويتبعه فعل في المصدر."
+        },
+        {
+          "en": "build",
+          "ar": "بناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "applications",
+          "ar": "تطبيقات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 28.88,
+      "end": 30.76,
+      "en": "like web apps with the Django framework,",
+      "ar": "مثل تطبيقات الويب باستخدام إطار عمل جانغو،",
+      "note": "حرف D في Django صامت، فتُنطق «جانگو».",
+      "words": [
+        {
+          "en": "framework",
+          "ar": "إطار عمل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إطار عمل",
+          "note": "بنية برمجية جاهزة توفّر أدوات وقواعد لتسريع بناء التطبيقات."
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "web apps",
+          "ar": "تطبيقات الويب",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار شائع لعبارة web applications أي التطبيقات التي تعمل عبر المتصفح."
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Django",
+          "ar": "جانغو",
+          "hard": false,
+          "kind": "word",
+          "note": "إطار عمل شهير ومفتوح المصدر لتطوير تطبيقات الويب بلغة بايثون."
+        }
+      ]
+    },
+    {
+      "start": 30.76,
+      "end": 31.96,
+      "en": "and is the language of choice",
+      "ar": "وهي اللغة المفضّلة",
+      "note": "",
+      "words": [
+        {
+          "en": "language of choice",
+          "ar": "اللغة المفضّلة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اللغة المفضّلة",
+          "note": "تعبير اصطلاحي يعني «الخيار الأول والأكثر تفضيلاً» في مجال معيّن."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون / هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 31.96,
+      "end": 34.52,
+      "en": "for big data analysis and machine learning.",
+      "ar": "لتحليل البيانات الضخمة وتعلّم الآلة.",
+      "note": "",
+      "words": [
+        {
+          "en": "big data",
+          "ar": "البيانات الضخمة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "البيانات الضخمة",
+          "note": "مجموعات بيانات هائلة الحجم والتعقيد تتطلب أدوات متخصصة لتحليلها."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "analysis",
+          "ar": "تحليل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "machine learning",
+          "ar": "تعلّم الآلة",
+          "hard": false,
+          "kind": "word",
+          "note": "فرع من الذكاء الاصطناعي يمكّن الأنظمة من التعلّم من البيانات تلقائياً."
+        }
+      ]
+    },
+    {
+      "start": 34.52,
+      "end": 37.16,
+      "en": "Many students choose Python to start learning to code",
+      "ar": "يختار كثير من الطلاب بايثون لبدء تعلّم البرمجة",
+      "note": "",
+      "words": [
+        {
+          "en": "Many",
+          "ar": "كثير من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "students",
+          "ar": "الطلاب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choose",
+          "ar": "يختارون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "start",
+          "ar": "بدء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "learning to code",
+          "ar": "تعلّم البرمجة",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تعني اكتساب مهارة كتابة الشيفرة البرمجية."
+        }
+      ]
+    },
+    {
+      "start": 37.16,
+      "end": 39.12,
+      "en": "because of its emphasis on readability,",
+      "ar": "بسبب تركيزها على سهولة القراءة،",
+      "note": "emphasis تعني «تركيز أو تشديد» على جانب معيّن.",
+      "words": [
+        {
+          "en": "emphasis",
+          "ar": "تركيز",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تركيزها",
+          "note": "اسم يعني «التشديد وإعطاء الأولوية» لجانب محدد."
+        },
+        {
+          "en": "readability",
+          "ar": "سهولة القراءة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "سهولة القراءة",
+          "note": "مدى وضوح الشيفرة البرمجية وسهولة فهمها عند قراءتها."
+        },
+        {
+          "en": "because of",
+          "ar": "بسبب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير سببي يتبعه اسم أو عبارة اسمية بخلاف because التي تتبعها جملة."
+        },
+        {
+          "en": "its",
+          "ar": "ضمير ملكية (خاصتها)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 39.12,
+      "end": 41.24,
+      "en": "as outlined by the Zen of Python.",
+      "ar": "كما هو موضّح في فلسفة «زين بايثون».",
+      "note": "",
+      "words": [
+        {
+          "en": "as",
+          "ar": "كما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "outlined by",
+          "ar": "هو موضّح في",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير مبني للمجهول يعني «مُفصَّل أو مُلخَّص ضمن» وثيقة أو مبادئ."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Zen of Python",
+          "ar": "زين بايثون",
+          "hard": false,
+          "kind": "word",
+          "note": "مجموعة من المبادئ التوجيهية الشهيرة التي تلخّص فلسفة كتابة شيفرة بايثون النظيفة."
+        }
+      ]
+    },
+    {
+      "start": 41.24,
+      "end": 44.96,
+      "en": "Beautiful is better than ugly, while explicit is better than implicit.",
+      "ar": "الجميل أفضل من القبيح، والصريح أفضل من الضمني.",
+      "note": "مقولة شهيرة تقابل بين explicit (صريح) وimplicit (ضمني).",
+      "words": [
+        {
+          "en": "explicit",
+          "ar": "صريح",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "والصريح",
+          "note": "صفة تعني «مذكور بوضوح ومباشرة» دون ترك مجال للتخمين."
+        },
+        {
+          "en": "implicit",
+          "ar": "ضمني",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الضمني",
+          "note": "صفة تعني «مفهوم ضمنياً من السياق» دون التصريح به مباشرةً."
+        },
+        {
+          "en": "Beautiful",
+          "ar": "الجميل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "better than",
+          "ar": "أفضل من",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة مقارنة شائعة لتفضيل صفة أو خيار على آخر."
+        },
+        {
+          "en": "ugly",
+          "ar": "القبيح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "while",
+          "ar": "بينما",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 44.96,
+      "end": 47.24,
+      "en": "Python is very simple, but avoids the temptation",
+      "ar": "بايثون بسيطة جداً، لكنها تتجنب إغراء",
+      "note": "",
+      "words": [
+        {
+          "en": "temptation",
+          "ar": "إغراء",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إغراء",
+          "note": "اسم يعني «الرغبة القوية في فعل شيء يبدو جذاباً لكنه غير مستحسن»."
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "very",
+          "ar": "جداً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "avoids",
+          "ar": "تتجنب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 47.24,
+      "end": 49.96,
+      "en": "to sprinkle in magic that causes ambiguity.",
+      "ar": "إضافة حيلٍ خفية تسبّب الغموض.",
+      "note": "ambiguity تعني «الغموض» وتُنطق «أمبِگْيُوِتي».",
+      "words": [
+        {
+          "en": "ambiguity",
+          "ar": "الغموض",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الغموض",
+          "note": "اسم يعني «الالتباس أو احتمال أكثر من معنى واحد» مما يصعّب الفهم."
+        },
+        {
+          "en": "to",
+          "ar": "أن / كي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sprinkle in",
+          "ar": "إضافة القليل من",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مركّب مجازي يعني «دسّ أو رشّ عناصر متفرقة داخل شيء ما»."
+        },
+        {
+          "en": "magic",
+          "ar": "حيل خفية",
+          "hard": false,
+          "kind": "word",
+          "note": "في البرمجة تعني سلوكاً خفياً يحدث تلقائياً خلف الكواليس دون وضوح."
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "causes",
+          "ar": "تسبّب",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 49.96,
+      "end": 52.4,
+      "en": "Its code is often organized into notebooks",
+      "ar": "غالباً ما تُنظَّم شيفرتها في دفاتر ملاحظات تفاعلية",
+      "note": "",
+      "words": [
+        {
+          "en": "Its",
+          "ar": "ضمير ملكية (خاصتها)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "code",
+          "ar": "شيفرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "often",
+          "ar": "غالباً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "organized into",
+          "ar": "تُنظَّم في",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني «مُرتَّبة ومُقسَّمة داخل» وحدات أو قوالب محددة."
+        },
+        {
+          "en": "notebooks",
+          "ar": "دفاتر ملاحظات تفاعلية",
+          "hard": false,
+          "kind": "word",
+          "note": "ملفات برمجية تجمع بين الشيفرة القابلة للتشغيل والنصوص التوضيحية."
+        }
+      ]
+    },
+    {
+      "start": 52.4,
+      "end": 56.32,
+      "en": "where individual cells can be executed, then documented in the same place.",
+      "ar": "حيث يمكن تنفيذ الخلايا الفردية ثم توثيقها في المكان نفسه.",
+      "note": "executed في البرمجة تعني «تُنفَّذ أو تُشغَّل».",
+      "words": [
+        {
+          "en": "executed",
+          "ar": "تنفيذ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تنفيذ",
+          "note": "فعل برمجي يعني «تشغيل الشيفرة لتنفيذ الأوامر المكتوبة فيها»."
+        },
+        {
+          "en": "documented",
+          "ar": "توثيقها",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "توثيقها",
+          "note": "فعل يعني «كتابة شروحات وملاحظات توضّح طريقة عمل الشيفرة»."
+        },
+        {
+          "en": "where",
+          "ar": "حيث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "individual",
+          "ar": "الفردية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "cells",
+          "ar": "الخلايا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "أن تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in the same place",
+          "ar": "في المكان نفسه",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تدل على اجتماع عمليتين أو عنصرين في موضع واحد."
+        }
+      ]
+    },
+    {
+      "start": 56.32,
+      "end": 58.32,
+      "en": "We're currently at version three of the language,",
+      "ar": "نحن حالياً عند الإصدار الثالث من اللغة،",
+      "note": "",
+      "words": [
+        {
+          "en": "currently",
+          "ar": "حالياً",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "حالياً",
+          "note": "ظرف زمني يعني «في الوقت الحاضر»."
+        },
+        {
+          "en": "We're",
+          "ar": "نحن (اختصار We are)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "version three",
+          "ar": "الإصدار الثالث",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تقني يشير إلى النسخة الرئيسية الثالثة من اللغة (Python 3)."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "اللغة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 58.32,
+      "end": 60.24,
+      "en": "and you can get started by creating a file",
+      "ar": "ويمكنك البدء بإنشاء ملف",
+      "note": "get started تُنطق بسلاسة «گِه-ستاردِد» في الأمريكية.",
+      "words": [
+        {
+          "en": "get started",
+          "ar": "البدء",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "البدء",
+          "note": "تعبير شائع يعني «الشروع أو الانطلاق» في خطوة أو مشروع عملي."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "عبر / بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "creating",
+          "ar": "إنشاء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "file",
+          "ar": "ملف",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 60.24,
+      "end": 64.68,
+      "en": "that ends in py or ipynb to create an interactive notebook.",
+      "ar": "ينتهي بامتداد py أو ipynb لإنشاء دفتر تفاعلي.",
+      "note": "",
+      "words": [
+        {
+          "en": "interactive",
+          "ar": "تفاعلي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تفاعلي",
+          "note": "صفة تصف أداة تستجيب فوراً لأوامر المستخدم ومدخلاته."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ends in",
+          "ar": "ينتهي بامتداد",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل مع حرف جر يُستخدم لبيان اللاحقة أو الامتداد الذي ينتهي به ملف أو كلمة."
+        },
+        {
+          "en": "py",
+          "ar": "امتداد ملفات بايثون (py)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ipynb",
+          "ar": "امتداد دفاتر جوبيتر التفاعلية (ipynb)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "notebook",
+          "ar": "دفتر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 64.68,
+      "end": 67.76,
+      "en": "Create a variable by setting a name equal to a value.",
+      "ar": "أنشئ متغيّراً عبر إسناد اسم يساوي قيمةً ما.",
+      "note": "",
+      "words": [
+        {
+          "en": "variable",
+          "ar": "متغيّر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متغيّراً",
+          "note": "اسم في البرمجة يُخزّن قيمةً في الذاكرة ويمكن استخدامها وتعديلها لاحقاً."
+        },
+        {
+          "en": "Create",
+          "ar": "أنشئ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "عبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "setting",
+          "ar": "إسناد / جعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "name",
+          "ar": "اسم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "equal to",
+          "ar": "يساوي",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير رياضي وبرمجي شائع يعني «مساوٍ لقيمة معيّنة»."
+        },
+        {
+          "en": "value",
+          "ar": "قيمة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 67.76,
+      "end": 71.16,
+      "en": "It's strongly typed, which means values won't change in unexpected ways,",
+      "ar": "إنها صارمة الأنواع، مما يعني أن القيم لا تتغيّر بطرق غير متوقعة،",
+      "note": "",
+      "words": [
+        {
+          "en": "strongly typed",
+          "ar": "صارمة الأنواع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صارمة الأنواع",
+          "note": "صفة للغة برمجة لا تحوّل أنواع البيانات تلقائياً بطريقة مفاجئة."
+        },
+        {
+          "en": "It's",
+          "ar": "إنها (اختصار It is)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which means",
+          "ar": "مما يعني",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة توضيحية شائعة تُستخدم لشرح المقصود أو النتيجة المترتبة على ما سبق."
+        },
+        {
+          "en": "values",
+          "ar": "القيم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "won't",
+          "ar": "لن (اختصار will not)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "change",
+          "ar": "تتغيّر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "unexpected",
+          "ar": "غير متوقعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ways",
+          "ar": "طرق",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 71.16,
+      "end": 73.84,
+      "en": "but dynamic, so type annotations are not required.",
+      "ar": "لكنها ديناميكية، لذا لا تُشترط تعليقات تحديد النوع.",
+      "note": "type annotations تعني كتابة نوع المتغيّر صراحةً.",
+      "words": [
+        {
+          "en": "type annotations",
+          "ar": "تعليقات تحديد النوع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تعليقات تحديد النوع",
+          "note": "إشارات اختيارية تُكتب بجانب المتغيرات لتوضيح نوع بياناتها."
+        },
+        {
+          "en": "but",
+          "ar": "لكنها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dynamic",
+          "ar": "ديناميكية",
+          "hard": false,
+          "kind": "word",
+          "note": "في البرمجة تعني أن نوع المتغيّر يُحدَّد تلقائياً وقت التشغيل."
+        },
+        {
+          "en": "so",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "not",
+          "ar": "غير / لا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "required",
+          "ar": "مطلوبة / تُشترط",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 73.84,
+      "end": 75.52,
+      "en": "The syntax is highly efficient,",
+      "ar": "صياغتها عالية الكفاءة،",
+      "note": "",
+      "words": [
+        {
+          "en": "syntax",
+          "ar": "صياغة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صياغتها",
+          "note": "قواعد كتابة الشيفرة وبناء الجمل في لغة البرمجة."
+        },
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "highly efficient",
+          "ar": "عالية الكفاءة",
+          "hard": false,
+          "kind": "word",
+          "note": "متلازمة لفظية شائعة تصف أسلوباً أو نظاماً ينجز المطلوب بوضوح وبأقل جهد."
+        }
+      ]
+    },
+    {
+      "start": 75.52,
+      "end": 78.2,
+      "en": "allowing you to declare multiple variables on a single line",
+      "ar": "مما يتيح لك التصريح عن عدة متغيّرات في سطر واحد",
+      "note": "",
+      "words": [
+        {
+          "en": "declare",
+          "ar": "التصريح عن",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "التصريح عن",
+          "note": "فعل برمجي يعني «تعريف متغيّر أو دالة وإعلان وجودها في الشيفرة»."
+        },
+        {
+          "en": "allowing",
+          "ar": "يتيح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "multiple",
+          "ar": "عدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "variables",
+          "ar": "متغيّرات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on a single line",
+          "ar": "في سطر واحد",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة برمجية شائعة تشير إلى كتابة عدة تعريفات ضمن سطر شيفرة واحد."
+        }
+      ]
+    },
+    {
+      "start": 78.2,
+      "end": 82.0,
+      "en": "and define tuples, lists, and dictionaries with a literal syntax.",
+      "ar": "وتعريف الصفوف الثابتة والقوائم والقواميس بصيغة كتابة حرفية مباشرة.",
+      "note": "tuples تُنطق «توپُلز» وتعني صفوف بيانات مرتّبة ثابتة.",
+      "words": [
+        {
+          "en": "tuples",
+          "ar": "الصفوف الثابتة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الصفوف الثابتة",
+          "note": "بنية بيانات في بايثون تحفظ عناصر مرتّبة لا يمكن تعديلها بعد إنشائها."
+        },
+        {
+          "en": "literal syntax",
+          "ar": "صيغة كتابة حرفية مباشرة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بصيغة كتابة حرفية مباشرة",
+          "note": "كتابة بنى البيانات مباشرةً بالرموز مثل الأقواس دون استدعاء دوال منشئة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "define",
+          "ar": "تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lists",
+          "ar": "القوائم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "dictionaries",
+          "ar": "القواميس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 82.0,
+      "end": 84.32,
+      "en": "Semicolons are not required, and if you use them,",
+      "ar": "الفواصل المنقوطة غير مطلوبة، وإذا استخدمتها",
+      "note": "",
+      "words": [
+        {
+          "en": "Semicolons",
+          "ar": "الفواصل المنقوطة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الفواصل المنقوطة",
+          "note": "الرمز (;) الذي يُستخدم لإنهاء الأوامر في لغات برمجة أخرى."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "not",
+          "ar": "غير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "required",
+          "ar": "مطلوبة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "use",
+          "ar": "استخدمت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "ضمير مفعول (تعود على الفواصل)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 84.32,
+      "end": 87.88,
+      "en": "an experienced Pythonista will say that your code is not Pythonic.",
+      "ar": "فسيقول لك مبرمج بايثون خبير إن شيفرتك ليست على أسلوب بايثون.",
+      "note": "Pythonic صفة تعني «مكتوب بأسلوب بايثون الأصيل».",
+      "words": [
+        {
+          "en": "Pythonic",
+          "ar": "على أسلوب بايثون",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "على أسلوب بايثون",
+          "note": "مصطلح دارج بين المطورين يصف الشيفرة المكتوبة بأسلوب بايثون النظيف والأصيل."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "experienced",
+          "ar": "خبير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Pythonista",
+          "ar": "مبرمج بايثون",
+          "hard": false,
+          "kind": "word",
+          "note": "لقب ودي يُطلق على المطور الشغوف بلغة بايثون والمتقن لأسلوبها."
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "say",
+          "ar": "يقول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "إنّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "ضمير ملكية (خاصتك)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "code",
+          "ar": "شيفرتك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "not",
+          "ar": "ليست",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 87.88,
+      "end": 90.84,
+      "en": "Instead of semicolons, Python uses indentation",
+      "ar": "وبدلاً من الفواصل المنقوطة، تستخدم بايثون المسافات البادئة",
+      "note": "",
+      "words": [
+        {
+          "en": "indentation",
+          "ar": "المسافات البادئة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المسافات البادئة",
+          "note": "الفراغات في بداية السطر البرمجي لتحديد تبعية الكتل في بايثون."
+        },
+        {
+          "en": "Instead of",
+          "ar": "بدلاً من",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم لطرح بديل عمّا ذُكر سابقاً."
+        },
+        {
+          "en": "semicolons",
+          "ar": "الفواصل المنقوطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "uses",
+          "ar": "تستخدم",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 90.84,
+      "end": 93.64,
+      "en": "to terminate or determine the scope of a line of code.",
+      "ar": "لإنهاء سطر الشيفرة أو تحديد نطاقه.",
+      "note": "",
+      "words": [
+        {
+          "en": "scope",
+          "ar": "نطاق",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نطاقه",
+          "note": "الحدود التي تنتمي إليها تعليمة أو متغيّر داخل البرنامج."
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "terminate",
+          "ar": "إنهاء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "determine",
+          "ar": "تحديد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "الخاص / من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "line of code",
+          "ar": "سطر الشيفرة",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح برمجي شائع يشير إلى سطر واحد من التعليمات البرمجية."
+        }
+      ]
+    },
+    {
+      "start": 93.64,
+      "end": 96.8,
+      "en": "Define a function with the def keyword, then indent the next line,",
+      "ar": "عرّف دالةً باستخدام الكلمة المفتاحية def، ثم أزِح السطر التالي،",
+      "note": "indent كفعل تعني «يُزيح السطر للداخل» وتُنطق «إن-دِنت».",
+      "words": [
+        {
+          "en": "keyword",
+          "ar": "الكلمة المفتاحية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الكلمة المفتاحية",
+          "note": "كلمة محجوزة في لغة البرمجة لها معنى ووظيفة ثابتة لا يمكن تغييرها."
+        },
+        {
+          "en": "indent",
+          "ar": "يُزيح للداخل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أزِح",
+          "note": "فعل برمجي يعني «دفع السطر للداخل بإضافة مسافات في بدايته»."
+        },
+        {
+          "en": "Define",
+          "ar": "عرّف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "function",
+          "ar": "دالة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "def",
+          "ar": "كلمة def لتعريف الدوال",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "next",
+          "ar": "التالي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "line",
+          "ar": "السطر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 96.8,
+      "end": 99.6,
+      "en": "usually by four spaces, to define the function body.",
+      "ar": "بمقدار أربع مسافات عادةً، لتحديد جسم الدالة.",
+      "note": "",
+      "words": [
+        {
+          "en": "usually",
+          "ar": "عادةً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "بمقدار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "four",
+          "ar": "أربع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spaces",
+          "ar": "مسافات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "define",
+          "ar": "تحديد / تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "function body",
+          "ar": "جسم الدالة",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح برمجي يشير إلى مجموعة الأوامر التي تُنفَّذ داخل الدالة."
+        }
+      ]
+    },
+    {
+      "start": 99.6,
+      "end": 101.08,
+      "en": "We might then add a for loop to it",
+      "ar": "وقد نضيف إليها بعد ذلك حلقة تكرار",
+      "note": "",
+      "words": [
+        {
+          "en": "for loop",
+          "ar": "حلقة تكرار",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "حلقة تكرار",
+          "note": "بنية برمجية تُعيد تنفيذ أوامر محددة لكل عنصر ضمن مجموعة."
+        },
+        {
+          "en": "We",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "then",
+          "ar": "بعد ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "add",
+          "ar": "نضيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ضمير (تعود على الدالة)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 101.08,
+      "end": 103.4,
+      "en": "and indent that by another four spaces.",
+      "ar": "ونُزيحها بأربع مسافات أخرى.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "indent",
+          "ar": "نُزيحها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك / تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "by",
+          "ar": "بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "another",
+          "ar": "أخرى / إضافية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "four",
+          "ar": "أربع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spaces",
+          "ar": "مسافات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 103.4,
+      "end": 106.24,
+      "en": "This eliminates the need for curly braces and semicolons",
+      "ar": "وهذا يلغي الحاجة إلى الأقواس المعقوفة والفواصل المنقوطة",
+      "note": "curly braces هي الأقواس المعقوفة { } في البرمجة.",
+      "words": [
+        {
+          "en": "eliminates the need for",
+          "ar": "يلغي الحاجة إلى",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يلغي الحاجة إلى",
+          "note": "عبارة رسمية وتقنية شائعة تعني «يُغني تماماً عن استخدام شيء معيّن»."
+        },
+        {
+          "en": "curly braces",
+          "ar": "الأقواس المعقوفة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الأقواس المعقوفة",
+          "note": "الرمزان { } المستخدمان لتحديد الكتل البرمجية في لغات كثيرة."
+        },
+        {
+          "en": "This",
+          "ar": "وهذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "semicolons",
+          "ar": "الفواصل المنقوطة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 106.24,
+      "end": 107.76,
+      "en": "found in many other languages.",
+      "ar": "الموجودة في كثير من اللغات الأخرى.",
+      "note": "",
+      "words": [
+        {
+          "en": "found in",
+          "ar": "الموجودة في",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني «متوفرة أو مستخدمة داخل» سياق أو لغات أخرى."
+        },
+        {
+          "en": "many",
+          "ar": "كثير من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "other",
+          "ar": "الأخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "languages",
+          "ar": "اللغات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 107.76,
+      "end": 111.56,
+      "en": "Python is a multi-paradigm language; we can apply functional programming patterns",
+      "ar": "بايثون لغة متعددة الأنماط؛ يمكننا تطبيق أنماط البرمجة الوظيفية",
+      "note": "حرف g في paradigm صامت، فتُنطق «پيرَدايم».",
+      "words": [
+        {
+          "en": "multi-paradigm",
+          "ar": "متعددة الأنماط",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "متعددة الأنماط",
+          "note": "صفة للغة برمجة تدعم أكثر من أسلوب برمجي مثل الكائني والوظيفي."
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "apply",
+          "ar": "تطبيق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "functional programming",
+          "ar": "البرمجة الوظيفية",
+          "hard": false,
+          "kind": "word",
+          "note": "نمط برمجي يعتمد على الدوال النقية وتمرير الدوال كقيم."
+        },
+        {
+          "en": "patterns",
+          "ar": "أنماط",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 111.56,
+      "end": 113.96,
+      "en": "with things like anonymous functions using lambda.",
+      "ar": "عبر أدوات مثل الدوال المجهولة باستخدام لامدا.",
+      "note": "",
+      "words": [
+        {
+          "en": "anonymous functions",
+          "ar": "الدوال المجهولة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الدوال المجهولة",
+          "note": "دوال قصيرة تُعرَّف دون إعطائها اسماً وتُستخدم غالباً لمرة واحدة."
+        },
+        {
+          "en": "with",
+          "ar": "عبر / بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "things like",
+          "ar": "أدوات مثل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير محادثة شائع يُستخدم لتقديم أمثلة سريعة وغير حصرية."
+        },
+        {
+          "en": "using",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lambda",
+          "ar": "لامدا",
+          "hard": false,
+          "kind": "word",
+          "note": "كلمة مفتاحية في بايثون لإنشاء دالة مجهولة قصيرة في سطر واحد."
+        }
+      ]
+    },
+    {
+      "start": 113.96,
+      "end": 116.64,
+      "en": "It also uses objects as an abstraction for data,",
+      "ar": "كما تستخدم الكائنات كتجريد للبيانات،",
+      "note": "",
+      "words": [
+        {
+          "en": "abstraction",
+          "ar": "تجريد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كتجريد",
+          "note": "مفهوم برمجي يعني تمثيل البيانات المعقدة بصورة مبسّطة تخفي التفاصيل."
+        },
+        {
+          "en": "It",
+          "ar": "إنها (تعود على بايثون)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً / كما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "uses",
+          "ar": "تستخدم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "objects",
+          "ar": "الكائنات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "بصفة / مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 116.64,
+      "end": 119.16,
+      "en": "allowing you to implement object-oriented patterns",
+      "ar": "مما يتيح لك تطبيق أنماط البرمجة الكائنية",
+      "note": "",
+      "words": [
+        {
+          "en": "allowing",
+          "ar": "مما يتيح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "لك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "implement",
+          "ar": "تطبيق / تنفيذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "object-oriented",
+          "ar": "البرمجة الكائنية",
+          "hard": false,
+          "kind": "word",
+          "note": "نمط برمجي ينظّم الشيفرة حول كائنات تجمع البيانات والعمليات معاً."
+        },
+        {
+          "en": "patterns",
+          "ar": "أنماط",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 119.16,
+      "end": 121.28,
+      "en": "with things like classes and inheritance.",
+      "ar": "عبر مفاهيم مثل الأصناف والوراثة.",
+      "note": "",
+      "words": [
+        {
+          "en": "inheritance",
+          "ar": "الوراثة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "والوراثة",
+          "note": "مفهوم في البرمجة الكائنية يسمح لصنف بأن يرث خصائص وسلوك صنف آخر."
+        },
+        {
+          "en": "with",
+          "ar": "عبر / بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "things like",
+          "ar": "مفاهيم مثل",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يُستخدم لتقديم أمثلة توضيحية بسلاسة."
+        },
+        {
+          "en": "classes",
+          "ar": "الأصناف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 121.28,
+      "end": 124.52,
+      "en": "It also has a huge ecosystem of third-party libraries,",
+      "ar": "وتمتلك أيضاً منظومةً ضخمة من مكتبات الطرف الثالث،",
+      "note": "ecosystem في التقنية تعني «منظومة متكاملة من الأدوات».",
+      "words": [
+        {
+          "en": "ecosystem",
+          "ar": "منظومة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "منظومةً",
+          "note": "في التقنية تعني شبكة متكاملة من المكتبات والأدوات والمجتمع الداعم للغة."
+        },
+        {
+          "en": "third-party libraries",
+          "ar": "مكتبات الطرف الثالث",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مكتبات الطرف الثالث",
+          "note": "حزم برمجية جاهزة يطوّرها مبرمجون خارجيون ويمكن إضافتها لمشروعك."
+        },
+        {
+          "en": "It",
+          "ar": "إنها (تعود على بايثون)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "تمتلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "huge",
+          "ar": "ضخمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 124.52,
+      "end": 126.88,
+      "en": "such as deep learning frameworks like TensorFlow",
+      "ar": "مثل أطر عمل التعلّم العميق ومنها TensorFlow",
+      "note": "",
+      "words": [
+        {
+          "en": "such as",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة ربط شائعة ورسمية تُستخدم لتقديم أمثلة محددة."
+        },
+        {
+          "en": "deep learning",
+          "ar": "التعلّم العميق",
+          "hard": false,
+          "kind": "word",
+          "note": "فرع متقدم من تعلّم الآلة يعتمد على الشبكات العصبية متعددة الطبقات."
+        },
+        {
+          "en": "frameworks",
+          "ar": "أطر عمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "ومنها / مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "TensorFlow",
+          "ar": "تنسرفلو (TensorFlow)",
+          "hard": false,
+          "kind": "word",
+          "note": "إطار عمل مفتوح المصدر من غوغل لبناء نماذج التعلّم العميق."
+        }
+      ]
+    },
+    {
+      "start": 126.88,
+      "end": 130.28,
+      "en": "and wrappers for many high-performance, low-level packages like OpenCV,",
+      "ar": "وأغلفةً برمجية لحزم منخفضة المستوى عالية الأداء مثل OpenCV،",
+      "note": "حرف w في wrappers صامت، وتُنطق «راپَرز».",
+      "words": [
+        {
+          "en": "wrappers",
+          "ar": "أغلفة برمجية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وأغلفةً برمجية",
+          "note": "واجهات برمجية مبسّطة تتيح استدعاء مكتبات مكتوبة بلغات أسرع مثل C++ من داخل بايثون."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "many",
+          "ar": "كثير من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "high-performance",
+          "ar": "عالية الأداء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "low-level",
+          "ar": "منخفضة المستوى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "packages",
+          "ar": "الحزم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "OpenCV",
+          "ar": "أوبن سي في (OpenCV)",
+          "hard": false,
+          "kind": "word",
+          "note": "مكتبة شهيرة مفتوحة المصدر لمعالجة الصور والرؤية الحاسوبية."
+        }
+      ]
+    },
+    {
+      "start": 131.16,
+      "end": 134.28,
+      "en": "which are most often installed with the pip package manager.",
+      "ar": "والتي تُثبَّت في الغالب عبر مدير الحزم pip.",
+      "note": "",
+      "words": [
+        {
+          "en": "package manager",
+          "ar": "مدير الحزم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مدير الحزم",
+          "note": "أداة لتثبيت المكتبات البرمجية وتحديثها وإدارة اعتمادياتها تلقائياً."
+        },
+        {
+          "en": "which",
+          "ar": "والتي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most often",
+          "ar": "في الغالب",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تكرار شائع يعني «في معظم الأحيان»."
+        },
+        {
+          "en": "installed",
+          "ar": "تُثبَّت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "عبر / بواسطة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pip",
+          "ar": "أداة pip",
+          "hard": false,
+          "kind": "word",
+          "note": "مدير الحزم الرسمي لتثبيت مكتبات بايثون من مستودع PyPI."
+        }
+      ]
+    },
+    {
+      "start": 134.28,
+      "end": 137.28,
+      "en": "This has been the Python programming language in 100 seconds.",
+      "ar": "كانت هذه لغة البرمجة بايثون في 100 ثانية.",
+      "note": "",
+      "words": [
+        {
+          "en": "This has been",
+          "ar": "كانت هذه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "كانت هذه",
+          "note": "صيغة ختامية شائعة في العروض والمقاطع تعني «كان هذا عرضاً موجزاً حول...»."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Python",
+          "ar": "بايثون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "programming language",
+          "ar": "لغة البرمجة",
+          "hard": false,
+          "kind": "word",
+          "note": "لغة رسمية تُستخدم لكتابة تعليمات ينفّذها الحاسوب."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "100",
+          "ar": "100",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "seconds",
+          "ar": "ثانية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 137.28,
+      "end": 137.88,
+      "en": "Hit the like button",
+      "ar": "اضغط على زر الإعجاب",
+      "note": "",
+      "words": [
+        {
+          "en": "Hit the like button",
+          "ar": "اضغط على زر الإعجاب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "اضغط على زر الإعجاب",
+          "note": "عبارة شائعة في ختام مقاطع يوتيوب لدعوة المشاهد إلى دعم المقطع."
+        }
+      ]
+    },
+    {
+      "start": 137.88,
+      "end": 139.76,
+      "en": "if you want to see more short videos like this.",
+      "ar": "إذا أردت مشاهدة مزيد من المقاطع القصيرة المشابهة.",
+      "note": "تُختصر want to في الكلام الأمريكي السريع إلى wanna.",
+      "words": [
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "want to",
+          "ar": "تريد أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير رغبة شائع يُختصر غالباً في الكلام الأمريكي السريع إلى wanna."
+        },
+        {
+          "en": "see",
+          "ar": "مشاهدة / ترى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "مزيد من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "short",
+          "ar": "القصيرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "videos",
+          "ar": "المقاطع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like this",
+          "ar": "مشابهة لهذا",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة للإشارة إلى أمثلة أخرى من النوع والأسلوب نفسه."
+        }
+      ]
+    },
+    {
+      "start": 139.76,
+      "end": 142.69,
+      "en": "Thanks for watching, and I will see you in the next one.",
+      "ar": "شكراً للمشاهدة، وسأراكم في المقطع القادم.",
+      "note": "",
+      "words": [
+        {
+          "en": "Thanks for",
+          "ar": "شكراً على",
+          "hard": false,
+          "kind": "word",
+          "note": "صيغة شكر شائعة يتبعها اسم أو فعل بصيغة ing."
+        },
+        {
+          "en": "watching",
+          "ar": "المشاهدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "see you",
+          "ar": "أراكم",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير وداع ودود وشائع عند إنهاء لقاء أو مقطع فيديو."
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the next one",
+          "ar": "المقطع القادم",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تُستخدم للإشارة إلى الفيديو أو الحلقة القادمة دون تكرار الاسم."
+        }
+      ]
+    }
+  ]
+}

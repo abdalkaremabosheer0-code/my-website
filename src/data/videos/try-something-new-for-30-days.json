@@ -57,13 +57,12 @@
     "habits",
     "TED",
     "motivation",
-    "daily-life",
-    "B1"
+    "daily-life"
   ],
   "lines": [
     {
-      "start": 16.0,
-      "end": 19.92,
+      "start": 16.12,
+      "end": 20.4,
       "en": "A few years ago, I felt like I was stuck in a rut.",
       "ar": "قبل بضع سنوات، شعرت أنني عالق في روتين مملّ.",
       "words": [
@@ -72,35 +71,32 @@
           "ar": "عالق في روتين مملّ",
           "kind": "slang",
           "hard": true,
-          "arMatch": "عالق في روتين مملّ"
+          "arMatch": "عالق في روتين مملّ",
+          "note": "تعبير شائع يصف الشعور بالملل والجمود بسبب تكرار نفس الروتين اليومي."
         },
         {
-          "en": "few",
-          "ar": "قليل / بضع",
+          "en": "A few years ago",
+          "ar": "قبل بضع سنوات",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني شائع للإشارة إلى فترة غير محددة قبل بضع سنوات."
+        },
+        {
+          "en": "felt like",
+          "ar": "شعرت كأنني",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يُستخدم لوصف إحساس داخلي أو انطباع شخصي."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "years",
-          "ar": "سنوات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "ago",
-          "ar": "مضت / قبل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "felt",
-          "ar": "شعر",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "like",
-          "ar": "مثل / يحب",
+          "en": "was",
+          "ar": "كنت",
           "kind": "word",
           "hard": false
         }
@@ -108,8 +104,8 @@
       "note": "تعبير شائع يعني البقاء في نمط يومي متكرر بلا تجديد."
     },
     {
-      "start": 20.0,
-      "end": 26.14,
+      "start": 20.4,
+      "end": 26.08,
       "en": "So I decided to follow in the footsteps of the great American philosopher, Morgan Spurlock,",
       "ar": "فقرّرت أن أسير على خُطى الفيلسوف الأمريكي العظيم، مورغان سبورلوك،",
       "words": [
@@ -118,30 +114,58 @@
           "ar": "يسير على خُطى",
           "kind": "word",
           "hard": true,
-          "arMatch": "أسير على خُطى"
+          "arMatch": "أسير على خُطى",
+          "note": "تعبير مجازي يعني الاقتداء بشخص ما واتباع طريقته أو مسيرته."
         },
         {
           "en": "philosopher",
           "ar": "فيلسوف",
           "kind": "word",
           "hard": true,
-          "arMatch": "الفيلسوف"
+          "arMatch": "الفيلسوف",
+          "note": "يستخدمها المتحدث هنا بروح الدعابة لوصف صانع أفلام وثائقية."
         },
         {
-          "en": "decided",
-          "ar": "قرّر",
+          "en": "decided to",
+          "ar": "قرّرت أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب فعلي شائع للتعبير عن اتخاذ قرار للقيام بفعل معين."
+        },
+        {
+          "en": "Morgan Spurlock",
+          "ar": "مورغان سبورلوك",
+          "kind": "word",
+          "hard": false,
+          "note": "صانع أفلام وثائقية أمريكي اشتهر بتجربة تناول الوجبات السريعة لمدة 30 يوماً."
+        },
+        {
+          "en": "So",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "great",
-          "ar": "عظيم / رائع",
+          "ar": "العظيم",
           "kind": "word",
           "hard": false
         },
         {
           "en": "American",
-          "ar": "أمريكي",
+          "ar": "الأمريكي",
           "kind": "word",
           "hard": false
         }
@@ -149,38 +173,34 @@
       "note": "يمازح الجمهور بتسمية صانع الأفلام الوثائقية «فيلسوفاً»."
     },
     {
-      "start": 26.21,
-      "end": 28.48,
+      "start": 26.08,
+      "end": 28.92,
       "en": "and try something new for 30 days.",
       "ar": "وأجرّب شيئاً جديداً لمدة 30 يوماً.",
       "words": [
         {
           "en": "something new",
-          "ar": "شيء جديد",
+          "ar": "شيئاً جديداً",
+          "kind": "word",
+          "hard": false,
+          "note": "في الإنجليزية تأتي الصفة بعد something مباشرةً مثل something new."
+        },
+        {
+          "en": "for 30 days",
+          "ar": "لمدة 30 يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "يُستخدم حرف الجر for قبل المدة الزمنية لبيان طول الفترة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
         {
           "en": "try",
-          "ar": "يحاول / يجرّب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "something",
-          "ar": "شيء ما",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "new",
-          "ar": "جديد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "days",
-          "ar": "أيام",
+          "ar": "أجرّب",
           "kind": "word",
           "hard": false
         }
@@ -188,8 +208,8 @@
       "note": ""
     },
     {
-      "start": 28.55,
-      "end": 30.81,
+      "start": 28.92,
+      "end": 31.04,
       "en": "The idea is actually pretty simple.",
       "ar": "الفكرة في الواقع بسيطة جداً.",
       "words": [
@@ -198,17 +218,30 @@
           "ar": "بسيطة جداً",
           "kind": "word",
           "hard": true,
-          "arMatch": "بسيطة جداً"
+          "arMatch": "بسيطة جداً",
+          "note": "تُستخدم pretty هنا ظرفاً بمعنى «جداً» أو «إلى حد كبير» في الكلام اليومي."
+        },
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "idea",
-          "ar": "فكرة",
+          "ar": "الفكرة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
           "kind": "word",
           "hard": false
         },
         {
           "en": "actually",
-          "ar": "فعلًا",
+          "ar": "في الواقع",
           "kind": "word",
           "hard": false
         }
@@ -216,28 +249,31 @@
       "note": "كلمة pretty هنا ظرف بمعنى «جداً / إلى حد كبير» وليست «جميلة»."
     },
     {
-      "start": 30.88,
-      "end": 34.69,
+      "start": 31.04,
+      "end": 34.16,
       "en": "Think about something you've always wanted to add to your life,",
       "ar": "فكّر في شيء طالما أردت إضافته إلى حياتك،",
       "words": [
         {
+          "en": "Think about",
+          "ar": "فكّر في",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب شائع يعني التأمّل في فكرة أو موضوع معين."
+        },
+        {
+          "en": "wanted to",
+          "ar": "أردت أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شائع للتعبير عن رغبة سابقة أو مستمرة في فعل شيء ما."
+        },
+        {
           "en": "add to",
           "ar": "تضيف إلى",
           "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "Think",
-          "ar": "يفكّر",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "about",
-          "ar": "حول / عن",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "فعل متبوع بحرف الجر to بمعنى إدخال شيء جديد ضمن حياتك أو روتينك."
         },
         {
           "en": "something",
@@ -246,26 +282,27 @@
           "hard": false
         },
         {
+          "en": "you've",
+          "ar": "أنت قد",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار you have في المضارع التام للتعبير عن رغبة مستمرة."
+        },
+        {
           "en": "always",
-          "ar": "دائمًا",
+          "ar": "طالما / دائماً",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "wanted",
-          "ar": "أرادت",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "add",
-          "ar": "يضيف",
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "life",
-          "ar": "حياة",
+          "ar": "حياتك",
           "kind": "word",
           "hard": false
         }
@@ -273,8 +310,8 @@
       "note": ""
     },
     {
-      "start": 34.75,
-      "end": 36.69,
+      "start": 34.16,
+      "end": 37.2,
       "en": "and try it for the next 30 days.",
       "ar": "وجرّبه طوال الثلاثين يوماً القادمة.",
       "words": [
@@ -282,23 +319,19 @@
           "en": "try it",
           "ar": "جرّبه",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير عملي مباشر يحثّ على خوض التجربة بنفسك."
         },
         {
-          "en": "try",
-          "ar": "يحاول / يجرّب",
+          "en": "for the next 30 days",
+          "ar": "طوال الثلاثين يوماً القادمة",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "عبارة زمنية تحدد مدة الالتزام المستمر من اليوم وحتى ثلاثين يوماً."
         },
         {
-          "en": "next",
-          "ar": "التالي / القادم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "days",
-          "ar": "أيام",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         }
@@ -306,46 +339,62 @@
       "note": ""
     },
     {
-      "start": 36.75,
-      "end": 40.45,
+      "start": 37.2,
+      "end": 40.44,
       "en": "It turns out 30 days is just about the right amount of time",
       "ar": "يتبيّن أن 30 يوماً هي المدة المناسبة تماماً",
       "words": [
         {
           "en": "turns out",
-          "ar": "يتبيّن / يتضح",
+          "ar": "يتبيّن",
           "kind": "word",
           "hard": true,
-          "arMatch": "يتبيّن"
+          "arMatch": "يتبيّن",
+          "note": "فعل مركّب شائع جداً لتقديم نتيجة أو حقيقة اتّضحت بالتجربة."
         },
         {
           "en": "just about",
-          "ar": "تقريباً / تماماً",
+          "ar": "تماماً",
           "kind": "word",
           "hard": true,
-          "arMatch": "تماماً"
+          "arMatch": "تماماً",
+          "note": "تعبير محكي يعني «تقريباً تماماً» أو «بالقدر المناسب تقريباً»."
         },
         {
-          "en": "days",
-          "ar": "أيام",
+          "en": "30 days",
+          "ar": "30 يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "الفترة الزمنية المقترحة لتكوين عادة جديدة أو التخلّي عن عادة قديمة."
+        },
+        {
+          "en": "amount of time",
+          "ar": "المدة الزمنية",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع للإشارة إلى مقدار الوقت اللازم لإنجاز أمر معين."
+        },
+        {
+          "en": "It",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "right",
-          "ar": "أيمن / صحيح",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "amount",
-          "ar": "كمية / مقدار",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "time",
-          "ar": "وقت",
+          "ar": "المناسبة",
           "kind": "word",
           "hard": false
         }
@@ -353,8 +402,8 @@
       "note": "It turns out من أكثر التراكيب استخداماً لتقديم حقيقة مكتشفة."
     },
     {
-      "start": 40.51,
-      "end": 45.38,
+      "start": 40.44,
+      "end": 46.24,
       "en": "to add a new habit or subtract a habit — like watching the news — from your life.",
       "ar": "لإضافة عادة جديدة أو حذف عادة — مثل مشاهدة الأخبار — من حياتك.",
       "words": [
@@ -363,48 +412,64 @@
           "ar": "عادة",
           "kind": "word",
           "hard": true,
-          "arMatch": "عادة جديدة"
+          "arMatch": "عادة جديدة",
+          "note": "سلوك متكرر يُمارس بانتظام حتى يصبح جزءاً من الروتين اليومي."
         },
         {
           "en": "subtract",
-          "ar": "يحذف / يطرح",
+          "ar": "يحذف",
           "kind": "word",
           "hard": true,
-          "arMatch": "حذف"
+          "arMatch": "حذف",
+          "note": "أصلها «يطرح» في الحساب، واستخدمها المتحدث مجازاً بمعنى التخلّي عن عادة."
+        },
+        {
+          "en": "watching the news",
+          "ar": "مشاهدة الأخبار",
+          "kind": "word",
+          "hard": false,
+          "note": "مثال عملي يقدمه المتحدث لعادة يومية يمكن التوقف عنها مؤقتاً."
+        },
+        {
+          "en": "from your life",
+          "ar": "من حياتك",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم مع subtract لإتمام معنى إزالة العادة من روتينك اليومي."
+        },
+        {
+          "en": "to",
+          "ar": "لكي",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "add",
-          "ar": "يضيف",
+          "ar": "إضافة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "new",
-          "ar": "جديد",
+          "ar": "جديدة",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "or",
+          "ar": "أو",
           "kind": "word",
           "hard": false
         },
         {
           "en": "like",
-          "ar": "مثل / يحب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "watching",
-          "ar": "مشاهدة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "news",
-          "ar": "أخبار",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "life",
-          "ar": "حياة",
+          "ar": "مثل",
           "kind": "word",
           "hard": false
         }
@@ -412,8 +477,8 @@
       "note": "استخدم subtract (يطرح حسابياً) مجازاً بمعنى التخلّي عن عادة."
     },
     {
-      "start": 45.45,
-      "end": 49.94,
+      "start": 46.24,
+      "end": 50,
       "en": "There's a few things that I learned while doing these 30-day challenges.",
       "ar": "هناك بضعة أشياء تعلّمتها أثناء خوض تحديات الثلاثين يوماً هذه.",
       "words": [
@@ -422,13 +487,22 @@
           "ar": "تحديات",
           "kind": "word",
           "hard": true,
-          "arMatch": "تحديات"
+          "arMatch": "تحديات",
+          "note": "تجارب شخصية محددة بمدة زمنية لاختبار الالتزام وتطوير الذات."
         },
         {
-          "en": "few",
-          "ar": "قليل / بضع",
+          "en": "a few",
+          "ar": "بضعة",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تعبير يُستخدم مع الأسماء المعدودة بمعنى عدد قليل."
+        },
+        {
+          "en": "There's",
+          "ar": "هناك",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار There is، ويشيع استخدامه في الإنجليزية المحكية حتى مع الجمع."
         },
         {
           "en": "things",
@@ -437,29 +511,54 @@
           "hard": false
         },
         {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "learned",
-          "ar": "تعلّم",
+          "ar": "تعلّمتها",
           "kind": "word",
           "hard": false
         },
         {
           "en": "while",
-          "ar": "بينما / رغم أن",
+          "ar": "أثناء",
           "kind": "word",
           "hard": false
         },
         {
           "en": "doing",
-          "ar": "يفعل / الفعل",
+          "ar": "خوض",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "30-day",
+          "ar": "الثلاثين يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "صفة مركّبة تصف التحدي بمدته، ولذلك تأتي كلمة day مفردة هنا."
         }
       ],
       "note": "في الكلام المحكي السريع تُستخدم There's أحياناً مع الجمع بدل There are."
     },
     {
-      "start": 50.0,
-      "end": 53.62,
+      "start": 50,
+      "end": 54.36,
       "en": "The first was, instead of the months flying by forgotten,",
       "ar": "أولها أنه بدلاً من أن تمرّ الأشهر سريعاً وتُنسى،",
       "words": [
@@ -468,30 +567,44 @@
           "ar": "بدلاً من",
           "kind": "word",
           "hard": true,
-          "arMatch": "بدلاً من"
+          "arMatch": "بدلاً من",
+          "note": "تعبير ربط شائع للمقارنة بين خيارين أو حالتين متقابلتين."
         },
         {
           "en": "flying by",
           "ar": "تمرّ سريعاً",
           "kind": "slang",
           "hard": true,
-          "arMatch": "تمرّ الأشهر سريعاً"
+          "arMatch": "تمرّ الأشهر سريعاً",
+          "note": "فعل مركّب مجازي يعني مرور الوقت بسرعة خاطفة دون أن نشعر به."
+        },
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "first",
-          "ar": "الأول",
+          "ar": "أولها",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "was",
+          "ar": "كان",
           "kind": "word",
           "hard": false
         },
         {
           "en": "months",
-          "ar": "أشهر",
+          "ar": "الأشهر",
           "kind": "word",
           "hard": false
         },
         {
           "en": "forgotten",
-          "ar": "منسيّ",
+          "ar": "منسيّة",
           "kind": "word",
           "hard": false
         }
@@ -499,33 +612,41 @@
       "note": "time flies by تعني «يمرّ الوقت بسرعة خاطفة»."
     },
     {
-      "start": 53.68,
-      "end": 55.79,
+      "start": 54.36,
+      "end": 57.48,
       "en": "the time was much more memorable.",
       "ar": "أصبح الوقت أكثر رسوخاً في الذاكرة.",
       "words": [
         {
           "en": "memorable",
-          "ar": "راسخ في الذاكرة / لا يُنسى",
+          "ar": "راسخ في الذاكرة",
           "kind": "word",
           "hard": true,
-          "arMatch": "رسوخاً في الذاكرة"
+          "arMatch": "رسوخاً في الذاكرة",
+          "note": "صفة تصف تجربة أو وقتاً يصعب نسيانه لتميّزه وأثره."
+        },
+        {
+          "en": "much more",
+          "ar": "أكثر بكثير",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم much قبل more لتقوية صيغة المقارنة والتأكيد عليها."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "time",
-          "ar": "وقت",
+          "ar": "الوقت",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "much",
-          "ar": "كثيراً",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "more",
-          "ar": "أكثر",
+          "en": "was",
+          "ar": "أصبح",
           "kind": "word",
           "hard": false
         }
@@ -533,56 +654,78 @@
       "note": ""
     },
     {
-      "start": 55.86,
-      "end": 60.79,
+      "start": 57.48,
+      "end": 60.88,
       "en": "This was part of a challenge I did to take a picture every day for a month.",
       "ar": "كان هذا جزءاً من تحدٍّ خضته لالتقاط صورة كل يوم لمدة شهر.",
       "words": [
         {
+          "en": "part of",
+          "ar": "جزءاً من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع لبيان أن الشيء يندرج ضمن مشروع أو تجربة أكبر."
+        },
+        {
           "en": "take a picture",
           "ar": "يلتقط صورة",
+          "kind": "word",
+          "hard": false,
+          "note": "متلازمة لفظية ثابتة في الإنجليزية؛ نستخدم take مع picture وليس make."
+        },
+        {
+          "en": "every day",
+          "ar": "كل يوم",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يدل على التكرار اليومي المنتظم."
+        },
+        {
+          "en": "for a month",
+          "ar": "لمدة شهر",
+          "kind": "word",
+          "hard": false,
+          "note": "يُستخدم حرف الجر for لتحديد مدة استمرار النشاط."
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "part",
-          "ar": "جزء",
+          "en": "was",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         },
         {
           "en": "challenge",
-          "ar": "تحدٍّ",
+          "ar": "تحدّ",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "take",
-          "ar": "يأخذ / يتخذ",
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "picture",
-          "ar": "صورة",
+          "en": "did",
+          "ar": "خضته",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "every",
-          "ar": "كل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "day",
-          "ar": "يوم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "month",
-          "ar": "شهر",
+          "en": "to",
+          "ar": "لكي",
           "kind": "word",
           "hard": false
         }
@@ -590,11 +733,36 @@
       "note": ""
     },
     {
-      "start": 60.86,
-      "end": 65.47,
+      "start": 60.88,
+      "end": 66.48,
       "en": "And I remember exactly where I was and what I was doing that day.",
       "ar": "وأتذكّر بالضبط أين كنت وماذا كنت أفعل في ذلك اليوم.",
       "words": [
+        {
+          "en": "that day",
+          "ar": "في ذلك اليوم",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يشير إلى يوم محدد في الماضي دون الحاجة لحرف جر قبله."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "remember",
+          "ar": "أتذكّر",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "exactly",
           "ar": "بالضبط",
@@ -602,20 +770,26 @@
           "hard": false
         },
         {
-          "en": "remember",
-          "ar": "يتذكّر",
+          "en": "where",
+          "ar": "أين",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "was",
+          "ar": "كنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "doing",
-          "ar": "يفعل / الفعل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "day",
-          "ar": "يوم",
+          "ar": "أفعل",
           "kind": "word",
           "hard": false
         }
@@ -623,8 +797,8 @@
       "note": ""
     },
     {
-      "start": 65.54,
-      "end": 70.83,
+      "start": 66.48,
+      "end": 70.92,
       "en": "I also noticed that as I started to do more and harder 30-day challenges,",
       "ar": "لاحظت أيضاً أنه كلما بدأت بخوض تحديات ثلاثين يوماً أكثر وأصعب،",
       "words": [
@@ -633,11 +807,43 @@
           "ar": "لاحظت",
           "kind": "word",
           "hard": true,
-          "arMatch": "لاحظت"
+          "arMatch": "لاحظت",
+          "note": "فعل يعني الانتباه إلى تغيّر أو تفصيل معين مع مرور الوقت."
         },
         {
-          "en": "started",
-          "ar": "بدأ",
+          "en": "started to",
+          "ar": "بدأت في",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شائع للتعبير عن الشروع في ممارسة نشاط أو عادة جديدة."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أنّه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "as",
+          "ar": "كلما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "خوض",
           "kind": "word",
           "hard": false
         },
@@ -648,10 +854,23 @@
           "hard": false
         },
         {
-          "en": "harder",
-          "ar": "أصعب / بجدّ أكبر",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "harder",
+          "ar": "أصعب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "30-day",
+          "ar": "ثلاثين يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "صفة مركّبة تحدد مدة التحدي وتأتي بصيغة المفرد day."
         },
         {
           "en": "challenges",
@@ -664,7 +883,7 @@
     },
     {
       "start": 70.92,
-      "end": 72.83,
+      "end": 72.88,
       "en": "my self-confidence grew.",
       "ar": "نمت ثقتي بنفسي.",
       "words": [
@@ -673,11 +892,18 @@
           "ar": "الثقة بالنفس",
           "kind": "word",
           "hard": true,
-          "arMatch": "ثقتي بنفسي"
+          "arMatch": "ثقتي بنفسي",
+          "note": "اسم مركّب يعبر عن إيمان الشخص بقدرته على الإنجاز وخوض التجارب."
+        },
+        {
+          "en": "my",
+          "ar": "الخاص بي",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "grew",
-          "ar": "نما / ازداد",
+          "ar": "نمت",
           "kind": "word",
           "hard": false
         }
@@ -685,8 +911,8 @@
       "note": ""
     },
     {
-      "start": 72.92,
-      "end": 79.92,
+      "start": 72.88,
+      "end": 80.56,
       "en": "I went from desk-dwelling computer nerd to the kind of guy who bikes to work — for fun.",
       "ar": "تحوّلت من مهووس حاسوب ملازم للمكتب إلى الشخص الذي يذهب للعمل بالدراجة — للمتعة.",
       "words": [
@@ -695,48 +921,66 @@
           "ar": "ملازم للمكتب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "ملازم للمكتب"
+          "arMatch": "ملازم للمكتب",
+          "note": "صفة طريفة مركّبة تصف شخصاً يقضي جلّ وقته جالساً أمام مكتبه."
         },
         {
           "en": "computer nerd",
           "ar": "مهووس حاسوب",
           "kind": "slang",
           "hard": true,
-          "arMatch": "مهووس حاسوب"
+          "arMatch": "مهووس حاسوب",
+          "note": "تعبير محكي يصف شخصاً شغوفاً جداً بالتقنية والحواسيب."
         },
         {
-          "en": "went",
-          "ar": "ذهب / تحوّل",
+          "en": "went from",
+          "ar": "تحوّلت من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يُستخدم مع to لوصف انتقال واضح من حالة إلى أخرى."
+        },
+        {
+          "en": "kind of guy",
+          "ar": "نوع الشخص",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يومي شائع يُنطق بسرعة kinda guy لوصف شخصية أو نمط حياة معين."
+        },
+        {
+          "en": "bikes to work",
+          "ar": "يذهب للعمل بالدراجة",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم bike هنا فعلاً بمعنى ركوب الدراجة للتنقّل إلى مكان العمل."
+        },
+        {
+          "en": "for fun",
+          "ar": "للمتعة",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير ثابت يعني القيام بشيء بدافع الاستمتاع لا الإلزام."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "kind",
-          "ar": "نوع",
+          "en": "to",
+          "ar": "إلى",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "guy",
-          "ar": "شخص / رجل",
+          "en": "the",
+          "ar": "أل التعريف",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "bikes",
-          "ar": "يركب الدراجة",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "work",
-          "ar": "ينجح",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "fun",
-          "ar": "متعة",
+          "en": "who",
+          "ar": "الذي",
           "kind": "word",
           "hard": false
         }
@@ -744,8 +988,8 @@
       "note": "kind of guy تُنطق بسرعة kinda guy."
     },
     {
-      "start": 80.0,
-      "end": 85.67,
+      "start": 80.56,
+      "end": 85.6,
       "en": "Even last year, I ended up hiking up Mount Kilimanjaro, the highest mountain in Africa.",
       "ar": "حتى في العام الماضي، انتهى بي المطاف بتسلّق جبل كليمنجارو، أعلى جبل في أفريقيا.",
       "words": [
@@ -754,14 +998,30 @@
           "ar": "انتهى به المطاف",
           "kind": "word",
           "hard": true,
-          "arMatch": "انتهى بي المطاف"
+          "arMatch": "انتهى بي المطاف",
+          "note": "فعل مركّب شائع يُتبع بالفعل بصيغة V-ing للتعبير عن نتيجة لم تكن متوقعة في البداية."
         },
         {
           "en": "hiking up",
-          "ar": "تسلّق / السير صعوداً",
+          "ar": "تسلّق",
           "kind": "word",
           "hard": true,
-          "arMatch": "بتسلّق"
+          "arMatch": "بتسلّق",
+          "note": "فعل مركّب يعني صعود جبل أو مرتفع مشياً على الأقدام."
+        },
+        {
+          "en": "last year",
+          "ar": "العام الماضي",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يُستخدم مباشرةً دون حرف جر للإشارة إلى السنة السابقة."
+        },
+        {
+          "en": "Mount Kilimanjaro",
+          "ar": "جبل كليمنجارو",
+          "kind": "word",
+          "hard": false,
+          "note": "أعلى قمة جبلية في قارة أفريقيا ويقع في تنزانيا."
         },
         {
           "en": "Even",
@@ -770,38 +1030,32 @@
           "hard": false
         },
         {
-          "en": "last",
-          "ar": "أخير / ماضٍ",
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "year",
-          "ar": "سنة / عام",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "Mount",
-          "ar": "جبل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "Kilimanjaro",
-          "ar": "جبل كليمنجارو",
+          "en": "the",
+          "ar": "أل التعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "highest",
-          "ar": "الأعلى",
+          "ar": "أعلى",
           "kind": "word",
           "hard": false
         },
         {
           "en": "mountain",
           "ar": "جبل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "in",
+          "ar": "في",
           "kind": "word",
           "hard": false
         },
@@ -815,39 +1069,67 @@
       "note": "end up + V-ing تُستخدم للنتيجة غير المتوقعة في نهاية المطاف."
     },
     {
-      "start": 85.74,
-      "end": 90.93,
+      "start": 85.6,
+      "end": 91.44,
       "en": "I would never have been that adventurous before I started my 30-day challenge.",
       "ar": "لم أكن لأكون مغامراً إلى هذا الحد قبل أن أبدأ تحدي الثلاثين يوماً.",
       "words": [
         {
           "en": "adventurous",
-          "ar": "مغامر / محب للمغامرة",
+          "ar": "مغامراً",
           "kind": "word",
           "hard": true,
-          "arMatch": "مغامراً"
+          "arMatch": "مغامراً",
+          "note": "صفة تصف شخصاً جريئاً يحب خوض تجارب جديدة ومثيرة."
         },
         {
-          "en": "never",
-          "ar": "أبداً",
+          "en": "would never have been",
+          "ar": "لم أكن لأكون أبداً",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شرطي ماضٍ يعبر عن نتيجة لم تكن لتحدث لولا تجربة سابقة."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "that",
+          "ar": "إلى هذا الحد",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم that قبل الصفة بمعنى «إلى هذا الحد» للتأكيد."
+        },
+        {
           "en": "before",
-          "ar": "قبل",
+          "ar": "قبل أن",
           "kind": "word",
           "hard": false
         },
         {
           "en": "started",
-          "ar": "بدأ",
+          "ar": "بدأت",
           "kind": "word",
           "hard": false
         },
         {
+          "en": "my",
+          "ar": "الخاص بي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "30-day",
+          "ar": "الثلاثين يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "صفة مركّبة تبيّن مدة التحدي وتأتي بصيغة المفرد day."
+        },
+        {
           "en": "challenge",
-          "ar": "تحدٍّ",
+          "ar": "تحدي",
           "kind": "word",
           "hard": false
         }
@@ -855,40 +1137,72 @@
       "note": "would never have been تعبّر عن نتيجة ماضية افتراضية."
     },
     {
-      "start": 91.0,
+      "start": 91.44,
       "end": 95.92,
       "en": "I also figured out that if you really want something badly enough,",
       "ar": "اكتشفت أيضاً أنك إذا أردت شيئاً بشدة كافية حقاً،",
       "words": [
         {
           "en": "figured out",
-          "ar": "اكتشفت / أدركت",
+          "ar": "اكتشفت",
           "kind": "word",
           "hard": true,
-          "arMatch": "اكتشفت"
+          "arMatch": "اكتشفت",
+          "note": "فعل مركّب شائع يعني التوصّل إلى فهم أو اكتشاف أمر بعد تجربة أو تفكير."
         },
         {
           "en": "badly enough",
           "ar": "بشدة كافية",
           "kind": "word",
           "hard": true,
-          "arMatch": "بشدة كافية"
+          "arMatch": "بشدة كافية",
+          "note": "تأتي badly مع want بمعنى «بشدة بالغة» وليس بمعنى «بشكل سيئ»."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "also",
+          "ar": "أيضاً",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "really",
-          "ar": "فعلًا",
+          "ar": "حقاً",
           "kind": "word",
           "hard": false
         },
         {
           "en": "want",
-          "ar": "يريد",
+          "ar": "تريد",
           "kind": "word",
           "hard": false
         },
         {
           "en": "something",
-          "ar": "شيء ما",
+          "ar": "شيئاً ما",
           "kind": "word",
           "hard": false
         }
@@ -896,20 +1210,39 @@
       "note": "want something badly تعني «يريده بشدة» لا «بشكل سيئ»."
     },
     {
-      "start": 95.99,
-      "end": 98.34,
+      "start": 95.92,
+      "end": 99.44,
       "en": "you can do anything for 30 days.",
       "ar": "يمكنك فعل أي شيء لمدة 30 يوماً.",
       "words": [
         {
-          "en": "anything",
-          "ar": "أي شيء",
+          "en": "for 30 days",
+          "ar": "لمدة 30 يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية تبيّن إمكانية الالتزام بأي هدف لفترة محدودة."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "days",
-          "ar": "أيام",
+          "en": "can",
+          "ar": "يمكنك",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "do",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "anything",
+          "ar": "أي شيء",
           "kind": "word",
           "hard": false
         }
@@ -917,8 +1250,8 @@
       "note": ""
     },
     {
-      "start": 98.41,
-      "end": 101.28,
+      "start": 99.44,
+      "end": 102.28,
       "en": "Have you ever wanted to write a novel?",
       "ar": "هل أردت يوماً كتابة رواية؟",
       "words": [
@@ -927,23 +1260,32 @@
           "ar": "رواية",
           "kind": "word",
           "hard": true,
-          "arMatch": "رواية"
+          "arMatch": "رواية",
+          "note": "عمل أدبي سردي طويل يُنشر في كتاب."
         },
         {
-          "en": "ever",
-          "ar": "يوماً ما / على الإطلاق",
+          "en": "Have you ever",
+          "ar": "هل سبق لك أن",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "صيغة سؤال شائعة جداً للسؤال عن تجربة أو رغبة في أي وقت من حياتك."
         },
         {
-          "en": "wanted",
-          "ar": "أرادت",
+          "en": "wanted to",
+          "ar": "أردت أن",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تركيب شائع للتعبير عن رغبة في إنجاز عمل معين."
         },
         {
           "en": "write",
           "ar": "تكتب",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -951,8 +1293,8 @@
       "note": ""
     },
     {
-      "start": 101.36,
-      "end": 109.92,
+      "start": 102.28,
+      "end": 110.96,
       "en": "Every November, tens of thousands of people try to write their own 50,000-word novel from scratch in 30 days.",
       "ar": "في كل نوفمبر، يحاول عشرات الآلاف كتابة روايتهم الخاصة من 50,000 كلمة من الصفر خلال 30 يوماً.",
       "words": [
@@ -961,7 +1303,43 @@
           "ar": "من الصفر",
           "kind": "slang",
           "hard": true,
-          "arMatch": "من الصفر"
+          "arMatch": "من الصفر",
+          "note": "تعبير أساسي شائع يعني البدء في إنجاز شيء من لا شيء تماماً."
+        },
+        {
+          "en": "tens of thousands of",
+          "ar": "عشرات الآلاف من",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير عددي شائع للإشارة إلى عدد كبير جداً يقدّر بعشرات الآلاف."
+        },
+        {
+          "en": "try to",
+          "ar": "يحاولون أن",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل يُتبع بكلمة to والمصدر للتعبير عن بذل جهد لتحقيق هدف."
+        },
+        {
+          "en": "their own",
+          "ar": "الخاصة بهم",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم own بعد ضمير الملكية للتأكيد على أن الشيء يخصّهم وحدهم."
+        },
+        {
+          "en": "50,000-word novel",
+          "ar": "رواية من 50,000 كلمة",
+          "kind": "word",
+          "hard": false,
+          "note": "يشير هنا إلى تحدي الكتابة العالمي لكتابة خمسين ألف كلمة خلال شهر واحد."
+        },
+        {
+          "en": "in 30 days",
+          "ar": "خلال 30 يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "يُستخدم حرف الجر in قبل المدة لبيان الوقت المستغرق لإتمام العمل."
         },
         {
           "en": "Every",
@@ -976,50 +1354,14 @@
           "hard": false
         },
         {
-          "en": "tens",
-          "ar": "عشرات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "thousands",
-          "ar": "آلاف",
-          "kind": "word",
-          "hard": false
-        },
-        {
           "en": "people",
-          "ar": "ناس / أشخاص",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "try",
-          "ar": "يحاول / يجرّب",
+          "ar": "أشخاص",
           "kind": "word",
           "hard": false
         },
         {
           "en": "write",
-          "ar": "تكتب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "own",
-          "ar": "خاص به",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "novel",
-          "ar": "رواية",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "days",
-          "ar": "أيام",
+          "ar": "كتابة",
           "kind": "word",
           "hard": false
         }
@@ -1027,8 +1369,8 @@
       "note": "from scratch تعبير أساسي يعني البدء من لا شيء تماماً."
     },
     {
-      "start": 110.0,
-      "end": 118.67,
+      "start": 110.96,
+      "end": 119.44,
       "en": "It turns out all you have to do is write 1,667 words a day for a month. So I did.",
       "ar": "اتّضح أن كل ما عليك فعله هو كتابة 1,667 كلمة يومياً لمدة شهر. وهكذا فعلت.",
       "words": [
@@ -1037,35 +1379,46 @@
           "ar": "كل ما عليك فعله",
           "kind": "word",
           "hard": true,
-          "arMatch": "كل ما عليك فعله"
+          "arMatch": "كل ما عليك فعله",
+          "note": "تعبير شائع يُستخدم لتبسيط مهمة تبدو كبيرة وحصرها في خطوة واضحة."
         },
         {
-          "en": "turns",
-          "ar": "يتحول / يتبين",
+          "en": "It turns out",
+          "ar": "اتّضح أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شائع جداً لتقديم حقيقة أو نتيجة بسيطة ومفاجئة."
+        },
+        {
+          "en": "1,667 words a day",
+          "ar": "1,667 كلمة يومياً",
+          "kind": "word",
+          "hard": false,
+          "note": "الحصّة اليومية اللازمة لبلوغ 50 ألف كلمة في شهر، وتُستخدم a day بمعنى «يومياً»."
+        },
+        {
+          "en": "for a month",
+          "ar": "لمدة شهر",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية تحدد مدة الاستمرار اليومي في الكتابة."
+        },
+        {
+          "en": "So I did",
+          "ar": "وهكذا فعلت",
+          "kind": "word",
+          "hard": false,
+          "note": "ردّ مختصر شائع في الإنجليزية لتأكيد تنفيذ الفكرة المذكورة للتو."
+        },
+        {
+          "en": "is",
+          "ar": "هو",
           "kind": "word",
           "hard": false
         },
         {
           "en": "write",
-          "ar": "تكتب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "words",
-          "ar": "كلمات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "day",
-          "ar": "يوم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "month",
-          "ar": "شهر",
+          "ar": "كتابة",
           "kind": "word",
           "hard": false
         }
@@ -1073,8 +1426,8 @@
       "note": ""
     },
     {
-      "start": 118.78,
-      "end": 125.26,
+      "start": 119.44,
+      "end": 124.84,
       "en": "By the way, the secret is not to go to sleep until you've written your words for the day.",
       "ar": "بالمناسبة، السر هو ألا تذهب للنوم حتى تكتب كلماتك المقررة لليوم.",
       "words": [
@@ -1083,17 +1436,50 @@
           "ar": "بالمناسبة",
           "kind": "word",
           "hard": true,
-          "arMatch": "بالمناسبة"
+          "arMatch": "بالمناسبة",
+          "note": "عبارة انتقالية شائعة لإضافة ملاحظة جانبية أو نصيحة سريعة أثناء الحديث."
         },
         {
-          "en": "secret",
-          "ar": "سرّ",
+          "en": "go to sleep",
+          "ar": "تذهب للنوم",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير يومي ثابت يعني الخلود إلى النوم."
+        },
+        {
+          "en": "for the day",
+          "ar": "المقررة لليوم",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة تشير إلى الحصّة أو المهمة المخصصة لذلك اليوم."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "sleep",
-          "ar": "النوم",
+          "en": "secret",
+          "ar": "السرّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "not",
+          "ar": "ألا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "أن",
           "kind": "word",
           "hard": false
         },
@@ -1104,20 +1490,27 @@
           "hard": false
         },
         {
+          "en": "you've",
+          "ar": "تكون قد",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار you have في المضارع التام للتعبير عن إتمام المهمة قبل النوم."
+        },
+        {
           "en": "written",
-          "ar": "مكتوب",
+          "ar": "كتبت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "words",
-          "ar": "كلمات",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "day",
-          "ar": "يوم",
+          "ar": "كلماتك",
           "kind": "word",
           "hard": false
         }
@@ -1125,8 +1518,8 @@
       "note": ""
     },
     {
-      "start": 125.33,
-      "end": 129.41,
+      "start": 124.84,
+      "end": 129.24,
       "en": "You might be sleep-deprived, but you'll finish your novel.",
       "ar": "قد تُصاب بالحرمان من النوم، لكنك ستُنهي روايتك.",
       "words": [
@@ -1135,17 +1528,50 @@
           "ar": "محروم من النوم",
           "kind": "word",
           "hard": true,
-          "arMatch": "بالحرمان من النوم"
+          "arMatch": "بالحرمان من النوم",
+          "note": "صفة مركّبة شائعة تصف شخصاً لم ينل قسطاً كافياً من النوم."
+        },
+        {
+          "en": "might be",
+          "ar": "قد تكون",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب يعبر عن احتمال متوقع الحدوث."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف (أنت)",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار you will للتعبير عن نتيجة مؤكدة في المستقبل."
         },
         {
           "en": "finish",
-          "ar": "يُنهي",
+          "ar": "تُنهي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
           "kind": "word",
           "hard": false
         },
         {
           "en": "novel",
-          "ar": "رواية",
+          "ar": "روايتك",
           "kind": "word",
           "hard": false
         }
@@ -1153,66 +1579,117 @@
       "note": "sleep-deprived صفة مركبة شائعة جداً في الإنجليزية اليومية."
     },
     {
-      "start": 129.48,
-      "end": 136.92,
+      "start": 129.24,
+      "end": 138.08,
       "en": "Now, is my book the next great American novel? No. I wrote it in a month. It's awful.",
       "ar": "الآن، هل كتابي هو الرواية الأمريكية العظيمة القادمة؟ لا. كتبته في شهر. إنه فظيع.",
       "words": [
         {
           "en": "awful",
-          "ar": "فظيع / سيئ جداً",
+          "ar": "فظيع",
           "kind": "word",
           "hard": true,
-          "arMatch": "فظيع"
+          "arMatch": "فظيع",
+          "note": "صفة قوية تعني «سيئ جداً»، ويستخدمها المتحدث هنا للسخرية اللطيفة من روايته."
+        },
+        {
+          "en": "in a month",
+          "ar": "في شهر",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير زمني يحدد المدة القصيرة التي استغرقها إنجاز العمل."
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "هل",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "my",
+          "ar": "الخاص بي",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "book",
-          "ar": "كتاب",
+          "ar": "كتابي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
           "kind": "word",
           "hard": false
         },
         {
           "en": "next",
-          "ar": "التالي / القادم",
+          "ar": "القادمة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "great",
-          "ar": "عظيم / رائع",
+          "ar": "العظيمة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "American",
-          "ar": "أمريكي",
+          "ar": "الأمريكية",
           "kind": "word",
           "hard": false
         },
         {
           "en": "novel",
-          "ar": "رواية",
+          "ar": "الرواية",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "No",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
           "en": "wrote",
-          "ar": "كتب",
+          "ar": "كتبت",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "month",
-          "ar": "شهر",
+          "en": "it",
+          "ar": "إيّاه (الكتاب)",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "It's",
+          "ar": "إنّه",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار It is للإشارة إلى الكتاب."
         }
       ],
       "note": ""
     },
     {
-      "start": 137.02,
-      "end": 143.65,
+      "start": 138.08,
+      "end": 142.52,
       "en": "But for the rest of my life, if I meet John Hodgman at a TED party,",
       "ar": "لكن لبقية حياتي، إذا قابلت جون هودجمان في حفلة TED،",
       "words": [
@@ -1221,17 +1698,56 @@
           "ar": "لبقية حياتي",
           "kind": "word",
           "hard": true,
-          "arMatch": "لبقية حياتي"
+          "arMatch": "لبقية حياتي",
+          "note": "تعبير زمني شائع يعني طوال ما تبقّى من عمري."
         },
         {
-          "en": "meet",
-          "ar": "يقابل / يلتقي",
+          "en": "John Hodgman",
+          "ar": "جون هودجمان",
+          "kind": "word",
+          "hard": false,
+          "note": "كاتب وممثل كوميدي أمريكي معروف يشارك كثيراً في مؤتمرات TED."
+        },
+        {
+          "en": "TED party",
+          "ar": "حفلة TED",
+          "kind": "word",
+          "hard": false,
+          "note": "تجمّع اجتماعي لمتحدثي وحضور مؤتمر TED الشهير."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "party",
-          "ar": "حفلة",
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "meet",
+          "ar": "قابلت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "at",
+          "ar": "في",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -1239,8 +1755,8 @@
       "note": ""
     },
     {
-      "start": 143.76,
-      "end": 148.27,
+      "start": 142.52,
+      "end": 146.32,
       "en": "I don't have to say, 'I'm a computer scientist.'",
       "ar": "لا أضطر للقول: «أنا عالم حاسوب».",
       "words": [
@@ -1249,11 +1765,38 @@
           "ar": "عالم حاسوب",
           "kind": "word",
           "hard": true,
-          "arMatch": "عالم حاسوب"
+          "arMatch": "عالم حاسوب",
+          "note": "مسمّى مهني وأكاديمي لمتخصص في علوم الحاسوب والبرمجة."
+        },
+        {
+          "en": "don't have to",
+          "ar": "لا أضطر إلى",
+          "kind": "word",
+          "hard": false,
+          "note": "تعبير شائع يعني عدم وجود إلزام أو ضرورة لفعل أمر ما."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "say",
-          "ar": "لنفترض",
+          "ar": "أقول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا أكون",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار I am لتقديم النفس أو التعريف بالمهنة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -1261,27 +1804,66 @@
       "note": ""
     },
     {
-      "start": 148.38,
-      "end": 152.89,
+      "start": 146.32,
+      "end": 149.41,
       "en": "No, no, if I want to, I can say, 'I'm a novelist.'",
       "ar": "لا، لا، إن شئت، أستطيع القول: «أنا روائي».",
       "words": [
         {
           "en": "novelist",
-          "ar": "روائي / كاتب روايات",
+          "ar": "روائي",
           "kind": "word",
           "hard": true,
-          "arMatch": "روائي"
+          "arMatch": "روائي",
+          "note": "كاتب يؤلّف الروايات الأدبية."
         },
         {
-          "en": "want",
-          "ar": "يريد",
+          "en": "want to",
+          "ar": "شئت",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم هنا مختصرة دون تكرار الفعل لأن السياق يوضّح المقصود."
+        },
+        {
+          "en": "No",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "if",
+          "ar": "إن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "can",
+          "ar": "أستطيع",
           "kind": "word",
           "hard": false
         },
         {
           "en": "say",
-          "ar": "لنفترض",
+          "ar": "القول",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا أكون",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار I am للتعريف بالنفس."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
           "kind": "word",
           "hard": false
         }
@@ -1289,8 +1871,8 @@
       "note": ""
     },
     {
-      "start": 153.0,
-      "end": 155.41,
+      "start": 153.08,
+      "end": 155.4,
       "en": "So here's one last thing I'd like to mention.",
       "ar": "إذن، إليك أمراً أخيراً أودّ ذكره.",
       "words": [
@@ -1299,69 +1881,99 @@
           "ar": "يذكر",
           "kind": "word",
           "hard": true,
-          "arMatch": "ذكره"
+          "arMatch": "ذكره",
+          "note": "فعل يعني الإشارة إلى نقطة أو معلومة باختصار أثناء الحديث."
         },
         {
-          "en": "one",
-          "ar": "واحد",
+          "en": "one last thing",
+          "ar": "أمراً أخيراً",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة تمهيدية شائعة قبل ختام حديث أو عرض تقديمي بنقطة أخيرة."
+        },
+        {
+          "en": "I'd like to",
+          "ar": "أودّ أن",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار I would like to، وهي صيغة مهذّبة وطبيعية للتعبير عن الرغبة."
+        },
+        {
+          "en": "So",
+          "ar": "إذن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "last",
-          "ar": "أخير / ماضٍ",
+          "en": "here's",
+          "ar": "إليك",
           "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "thing",
-          "ar": "شيء",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "like",
-          "ar": "مثل / يحب",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "اختصار here is ويُستخدم لتقديم فكرة أو معلومة جديدة للمستمع."
         }
       ],
       "note": ""
     },
     {
-      "start": 155.47,
-      "end": 159.94,
+      "start": 155.4,
+      "end": 160.44,
       "en": "I learned that when I made small, sustainable changes — things I could keep doing —",
       "ar": "تعلّمت أنني عندما أجريت تغييرات صغيرة ومستدامة — أشياء أستطيع الاستمرار فيها —",
       "words": [
         {
           "en": "sustainable",
-          "ar": "مستدام / قابل للاستمرار",
+          "ar": "مستدامة",
           "kind": "word",
           "hard": true,
-          "arMatch": "ومستدامة"
+          "arMatch": "مستدامة",
+          "note": "صفة تعني قابل للاستمرار على المدى الطويل دون إرهاق أو توقف."
+        },
+        {
+          "en": "keep doing",
+          "ar": "أستمر في فعلها",
+          "kind": "word",
+          "hard": false,
+          "note": "تُتبع keep بالفعل مع صيغة الاستمرار للتعبير عن المواظبة على نشاط ما."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "learned",
-          "ar": "تعلّم",
+          "ar": "تعلّمت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
           "kind": "word",
           "hard": false
         },
         {
           "en": "made",
-          "ar": "صنع / أجرى",
+          "ar": "أجريت",
           "kind": "word",
           "hard": false
         },
         {
           "en": "small",
-          "ar": "صغير",
+          "ar": "صغيرة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "changes",
-          "ar": "تغيّرات / تغييرات",
+          "ar": "تغييرات",
           "kind": "word",
           "hard": false
         },
@@ -1372,14 +1984,8 @@
           "hard": false
         },
         {
-          "en": "keep",
-          "ar": "يحافظ على / يواصل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "doing",
-          "ar": "يفعل / الفعل",
+          "en": "could",
+          "ar": "أستطيع",
           "kind": "word",
           "hard": false
         }
@@ -1387,31 +1993,45 @@
       "note": "تُشدّد الكلمة على المقطع الثاني: su-STAY-nuh-bul."
     },
     {
-      "start": 160.0,
-      "end": 162.17,
+      "start": 160.44,
+      "end": 162.48,
       "en": "they were more likely to stick.",
       "ar": "كانت أكثر عرضة للثبات والاستمرار.",
       "words": [
         {
           "en": "more likely to",
-          "ar": "أكثر عرضة لـ / أرجح أن",
+          "ar": "أكثر عرضة",
           "kind": "word",
           "hard": true,
-          "arMatch": "أكثر عرضة"
+          "arMatch": "أكثر عرضة",
+          "note": "تعبير شائع يُستخدم لبيان ارتفاع احتمال حدوث أمر معين."
         },
         {
           "en": "stick",
-          "ar": "يثبت / يستمر",
+          "ar": "يثبت",
           "kind": "slang",
           "hard": true,
-          "arMatch": "للثبات"
+          "arMatch": "للثبات",
+          "note": "فعل يُستخدم مجازاً مع العادات بمعنى أن تترسّخ وتدوم طويلاً."
+        },
+        {
+          "en": "they",
+          "ar": "هي (التغييرات)",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "were",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false
         }
       ],
       "note": "make a habit stick تعني جعل العادة تترسّخ وتدوم."
     },
     {
-      "start": 162.25,
-      "end": 167.61,
+      "start": 162.48,
+      "end": 168.08,
       "en": "There's nothing wrong with big, crazy challenges. In fact, they're a ton of fun.",
       "ar": "لا عيب في التحديات الكبيرة والمجنونة. في الواقع، إنها ممتعة للغاية.",
       "words": [
@@ -1420,29 +2040,32 @@
           "ar": "ممتعة للغاية",
           "kind": "slang",
           "hard": true,
-          "arMatch": "ممتعة للغاية"
+          "arMatch": "ممتعة للغاية",
+          "note": "تعبير أمريكي شائع يبالغ في وصف شدة المتعة والإثارة."
         },
         {
-          "en": "nothing",
-          "ar": "لا شيء",
+          "en": "There's nothing wrong with",
+          "ar": "لا عيب في",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تركيب شائع جداً لطمأنة المستمع بأن أمراً ما مقبول ولا بأس به."
         },
         {
-          "en": "wrong",
-          "ar": "خاطئ / عيب",
+          "en": "In fact",
+          "ar": "في الواقع",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "عبارة ربط تُستخدم لتأكيد فكرة أو إضافة تفصيل يقوّي الكلام السابق."
         },
         {
           "en": "big",
-          "ar": "كبير",
+          "ar": "كبيرة",
           "kind": "word",
           "hard": false
         },
         {
           "en": "crazy",
-          "ar": "مجنون / جريء جداً",
+          "ar": "مجنونة",
           "kind": "word",
           "hard": false
         },
@@ -1453,76 +2076,114 @@
           "hard": false
         },
         {
-          "en": "fact",
-          "ar": "حقيقة / واقع",
+          "en": "they're",
+          "ar": "إنّها",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "اختصار they are وتعود هنا على التحديات."
         }
       ],
       "note": ""
     },
     {
-      "start": 167.68,
-      "end": 169.93,
+      "start": 168.08,
+      "end": 170.52,
       "en": "But they're less likely to stick.",
       "ar": "لكنها أقل عرضة للاستمرار.",
       "words": [
         {
           "en": "less likely",
-          "ar": "أقل عرضة / أقل احتمالاً",
+          "ar": "أقل عرضة",
           "kind": "word",
           "hard": true,
-          "arMatch": "أقل عرضة"
+          "arMatch": "أقل عرضة",
+          "note": "تعبير شائع لبيان انخفاض احتمال حدوث نتيجة معينة."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "they're",
+          "ar": "إنّها",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار they are وتعود على التحديات الكبيرة."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "stick",
-          "ar": "يثبت / يستمر",
+          "ar": "تثبت وتستمر",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "تُستخدم هنا بمعنى ترسّخ العادة واستمرارها بعد انتهاء التحدي."
         }
       ],
       "note": ""
     },
     {
-      "start": 170.0,
-      "end": 176.22,
+      "start": 170.52,
+      "end": 177.36,
       "en": "When I gave up sugar for 30 days, day 31 looked like this.",
       "ar": "عندما أقلعت عن السكر لمدة 30 يوماً، بدا اليوم الحادي والثلاثون هكذا.",
       "words": [
         {
           "en": "gave up",
-          "ar": "أقلعت عن / تركت",
+          "ar": "أقلعت عن",
           "kind": "word",
           "hard": true,
-          "arMatch": "أقلعت عن"
+          "arMatch": "أقلعت عن",
+          "note": "فعل مركّب شائع يعني التوقف التام عن عادة أو طعام معين."
+        },
+        {
+          "en": "for 30 days",
+          "ar": "لمدة 30 يوماً",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية تبيّن مدة الامتناع عن السكر."
+        },
+        {
+          "en": "day 31",
+          "ar": "اليوم الحادي والثلاثون",
+          "kind": "word",
+          "hard": false,
+          "note": "اليوم التالي مباشرةً لانتهاء تحدي الثلاثين يوماً."
+        },
+        {
+          "en": "looked like",
+          "ar": "بدا مثل",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل مركّب شائع لوصف مظهر شيء أو تشبيهه بصورة أمام الجمهور."
+        },
+        {
+          "en": "When",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "sugar",
-          "ar": "سكر",
+          "ar": "السكر",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "days",
-          "ar": "أيام",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "day",
-          "ar": "يوم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "looked",
-          "ar": "بدا / نظر",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "like",
-          "ar": "مثل / يحب",
+          "en": "this",
+          "ar": "هكذا",
           "kind": "word",
           "hard": false
         }
@@ -1530,8 +2191,8 @@
       "note": "give up + اسم تعني الإقلاع عن عادة أو طعام."
     },
     {
-      "start": 176.33,
-      "end": 181.29,
+      "start": 177.36,
+      "end": 181.6,
       "en": "So here's my question to you: What are you waiting for?",
       "ar": "إذن إليك سؤالي لك: ماذا تنتظر؟",
       "words": [
@@ -1539,17 +2200,55 @@
           "en": "waiting for",
           "ar": "تنتظر",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "فعل مركّب شائع، وتُستخدم عبارة What are you waiting for? لتحفيز المستمع على البدء فوراً."
         },
         {
-          "en": "question",
-          "ar": "سؤال",
+          "en": "So",
+          "ar": "إذن",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "waiting",
-          "ar": "ينتظر",
+          "en": "here's",
+          "ar": "إليك",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار here is لتقديم السؤال الختامي."
+        },
+        {
+          "en": "my",
+          "ar": "الخاص بي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "question",
+          "ar": "سؤالي",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "What",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "are",
+          "ar": "فعل مساعد",
           "kind": "word",
           "hard": false
         }
@@ -1557,8 +2256,8 @@
       "note": ""
     },
     {
-      "start": 181.36,
-      "end": 186.6,
+      "start": 181.6,
+      "end": 187.44,
       "en": "I guarantee you the next 30 days are going to pass whether you like it or not.",
       "ar": "أضمن لك أن الثلاثين يوماً القادمة ستمضي سواء أعجبك ذلك أم لا.",
       "words": [
@@ -1567,36 +2266,52 @@
           "ar": "أضمن",
           "kind": "word",
           "hard": true,
-          "arMatch": "أضمن"
+          "arMatch": "أضمن",
+          "note": "فعل قوي يعبر عن الثقة التامة والتأكيد على حتمية وقوع الأمر."
         },
         {
           "en": "whether you like it or not",
           "ar": "سواء أعجبك ذلك أم لا",
           "kind": "word",
           "hard": true,
-          "arMatch": "سواء أعجبك ذلك أم لا"
+          "arMatch": "سواء أعجبك ذلك أم لا",
+          "note": "تعبير ثابت شائع يُستخدم للتأكيد على أن الأمر سيحدث في كل الأحوال."
         },
         {
-          "en": "next",
-          "ar": "التالي / القادم",
+          "en": "the next 30 days",
+          "ar": "الثلاثين يوماً القادمة",
+          "kind": "word",
+          "hard": false,
+          "note": "عبارة زمنية تشير إلى الشهر المقبل الذي سيمضي على أي حال."
+        },
+        {
+          "en": "going to",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "note": "صيغة مستقبل شائعة وتُنطق بسرعة gonna في الكلام الأمريكي اليومي."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "days",
-          "ar": "أيام",
+          "en": "you",
+          "ar": "لك",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "going",
-          "ar": "ذاهب / سوف",
+          "en": "are",
+          "ar": "فعل مساعد",
           "kind": "word",
           "hard": false
         },
         {
           "en": "pass",
-          "ar": "يمرّ / ينجح",
+          "ar": "تمضي",
           "kind": "word",
           "hard": false
         }
@@ -1604,8 +2319,8 @@
       "note": "going to pass تُنطق بسرعة gonna pass."
     },
     {
-      "start": 186.67,
-      "end": 193.85,
+      "start": 187.44,
+      "end": 192.12,
       "en": "So why not think about something you have always wanted to try,",
       "ar": "فلماذا لا تفكّر في شيء طالما أردت تجربته،",
       "words": [
@@ -1613,17 +2328,26 @@
           "en": "why not",
           "ar": "لماذا لا",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "صيغة اقتراح ودّية شائعة لتشجيع المستمع على تجربة فكرة ما."
         },
         {
-          "en": "think",
-          "ar": "يفكّر",
+          "en": "think about",
+          "ar": "تفكّر في",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "فعل مركّب شائع يعني التأمّل في فكرة أو اختيار هدف."
         },
         {
-          "en": "about",
-          "ar": "حول / عن",
+          "en": "wanted to",
+          "ar": "أردت أن",
+          "kind": "word",
+          "hard": false,
+          "note": "تركيب شائع للتعبير عن رغبة طالما راودتك."
+        },
+        {
+          "en": "So",
+          "ar": "إذن",
           "kind": "word",
           "hard": false
         },
@@ -1634,20 +2358,26 @@
           "hard": false
         },
         {
-          "en": "always",
-          "ar": "دائمًا",
+          "en": "you",
+          "ar": "أنت",
           "kind": "word",
           "hard": false
         },
         {
-          "en": "wanted",
-          "ar": "أرادت",
+          "en": "have",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "always",
+          "ar": "طالما",
           "kind": "word",
           "hard": false
         },
         {
           "en": "try",
-          "ar": "يحاول / يجرّب",
+          "ar": "تجربته",
           "kind": "word",
           "hard": false
         }
@@ -1655,27 +2385,29 @@
       "note": ""
     },
     {
-      "start": 194.15,
-      "end": 208.0,
+      "start": 192.12,
+      "end": 197.36,
       "en": "and give it a shot for the next 30 days? Thanks.",
       "ar": "وتمنحه فرصة طوال الثلاثين يوماً القادمة؟ شكراً.",
       "words": [
         {
           "en": "give it a shot",
-          "ar": "تمنحه فرصة / تجرّبه",
+          "ar": "تمنحه فرصة",
           "kind": "slang",
           "hard": true,
-          "arMatch": "وتمنحه فرصة"
+          "arMatch": "تمنحه فرصة",
+          "note": "تعبير محكي راقٍ وشائع يعني «جرّبه ولا تتردد»."
         },
         {
-          "en": "next",
-          "ar": "التالي / القادم",
+          "en": "for the next 30 days",
+          "ar": "طوال الثلاثين يوماً القادمة",
           "kind": "word",
-          "hard": false
+          "hard": false,
+          "note": "عبارة زمنية تختم الدعوة بتحديد مدة التحدي بوضوح."
         },
         {
-          "en": "days",
-          "ar": "أيام",
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },

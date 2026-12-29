@@ -1,0 +1,4247 @@
+{
+  "id": "how-to-manage-your-time-more-effectively",
+  "order": 34,
+  "ytId": "iDbdXTMnOmE",
+  "title": "How to manage your time more effectively (according to machines) — Brian Christian",
+  "titleAr": "كيف تُدير وقتك بفاعلية أكبر (بحسب الآلات) — براين كريستيان",
+  "category": "work",
+  "credit": "TED-Ed / Brian Christian",
+  "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
+  "summaryAr": "يستعرض هذا الدرس من TED-Ed كيف تواجه الحواسيب تحدّي جدولة المهام تماماً مثل البشر، بدءاً من قصة مركبة باثفايندر على المريخ، ومشكلة الإفراط في ترتيب الأولويات، وتكلفة تبديل السياق عند المقاطعات، وصولاً إلى حيلة «دمج المقاطعات» لاستعادة التركيز والراحة.",
+  "learnAr": [
+    "مفردات عملية حول إدارة الوقت وعلوم الحاسوب (مثل scheduler وprioritizing وcontext switch وcoalescing)",
+    "تعابير أمريكية شائعة لوصف النتائج والتوازن (مثل in effect وmade up for it وcomes at a cost وstrike that balance)",
+    "فهم لماذا قد يستهلك الإفراط في ترتيب الأولويات وقتاً أطول من إنجاز المهام نفسها",
+    "التدرّب على الربط الصوتي وصوت Flap T في الكلام التفسيري الأمريكي الطبيعي"
+  ],
+  "keyPhrases": [
+    {
+      "en": "in effect",
+      "ar": "عملياً في الواقع"
+    },
+    {
+      "en": "made up for it",
+      "ar": "عوّض ذلك"
+    },
+    {
+      "en": "better off",
+      "ar": "في حال أفضل"
+    },
+    {
+      "en": "comes at a cost",
+      "ar": "يأتي بثمن وتكلفة"
+    },
+    {
+      "en": "strike that balance",
+      "ar": "يحقّق ذلك التوازن"
+    },
+    {
+      "en": "afford to wait",
+      "ar": "يتحمّل الانتظار"
+    }
+  ],
+  "connected": [
+    {
+      "en": "turned out → turn-dout",
+      "ar": "ربط حرف d في نهاية turned ببداية out بسلاسة"
+    },
+    {
+      "en": "what's known as → wuts-no-naz",
+      "ar": "ربط نهاية known مباشرة مع as بصوت متصل"
+    },
+    {
+      "en": "made up for it → may-dup-for-it",
+      "ar": "ربط الكلمات الأربع كوحدة إيقاعية واحدة في النطق"
+    },
+    {
+      "en": "better off → be-der-off",
+      "ar": "تحويل tt في better إلى Flap T سريعة وربطها مع off"
+    },
+    {
+      "en": "comes at a cost → kum-za-da-kost",
+      "ar": "تخفيف at وa وربطها مع تحويل t إلى Flap T خفيفة"
+    },
+    {
+      "en": "get overwhelmed → ge-do-ver-welmd",
+      "ar": "تحويل t في get إلى Flap T وربطها ببداية overwhelmed"
+    }
+  ],
+  "tags": [
+    "time management",
+    "productivity",
+    "computer science",
+    "TED-Ed",
+    "focus"
+  ],
+  "lines": [
+    {
+      "start": 12.94,
+      "end": 17.83,
+      "en": "In the summer of 1997, NASA's Pathfinder spacecraft",
+      "ar": "في صيف عام 1997، المركبة الفضائية باثفايندر التابعة لناسا",
+      "note": "",
+      "words": [
+        {
+          "en": "spacecraft",
+          "ar": "مركبة فضائية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المركبة الفضائية"
+        },
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "summer",
+          "ar": "صيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من (إضافة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "1997",
+          "ar": "عام 1997",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "NASA's",
+          "ar": "التابعة لناسا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Pathfinder",
+          "ar": "باثفايندر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 17.83,
+      "end": 21.44,
+      "en": "landed on the surface of Mars and began transmitting",
+      "ar": "هبطت على سطح المريخ وبدأت بإرسال",
+      "note": "transmit تعني «يبثّ أو يُرسل» إشارات وبيانات.",
+      "words": [
+        {
+          "en": "transmitting",
+          "ar": "بثّ وإرسال",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بإرسال"
+        },
+        {
+          "en": "landed on",
+          "ar": "هبطت على",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير فعلي يعني الهبوط فوق سطح معيّن."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من (إضافة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Mars",
+          "ar": "المريخ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "began",
+          "ar": "بدأت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 21.44,
+      "end": 24.29,
+      "en": "incredible, iconic images back to Earth.",
+      "ar": "صور مذهلة وأيقونية عائدة إلى الأرض.",
+      "note": "",
+      "words": [
+        {
+          "en": "iconic",
+          "ar": "أيقوني شهير",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وأيقونية"
+        },
+        {
+          "en": "incredible",
+          "ar": "مذهلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "images",
+          "ar": "صور",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "back to",
+          "ar": "عائدة إلى",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يدلّ على الإرسال أو العودة باتجاه نقطة الأصل."
+        },
+        {
+          "en": "Earth",
+          "ar": "الأرض",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 24.29,
+      "end": 27.65,
+      "en": "But several days in, something went terribly wrong.",
+      "ar": "لكن بعد عدة أيام، حدث خطأ فادح.",
+      "note": "several days in تعني «بعد مرور عدة أيام من البداية».",
+      "words": [
+        {
+          "en": "went terribly wrong",
+          "ar": "حدث خطأ فادح",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "حدث خطأ فادح",
+          "note": "تعبير شائع يعني أن الأمور انقلبت إلى خطأ فادح أو عطل جسيم."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "several",
+          "ar": "عدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "days in",
+          "ar": "بعد أيام من البداية",
+          "hard": false,
+          "kind": "slang",
+          "note": "يُستخدم حرف الجر in بعد المدة الزمنية للدلالة على مرورها منذ بداية الحدث."
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 27.65,
+      "end": 33.5,
+      "en": "The transmissions stopped. Pathfinder was, in effect, procrastinating,",
+      "ar": "توقّف البثّ. كانت باثفايندر، عملياً، تماطل في عملها،",
+      "note": "in effect تعني «في الواقع» وprocrastinate «يماطل».",
+      "words": [
+        {
+          "en": "in effect",
+          "ar": "عملياً في الواقع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "عملياً",
+          "note": "تعبير اصطلاحي يعني «في الواقع» أو «من الناحية العملية»."
+        },
+        {
+          "en": "procrastinating",
+          "ar": "المماطلة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تماطل"
+        },
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "transmissions",
+          "ar": "البثّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "stopped",
+          "ar": "توقّف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Pathfinder",
+          "ar": "باثفايندر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 33.5,
+      "end": 37.19,
+      "en": "keeping itself fully occupied, but failing to do",
+      "ar": "تُبقي نفسها مشغولة تماماً، لكنها تفشل في إنجاز",
+      "note": "",
+      "words": [
+        {
+          "en": "occupied",
+          "ar": "مشغولة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مشغولة"
+        },
+        {
+          "en": "keeping",
+          "ar": "تُبقي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "itself",
+          "ar": "نفسها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fully",
+          "ar": "تماماً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "failing to",
+          "ar": "تفشل في",
+          "hard": false,
+          "kind": "slang",
+          "note": "تركيب فعلي يعني الإخفاق في إنجاز فعل معيّن."
+        },
+        {
+          "en": "do",
+          "ar": "إنجاز",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 37.19,
+      "end": 40.37,
+      "en": "its most important work. What was going on?",
+      "ar": "أهمّ مهامها. ماذا كان يحدث؟",
+      "note": "going on تعبير شائع يعني «يحدث» أو «يجري».",
+      "words": [
+        {
+          "en": "going on",
+          "ar": "يحدث",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "يحدث",
+          "note": "فعل مركّب شائع يعني «يحدث» أو «يجري»."
+        },
+        {
+          "en": "its",
+          "ar": "الخاص بها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "important",
+          "ar": "أهمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "work",
+          "ar": "عمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "What",
+          "ar": "ماذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 40.37,
+      "end": 44.26,
+      "en": "There was a bug, it turned out, in its scheduler.",
+      "ar": "اتّضح أن هناك خللاً برمجياً في مُجدوِل المهام لديها.",
+      "note": "turned out تعني «اتّضح»، وbug «خلل برمجي».",
+      "words": [
+        {
+          "en": "turned out",
+          "ar": "اتّضح في النهاية",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "اتّضح",
+          "note": "فعل مركّب يعني «اتّضح» أو «تبيّن في النهاية»."
+        },
+        {
+          "en": "scheduler",
+          "ar": "مُجدوِل المهام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مُجدوِل المهام"
+        },
+        {
+          "en": "There was",
+          "ar": "كان هناك",
+          "hard": false,
+          "kind": "slang",
+          "note": "صيغة وجودية تُستخدم للإخبار عن وجود شيء في الماضي."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "bug",
+          "ar": "خلل برمجي",
+          "hard": false,
+          "kind": "word",
+          "note": "في علوم الحاسوب تعني «عطلاً أو خللاً برمجياً» وليس حشرة."
+        },
+        {
+          "en": "it",
+          "ar": "الأمر (ضمير تمهيدي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص بها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 44.26,
+      "end": 47.87,
+      "en": "Every operating system has something called the scheduler",
+      "ar": "كل نظام تشغيل يملك ما يُسمّى بالمُجدوِل",
+      "note": "",
+      "words": [
+        {
+          "en": "operating system",
+          "ar": "نظام تشغيل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نظام تشغيل"
+        },
+        {
+          "en": "Every",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has",
+          "ar": "يملك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "something",
+          "ar": "شيئاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "scheduler",
+          "ar": "المُجدوِل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 47.87,
+      "end": 51.08,
+      "en": "that tells the CPU how long to work on each task",
+      "ar": "الذي يُخبر المعالج بمدة العمل على كل مهمة",
+      "note": "",
+      "words": [
+        {
+          "en": "that",
+          "ar": "الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tells",
+          "ar": "يُخبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "CPU",
+          "ar": "المعالج المركزي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how long",
+          "ar": "كم من الوقت",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة تُستخدم للدلالة على المدة الزمنية اللازمة لفعل ما."
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "work on",
+          "ar": "يعمل على",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني الانشغال بإنجاز مهمة أو مشروع معيّن."
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "task",
+          "ar": "مهمة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 51.08,
+      "end": 53.6,
+      "en": "before switching and what to switch to.",
+      "ar": "قبل التبديل وما المهمة التي ينتقل إليها.",
+      "note": "",
+      "words": [
+        {
+          "en": "before",
+          "ar": "قبل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "switching",
+          "ar": "التبديل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what",
+          "ar": "ما الذي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "switch to",
+          "ar": "ينتقل إلى",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني التحوّل من مهمة أو خيار إلى آخر."
+        }
+      ]
+    },
+    {
+      "start": 53.6,
+      "end": 58.67,
+      "en": "Done right, computers move so fluidly between their various responsibilities",
+      "ar": "عند تنفيذه بشكل صحيح، تتحرّك الحواسيب بسلاسة بين مسؤولياتها المتنوّعة",
+      "note": "fluidly تعني «بسلاسة وانسيابية» مثل تدفّق السائل.",
+      "words": [
+        {
+          "en": "fluidly",
+          "ar": "بسلاسة وانسيابية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بسلاسة"
+        },
+        {
+          "en": "Done right",
+          "ar": "عند تنفيذه بشكل صحيح",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير مختصر يعني «إذا أُنجز الأمر على الوجه الصحيح»."
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "move",
+          "ar": "تتحرّك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "so",
+          "ar": "بدرجة كبيرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "their",
+          "ar": "الخاص بها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "various",
+          "ar": "المتنوّعة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "responsibilities",
+          "ar": "مسؤوليات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 58.67,
+      "end": 61.72,
+      "en": "they give the illusion of doing everything simultaneously.",
+      "ar": "فتعطي وهم إنجاز كل شيء في الوقت نفسه.",
+      "note": "",
+      "words": [
+        {
+          "en": "illusion",
+          "ar": "وهم خادع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وهم"
+        },
+        {
+          "en": "simultaneously",
+          "ar": "في الوقت نفسه",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "في الوقت نفسه"
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "give",
+          "ar": "تعطي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من (إضافة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "doing",
+          "ar": "إنجاز",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 61.72,
+      "end": 65.71,
+      "en": "But we all know what happens when things go wrong.",
+      "ar": "لكننا جميعاً نعرف ما يحدث عندما تسوء الأمور.",
+      "note": "",
+      "words": [
+        {
+          "en": "go wrong",
+          "ar": "تسوء وتتعطّل",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تسوء",
+          "note": "تعبير شائع يعني أن تسوء الأمور أو تتعطّل."
+        },
+        {
+          "en": "But",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "جميعاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "know",
+          "ar": "نعرف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "things",
+          "ar": "الأمور",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 65.71,
+      "end": 68.15,
+      "en": "This should give us, if nothing else,",
+      "ar": "ينبغي أن يمنحنا هذا، على أقل تقدير،",
+      "note": "if nothing else تعني «على أقل تقدير» أو «ولو لشيء واحد».",
+      "words": [
+        {
+          "en": "if nothing else",
+          "ar": "على أقل تقدير",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "على أقل تقدير",
+          "note": "تعبير اصطلاحي يعني «على أقل تقدير» أو «ولو لسبب واحد»."
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "give",
+          "ar": "يمنح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 68.15,
+      "end": 72.58,
+      "en": "some measure of consolation: even computers get overwhelmed sometimes.",
+      "ar": "قدراً من العزاء: حتى الحواسيب تشعر بالإرهاق أحياناً.",
+      "note": "",
+      "words": [
+        {
+          "en": "consolation",
+          "ar": "عزاء ومواساة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "العزاء"
+        },
+        {
+          "en": "overwhelmed",
+          "ar": "مُرهق ومُثقل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بالإرهاق"
+        },
+        {
+          "en": "some measure of",
+          "ar": "قدراً من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير لطيف يعني «مقداراً معيّناً من»."
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "get",
+          "ar": "تصبح (تشعر)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 72.58,
+      "end": 77.12,
+      "en": "Maybe learning about the computer science of scheduling can give us",
+      "ar": "ربما تعلّم علم الحاسوب الخاص بالجدولة يمكن أن يمنحنا",
+      "note": "",
+      "words": [
+        {
+          "en": "scheduling",
+          "ar": "جدولة المهام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بالجدولة"
+        },
+        {
+          "en": "Maybe",
+          "ar": "ربما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "learning about",
+          "ar": "التعلّم عن",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير فعلي يعني الاطّلاع على موضوع وفهمه."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "computer science",
+          "ar": "علم الحاسوب",
+          "hard": false,
+          "kind": "word",
+          "note": "التخصّص العلمي المعني بالخوارزميات وأنظمة الحاسوب."
+        },
+        {
+          "en": "of",
+          "ar": "المتعلّق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكن أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "give",
+          "ar": "يمنح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 77.12,
+      "end": 80.35,
+      "en": "some ideas about our own human struggles with time.",
+      "ar": "بعض الأفكار حول صراعاتنا البشرية مع الوقت.",
+      "note": "",
+      "words": [
+        {
+          "en": "struggles",
+          "ar": "صراعات ومعاناة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "صراعاتنا"
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ideas",
+          "ar": "الأفكار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "about",
+          "ar": "حول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "own",
+          "ar": "الخاصة بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "human",
+          "ar": "البشرية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 80.35,
+      "end": 82.88,
+      "en": "One of the first insights is that",
+      "ar": "من أولى الأفكار العميقة أن",
+      "note": "insight تعني «بصيرة» أو «فكرة عميقة كاشفة».",
+      "words": [
+        {
+          "en": "insights",
+          "ar": "بصائر وأفكار عميقة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الأفكار العميقة"
+        },
+        {
+          "en": "One of",
+          "ar": "إحدى",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يُستخدم لاختيار عنصر واحد من مجموعة."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "first",
+          "ar": "أولى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أنَّ",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 82.88,
+      "end": 85.43,
+      "en": "all the time you spend prioritizing your work",
+      "ar": "كل الوقت الذي تقضيه في ترتيب أولويات عملك",
+      "note": "",
+      "words": [
+        {
+          "en": "prioritizing",
+          "ar": "ترتيب الأولويات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "ترتيب أولويات"
+        },
+        {
+          "en": "all",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spend",
+          "ar": "تقضيه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "work",
+          "ar": "عمل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 85.43,
+      "end": 88.13,
+      "en": "is time you aren't spending doing it.",
+      "ar": "هو وقت لا تقضيه في إنجازه فعلياً.",
+      "note": "",
+      "words": [
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "وقت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "aren't",
+          "ar": "لا تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spending",
+          "ar": "تقضيه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "doing",
+          "ar": "إنجاز",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ذلك (العمل)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 88.13,
+      "end": 91.37,
+      "en": "For instance, let's say when you check your inbox,",
+      "ar": "على سبيل المثال، لنفترض أنك حين تتفقّد بريدك الوارد،",
+      "note": "let's say تُستخدم لطرح مثال افتراضي: «لنفترض أن».",
+      "words": [
+        {
+          "en": "For instance",
+          "ar": "على سبيل المثال",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "على سبيل المثال",
+          "note": "تعبير ربط شائع يعني «على سبيل المثال»."
+        },
+        {
+          "en": "let's say",
+          "ar": "لنفترض أن",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير محكي شائع يُستخدم لطرح مثال افتراضي."
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "check",
+          "ar": "تتفقّد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "inbox",
+          "ar": "بريدك الوارد",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 91.37,
+      "end": 94.91,
+      "en": "you scan all the messages, choosing which is the most important.",
+      "ar": "تمسح جميع الرسائل بنظرة سريعة، وتختار أيها الأهم.",
+      "note": "",
+      "words": [
+        {
+          "en": "scan",
+          "ar": "يمسح بنظرة سريعة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تمسح"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "messages",
+          "ar": "الرسائل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choosing",
+          "ar": "تختار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "which",
+          "ar": "أيها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "important",
+          "ar": "أهمية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 94.91,
+      "end": 97.28,
+      "en": "Once you've dealt with that one, you repeat.",
+      "ar": "وما إن تتعامل مع تلك الرسالة، حتى تُكرّر العملية.",
+      "note": "deal with تعني «يتعامل مع» أو «يُنجز» مهمة.",
+      "words": [
+        {
+          "en": "dealt with",
+          "ar": "تعامل مع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تتعامل مع",
+          "note": "فعل مركّب يعني «تعامل مع» مهمة أو مشكلة وأنجزها."
+        },
+        {
+          "en": "Once",
+          "ar": "ما إن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you've",
+          "ar": "قد قمتَ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "الواحدة (الرسالة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "repeat",
+          "ar": "تُكرّر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 97.28,
+      "end": 99.86,
+      "en": "Seems sensible, but there's a problem here.",
+      "ar": "يبدو منطقياً، لكن ثمة مشكلة هنا.",
+      "note": "",
+      "words": [
+        {
+          "en": "sensible",
+          "ar": "منطقي ومعقول",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "منطقياً"
+        },
+        {
+          "en": "Seems",
+          "ar": "يبدو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "مشكلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 99.86,
+      "end": 103.24,
+      "en": "This is what's known as a quadratic-time algorithm.",
+      "ar": "هذا ما يُعرف بخوارزمية الزمن التربيعي.",
+      "note": "quadratic-time تعني أن الجهد يتضاعف بمربع حجم العمل.",
+      "words": [
+        {
+          "en": "quadratic-time",
+          "ar": "الزمن التربيعي",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الزمن التربيعي"
+        },
+        {
+          "en": "algorithm",
+          "ar": "خوارزمية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بخوارزمية"
+        },
+        {
+          "en": "This",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what's",
+          "ar": "ما هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "known as",
+          "ar": "يُعرف باسم",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير شائع يُستخدم لتقديم مصطلح أو تسمية علمية."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 103.24,
+      "end": 105.89,
+      "en": "With an inbox that's twice as full,",
+      "ar": "مع بريد وارد ممتلئ بالضعف،",
+      "note": "",
+      "words": [
+        {
+          "en": "With",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "inbox",
+          "ar": "بريد وارد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "الذي هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "twice as",
+          "ar": "بضعف",
+          "hard": false,
+          "kind": "slang",
+          "note": "صيغة مقارنة تعني مضاعفة الصفة مرتين."
+        },
+        {
+          "en": "full",
+          "ar": "ممتلئ",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 105.89,
+      "end": 108.77,
+      "en": "these passes will take twice as long,",
+      "ar": "ستستغرق جولات الفحص هذه ضعف الوقت،",
+      "note": "",
+      "words": [
+        {
+          "en": "passes",
+          "ar": "جولات فحص",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "جولات الفحص"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "will",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "take",
+          "ar": "تستغرق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "twice as long",
+          "ar": "ضعف الوقت",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير مقارن يعني استغراق مدة مضاعفة مرتين."
+        }
+      ]
+    },
+    {
+      "start": 108.77,
+      "end": 111.44,
+      "en": "and you'll need to do twice as many of them.",
+      "ar": "وستحتاج إلى القيام بضعف عددها.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you'll",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "need to",
+          "ar": "تحتاج إلى",
+          "hard": false,
+          "kind": "slang",
+          "note": "تركيب فعلي يعبّر عن الضرورة أو الحاجة."
+        },
+        {
+          "en": "do",
+          "ar": "تنفّذ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "twice as many",
+          "ar": "ضعف العدد",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير مقارن يُستخدم مع المعدود للدلالة على مضاعفة العدد مرتين."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 111.44,
+      "end": 114.13,
+      "en": "This means four times the work.",
+      "ar": "وهذا يعني أربعة أضعاف العمل.",
+      "note": "",
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "four times",
+          "ar": "أربعة أضعاف",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير عددي يدلّ على التضاعف أربع مرات."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "work",
+          "ar": "العمل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 114.13,
+      "end": 117.28,
+      "en": "The programmers of the operating system Linux",
+      "ar": "مبرمجو نظام التشغيل لينكس",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "programmers",
+          "ar": "مبرمجو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من (إضافة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "operating system",
+          "ar": "نظام التشغيل",
+          "hard": false,
+          "kind": "word",
+          "note": "البرمجية الأساسية التي تُدير موارد الحاسوب وبرامجه."
+        },
+        {
+          "en": "Linux",
+          "ar": "لينكس",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 117.28,
+      "end": 120.79,
+      "en": "encountered a similar problem in 2003.",
+      "ar": "واجهوا مشكلة مماثلة عام 2003.",
+      "note": "encounter تعني «يواجه» مشكلة أو موقفاً غير متوقّع.",
+      "words": [
+        {
+          "en": "encountered",
+          "ar": "واجهوا",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "واجهوا"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "similar",
+          "ar": "مماثلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "problem",
+          "ar": "مشكلة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في عام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "2003",
+          "ar": "2003",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 120.79,
+      "end": 123.2,
+      "en": "Linux would rank every single one",
+      "ar": "كان لينكس يُرتّب كل مهمة على حدة",
+      "note": "",
+      "words": [
+        {
+          "en": "rank",
+          "ar": "يُرتّب حسب الأهمية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "يُرتّب"
+        },
+        {
+          "en": "Linux",
+          "ar": "لينكس",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "would",
+          "ar": "كان معتاداً أن",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم هنا للدلالة على عادة أو سلوك متكرّر في الماضي."
+        },
+        {
+          "en": "every single one",
+          "ar": "كل واحدة على حدة",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير تأكيدي يعني «كل عنصر دون استثناء»."
+        }
+      ]
+    },
+    {
+      "start": 123.2,
+      "end": 125.27,
+      "en": "of its tasks in order of importance,",
+      "ar": "من مهامه بحسب ترتيب الأهمية،",
+      "note": "",
+      "words": [
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tasks",
+          "ar": "مهامه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in order of",
+          "ar": "بحسب ترتيب",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير ثابت يُستخدم لبيان معيار الترتيب."
+        },
+        {
+          "en": "importance",
+          "ar": "الأهمية",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 125.27,
+      "end": 129.56,
+      "en": "and sometimes spent more time ranking tasks than doing them.",
+      "ar": "وأحياناً كان يقضي وقتاً في ترتيب المهام أكثر من إنجازها.",
+      "note": "",
+      "words": [
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spent",
+          "ar": "قضى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "وقتاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ranking",
+          "ar": "ترتيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tasks",
+          "ar": "المهام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "doing",
+          "ar": "إنجاز",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 129.56,
+      "end": 133.22,
+      "en": "The programmers' counterintuitive solution was to replace",
+      "ar": "كان الحلّ المخالف للبديهة لدى المبرمجين هو استبدال",
+      "note": "counterintuitive تعني «مخالف للحدس أو البديهة».",
+      "words": [
+        {
+          "en": "counterintuitive",
+          "ar": "مخالف للبديهة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المخالف للبديهة"
+        },
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "programmers'",
+          "ar": "لدى المبرمجين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "solution",
+          "ar": "الحلّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "replace",
+          "ar": "يستبدل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 133.22,
+      "end": 137.24,
+      "en": "this full ranking with a limited number of priority buckets.",
+      "ar": "هذا الترتيب الكامل بعدد محدود من فئات الأولوية.",
+      "note": "",
+      "words": [
+        {
+          "en": "priority buckets",
+          "ar": "فئات الأولوية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "فئات الأولوية"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "full",
+          "ar": "الكامل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "ranking",
+          "ar": "الترتيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مقابل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a limited number of",
+          "ar": "عدد محدود من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير كمّي يدلّ على تقييد العدد بدلاً من فتحه بلا حدود."
+        }
+      ]
+    },
+    {
+      "start": 137.24,
+      "end": 140.63,
+      "en": "The system was less precise about what to do next,",
+      "ar": "أصبح النظام أقل دقّة بشأن ما يجب فعله تالياً،",
+      "note": "",
+      "words": [
+        {
+          "en": "precise",
+          "ar": "دقيق",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دقّة"
+        },
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "أصبح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "less",
+          "ar": "أقل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "about",
+          "ar": "بشأن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "يجب (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "فعله",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "next",
+          "ar": "تالياً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 140.63,
+      "end": 142.64,
+      "en": "but more than made up for it",
+      "ar": "لكنه عوّض ذلك وزيادة",
+      "note": "more than made up for it تعني «عوّض ذلك بأضعاف».",
+      "words": [
+        {
+          "en": "made up for it",
+          "ar": "عوّض ذلك",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "عوّض ذلك",
+          "note": "فعل مركّب اصطلاحي يعني «عوّض ذلك» وغطّى النقص."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more than",
+          "ar": "وزيادة",
+          "hard": false,
+          "kind": "slang",
+          "note": "تُستخدم قبل الفعل للمبالغة والتأكيد بمعنى «أكثر مما يكفي»."
+        }
+      ]
+    },
+    {
+      "start": 142.64,
+      "end": 145.27,
+      "en": "by spending more time making progress.",
+      "ar": "بقضاء وقت أطول في إحراز التقدّم.",
+      "note": "",
+      "words": [
+        {
+          "en": "making progress",
+          "ar": "إحراز التقدّم",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "إحراز التقدّم",
+          "note": "متلازمة لفظية شائعة تعني «إحراز التقدّم»."
+        },
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "spending",
+          "ar": "قضاء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "time",
+          "ar": "وقت",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 145.27,
+      "end": 148.7,
+      "en": "So with your emails, insisting on always doing",
+      "ar": "لذا مع رسائلك، الإصرار دائماً على إنجاز",
+      "note": "",
+      "words": [
+        {
+          "en": "insisting",
+          "ar": "الإصرار",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الإصرار"
+        },
+        {
+          "en": "So",
+          "ar": "لذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "الخاص بك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "emails",
+          "ar": "رسائلك البريدية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "always",
+          "ar": "دائماً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "doing",
+          "ar": "إنجاز",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 148.7,
+      "end": 152.08,
+      "en": "the very most important thing first could lead to a meltdown.",
+      "ar": "أهمّ شيء على الإطلاق أولاً قد يؤدّي إلى انهيار تام.",
+      "note": "meltdown تعني «انهيار تام» تحت الضغط أو التراكم.",
+      "words": [
+        {
+          "en": "meltdown",
+          "ar": "انهيار تام",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "انهيار تام"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "very",
+          "ar": "على الإطلاق (للتأكيد)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "important",
+          "ar": "أهمية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thing",
+          "ar": "شيء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "first",
+          "ar": "أولاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "could",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lead to",
+          "ar": "يؤدّي إلى",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني التسبّب في نتيجة معيّنة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 152.08,
+      "end": 155.63,
+      "en": "Waking up to an inbox three times fuller than normal",
+      "ar": "الاستيقاظ على بريد وارد أكثر امتلاءً بثلاث مرات من المعتاد",
+      "note": "",
+      "words": [
+        {
+          "en": "waking up",
+          "ar": "الاستيقاظ",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "الاستيقاظ",
+          "note": "فعل مركّب يعني «الاستيقاظ»."
+        },
+        {
+          "en": "to",
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "inbox",
+          "ar": "بريد وارد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "three times",
+          "ar": "بثلاث مرات",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير عددي يدلّ على التضاعف ثلاث مرات."
+        },
+        {
+          "en": "fuller",
+          "ar": "أكثر امتلاءً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than normal",
+          "ar": "من المعتاد",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير مقارن يقيس الحالة مقارنة بالوضع الطبيعي."
+        }
+      ]
+    },
+    {
+      "start": 155.63,
+      "end": 158.0,
+      "en": "could take nine times longer to clear.",
+      "ar": "قد يستغرق وقتاً أطول بتسع مرات لتصفيته.",
+      "note": "",
+      "words": [
+        {
+          "en": "clear",
+          "ar": "يُصفّي ويُفرغ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "لتصفيته"
+        },
+        {
+          "en": "could",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "take",
+          "ar": "يستغرق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "nine times",
+          "ar": "بتسع مرات",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير عددي يدلّ على التضاعف تسع مرات."
+        },
+        {
+          "en": "longer",
+          "ar": "وقتاً أطول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "كي (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 158.0,
+      "end": 163.33,
+      "en": "You'd be better off replying in chronological order, or even at random.",
+      "ar": "الأفضل لك الردّ بترتيب زمني، أو حتى بشكل عشوائي.",
+      "note": "better off تعني «في حال أفضل»، وchronological «زمني».",
+      "words": [
+        {
+          "en": "better off",
+          "ar": "الأفضل لك",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "الأفضل لك",
+          "note": "تعبير شائع يعني «في حال أفضل» أو «الأفضل لك»."
+        },
+        {
+          "en": "chronological order",
+          "ar": "ترتيب زمني",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "بترتيب زمني"
+        },
+        {
+          "en": "You'd",
+          "ar": "ستكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "replying",
+          "ar": "الردّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "وفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "at random",
+          "ar": "بشكل عشوائي",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير ثابت يعني دون ترتيب أو خطة محدّدة."
+        }
+      ]
+    },
+    {
+      "start": 163.33,
+      "end": 167.6,
+      "en": "Surprisingly, sometimes giving up on doing things in the perfect order",
+      "ar": "من المدهش أن التخلّي أحياناً عن إنجاز الأمور بالترتيب المثالي",
+      "note": "",
+      "words": [
+        {
+          "en": "giving up on",
+          "ar": "التخلّي عن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "التخلّي",
+          "note": "فعل مركّب يعني «التخلّي عن» فكرة أو هدف."
+        },
+        {
+          "en": "Surprisingly",
+          "ar": "من المدهش",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "doing",
+          "ar": "إنجاز",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "things",
+          "ar": "الأمور",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "وفق",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "perfect",
+          "ar": "المثالي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "order",
+          "ar": "الترتيب",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 167.6,
+      "end": 170.11,
+      "en": "may be the key to getting them done.",
+      "ar": "قد يكون المفتاح لإنجازها فعلاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "getting them done",
+          "ar": "إنجازها",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "لإنجازها",
+          "note": "تعبير شائع يعني «إنجازها وإتمامها فعلياً»."
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the key to",
+          "ar": "المفتاح إلى",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير مجازي يعني العامل الحاسم أو السرّ وراء تحقيق شيء."
+        }
+      ]
+    },
+    {
+      "start": 170.11,
+      "end": 174.5,
+      "en": "Another insight that emerges from computer scheduling has to do with",
+      "ar": "فكرة عميقة أخرى تبرز من جدولة الحاسوب ترتبط بموضوع",
+      "note": "has to do with تعبير يومي يعني «يرتبط بموضوع ما».",
+      "words": [
+        {
+          "en": "emerges",
+          "ar": "تبرز وتظهر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تبرز"
+        },
+        {
+          "en": "has to do with",
+          "ar": "يرتبط بموضوع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "ترتبط بموضوع",
+          "note": "تعبير يومي شائع يعني «يرتبط بموضوع» أو «له علاقة بأمر ما»."
+        },
+        {
+          "en": "Another",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "insight",
+          "ar": "فكرة عميقة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "scheduling",
+          "ar": "جدولة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 174.5,
+      "end": 178.16,
+      "en": "one of the most prevalent features of modern life: interruptions.",
+      "ar": "إحدى أكثر سمات الحياة العصرية شيوعاً: المقاطعات.",
+      "note": "prevalent تعني «سائد ومنتشر بكثرة».",
+      "words": [
+        {
+          "en": "prevalent",
+          "ar": "سائد ومنتشر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "شيوعاً"
+        },
+        {
+          "en": "interruptions",
+          "ar": "المقاطعات",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "المقاطعات"
+        },
+        {
+          "en": "one of",
+          "ar": "إحدى",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يُستخدم لاختيار عنصر واحد من مجموعة."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "most",
+          "ar": "الأكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "features",
+          "ar": "سمات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من (إضافة)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "modern life",
+          "ar": "الحياة العصرية",
+          "hard": false,
+          "kind": "word",
+          "note": "متلازمة شائعة تشير إلى نمط الحياة اليومي الحديث."
+        }
+      ]
+    },
+    {
+      "start": 178.16,
+      "end": 181.22,
+      "en": "When a computer goes from one task to another,",
+      "ar": "عندما ينتقل الحاسوب من مهمة إلى أخرى،",
+      "note": "",
+      "words": [
+        {
+          "en": "When",
+          "ar": "عندما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "computer",
+          "ar": "الحاسوب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "goes from",
+          "ar": "ينتقل من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير فعلي يدلّ على التحوّل من حالة أو مهمة إلى غيرها."
+        },
+        {
+          "en": "one",
+          "ar": "واحدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "task",
+          "ar": "مهمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "another",
+          "ar": "أخرى",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 181.22,
+      "end": 184.48,
+      "en": "it has to do what's called a context switch:",
+      "ar": "عليه أن يقوم بما يُسمّى تبديل السياق:",
+      "note": "context switch مصطلح حاسوبي يعني «تبديل السياق الذهني».",
+      "words": [
+        {
+          "en": "context switch",
+          "ar": "تبديل السياق",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تبديل السياق"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "has to",
+          "ar": "عليه أن",
+          "hard": false,
+          "kind": "slang",
+          "note": "صيغة إلزام تعني «يجب عليه أن»."
+        },
+        {
+          "en": "do",
+          "ar": "يفعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what's",
+          "ar": "ما هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "called",
+          "ar": "يُسمّى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 184.48,
+      "end": 186.62,
+      "en": "bookmarking its place in one task,",
+      "ar": "وضع علامة لموضعه في إحدى المهام،",
+      "note": "",
+      "words": [
+        {
+          "en": "bookmarking",
+          "ar": "وضع علامة مرجعية",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وضع علامة"
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "place",
+          "ar": "موضعه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "إحدى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "task",
+          "ar": "مهمة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 186.62,
+      "end": 190.39,
+      "en": "moving old data out of its memory and new data in.",
+      "ar": "وإخراج البيانات القديمة من ذاكرته وإدخال بيانات جديدة.",
+      "note": "",
+      "words": [
+        {
+          "en": "moving",
+          "ar": "نقل وإخراج",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "old",
+          "ar": "القديمة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "out of",
+          "ar": "من خارج",
+          "hard": false,
+          "kind": "slang",
+          "note": "حرف جر مركّب يدلّ على الإخراج من داخل حيّز معيّن."
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "memory",
+          "ar": "ذاكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "new",
+          "ar": "جديدة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "إلى الداخل",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 190.39,
+      "end": 193.13,
+      "en": "Each of these actions comes at a cost.",
+      "ar": "وكل إجراء من هذه الإجراءات يأتي بثمن.",
+      "note": "comes at a cost تعني «يأتي بثمن» أو «له تكلفة».",
+      "words": [
+        {
+          "en": "comes at a cost",
+          "ar": "يأتي بثمن وتكلفة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "يأتي بثمن",
+          "note": "تعبير اصطلاحي يعني «يأتي بثمن» أو «يترتّب عليه تكلفة»."
+        },
+        {
+          "en": "Each of",
+          "ar": "كل واحد من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يُستخدم للإشارة إلى كل عنصر على حدة ضمن مجموعة."
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "actions",
+          "ar": "الإجراءات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 193.13,
+      "end": 195.59,
+      "en": "The insight here is that there's",
+      "ar": "الفكرة الجوهرية هنا هي أن هناك",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "insight",
+          "ar": "الفكرة الجوهرية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أنَّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there's",
+          "ar": "هناك",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 195.59,
+      "end": 199.15,
+      "en": "a fundamental trade-off between productivity and responsiveness.",
+      "ar": "مقايضة جوهرية بين الإنتاجية وسرعة الاستجابة.",
+      "note": "trade-off تعني «مقايضة» تكسب فيها شيئاً على حساب آخر.",
+      "words": [
+        {
+          "en": "trade-off",
+          "ar": "مقايضة وموازنة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "مقايضة"
+        },
+        {
+          "en": "responsiveness",
+          "ar": "سرعة الاستجابة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "وسرعة الاستجابة"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fundamental",
+          "ar": "جوهرية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "productivity",
+          "ar": "الإنتاجية",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 199.15,
+      "end": 203.48,
+      "en": "Getting serious work done means minimizing context switches,",
+      "ar": "إنجاز العمل الجادّ يعني تقليل تبديلات السياق،",
+      "note": "",
+      "words": [
+        {
+          "en": "minimizing",
+          "ar": "تقليل إلى أدنى حدّ",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تقليل"
+        },
+        {
+          "en": "Getting",
+          "ar": "إنجاز",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "serious",
+          "ar": "الجادّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "work",
+          "ar": "العمل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "done",
+          "ar": "مُنجزاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "context switches",
+          "ar": "تبديلات السياق",
+          "hard": false,
+          "kind": "word",
+          "note": "مصطلح حاسوبي يشير إلى انتقال التركيز بين المهام."
+        }
+      ]
+    },
+    {
+      "start": 203.48,
+      "end": 208.01,
+      "en": "but being responsive means reacting anytime something comes up.",
+      "ar": "لكن سرعة الاستجابة تعني التفاعل كلما طرأ أمر جديد.",
+      "note": "comes up تعني «يطرأ فجأة» أو «يظهر».",
+      "words": [
+        {
+          "en": "comes up",
+          "ar": "يطرأ فجأة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "طرأ",
+          "note": "فعل مركّب يعني «يطرأ فجأة» أو «يظهر»."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "being",
+          "ar": "أن تكون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "responsive",
+          "ar": "سريع الاستجابة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "means",
+          "ar": "يعني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "reacting",
+          "ar": "التفاعل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "anytime",
+          "ar": "كلما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "something",
+          "ar": "شيء ما",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 208.01,
+      "end": 211.54,
+      "en": "These two principles are fundamentally in tension.",
+      "ar": "هذان المبدآن في حالة تعارض جوهري.",
+      "note": "in tension تعني «في حالة تعارض أو شدّ وجذب».",
+      "words": [
+        {
+          "en": "in tension",
+          "ar": "في حالة تعارض",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "في حالة تعارض",
+          "note": "تعبير اصطلاحي يعني «في حالة تعارض أو شدّ وجذب»."
+        },
+        {
+          "en": "These",
+          "ar": "هذان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "two",
+          "ar": "الاثنان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "principles",
+          "ar": "المبدآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "are",
+          "ar": "هما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "fundamentally",
+          "ar": "بشكل جوهري",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 212.38,
+      "end": 215.33,
+      "en": "Recognizing this tension allows us to decide",
+      "ar": "إدراك هذا التعارض يتيح لنا أن نقرّر",
+      "note": "",
+      "words": [
+        {
+          "en": "recognizing",
+          "ar": "إدراك وتمييز",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إدراك"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "tension",
+          "ar": "التعارض",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "allows",
+          "ar": "يتيح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "decide",
+          "ar": "نقرّر",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 215.33,
+      "end": 217.15,
+      "en": "where we want to strike that balance.",
+      "ar": "أين نريد أن نحقّق ذلك التوازن.",
+      "note": "strike a balance تعبير اصطلاحي يعني «يحقّق التوازن».",
+      "words": [
+        {
+          "en": "strike that balance",
+          "ar": "يحقّق ذلك التوازن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "نحقّق ذلك التوازن",
+          "note": "تعبير اصطلاحي يعني «يحقّق ذلك التوازن الدقيق»."
+        },
+        {
+          "en": "where",
+          "ar": "أين",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "want",
+          "ar": "نريد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 217.15,
+      "end": 221.14,
+      "en": "The obvious solution is to minimize interruptions.",
+      "ar": "الحلّ الواضح هو تقليل المقاطعات.",
+      "note": "",
+      "words": [
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "obvious",
+          "ar": "الواضح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "solution",
+          "ar": "الحلّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "minimize",
+          "ar": "تقليل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "interruptions",
+          "ar": "المقاطعات",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 221.14,
+      "end": 224.45,
+      "en": "The less obvious one is to group them.",
+      "ar": "أما الحلّ الأقل وضوحاً فهو تجميعها معاً.",
+      "note": "",
+      "words": [
+        {
+          "en": "group",
+          "ar": "يُجمّع في حزمة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تجميعها"
+        },
+        {
+          "en": "The",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "less",
+          "ar": "الأقل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "obvious",
+          "ar": "وضوحاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "one",
+          "ar": "الحلّ (البديل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 224.45,
+      "end": 228.31,
+      "en": "If no notification or email requires a response",
+      "ar": "إذا لم يكن أي إشعار أو بريد يتطلّب ردّاً",
+      "note": "",
+      "words": [
+        {
+          "en": "notification",
+          "ar": "إشعار",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "إشعار"
+        },
+        {
+          "en": "If",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "no",
+          "ar": "لا يوجد أي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "email",
+          "ar": "بريد إلكتروني",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "requires",
+          "ar": "يتطلّب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "response",
+          "ar": "ردّاً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 228.86,
+      "end": 231.53,
+      "en": "more urgently than once an hour, say,",
+      "ar": "بشكل أكثر استعجالاً من مرة كل ساعة، لنقل،",
+      "note": "say هنا تعني «لنقل» أو «مثلاً» لتقريب المثال.",
+      "words": [
+        {
+          "en": "urgently",
+          "ar": "بشكل عاجل",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أكثر استعجالاً"
+        },
+        {
+          "en": "more",
+          "ar": "أكثر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "than",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "once an hour",
+          "ar": "مرة كل ساعة",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير تكراري يعني «مرة واحدة في كل ساعة»."
+        },
+        {
+          "en": "say",
+          "ar": "لنقل (مثلاً)",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم هنا ككلمة اعتراضية لتقريب المثال."
+        }
+      ]
+    },
+    {
+      "start": 231.53,
+      "end": 235.73,
+      "en": "then that's exactly how often you should check them, no more.",
+      "ar": "فهذا بالضبط معدّل تفقّدك لها، لا أكثر.",
+      "note": "",
+      "words": [
+        {
+          "en": "then",
+          "ar": "فإن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that's",
+          "ar": "هذا هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "exactly",
+          "ar": "بالضبط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how often",
+          "ar": "معدّل تكرار",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة تشير إلى عدد مرات تكرار الفعل."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "should",
+          "ar": "ينبغي أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "check",
+          "ar": "تتفقّد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "them",
+          "ar": "إيّاها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "no more",
+          "ar": "لا أكثر",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير ختامي يُستخدم للتشديد على الحدّ الأقصى."
+        }
+      ]
+    },
+    {
+      "start": 235.73,
+      "end": 241.51,
+      "en": "In computer science, this idea goes by the name of interrupt coalescing.",
+      "ar": "في علم الحاسوب، هذه الفكرة تُعرف باسم دمج المقاطعات.",
+      "note": "coalescing تعني «الاندماج والتجمّع في كتلة واحدة».",
+      "words": [
+        {
+          "en": "goes by the name of",
+          "ar": "يُعرف باسم",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تُعرف باسم",
+          "note": "تعبير شائع يعني «يُعرف باسم» أو «يُطلق عليه اسم»."
+        },
+        {
+          "en": "coalescing",
+          "ar": "دمج وتجميع",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "دمج"
+        },
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "computer science",
+          "ar": "علم الحاسوب",
+          "hard": false,
+          "kind": "word",
+          "note": "التخصّص العلمي المعني بالخوارزميات وأنظمة الحاسوب."
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "idea",
+          "ar": "الفكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "interrupt",
+          "ar": "المقاطعة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 241.51,
+      "end": 244.4,
+      "en": "Rather than dealing with things as they come up —",
+      "ar": "بدلاً من التعامل مع الأمور فور ظهورها —",
+      "note": "",
+      "words": [
+        {
+          "en": "dealing with",
+          "ar": "التعامل مع",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "التعامل مع",
+          "note": "فعل مركّب يعني «التعامل مع» الأمور أو المشكلات."
+        },
+        {
+          "en": "Rather than",
+          "ar": "بدلاً من",
+          "hard": false,
+          "kind": "slang",
+          "note": "أداة ربط تُستخدم لتفضيل خيار على آخر."
+        },
+        {
+          "en": "things",
+          "ar": "الأمور",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "as",
+          "ar": "فور",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "come up",
+          "ar": "تظهر وتطرأ",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني «يطرأ فجأة» أو «يظهر»."
+        }
+      ]
+    },
+    {
+      "start": 244.4,
+      "end": 246.53,
+      "en": "oh, the mouse was moved, a key was pressed,",
+      "ar": "أوه، تحرّكت الفأرة، ضُغط مفتاح،",
+      "note": "",
+      "words": [
+        {
+          "en": "oh",
+          "ar": "أوه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "mouse",
+          "ar": "الفأرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "تمّ (للمجهول)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "moved",
+          "ar": "تحريكها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "key",
+          "ar": "مفتاح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "pressed",
+          "ar": "ضُغط",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 246.53,
+      "end": 251.39,
+      "en": "more of that file downloaded — the system groups these interruptions together",
+      "ar": "اكتمل جزء إضافي من تحميل الملف — يُجمّع النظام هذه المقاطعات معاً",
+      "note": "",
+      "words": [
+        {
+          "en": "more of",
+          "ar": "جزء إضافي من",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير كمّي يدلّ على زيادة مقدار إضافي من الشيء."
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "file",
+          "ar": "الملف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "downloaded",
+          "ar": "تمّ تحميله",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "groups",
+          "ar": "يُجمّع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "these",
+          "ar": "هذه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "interruptions",
+          "ar": "المقاطعات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "together",
+          "ar": "معاً",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 251.39,
+      "end": 254.15,
+      "en": "based on how long they can afford to wait.",
+      "ar": "بناءً على المدة التي يمكنها تحمّل الانتظار فيها.",
+      "note": "afford to wait تعني «يتحمّل الانتظار دون ضرر».",
+      "words": [
+        {
+          "en": "afford to wait",
+          "ar": "يتحمّل الانتظار",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "تحمّل الانتظار",
+          "note": "تعبير يعني «يتحمّل الانتظار» دون ضرر أو خسارة."
+        },
+        {
+          "en": "based on",
+          "ar": "بناءً على",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير ربط شائع يعني «اعتماداً على» أو «استناداً إلى»."
+        },
+        {
+          "en": "how long",
+          "ar": "كم من الوقت",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة تشير إلى المدة الزمنية."
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 254.15,
+      "end": 261.47,
+      "en": "In 2013, interrupt coalescing triggered a massive improvement in laptop battery life.",
+      "ar": "في عام 2013، أحدث دمج المقاطعات تحسّناً هائلاً في عمر بطارية الحاسوب المحمول.",
+      "note": "trigger تعني «يُطلق» أو «يُحدث شرارة تغيير».",
+      "words": [
+        {
+          "en": "triggered",
+          "ar": "أحدث وأطلق",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "أحدث"
+        },
+        {
+          "en": "massive",
+          "ar": "هائل وضخم",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "هائلاً"
+        },
+        {
+          "en": "In",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "2013",
+          "ar": "عام 2013",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "interrupt coalescing",
+          "ar": "دمج المقاطعات",
+          "hard": false,
+          "kind": "word",
+          "note": "تقنية حاسوبية تُجمّع المقاطعات المتقاربة لمعالجتها دفعة واحدة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "improvement",
+          "ar": "تحسّناً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "laptop",
+          "ar": "الحاسوب المحمول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "battery life",
+          "ar": "عمر البطارية",
+          "hard": false,
+          "kind": "word",
+          "note": "المدة التي تعمل فيها البطارية قبل الحاجة لإعادة الشحن."
+        }
+      ]
+    },
+    {
+      "start": 261.47,
+      "end": 266.6,
+      "en": "This is because deferring interruptions lets the system check everything at once,",
+      "ar": "وذلك لأن تأجيل المقاطعات يتيح للنظام فحص كل شيء دفعة واحدة،",
+      "note": "defer تعني «يؤجّل» وat once تعني «دفعة واحدة».",
+      "words": [
+        {
+          "en": "deferring",
+          "ar": "تأجيل وإرجاء",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تأجيل"
+        },
+        {
+          "en": "at once",
+          "ar": "دفعة واحدة",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "دفعة واحدة",
+          "note": "تعبير شائع يعني «دفعة واحدة» أو «في آن واحد»."
+        },
+        {
+          "en": "This is because",
+          "ar": "وذلك لأن",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة ربط تفسيرية تُقدّم السبب المباشر لما سبق."
+        },
+        {
+          "en": "interruptions",
+          "ar": "المقاطعات",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "lets",
+          "ar": "يتيح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "system",
+          "ar": "النظام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "check",
+          "ar": "فحص",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "everything",
+          "ar": "كل شيء",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 266.6,
+      "end": 269.72,
+      "en": "then quickly re-enter a low-power state.",
+      "ar": "ثم العودة سريعاً إلى وضع الطاقة المنخفضة.",
+      "note": "",
+      "words": [
+        {
+          "en": "low-power",
+          "ar": "طاقة منخفضة",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "الطاقة المنخفضة"
+        },
+        {
+          "en": "then",
+          "ar": "ثم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "quickly",
+          "ar": "سريعاً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "re-enter",
+          "ar": "يعاود الدخول إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "state",
+          "ar": "وضع",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 269.72,
+      "end": 272.96,
+      "en": "As with computers, so it is with us.",
+      "ar": "وكما هو الحال مع الحواسيب، كذلك الحال معنا.",
+      "note": "",
+      "words": [
+        {
+          "en": "As with",
+          "ar": "وكما هو الحال مع",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير مقارن يُستخدم للربط بين حالتين متشابهتين."
+        },
+        {
+          "en": "computers",
+          "ar": "الحواسيب",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "so it is with",
+          "ar": "كذلك الحال مع",
+          "hard": false,
+          "kind": "slang",
+          "note": "صيغة بلاغية تُكمل المقارنة لتأكيد التماثل."
+        },
+        {
+          "en": "us",
+          "ar": "نحن",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 272.96,
+      "end": 276.8,
+      "en": "Perhaps adopting a similar approach might allow us users",
+      "ar": "ولعلّ تبنّي نهج مماثل يتيح لنا نحن المستخدمين",
+      "note": "",
+      "words": [
+        {
+          "en": "adopting",
+          "ar": "تبنّي واعتماد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "تبنّي"
+        },
+        {
+          "en": "approach",
+          "ar": "نهج وأسلوب",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نهج"
+        },
+        {
+          "en": "Perhaps",
+          "ar": "لعلّ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "similar",
+          "ar": "مماثل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "might",
+          "ar": "ربما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "allow",
+          "ar": "يتيح",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "us",
+          "ar": "لنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "users",
+          "ar": "المستخدمين",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    },
+    {
+      "start": 276.8,
+      "end": 280.07,
+      "en": "to reclaim our own attention and give us back",
+      "ar": "أن نستعيد انتباهنا ونستردّ",
+      "note": "reclaim تعني «يستعيد حقّاً أو شيئاً فقده».",
+      "words": [
+        {
+          "en": "reclaim",
+          "ar": "يستعيد",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نستعيد"
+        },
+        {
+          "en": "to",
+          "ar": "أن (مصدرية)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "our",
+          "ar": "الخاص بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "own",
+          "ar": "الخاص بنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "attention",
+          "ar": "انتباه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "give us back",
+          "ar": "يُعيد إلينا",
+          "hard": false,
+          "kind": "slang",
+          "note": "فعل مركّب يعني «يُرجع لنا» شيئاً فقدناه."
+        }
+      ]
+    },
+    {
+      "start": 280.07,
+      "end": 284.28,
+      "en": "one of the things that feels so rare in modern life: rest.",
+      "ar": "أحد الأشياء التي تبدو نادرة جداً في الحياة العصرية: الراحة.",
+      "note": "",
+      "words": [
+        {
+          "en": "rare",
+          "ar": "نادر",
+          "hard": true,
+          "kind": "word",
+          "arMatch": "نادرة"
+        },
+        {
+          "en": "one of",
+          "ar": "أحد",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير يُستخدم لاختيار عنصر واحد من مجموعة."
+        },
+        {
+          "en": "the",
+          "ar": "أل التعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "things",
+          "ar": "الأشياء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "feels",
+          "ar": "تبدو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "so",
+          "ar": "جداً",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "modern life",
+          "ar": "الحياة العصرية",
+          "hard": false,
+          "kind": "word",
+          "note": "متلازمة شائعة تشير إلى نمط الحياة اليومي الحديث."
+        },
+        {
+          "en": "rest",
+          "ar": "الراحة",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3825 @@
+{
+  "id": "math-behind-michael-jordans-hang-time",
+  "order": 433,
+  "ytId": "sDbmcPnzwy4",
+  "title": "The math behind Michael Jordan's legendary hang time",
+  "titleAr": "الرياضيات وراء زمن تحليق مايكل جوردان الأسطوري",
+  "channel": "TED-Ed",
+  "credit": "TED-Ed",
+  "category": "sports",
+  "level": "متوسط",
+  "difficulty": "متوسط",
+  "duration": "3:32",
+  "durationSec": 212,
+  "description": "يشرح هذا الدرس من «TED-Ed» الفيزياء والرياضيات وراء قفزة مايكل جوردان الأسطورية من خطّ الرمية الحرّة، وكيف تحدّ الجاذبية الأرضية من زمن التحليق مقارنةً بالزهرة والمشتري والقمر.",
+  "summaryAr": "يُطبّق الفيديو معادلة السقوط الحرّ والقطع المكافئ لحساب زمن تحليق مايكل جوردان البالغ 0.92 ثانية على الأرض، ثم يقارن النتيجة بقفزته الافتراضية على الزهرة والمشتري والقمر.",
+  "thumbnail": "https://i.ytimg.com/vi/sDbmcPnzwy4/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "فهم معنى مصطلح «hang time» في كرة السلّة وعلاقته بتسارع الجاذبية الأرضية",
+    "التعرّف على مفردات فيزيائية ورياضية مثل «initial velocity» و«parabola» و«x-intercepts»",
+    "متابعة شرح المعادلات والرسوم البيانية بالإنجليزية بأسلوب تعليمي سلس وواضح",
+    "إتقان تعبيرات المقارنة والافتراض مثل «what if» و«would be able to» و«a little over»"
+  ],
+  "keyPhrases": [
+    {
+      "en": "hang time",
+      "ar": "زمن التحليق",
+      "note": "المدّة الزمنية التي يبقى فيها اللاعب معلّقاً في الهواء بين القفز والهبوط."
+    },
+    {
+      "en": "free throw line",
+      "ar": "خطّ الرمية الحرّة",
+      "note": "الخطّ المحدّد في ملعب كرة السلّة الذي انطلق منه جوردان في كبسته الشهيرة."
+    },
+    {
+      "en": "gravitational acceleration",
+      "ar": "تسارع الجاذبية",
+      "note": "معدّل تغيّر سرعة الجسم الساقط بفعل جاذبية الكوكب."
+    },
+    {
+      "en": "initial velocity",
+      "ar": "السرعة الابتدائية",
+      "note": "السرعة التي ينطلق بها الجسم عند لحظة بداية القفز."
+    },
+    {
+      "en": "coordinate grid",
+      "ar": "شبكة إحداثيات",
+      "note": "مستوى بياني مقسّم إلى محورين لتمثيل المعادلات الرياضية بصرياً."
+    },
+    {
+      "en": "away game",
+      "ar": "مباراة خارج الأرض",
+      "note": "مصطلح رياضي لمباراة يلعبها الفريق خارج ملعبه الرئيسي."
+    },
+    {
+      "en": "remain airborne",
+      "ar": "يبقى محلقاً في الهواء",
+      "note": "تعبير فصيح يصف استمرار الجسم مرتفعاً عن سطح الأرض دون ملامستها."
+    },
+    {
+      "en": "take off",
+      "ar": "ينطلق",
+      "note": "فعل مركّب يعني مغادرة الأرض بقوّة في بداية القفزة."
+    }
+  ],
+  "connected": [
+    {
+      "written": "what goes up",
+      "spoken": "wət gohz əp",
+      "ar": "وصل «goes» و«up» في دفعة صوتية واحدة مع تخفيف «what».",
+      "phonetic": "وَت گوزَب"
+    },
+    {
+      "written": "as soon as",
+      "spoken": "əz SOO-nəz",
+      "ar": "تخفيف «as» الأولى والثانية ووصل «soon» بما بعدها دون وقفة.",
+      "phonetic": "أَز سونَز"
+    },
+    {
+      "written": "would be able to",
+      "spoken": "wəd bee AY-bəl tə",
+      "ar": "تخفيف «would» و«to» وتركيز النبر على «able» في الكلام السريع.",
+      "phonetic": "وَد بي إيبَل تُو"
+    },
+    {
+      "written": "a little over",
+      "spoken": "ə LI-dəl OH-vər",
+      "ar": "تليين صوت «t» في «little» ووصله مباشرةً ببداية «over».",
+      "phonetic": "أَ لِدَل أوڤَر"
+    },
+    {
+      "written": "take off",
+      "spoken": "tay-KAWF",
+      "ar": "وصل صوت «k» في نهاية «take» مباشرةً بصوت «off» ككلمة واحدة.",
+      "phonetic": "تَيكوف"
+    }
+  ],
+  "tags": [
+    "basketball",
+    "michael-jordan",
+    "physics",
+    "math",
+    "ted-ed",
+    "sports"
+  ],
+  "lines": [
+    {
+      "en": "Michael Jordan once said, \"I don't know whether I'll fly or not.",
+      "ar": "قال مايكل جوردان ذات مرّة: «لا أعلم إن كنتُ سأطير أم لا.",
+      "note": "افتتاح باقتباس مباشر لمايكل جوردان يجذب انتباه المستمع.",
+      "start": 13.2,
+      "end": 16.48,
+      "words": [
+        {
+          "en": "Michael Jordan",
+          "ar": "مايكل جوردان",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مايكَل جوردَن",
+          "note": "أسطورة كرة السلّة الأمريكية وأشهر لاعبي دوري «NBA»."
+        },
+        {
+          "en": "once",
+          "ar": "ذات مرّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَنس",
+          "note": ""
+        },
+        {
+          "en": "said",
+          "ar": "قال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيد",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دونت",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "أعلم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "whether",
+          "ar": "إن كان",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "وِذَر",
+          "note": "أداة ربط تُستخدم لتقديم احتمالين أو للتعبير عن الشكّ بين خيارين.",
+          "arMatch": "إن كنتُ"
+        },
+        {
+          "en": "I'll",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيل",
+          "note": ""
+        },
+        {
+          "en": "fly",
+          "ar": "أطير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلاي",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "I know that when I'm in the air,",
+      "ar": "أعلم أنّني عندما أكون في الهواء،",
+      "note": "",
+      "start": 16.48,
+      "end": 18.24,
+      "words": [
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "أعلم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "I'm",
+          "ar": "إنّني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آيم",
+          "note": ""
+        },
+        {
+          "en": "in the air",
+          "ar": "في الهواء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذي إير",
+          "note": "عبارة شائعة تصف البقاء معلّقاً فوق الأرض أثناء القفز."
+        }
+      ]
+    },
+    {
+      "en": "sometimes I feel like I don't ever have to come down.\"",
+      "ar": "أشعر أحياناً بأنّني لن أضطرّ للهبوط أبداً».",
+      "note": "«have to» تعبّر عن الضرورة والإلزام في الكلام اليومي.",
+      "start": 18.24,
+      "end": 21.52,
+      "words": [
+        {
+          "en": "sometimes",
+          "ar": "أحياناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمتايمز",
+          "note": ""
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "feel like",
+          "ar": "أشعر بأنّ",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فيل لايك",
+          "note": "تعبير شائع يُستخدم لوصف إحساس أو انطباع شخصي."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي",
+          "note": ""
+        },
+        {
+          "en": "don't",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دونت",
+          "note": ""
+        },
+        {
+          "en": "ever",
+          "ar": "أبداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤَر",
+          "note": ""
+        },
+        {
+          "en": "have to",
+          "ar": "أضطرّ",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاڤ تو",
+          "note": "عبارة فعلية تدلّ على الوجوب أو الحاجة الملزِمة."
+        },
+        {
+          "en": "come down",
+          "ar": "الهبوط",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَم داون",
+          "note": "فعل مركّب يعني النزول إلى الأرض بعد الارتفاع.",
+          "arMatch": "للهبوط"
+        }
+      ]
+    },
+    {
+      "en": "But thanks to Isaac Newton, we know",
+      "ar": "لكن بفضل إسحاق نيوتن، نحن نعلم",
+      "note": "",
+      "start": 21.52,
+      "end": 23.44,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "thanks to",
+          "ar": "بفضل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ثانگس تو",
+          "note": "عبارة تُستخدم لإرجاع الفضل أو السبب إلى شخص أو عامل.",
+          "arMatch": "بفضل"
+        },
+        {
+          "en": "Isaac Newton",
+          "ar": "إسحاق نيوتن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آيزَك نيوتَن",
+          "note": "عالم الفيزياء والرياضيات الإنجليزي مكتشف قوانين الجاذبية."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "نعلم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "that what goes up must eventually come down.",
+      "ar": "أنّ ما يصعد إلى الأعلى لا بدّ أن يهبط في النهاية.",
+      "note": "مثل فيزيائي شائع يختصر أثر الجاذبية الأرضية.",
+      "start": 23.44,
+      "end": 27.04,
+      "words": [
+        {
+          "en": "that",
+          "ar": "أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "what goes up",
+          "ar": "ما يصعد إلى الأعلى",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "وَت گوز أَب",
+          "note": "الجزء الأول من المثل الشهير حول حتمية الهبوط بفعل الجاذبية."
+        },
+        {
+          "en": "must",
+          "ar": "لا بدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَست",
+          "note": ""
+        },
+        {
+          "en": "eventually",
+          "ar": "في النهاية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِڤَينتشوإلي",
+          "note": "ظرف يعني حدوث الشيء آجلاً أم عاجلاً بعد مرور وقت.",
+          "arMatch": "في النهاية"
+        },
+        {
+          "en": "come down",
+          "ar": "يهبط",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "كَم داون",
+          "note": "فعل مركّب يعني العودة نزولاً نحو سطح الأرض."
+        }
+      ]
+    },
+    {
+      "en": "In fact, the human limit on a flat surface for hang time,",
+      "ar": "في الواقع، الحدّ البشري على سطح مستوٍ لزمن التحليق،",
+      "note": "«hang time» مصطلح أساسي في كرة السلّة لوصف مدّة التحليق.",
+      "start": 27.04,
+      "end": 32,
+      "words": [
+        {
+          "en": "In fact",
+          "ar": "في الواقع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن فاكت",
+          "note": "عبارة انتقالية لتقديم حقيقة دقيقة أو مفاجئة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "human",
+          "ar": "البشري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هيومَن",
+          "note": ""
+        },
+        {
+          "en": "limit",
+          "ar": "الحدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِمِت",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "flat surface",
+          "ar": "سطح مستوٍ",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فلات سَرفِس",
+          "note": "سطح أفقي مستوٍ خالٍ من المنحدرات أو المرتفعات.",
+          "arMatch": "سطح مستوٍ"
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "hang time",
+          "ar": "زمن التحليق",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هانگ تايم",
+          "note": "مصطلح رياضي يصف المدّة التي يبقى فيها اللاعب معلّقاً في الهواء.",
+          "arMatch": "زمن التحليق"
+        }
+      ]
+    },
+    {
+      "en": "or the time from when your feet leave the ground",
+      "ar": "أو الوقت منذ مغادرة قدميك للأرض",
+      "note": "",
+      "start": 32,
+      "end": 34.56,
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الوقت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "منذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "your",
+          "ar": "خاصتك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يور",
+          "note": ""
+        },
+        {
+          "en": "feet",
+          "ar": "قدميك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فيت",
+          "note": ""
+        },
+        {
+          "en": "leave",
+          "ar": "مغادرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ليڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "ground",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گراوند",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to when they touch down again, is only about 1 second.",
+      "ar": "حتى لحظة ملامستهما الأرض مجدّداً، يبلغ نحو ثانية واحدة فقط.",
+      "note": "«touch down» تُستخدم لملامسة الأرض عند الهبوط.",
+      "start": 34.56,
+      "end": 38.56,
+      "words": [
+        {
+          "en": "to",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "لحظة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "they",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَي",
+          "note": ""
+        },
+        {
+          "en": "touch down",
+          "ar": "ملامستهما الأرض",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "تَتش داون",
+          "note": "فعل مركّب يعني الهبوط وملامسة سطح الأرض مجدّداً.",
+          "arMatch": "ملامستهما الأرض"
+        },
+        {
+          "en": "again",
+          "ar": "مجدّداً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَگَين",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يبلغ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "1 second",
+          "ar": "ثانية واحدة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وَن سَيكَند",
+          "note": "وحدة زمنية أساسية تُقاس بها مدّة التحليق في القفز."
+        }
+      ]
+    },
+    {
+      "en": "And yes, that even includes His Airness,",
+      "ar": "ونعم، هذا يشمل حتى صاحب لقب «His Airness»،",
+      "note": "«His Airness» لقب مايكل جوردان الشهير المستوحى من تحليقه.",
+      "start": 38.56,
+      "end": 41,
+      "words": [
+        {
+          "en": "And",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "yes",
+          "ar": "نعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يَس",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَن",
+          "note": ""
+        },
+        {
+          "en": "includes",
+          "ar": "يشمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكلودز",
+          "note": ""
+        },
+        {
+          "en": "His Airness",
+          "ar": "صاحب لقب «His Airness»",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "هِز إيرنِس",
+          "note": "لقب أسطوري أُطلق على مايكل جوردان تلاعباً بعبارة «His Highness».",
+          "arMatch": "صاحب لقب «His Airness»"
+        }
+      ]
+    },
+    {
+      "en": "whose infamous dunk from the free throw line",
+      "ar": "الذي بلغت كبسته الشهيرة من خطّ الرمية الحرّة",
+      "note": "",
+      "start": 41.44,
+      "end": 44.24,
+      "words": [
+        {
+          "en": "whose",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هوز",
+          "note": ""
+        },
+        {
+          "en": "infamous",
+          "ar": "الشهيرة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنفَمَس",
+          "note": "صفة تعني ذائع الصيت بقوّة، وتُستخدم هنا مجازاً للقفزة الأسطورية.",
+          "arMatch": "الشهيرة"
+        },
+        {
+          "en": "dunk",
+          "ar": "كبسته",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دَنگك",
+          "note": "مصطلح في كرة السلّة يعني إدخال الكرة في الحلقة باليد مباشرةً.",
+          "arMatch": "كبسته"
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "free throw line",
+          "ar": "خطّ الرمية الحرّة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فري ثرو لاين",
+          "note": "الخطّ المحدّد في ملعب كرة السلّة على بُعد 4.57 أمتار من السلّة.",
+          "arMatch": "خطّ الرمية الحرّة"
+        }
+      ]
+    },
+    {
+      "en": "has been calculated at 0.92 seconds.",
+      "ar": "مدّةً حُسبت عند 0.92 ثانية.",
+      "note": "",
+      "start": 44.24,
+      "end": 48.4,
+      "words": [
+        {
+          "en": "has",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "تمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "calculated",
+          "ar": "حُسبت",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كالكولَيتِد",
+          "note": "الماضي والتصريف الثالث من «calculate» بمعنى قُدّرت وحُسبت بدقّة.",
+          "arMatch": "حُسبت"
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أت",
+          "note": ""
+        },
+        {
+          "en": "0.92 seconds",
+          "ar": "0.92 ثانية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "زيرو بوينت ناين تو سَيكَندز",
+          "note": "أقلّ قليلاً من ثانية واحدة، وهي المدّة المحسوبة لقفزة جوردان الشهيرة."
+        }
+      ]
+    },
+    {
+      "en": "And of course, gravity is what's making it",
+      "ar": "وبالطبع، الجاذبية هي ما يجعل الأمر",
+      "note": "",
+      "start": 48.4,
+      "end": 51.36,
+      "words": [
+        {
+          "en": "And",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "of course",
+          "ar": "بالطبع",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أَڤ كورس",
+          "note": "تعبير شائع يُستخدم للإشارة إلى حقيقة بديهية ومعروفة."
+        },
+        {
+          "en": "gravity",
+          "ar": "الجاذبية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گراڤِتي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "what's",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَتس",
+          "note": ""
+        },
+        {
+          "en": "making",
+          "ar": "يجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "so hard to stay in the air longer.",
+      "ar": "صعباً للغاية للبقاء في الهواء مدّة أطول.",
+      "note": "",
+      "start": 51.36,
+      "end": 53.68,
+      "words": [
+        {
+          "en": "so",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "hard",
+          "ar": "صعباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هارد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "stay",
+          "ar": "البقاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستَي",
+          "note": ""
+        },
+        {
+          "en": "in the air",
+          "ar": "في الهواء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذي إير",
+          "note": "عبارة تصف الارتفاع عن الأرض أثناء القفز."
+        },
+        {
+          "en": "longer",
+          "ar": "مدّة أطول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لونگَر",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Earth's gravity pulls all nearby objects towards the planet's surface,",
+      "ar": "تجذب جاذبية الأرض جميع الأجسام القريبة نحو سطح الكوكب،",
+      "note": "",
+      "start": 53.68,
+      "end": 58.64,
+      "words": [
+        {
+          "en": "Earth's",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيرثس",
+          "note": ""
+        },
+        {
+          "en": "gravity",
+          "ar": "جاذبية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گراڤِتي",
+          "note": ""
+        },
+        {
+          "en": "pulls",
+          "ar": "تجذب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بولز",
+          "note": ""
+        },
+        {
+          "en": "all",
+          "ar": "جميع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أول",
+          "note": ""
+        },
+        {
+          "en": "nearby",
+          "ar": "القريبة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "نيرباي",
+          "note": "صفة تعني القريب مكانياً أو الواقع على مسافة قصيرة.",
+          "arMatch": "القريبة"
+        },
+        {
+          "en": "objects",
+          "ar": "الأجسام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "towards",
+          "ar": "نحو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَووردز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "planet's",
+          "ar": "الكوكب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلانِتس",
+          "note": ""
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَرفِس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "accelerating them at 9.8 m/s squared.",
+      "ar": "فتُكسبها تسارعاً قدره 9.8 أمتار في الثانية المربّعة.",
+      "note": "«m/s squared» تُقرأ «meters per second squared» في الفيزياء.",
+      "start": 58.64,
+      "end": 63.76,
+      "words": [
+        {
+          "en": "accelerating",
+          "ar": "تُكسبها تسارعاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أكسَيلَرَيتِنگ",
+          "note": "فعل علمي يعني زيادة سرعة الجسم بمعدّل منتظم مع الزمن.",
+          "arMatch": "تُكسبها تسارعاً"
+        },
+        {
+          "en": "them",
+          "ar": "إياها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَيم",
+          "note": ""
+        },
+        {
+          "en": "at",
+          "ar": "بمعدّل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أت",
+          "note": ""
+        },
+        {
+          "en": "9.8 m/s squared",
+          "ar": "9.8 أمتار في الثانية المربّعة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ناين بوينت إيت ميتَرز بَر سَيكَند سكويرد",
+          "note": "ثابت تسارع الجاذبية الأرضية القياسي بالقرب من سطح الأرض.",
+          "arMatch": "9.8 أمتار في الثانية المربّعة"
+        }
+      ]
+    },
+    {
+      "en": "As soon as you jump, gravity is already pulling you back down.",
+      "ar": "بمجرّد أن تقفز، تبدأ الجاذبية فوراً بسحبك نحو الأسفل.",
+      "note": "«as soon as» تربط بين حدثين يقع ثانيهما فور الأول.",
+      "start": 63.76,
+      "end": 68.72,
+      "words": [
+        {
+          "en": "As soon as",
+          "ar": "بمجرّد أن",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أز سون أز",
+          "note": "أداة ربط زمنية تدلّ على حدوث الفعل التالي مباشرةً دون تأخير.",
+          "arMatch": "بمجرّد أن"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "jump",
+          "ar": "تقفز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَمب",
+          "note": ""
+        },
+        {
+          "en": "gravity",
+          "ar": "الجاذبية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گراڤِتي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "already",
+          "ar": "فوراً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أولرَيدي",
+          "note": ""
+        },
+        {
+          "en": "pulling",
+          "ar": "تسحب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بولِنگ",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "إياك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "back down",
+          "ar": "نحو الأسفل",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "باك داون",
+          "note": "عبارة ظرفية تشير إلى العودة هبوطاً نحو نقطة البداية."
+        }
+      ]
+    },
+    {
+      "en": "Using what we know about gravity,",
+      "ar": "باستخدام ما نعرفه عن الجاذبية،",
+      "note": "",
+      "start": 68.72,
+      "end": 70.56,
+      "words": [
+        {
+          "en": "Using",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزِنگ",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "know",
+          "ar": "نعرفه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نو",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "gravity",
+          "ar": "الجاذبية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گراڤِتي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "we can derive a fairly simple equation that models hang time.",
+      "ar": "يمكننا اشتقاق معادلة بسيطة نسبياً تُنمذج زمن التحليق.",
+      "note": "«derive» مصطلح رياضي يعني استنتاج معادلة من مبادئ سابقة.",
+      "start": 70.56,
+      "end": 75.2,
+      "words": [
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "derive",
+          "ar": "اشتقاق",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "دِرايڤ",
+          "note": "فعل علمي ورياضي يعني استنتاج علاقة أو معادلة من قوانين أساسية.",
+          "arMatch": "اشتقاق"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "fairly",
+          "ar": "نسبياً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فيرلي",
+          "note": "ظرف درجة يعني إلى حدّ ما أو بصورة معقولة.",
+          "arMatch": "نسبياً"
+        },
+        {
+          "en": "simple",
+          "ar": "بسيطة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِمبَل",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "معادلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكويجَن",
+          "note": "علاقة رياضية تساوي بين طرفين لحساب قيمة مجهولة.",
+          "arMatch": "معادلة"
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "models",
+          "ar": "تُنمذج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودَلز",
+          "note": ""
+        },
+        {
+          "en": "hang time",
+          "ar": "زمن التحليق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هانگ تايم",
+          "note": "المدّة الزمنية التي يبقى فيها الجسم مرتفعاً في الهواء."
+        }
+      ]
+    },
+    {
+      "en": "This equation states that the height of a falling object",
+      "ar": "تنصّ هذه المعادلة على أنّ ارتفاع جسم ساقط",
+      "note": "",
+      "start": 75.2,
+      "end": 78.56,
+      "words": [
+        {
+          "en": "This",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكويجَن",
+          "note": ""
+        },
+        {
+          "en": "states",
+          "ar": "تنصّ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستَيتس",
+          "note": "فعل رسمي يعني يذكر بوضوح أو يقرّر قاعدةً أو حقيقةً علمية.",
+          "arMatch": "تنصّ"
+        },
+        {
+          "en": "that",
+          "ar": "على أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذات",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "height",
+          "ar": "ارتفاع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايت",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "خاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "falling",
+          "ar": "ساقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فولِنگ",
+          "note": ""
+        },
+        {
+          "en": "object",
+          "ar": "جسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "above a surface is equal to the object's initial height",
+      "ar": "فوق سطحٍ ما يساوي الارتفاع الابتدائي للجسم",
+      "note": "",
+      "start": 78.56,
+      "end": 82.08,
+      "words": [
+        {
+          "en": "above",
+          "ar": "فوق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "surface",
+          "ar": "سطح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَرفِس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "equal to",
+          "ar": "يساوي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إيكوَل تو",
+          "note": "عبارة رياضية تعبّر عن التساوي التام بين قيمتين.",
+          "arMatch": "يساوي"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "object's",
+          "ar": "للجسم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوبجِكتس",
+          "note": ""
+        },
+        {
+          "en": "initial height",
+          "ar": "الارتفاع الابتدائي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنِشَل هايت",
+          "note": "مصطلح فيزيائي يشير إلى ارتفاع الجسم عند لحظة بداية الحركة.",
+          "arMatch": "الارتفاع الابتدائي"
+        }
+      ]
+    },
+    {
+      "en": "from the surface, plus its initial velocity",
+      "ar": "عن السطح، مضافاً إليه سرعته الابتدائية",
+      "note": "",
+      "start": 82.08,
+      "end": 85.44,
+      "words": [
+        {
+          "en": "from",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "surface",
+          "ar": "السطح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَرفِس",
+          "note": ""
+        },
+        {
+          "en": "plus",
+          "ar": "مضافاً إليه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَس",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "خاصته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "initial velocity",
+          "ar": "سرعته الابتدائية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِنِشَل ڤِلوسِتي",
+          "note": "السرعة التي ينطلق بها الجسم في اللحظة الأولى من القفز.",
+          "arMatch": "سرعته الابتدائية"
+        }
+      ]
+    },
+    {
+      "en": "multiplied by how many seconds it's been in the air,",
+      "ar": "مضروبةً في عدد الثواني التي قضاها في الهواء،",
+      "note": "",
+      "start": 85.44,
+      "end": 88.56,
+      "words": [
+        {
+          "en": "multiplied by",
+          "ar": "مضروبةً في",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مَلتِبلايد باي",
+          "note": "عبارة رياضية تدلّ على عملية الضرب بين مقدارين.",
+          "arMatch": "مضروبةً في"
+        },
+        {
+          "en": "how many",
+          "ar": "عدد",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاو مَيني",
+          "note": "عبارة استفهامية أو وصفية تُستخدم للإشارة إلى الكمّية المعدودة."
+        },
+        {
+          "en": "seconds",
+          "ar": "الثواني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيكَندز",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "been",
+          "ar": "قضاها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِن",
+          "note": ""
+        },
+        {
+          "en": "in the air",
+          "ar": "في الهواء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذي إير",
+          "note": "الفترة التي يظلّ فيها الجسم معلّقاً دون ملامسة الأرض."
+        }
+      ]
+    },
+    {
+      "en": "plus half of the gravitational acceleration",
+      "ar": "مضافاً إليها نصف تسارع الجاذبية",
+      "note": "",
+      "start": 88.56,
+      "end": 92,
+      "words": [
+        {
+          "en": "plus",
+          "ar": "مضافاً إليها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَس",
+          "note": ""
+        },
+        {
+          "en": "half",
+          "ar": "نصف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاف",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "gravitational acceleration",
+          "ar": "تسارع الجاذبية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گراڤِتَيشَنَل أكسَيلَرَيشَن",
+          "note": "معدّل تغيّر سرعة الجسم الساقط تحت تأثير جاذبية الكوكب.",
+          "arMatch": "تسارع الجاذبية"
+        }
+      ]
+    },
+    {
+      "en": "multiplied by the square of the number of seconds spent in the air.",
+      "ar": "مضروباً في مربّع عدد الثواني المقضية في الهواء.",
+      "note": "«the square of» تعني التربيع الرياضي أي ضرب العدد في نفسه.",
+      "start": 92,
+      "end": 96.88,
+      "words": [
+        {
+          "en": "multiplied by",
+          "ar": "مضروباً في",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَلتِبلايد باي",
+          "note": "عبارة رياضية تعبّر عن عملية الضرب."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "square",
+          "ar": "مربّع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سكوير",
+          "note": "في الرياضيات، حاصل ضرب العدد في نفسه.",
+          "arMatch": "مربّع"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "number",
+          "ar": "عدد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَمبَر",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "seconds",
+          "ar": "الثواني",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيكَندز",
+          "note": ""
+        },
+        {
+          "en": "spent",
+          "ar": "المقضية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبَينت",
+          "note": ""
+        },
+        {
+          "en": "in the air",
+          "ar": "في الهواء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذي إير",
+          "note": "المدّة التي يقضيها الجسم محلقاً فوق السطح."
+        }
+      ]
+    },
+    {
+      "en": "Now we can use this equation to model MJ's free throw dunk.",
+      "ar": "الآن يمكننا استخدام هذه المعادلة لنمذجة كبسة «MJ» من الرمية الحرّة.",
+      "note": "",
+      "start": 96.88,
+      "end": 101.04,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكويجَن",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "نمذجة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودَل",
+          "note": ""
+        },
+        {
+          "en": "MJ's",
+          "ar": "إم جيه (مايكل جوردان)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيم جَيز",
+          "note": "صيغة الملكية للقب أسطورة كرة السلة الأمريكي مايكل جوردان (Michael Jordan)، وتشير هنا إلى قفزته الشهيرة."
+        },
+        {
+          "en": "free throw dunk",
+          "ar": "كبسة الرمية الحرّة",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فري ثرو دَنگك",
+          "note": "قفزة مايكل جوردان الأسطورية في مسابقة الكبس عام 1988.",
+          "arMatch": "كبسة «MJ» من الرمية الحرّة"
+        }
+      ]
+    },
+    {
+      "en": "Say MJ starts, as one does, at 0 m off the ground",
+      "ar": "لنفترض أنّ «MJ» يبدأ، كالمعتاد، من ارتفاع 0 متر عن الأرض",
+      "note": "«Say» في بداية الجملة تعني «لنفترض» لتقديم مثال افتراضي.",
+      "start": 101.04,
+      "end": 105.28,
+      "words": [
+        {
+          "en": "Say",
+          "ar": "لنفترض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَي",
+          "note": ""
+        },
+        {
+          "en": "MJ",
+          "ar": "إم جيه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيم جَي",
+          "note": "اللقب الشهير لأسطورة كرة السلة الأمريكي مايكل جوردان، أحد أعظم لاعبي دوري NBA في التاريخ."
+        },
+        {
+          "en": "starts",
+          "ar": "يبدأ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستارتس",
+          "note": ""
+        },
+        {
+          "en": "as one does",
+          "ar": "كالمعتاد",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "أز وَن دَز",
+          "note": "عبارة طريفة ومهذّبة تعني «كما يفعل الجميع بطبيعة الحال».",
+          "arMatch": "كالمعتاد"
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أت",
+          "note": ""
+        },
+        {
+          "en": "0 m",
+          "ar": "0 متر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "زيرو ميتَرز",
+          "note": "نقطة البداية على سطح الأرض تماماً قبل الانطلاق."
+        },
+        {
+          "en": "off the ground",
+          "ar": "عن الأرض",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوف ذَ گراوند",
+          "note": "عبارة تصف المسافة الرأسية فوق سطح الأرض."
+        }
+      ]
+    },
+    {
+      "en": "and jumps with an initial vertical velocity of 4.51 m/s.",
+      "ar": "ويقفز بسرعة رأسية ابتدائية تبلغ 4.51 أمتار في الثانية.",
+      "note": "",
+      "start": 105.28,
+      "end": 111.36,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "jumps",
+          "ar": "يقفز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَمبس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "initial",
+          "ar": "ابتدائية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنِشَل",
+          "note": ""
+        },
+        {
+          "en": "vertical velocity",
+          "ar": "سرعة رأسية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "ڤَرتِكَل ڤِلوسِتي",
+          "note": "مركّبة السرعة المتّجهة عمودياً إلى الأعلى عند القفز.",
+          "arMatch": "سرعة رأسية"
+        },
+        {
+          "en": "of",
+          "ar": "تبلغ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "4.51 m/s",
+          "ar": "4.51 أمتار في الثانية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فور بوينت فايڤ وَن ميتَرز بَر سَيكَند",
+          "note": "السرعة الرأسية المقدّرة لانطلاق جوردان في قفزته الشهيرة."
+        }
+      ]
+    },
+    {
+      "en": "Let's see what happens if we model this equation on a coordinate grid.",
+      "ar": "دعنا نرى ما يحدث إذا مثّلنا هذه المعادلة على شبكة إحداثيات.",
+      "note": "",
+      "start": 111.36,
+      "end": 115.44,
+      "words": [
+        {
+          "en": "Let's",
+          "ar": "دعنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَيتس",
+          "note": ""
+        },
+        {
+          "en": "see",
+          "ar": "نرى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سي",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "happens",
+          "ar": "يحدث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هابَنز",
+          "note": ""
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "model",
+          "ar": "مثّلنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مودَل",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "equation",
+          "ar": "المعادلة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكويجَن",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "coordinate grid",
+          "ar": "شبكة إحداثيات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كوؤردِنِت گرِد",
+          "note": "مستوى بياني مقسّم إلى محورين أفقي ورأسي لتمثيل الدوالّ.",
+          "arMatch": "شبكة إحداثيات"
+        }
+      ]
+    },
+    {
+      "en": "Since the formula is quadratic, the relationship between height",
+      "ar": "بما أنّ الصيغة تربيعية، فإنّ العلاقة بين الارتفاع",
+      "note": "«Since» هنا تعني «بما أنّ» لبيان السبب العلمي.",
+      "start": 115.44,
+      "end": 119.04,
+      "words": [
+        {
+          "en": "Since",
+          "ar": "بما أنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "formula",
+          "ar": "الصيغة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فورميولَ",
+          "note": "قانون أو تعبير رياضي يربط بين المتغيّرات والرموز.",
+          "arMatch": "الصيغة"
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "quadratic",
+          "ar": "تربيعية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كوادراتِك",
+          "note": "صفة رياضية لمعادلة يكون أعلى أسّ للمتغيّر فيها هو 2.",
+          "arMatch": "تربيعية"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "relationship",
+          "ar": "العلاقة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلَيشَنشِب",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "height",
+          "ar": "الارتفاع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and time spent in the air has the shape of a parabola.",
+      "ar": "والزمن المقضي في الهواء تأخذ شكل قطع مكافئ.",
+      "note": "",
+      "start": 119.04,
+      "end": 123.2,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "time",
+          "ar": "الزمن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايم",
+          "note": ""
+        },
+        {
+          "en": "spent",
+          "ar": "المقضي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبَينت",
+          "note": ""
+        },
+        {
+          "en": "in the air",
+          "ar": "في الهواء",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِن ذي إير",
+          "note": "المدّة الزمنية التي يظلّ فيها الجسم محلقاً."
+        },
+        {
+          "en": "has",
+          "ar": "تأخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "shape",
+          "ar": "شكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شَيب",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "parabola",
+          "ar": "قطع مكافئ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "بَرابولَ",
+          "note": "منحنى رياضي متماثل على شكل قوس يمثّل المعادلات التربيعية.",
+          "arMatch": "قطع مكافئ"
+        }
+      ]
+    },
+    {
+      "en": "So what does it tell us about MJ's dunk?",
+      "ar": "إذاً ماذا يخبرنا هذا عن كبسة «MJ»؟",
+      "note": "",
+      "start": 123.2,
+      "end": 125.76,
+      "words": [
+        {
+          "en": "So",
+          "ar": "إذاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ماذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "does",
+          "ar": "فعل مساعد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "tell",
+          "ar": "يخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيل",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        },
+        {
+          "en": "about",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَباوت",
+          "note": ""
+        },
+        {
+          "en": "MJ's",
+          "ar": "إم جيه (مايكل جوردان)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيم جَيز",
+          "note": "صيغة الملكية للقب أسطورة كرة السلة الأمريكي مايكل جوردان (Michael Jordan)، وتشير هنا إلى قفزته الشهيرة."
+        },
+        {
+          "en": "dunk",
+          "ar": "كبسة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَنگك",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Well, the parabola's vertex shows us",
+      "ar": "حسناً، يُرينا رأس القطع المكافئ",
+      "note": "«vertex» هي أعلى أو أدنى نقطة في منحنى القطع المكافئ.",
+      "start": 125.76,
+      "end": 128.24,
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِيل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "parabola's",
+          "ar": "القطع المكافئ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَرابولَز",
+          "note": ""
+        },
+        {
+          "en": "vertex",
+          "ar": "رأس",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤَرتَيكس",
+          "note": "النقطة القصوى في القطع المكافئ حيث يبلغ الجسم أعلى ارتفاع.",
+          "arMatch": "رأس"
+        },
+        {
+          "en": "shows",
+          "ar": "يُرينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "شوز",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "his maximum height off the ground at 1.038 m,",
+      "ar": "أقصى ارتفاع وصل إليه عن الأرض عند 1.038 متر،",
+      "note": "",
+      "start": 128.24,
+      "end": 133.6,
+      "words": [
+        {
+          "en": "his",
+          "ar": "خاصته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِز",
+          "note": ""
+        },
+        {
+          "en": "maximum",
+          "ar": "أقصى",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ماكسِمَم",
+          "note": "صفة تعني الحدّ الأعلى أو القيمة القصوى الممكنة.",
+          "arMatch": "أقصى"
+        },
+        {
+          "en": "height",
+          "ar": "ارتفاع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هايت",
+          "note": ""
+        },
+        {
+          "en": "off the ground",
+          "ar": "عن الأرض",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوف ذَ گراوند",
+          "note": "المسافة العمودية بين الجسم وسطح الأرض."
+        },
+        {
+          "en": "at",
+          "ar": "عند",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أت",
+          "note": ""
+        },
+        {
+          "en": "1.038 m",
+          "ar": "1.038 متر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وَن بوينت زيرو ثري إيت ميتَرز",
+          "note": "أقصى ارتفاع عمودي بلغه جوردان في تلك القفزة."
+        }
+      ]
+    },
+    {
+      "en": "and the x-intercepts tell us when he took off",
+      "ar": "وتُخبرنا نقاط التقاطع مع المحور السيني متى انطلق",
+      "note": "",
+      "start": 133.6,
+      "end": 136.72,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "x-intercepts",
+          "ar": "نقاط التقاطع مع المحور السيني",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إيكس إِنتَرسَيبس",
+          "note": "النقاط التي يتقاطع فيها المنحنى البياني مع المحور الأفقي «x».",
+          "arMatch": "نقاط التقاطع مع المحور السيني"
+        },
+        {
+          "en": "tell",
+          "ar": "تُخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيل",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "متى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "took off",
+          "ar": "انطلق",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "توك أوف",
+          "note": "الماضي من «take off»، ويعني القفز ومغادرة الأرض.",
+          "arMatch": "انطلق"
+        }
+      ]
+    },
+    {
+      "en": "and when he landed, with the difference being the hang time.",
+      "ar": "ومتى هبط، ليكون الفرق بينهما هو زمن التحليق.",
+      "note": "«with + noun + -ing» أسلوب موجز لإضافة نتيجة مرافقة.",
+      "start": 136.72,
+      "end": 142.24,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "when",
+          "ar": "متى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِن",
+          "note": ""
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "landed",
+          "ar": "هبط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لاندِد",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "difference",
+          "ar": "الفرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنس",
+          "note": ""
+        },
+        {
+          "en": "being",
+          "ar": "ليكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بيِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "hang time",
+          "ar": "زمن التحليق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هانگ تايم",
+          "note": "المدّة الزمنية الفاصلة بين لحظة الانطلاق ولحظة الهبوط."
+        }
+      ]
+    },
+    {
+      "en": "It looks like Earth's gravity makes it pretty hard",
+      "ar": "يبدو أنّ جاذبية الأرض تجعل من الصعب جدّاً",
+      "note": "",
+      "start": 142.24,
+      "end": 144.88,
+      "words": [
+        {
+          "en": "It looks like",
+          "ar": "يبدو أنّ",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إِت لوكس لايك",
+          "note": "عبارة تمهيدية شائعة لتقديم استنتاج واضح من المعطيات."
+        },
+        {
+          "en": "Earth's",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيرثس",
+          "note": ""
+        },
+        {
+          "en": "gravity",
+          "ar": "جاذبية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گراڤِتي",
+          "note": ""
+        },
+        {
+          "en": "makes",
+          "ar": "تجعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَيكس",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "pretty",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِتي",
+          "note": ""
+        },
+        {
+          "en": "hard",
+          "ar": "صعباً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هارد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "for even MJ to get some solid hang time.",
+      "ar": "حتى على «MJ» أن يحقّق زمن تحليق طويلاً.",
+      "note": "«solid» هنا بمعنى جيّد وملموس وليس «صلب».",
+      "start": 144.88,
+      "end": 148.08,
+      "words": [
+        {
+          "en": "for",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَن",
+          "note": ""
+        },
+        {
+          "en": "MJ",
+          "ar": "إم جيه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيم جَي",
+          "note": "اللقب الشهير لأسطورة كرة السلة الأمريكي مايكل جوردان، أحد أعظم لاعبي دوري NBA في التاريخ."
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "يحقّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گَيت",
+          "note": ""
+        },
+        {
+          "en": "some",
+          "ar": "بعض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَم",
+          "note": ""
+        },
+        {
+          "en": "solid",
+          "ar": "طويلاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سولِد",
+          "note": "صفة مجازية في الإنجليزية اليومية تعني جيّداً ومُعتبراً.",
+          "arMatch": "طويلاً"
+        },
+        {
+          "en": "hang time",
+          "ar": "زمن تحليق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هانگ تايم",
+          "note": "مدّة البقاء معلّقاً في الهواء أثناء القفز."
+        }
+      ]
+    },
+    {
+      "en": "But what if he were playing an away game somewhere else, somewhere far?",
+      "ar": "لكن ماذا لو كان يلعب مباراة خارج أرضه في مكان آخر، مكان بعيد؟",
+      "note": "«away game» مصطلح رياضي لمباراة خارج ملعب الفريق.",
+      "start": 148.08,
+      "end": 153.12,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "what if",
+          "ar": "ماذا لو",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وَت إِف",
+          "note": "صيغة افتراضية تُستخدم لطرح سيناريو تخيّلي."
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "were",
+          "ar": "كان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَر",
+          "note": ""
+        },
+        {
+          "en": "playing",
+          "ar": "يلعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَييِنگ",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "away game",
+          "ar": "مباراة خارج أرضه",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَوَي گَيم",
+          "note": "مصطلح رياضي لمباراة تُقام خارج ملعب الفريق المضيف.",
+          "arMatch": "مباراة خارج أرضه"
+        },
+        {
+          "en": "somewhere",
+          "ar": "في مكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَموَير",
+          "note": ""
+        },
+        {
+          "en": "else",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِلس",
+          "note": ""
+        },
+        {
+          "en": "somewhere",
+          "ar": "مكان",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَموَير",
+          "note": ""
+        },
+        {
+          "en": "far",
+          "ar": "بعيد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فار",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Well, the gravitational acceleration on our nearest planetary neighbor,",
+      "ar": "حسناً، إنّ تسارع الجاذبية على أقرب جارٍ كوكبي لنا،",
+      "note": "",
+      "start": 153.12,
+      "end": 157.44,
+      "words": [
+        {
+          "en": "Well",
+          "ar": "حسناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِيل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "gravitational acceleration",
+          "ar": "تسارع الجاذبية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "گراڤِتَيشَنَل أكسَيلَرَيشَن",
+          "note": "معدّل التسارع الناتج عن قوّة جذب الكوكب للأجسام."
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "our",
+          "ar": "خاصتنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "nearest",
+          "ar": "أقرب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نيرِست",
+          "note": ""
+        },
+        {
+          "en": "planetary neighbor",
+          "ar": "جارٍ كوكبي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "بلانِتَري نَيبَر",
+          "note": "تعبير علمي وصفي يشير إلى أقرب الكواكب إلى الأرض في المجموعة الشمسية.",
+          "arMatch": "جارٍ كوكبي"
+        }
+      ]
+    },
+    {
+      "en": "Venus, is 8.87 m/s squared, pretty similar to Earth's.",
+      "ar": "الزهرة، يبلغ 8.87 أمتار في الثانية المربّعة، وهو قريب جدّاً من جاذبية الأرض.",
+      "note": "",
+      "start": 157.44,
+      "end": 163.68,
+      "words": [
+        {
+          "en": "Venus",
+          "ar": "الزهرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ڤينَس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يبلغ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "8.87 m/s squared",
+          "ar": "8.87 أمتار في الثانية المربّعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "إيت بوينت إيت سَيڤَن ميتَرز بَر سَيكَند سكويرد",
+          "note": "قيمة تسارع الجاذبية على سطح كوكب الزهرة."
+        },
+        {
+          "en": "pretty",
+          "ar": "جدّاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "برِتي",
+          "note": ""
+        },
+        {
+          "en": "similar to",
+          "ar": "قريب من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سِمِلَر تو",
+          "note": "عبارة مقارنة تدلّ على التشابه القريب بين شيئين.",
+          "arMatch": "قريب جدّاً من"
+        },
+        {
+          "en": "Earth's",
+          "ar": "جاذبية الأرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيرثس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "If Michael jumped here with the same force",
+      "ar": "لو قفز مايكل هنا بالقوّة نفسها",
+      "note": "",
+      "start": 163.68,
+      "end": 166.24,
+      "words": [
+        {
+          "en": "If",
+          "ar": "لو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "Michael",
+          "ar": "مايكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايكَل",
+          "note": ""
+        },
+        {
+          "en": "jumped",
+          "ar": "قفز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَمبت",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "same",
+          "ar": "نفسها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيم",
+          "note": ""
+        },
+        {
+          "en": "force",
+          "ar": "القوّة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فورس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "as he did back on Earth,",
+      "ar": "التي قفز بها على كوكب الأرض،",
+      "note": "",
+      "start": 166.24,
+      "end": 167.84,
+      "words": [
+        {
+          "en": "as",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أز",
+          "note": ""
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "did",
+          "ar": "فعل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِد",
+          "note": ""
+        },
+        {
+          "en": "back on Earth",
+          "ar": "على كوكب الأرض",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "باك أون إيرث",
+          "note": "عبارة تذكّر بالمقارنة مع الوضع المعتاد على كوكب الأرض."
+        }
+      ]
+    },
+    {
+      "en": "he would be able to get more than a meter off the ground,",
+      "ar": "لتمكّن من الارتفاع أكثر من متر واحد عن الأرض،",
+      "note": "«would be able to» صيغة شرطية للتعبير عن القدرة الافتراضية.",
+      "start": 167.84,
+      "end": 171.2,
+      "words": [
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "would be able to",
+          "ar": "لتمكّن من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وود بي إيبَل تو",
+          "note": "تركيب شرطي يعبر عن القدرة المحتملة في موقف افتراضي."
+        },
+        {
+          "en": "get",
+          "ar": "الارتفاع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گَيت",
+          "note": ""
+        },
+        {
+          "en": "more than",
+          "ar": "أكثر من",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مور ذان",
+          "note": "عبارة مقارنة تشير إلى تجاوز قيمة معيّنة."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "meter",
+          "ar": "متر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ميتَر",
+          "note": ""
+        },
+        {
+          "en": "off the ground",
+          "ar": "عن الأرض",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوف ذَ گراوند",
+          "note": "فوق سطح الأرض بمسافة رأسية."
+        }
+      ]
+    },
+    {
+      "en": "giving him a hang time of a little over 1 second.",
+      "ar": "ما يمنحه زمن تحليق يزيد قليلاً على ثانية واحدة.",
+      "note": "",
+      "start": 171.2,
+      "end": 174.29,
+      "words": [
+        {
+          "en": "giving",
+          "ar": "يمنح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گِڤِنگ",
+          "note": ""
+        },
+        {
+          "en": "him",
+          "ar": "إياه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "hang time",
+          "ar": "زمن تحليق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هانگ تايم",
+          "note": "مدّة البقاء في الهواء أثناء القفز."
+        },
+        {
+          "en": "of",
+          "ar": "قدره",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "a little over",
+          "ar": "يزيد قليلاً على",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَ لِتَل أوڤَر",
+          "note": "عبارة تقديرية تعني أكثر بقليل من الرقم المذكور.",
+          "arMatch": "يزيد قليلاً على"
+        },
+        {
+          "en": "1 second",
+          "ar": "ثانية واحدة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "وَن سَيكَند",
+          "note": "مدّة زمنية تساوي ثانية واحدة."
+        }
+      ]
+    },
+    {
+      "en": "The competition on Jupiter, with its gravitational pull",
+      "ar": "أمّا المنافسة على كوكب المشتري، بجاذبيته القوية",
+      "note": "",
+      "start": 175.76,
+      "end": 178.96,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "competition",
+          "ar": "المنافسة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كومبَتِشَن",
+          "note": "اسم يعني التنافس الرياضي أو المباراة بين المتسابقين.",
+          "arMatch": "المنافسة"
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "Jupiter",
+          "ar": "المشتري",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوبِتَر",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "خاصته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "gravitational pull",
+          "ar": "بجاذبيته القوية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "گراڤِتَيشَنَل بول",
+          "note": "قوّة السحب التي يفرضها الكوكب على الأجسام القريبة من سطحه.",
+          "arMatch": "بجاذبيته القوية"
+        }
+      ]
+    },
+    {
+      "en": "of 24.92 m/s squared, would be much less entertaining.",
+      "ar": "البالغة 24.92 متراً في الثانية المربّعة، فستكون أقلّ إمتاعاً بكثير.",
+      "note": "",
+      "start": 178.96,
+      "end": 184.8,
+      "words": [
+        {
+          "en": "of",
+          "ar": "البالغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "24.92 m/s squared",
+          "ar": "24.92 متراً في الثانية المربّعة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "توَينتي فور بوينت ناين تو ميتَرز بَر سَيكَند سكويرد",
+          "note": "قيمة تسارع الجاذبية الهائلة على كوكب المشتري."
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "much less",
+          "ar": "أقلّ بكثير",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مَتش لَيس",
+          "note": "عبارة مقارنة تُبرز التراجع الكبير في الدرجة أو الصفة."
+        },
+        {
+          "en": "entertaining",
+          "ar": "إمتاعاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتَرتَينِنگ",
+          "note": "صفة تعني مُسلّياً ومثيراً لاهتمام الجمهور.",
+          "arMatch": "إمتاعاً"
+        }
+      ]
+    },
+    {
+      "en": "Here, Michael wouldn't even get a half meter off the ground",
+      "ar": "هنا، لن يتمكّن مايكل حتى من الارتفاع نصف متر عن الأرض",
+      "note": "",
+      "start": 184.8,
+      "end": 188.72,
+      "words": [
+        {
+          "en": "Here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "Michael",
+          "ar": "مايكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايكَل",
+          "note": ""
+        },
+        {
+          "en": "wouldn't",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وودَنت",
+          "note": ""
+        },
+        {
+          "en": "even",
+          "ar": "حتى",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيڤَن",
+          "note": ""
+        },
+        {
+          "en": "get",
+          "ar": "يرتفع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گَيت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "half meter",
+          "ar": "نصف متر",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هاف ميتَر",
+          "note": "مسافة رأسية تساوي 50 سنتيمتراً فقط."
+        },
+        {
+          "en": "off the ground",
+          "ar": "عن الأرض",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أوف ذَ گراوند",
+          "note": "فوق سطح الأرض."
+        }
+      ]
+    },
+    {
+      "en": "and would remain airborne a mere 0.41 seconds.",
+      "ar": "وسيبقى محلقاً في الهواء لمجرّد 0.41 ثانية فقط.",
+      "note": "«a mere» تُستخدم للتقليل وإبراز ضآلة الرقم المذكور.",
+      "start": 188.72,
+      "end": 193.12,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "remain airborne",
+          "ar": "يبقى محلقاً في الهواء",
+          "kind": "phrase",
+          "hard": true,
+          "arMatch": "يبقى محلقاً في الهواء",
+          "phonetic": "رِمَين أَيربورن",
+          "note": "تعبير فصيح يصف استمرار الجسم مرتفعاً عن سطح الأرض دون ملامستها."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "mere",
+          "ar": "لمجرّد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مير",
+          "note": "صفة تُستخدم قبل الأرقام لتأكيد ضآلتها أو قِصرها.",
+          "arMatch": "لمجرّد"
+        },
+        {
+          "en": "0.41 seconds",
+          "ar": "0.41 ثانية",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "زيرو بوينت فور وَن سَيكَندز",
+          "note": "أقلّ من نصف ثانية، وهو زمن تحليق قصير للغاية."
+        }
+      ]
+    },
+    {
+      "en": "But a game on the moon would be quite spectacular.",
+      "ar": "لكنّ مباراة على سطح القمر ستكون مذهلة بحقّ.",
+      "note": "",
+      "start": 193.12,
+      "end": 196.56,
+      "words": [
+        {
+          "en": "But",
+          "ar": "لكنّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "game",
+          "ar": "مباراة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گَيم",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "moon",
+          "ar": "القمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مون",
+          "note": ""
+        },
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "quite",
+          "ar": "بحقّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كوايت",
+          "note": ""
+        },
+        {
+          "en": "spectacular",
+          "ar": "مذهلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سبَيكتاكيولَر",
+          "note": "صفة قوية تعني مبهراً ورائعاً بصورة استثنائية.",
+          "arMatch": "مذهلة"
+        }
+      ]
+    },
+    {
+      "en": "MJ could take off from behind half court, jumping over 6 m high,",
+      "ar": "سيستطيع «MJ» الانطلاق من خلف منتصف الملعب، قافزاً بارتفاع يتجاوز 6 أمتار،",
+      "note": "«half court» تعني خطّ منتصف ملعب كرة السلّة.",
+      "start": 196.56,
+      "end": 202.32,
+      "words": [
+        {
+          "en": "MJ",
+          "ar": "إم جيه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيم جَي",
+          "note": "اللقب الشهير لأسطورة كرة السلة الأمريكي مايكل جوردان، أحد أعظم لاعبي دوري NBA في التاريخ."
+        },
+        {
+          "en": "could",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        },
+        {
+          "en": "take off",
+          "ar": "الانطلاق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "تَيك أوف",
+          "note": "فعل مركّب يعني القفز ومغادرة الأرض بقوّة."
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "behind",
+          "ar": "خلف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِهايند",
+          "note": ""
+        },
+        {
+          "en": "half court",
+          "ar": "منتصف الملعب",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "هاف كورت",
+          "note": "مصطلح في كرة السلّة يشير إلى الخطّ الفاصل في وسط الملعب.",
+          "arMatch": "منتصف الملعب"
+        },
+        {
+          "en": "jumping",
+          "ar": "قافزاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جَمبِنگ",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "يتجاوز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "6 m",
+          "ar": "6 أمتار",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "سِكس ميتَرز",
+          "note": "ارتفاع هائل يعادل نحو ضعف ارتفاع طوق كرة السلّة."
+        },
+        {
+          "en": "high",
+          "ar": "ارتفاعاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هاي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and his hang time of over 5 and 1/2 seconds",
+      "ar": "وسيكون زمن تحليقه الذي يتجاوز 5 ثوانٍ ونصف",
+      "note": "",
+      "start": 202.32,
+      "end": 205.76,
+      "words": [
+        {
+          "en": "and",
+          "ar": "أداة عطف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أند",
+          "note": ""
+        },
+        {
+          "en": "his",
+          "ar": "خاصته",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هِز",
+          "note": ""
+        },
+        {
+          "en": "hang time",
+          "ar": "زمن تحليق",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هانگ تايم",
+          "note": "المدّة الزمنية التي يقضيها اللاعب معلّقاً في الهواء."
+        },
+        {
+          "en": "of",
+          "ar": "البالغ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "over",
+          "ar": "يتجاوز",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أوڤَر",
+          "note": ""
+        },
+        {
+          "en": "5 and 1/2 seconds",
+          "ar": "5 ثوانٍ ونصف",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فايڤ أند أَ هاف سَيكَندز",
+          "note": "زمن تحليق مذهل يبلغ أكثر من خمسة أضعاف الحدّ البشري على الأرض."
+        }
+      ]
+    },
+    {
+      "en": "would be long enough for anyone to believe he can fly.",
+      "ar": "طويلاً بما يكفي ليصدّق أيّ شخص أنّه يستطيع الطيران.",
+      "note": "خاتمة تعيد ربط الدرس باقتباس جوردان في البداية.",
+      "start": 205.76,
+      "end": 210,
+      "words": [
+        {
+          "en": "would",
+          "ar": "سوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وود",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "long enough",
+          "ar": "طويلاً بما يكفي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "لونگ إِنَف",
+          "note": "عبارة تصف كفاية المدّة الزمنية لتحقيق نتيجة معيّنة."
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "anyone",
+          "ar": "أيّ شخص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنيوَن",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "believe",
+          "ar": "يصدّق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِليڤ",
+          "note": ""
+        },
+        {
+          "en": "he",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يستطيع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كان",
+          "note": ""
+        },
+        {
+          "en": "fly",
+          "ar": "الطيران",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فلاي",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

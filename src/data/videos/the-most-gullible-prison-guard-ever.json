@@ -54,50 +54,114 @@
   ],
   "lines": [
     {
-      "start": 0.53,
-      "end": 12.89,
+      "start": 8.17,
+      "end": 13.21,
       "en": "Hey man, you gotta let me out of here.",
       "ar": "يا رجل، يجب أن تُخرجني من هنا.",
-      "note": "gotta = got to (تُنطق: غاتا)",
+      "note": "gotta = got to (تُنطق: گاتا)",
       "words": [
+        {
+          "en": "let me out",
+          "ar": "تُخرجني",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني تُخرجني من مكان مغلق أو تُطلق سراحي."
+        },
         {
           "en": "gotta",
           "ar": "يجب أن",
           "hard": false,
-          "kind": "slang"
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة got to بمعنى يجب أن."
+        },
+        {
+          "en": "Hey",
+          "ar": "يا",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "man",
           "ar": "رجل",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "تُستخدم في العامية للنداء الودي بمعنى يا صاح أو يا رجل."
         },
         {
-          "en": "let",
-          "ar": "يدع / يسمح",
-          "kind": "word",
-          "hard": false
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 13.69,
-      "end": 14.25,
+      "start": 13.21,
+      "end": 14.63,
       "en": "Oh, okay.",
       "ar": "آه، حسنًا.",
       "note": "",
-      "words": []
+      "words": [
+        {
+          "en": "Oh",
+          "ar": "آه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "okay",
+          "ar": "حسنًا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
     },
     {
-      "start": 34.94,
-      "end": 39.78,
+      "start": 34.8,
+      "end": 39.65,
       "en": "You tricked me. I can honestly say I wasn't trying to trick you.",
       "ar": "لقد خدعتني. أستطيع القول بصدق إنني لم أكن أحاول خداعك.",
       "note": "",
       "words": [
         {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "tricked",
-          "ar": "خدعتني",
+          "ar": "خدعتَ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (إياي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "أستطيع",
           "hard": false,
           "kind": "word"
         },
@@ -108,102 +172,255 @@
           "kind": "word"
         },
         {
-          "en": "trick",
-          "ar": "خداعك",
+          "en": "say",
+          "ar": "القول",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "say",
-          "ar": "لنفترض",
+          "en": "wasn't",
+          "ar": "لم أكن",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار was not."
         },
         {
           "en": "trying",
-          "ar": "يحاول",
-          "kind": "word",
-          "hard": false
+          "ar": "أحاول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "trick",
+          "ar": "أخدع",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 42.12,
-      "end": 42.82,
+      "start": 41.87,
+      "end": 43.41,
       "en": "You weren't?",
       "ar": "ألم تكن كذلك؟",
       "note": "",
-      "words": []
+      "words": [
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "weren't",
+          "ar": "لم تكن",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار were not."
+        }
+      ]
     },
     {
-      "start": 43.3,
-      "end": 46.54,
+      "start": 43.41,
+      "end": 47.45,
       "en": "All I said was you gotta let me out of here, there's no trick.",
       "ar": "كل ما قلته هو أنك يجب أن تُخرجني من هنا، لا توجد خدعة.",
-      "note": "gotta = got to (تُنطق: غاتا)",
+      "note": "gotta = got to (تُنطق: گاتا)",
       "words": [
+        {
+          "en": "let me out",
+          "ar": "تُخرجني",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني تُخرجني من هنا أو تُطلق سراحي."
+        },
         {
           "en": "gotta",
           "ar": "يجب أن",
           "hard": false,
-          "kind": "slang"
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة got to بمعنى يجب أن."
+        },
+        {
+          "en": "All",
+          "ar": "كل",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "said",
+          "ar": "قلته",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there's",
+          "ar": "يوجد",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار there is؛ ومع no تعني لا توجد."
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "trick",
           "ar": "خدعة",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "All",
-          "ar": "كل / جميع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "said",
-          "ar": "قال",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "let",
-          "ar": "يدع / يسمح",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 47.7,
-      "end": 49.5,
+      "start": 47.45,
+      "end": 49.48,
       "en": "So, so I do have to let you out of here?",
       "ar": "إذًا، يجب عليّ فعلًا أن أُخرجك من هنا؟",
       "note": "",
       "words": [
         {
-          "en": "let",
-          "ar": "يدع / يسمح",
+          "en": "have to",
+          "ar": "يجب أن",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "عبارة إلزامية تعني يجب عليّ أو ينبغي لي."
+        },
+        {
+          "en": "let you out",
+          "ar": "أُخرجك",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني أُخرجك من المكان أو أُطلق سراحك."
+        },
+        {
+          "en": "So",
+          "ar": "إذًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "فعلًا",
+          "hard": false,
+          "kind": "word",
+          "note": "تُستخدم هنا قبل have to للتأكيد بمعنى حقًا أو فعلًا."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 49.5,
-      "end": 52.94,
+      "start": 49.48,
+      "end": 52.85,
       "en": "Uh, yes? Okay.",
       "ar": "آه، نعم؟ حسنًا.",
       "note": "",
-      "words": []
+      "words": [
+        {
+          "en": "Uh",
+          "ar": "آه",
+          "hard": false,
+          "kind": "word",
+          "note": "صوت تردد عفوي في الكلام للتفكير قبل الإجابة."
+        },
+        {
+          "en": "yes",
+          "ar": "نعم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Okay",
+          "ar": "حسنًا",
+          "hard": false,
+          "kind": "word"
+        }
+      ]
     },
     {
-      "start": 70.64,
-      "end": 73.12,
+      "start": 70.37,
+      "end": 72.81,
       "en": "Orders to let him go, I don't know why he's in here in the first place, I don't know.",
       "ar": "الأوامر تقول أن أطلق سراحه، ولا أعرف لماذا هو هنا أصلًا، لا أعرف.",
       "note": "",
       "words": [
+        {
+          "en": "in the first place",
+          "ar": "أصلًا",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "أصلًا",
+          "note": "تعبير يعني من الأساس أو في المقام الأول."
+        },
+        {
+          "en": "let him go",
+          "ar": "أطلق سراحه",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تعني يُطلق سراحه أو يدعه يذهب."
+        },
+        {
+          "en": "in here",
+          "ar": "هنا بالداخل",
+          "hard": false,
+          "kind": "word",
+          "note": "تشير إلى الوجود داخل مكان مغلق كالزنزانة."
+        },
         {
           "en": "Orders",
           "ar": "الأوامر",
@@ -211,35 +428,48 @@
           "kind": "word"
         },
         {
-          "en": "let him go",
-          "ar": "أطلق سراحه",
+          "en": "to",
+          "ar": "أن",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "in the first place",
-          "ar": "أصلًا",
-          "hard": true,
-          "kind": "slang",
-          "arMatch": "أصلًا"
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "let",
-          "ar": "يدع / يسمح",
+          "en": "don't",
+          "ar": "لا",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار do not."
         },
         {
           "en": "know",
-          "ar": "يعرف",
+          "ar": "أعرف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "why",
+          "ar": "لماذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "he's",
+          "ar": "هو",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار he is."
         }
       ]
     },
     {
-      "start": 86.22,
-      "end": 89.18,
+      "start": 72.81,
+      "end": 88.32,
       "en": "What, you really got me in trouble. Sorry.",
       "ar": "ماذا؟ لقد أوقعتني في مشكلة حقًا. آسف.",
       "note": "",
@@ -248,44 +478,96 @@
           "en": "got me in trouble",
           "ar": "أوقعتني في مشكلة",
           "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني أوقعتني في ورطة أو مأزق."
+        },
+        {
+          "en": "What",
+          "ar": "ماذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
           "kind": "word"
         },
         {
           "en": "really",
-          "ar": "فعلًا",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "got",
-          "ar": "حصل على / فهم",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "trouble",
-          "ar": "مشكلة / متاعب",
-          "kind": "word",
-          "hard": false
+          "ar": "حقًا",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "Sorry",
           "ar": "آسف",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 89.52,
-      "end": 93.28,
+      "start": 89.29,
+      "end": 94.75,
       "en": "Yeah, you must think I'm stupid. Well, I'm not stupid, I'm smart. So, you know.",
       "ar": "نعم، لا بد أنك تظنني غبيًا. أنا لست غبيًا، أنا ذكي. حسنًا، كما تعلم.",
       "note": "",
       "words": [
         {
+          "en": "you know",
+          "ar": "كما تعلم",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة حوارية شائعة تعني كما تعلم أو كما ترى."
+        },
+        {
+          "en": "Yeah",
+          "ar": "نعم",
+          "hard": false,
+          "kind": "slang",
+          "note": "صيغة غير رسمية لكلمة yes."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "must",
+          "ar": "لا بد أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "think",
+          "ar": "تظن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار I am."
+        },
+        {
           "en": "stupid",
           "ar": "غبي",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Well",
+          "ar": "حسنًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "not",
+          "ar": "لست",
           "hard": false,
           "kind": "word"
         },
@@ -296,22 +578,16 @@
           "kind": "word"
         },
         {
-          "en": "think",
-          "ar": "يفكّر",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "know",
-          "ar": "يعرف",
-          "kind": "word",
-          "hard": false
+          "en": "So",
+          "ar": "إذًا",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 94.26,
-      "end": 96.68,
+      "start": 94.75,
+      "end": 96.73,
       "en": "You know how you can prove that you're really smart?",
       "ar": "هل تعرف كيف تثبت أنك ذكي حقًا؟",
       "note": "",
@@ -321,124 +597,259 @@
           "ar": "تثبت",
           "hard": true,
           "kind": "word",
-          "arMatch": "تثبت"
+          "arMatch": "تثبت",
+          "note": "يُثبت بالدليل أو الفعل."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "know",
+          "ar": "تعرف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "how",
+          "ar": "كيف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنك",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are."
+        },
+        {
+          "en": "really",
+          "ar": "حقًا",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "smart",
           "ar": "ذكي",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "know",
-          "ar": "يعرف",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "really",
-          "ar": "فعلًا",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 97.08,
-      "end": 100.24,
+      "start": 96.73,
+      "end": 100.33,
       "en": "Oh, yeah, let me guess. You want me to let you out of here again?",
       "ar": "آه، نعم، دعني أخمّن. تريدني أن أُخرجك من هنا مرة أخرى؟",
       "note": "",
       "words": [
         {
-          "en": "guess",
-          "ar": "أخمّن",
+          "en": "let me guess",
+          "ar": "دعني أخمّن",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير ساخر يُقال عندما تتوقع ما سيقوله الطرف الآخر."
+        },
+        {
+          "en": "let you out",
+          "ar": "أُخرجك",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني أُخرجك من المكان أو أُطلق سراحك."
+        },
+        {
+          "en": "Oh",
+          "ar": "آه",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "let",
-          "ar": "يدع / يسمح",
-          "kind": "word",
-          "hard": false
+          "en": "yeah",
+          "ar": "نعم",
+          "hard": false,
+          "kind": "slang",
+          "note": "صيغة غير رسمية لكلمة yes."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "want",
-          "ar": "يريد",
-          "kind": "word",
-          "hard": false
+          "ar": "تريد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (مني)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "again",
           "ar": "مرة أخرى",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 100.62,
-      "end": 104.66,
+      "start": 100.33,
+      "end": 104.67,
       "en": "Well. You know what, you think you can trick me into letting you out again?",
       "ar": "حسنًا. أتعلم ماذا، هل تظن أنك تستطيع خداعي لأُخرجك مرة أخرى؟",
       "note": "",
       "words": [
         {
-          "en": "trick",
-          "ar": "خداعي",
+          "en": "You know what",
+          "ar": "أتعلم ماذا",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير تمهيدي يُستخدم للفت الانتباه قبل قول شيء مهم."
+        },
+        {
+          "en": "trick me into",
+          "ar": "تخدعني حتى",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني تخدع شخصًا وتدفعه لفعل شيء لا يريده."
+        },
+        {
+          "en": "letting you out",
+          "ar": "إخراجك",
+          "hard": false,
+          "kind": "word",
+          "note": "من العبارة الفعلية let out بمعنى يُخرج شخصًا من مكان."
+        },
+        {
+          "en": "Well",
+          "ar": "حسنًا",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "know",
-          "ar": "يعرف",
-          "kind": "word",
-          "hard": false
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "think",
-          "ar": "يفكّر",
-          "kind": "word",
-          "hard": false
+          "ar": "تظن",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "letting",
-          "ar": "السماح / ترك",
-          "kind": "word",
-          "hard": false
+          "en": "can",
+          "ar": "تستطيع",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "again",
           "ar": "مرة أخرى",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 105.1,
-      "end": 108.24,
+      "start": 104.67,
+      "end": 109.29,
       "en": "Well, you can't. Because this is my choice.",
       "ar": "لا، لا تستطيع. لأن هذا خياري أنا.",
       "note": "",
       "words": [
         {
-          "en": "choice",
-          "ar": "خياري",
+          "en": "Well",
+          "ar": "لا / حسنًا",
           "hard": false,
           "kind": "word"
         },
         {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can't",
+          "ar": "لا تستطيع",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار cannot."
+        },
+        {
           "en": "Because",
           "ar": "لأن",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "my",
+          "ar": "ي (الخاص بي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "choice",
+          "ar": "خياري",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 111.66,
-      "end": 113.64,
+      "start": 111.58,
+      "end": 113.63,
       "en": "Get the heck out of here. All right. All right.",
       "ar": "اخرج من هنا بحق السماء. حسنًا. حسنًا.",
       "note": "",
@@ -448,25 +859,21 @@
           "ar": "اخرج من هنا بحق السماء",
           "hard": true,
           "kind": "slang",
-          "arMatch": "اخرج من هنا بحق السماء"
+          "arMatch": "اخرج من هنا بحق السماء",
+          "note": "تعبير عامي مهذب بدلًا من hell يعني اخرج من هنا فورًا."
         },
         {
-          "en": "All",
-          "ar": "كل / جميع",
+          "en": "All right",
+          "ar": "حسنًا",
+          "hard": false,
           "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "right",
-          "ar": "أيمن / صحيح",
-          "kind": "word",
-          "hard": false
+          "note": "تعبير شائع يعني حسنًا أو موافق."
         }
       ]
     },
     {
-      "start": 115.28,
-      "end": 116.16,
+      "start": 115.21,
+      "end": 116.78,
       "en": "Reverse psychology.",
       "ar": "علم النفس العكسي.",
       "note": "",
@@ -476,13 +883,14 @@
           "ar": "علم النفس العكسي",
           "hard": true,
           "kind": "word",
-          "arMatch": "علم النفس العكسي"
+          "arMatch": "علم النفس العكسي",
+          "note": "أسلوب إقناع تدعو فيه شخصًا لعكس ما تريده ليفعل ما تريده فعلًا."
         }
       ]
     },
     {
-      "start": 124.93,
-      "end": 129.51,
+      "start": 116.78,
+      "end": 130.56,
       "en": "I am sorry about that, guys. That was me guys, my bad, my bad.",
       "ar": "أنا آسف على ذلك يا شباب. كان هذا أنا، غلطتي أنا.",
       "note": "",
@@ -492,106 +900,226 @@
           "ar": "غلطتي",
           "hard": true,
           "kind": "slang",
-          "arMatch": "غلطتي"
+          "arMatch": "غلطتي",
+          "note": "تعبير عامي شائع للاعتذار يعني هذه غلطتي أو الحق عليّ."
+        },
+        {
+          "en": "my bad",
+          "ar": "غلطتي",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير عامي شائع للاعتذار يعني هذه غلطتي أو الحق عليّ."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "am",
+          "ar": "أكون",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "sorry",
           "ar": "آسف",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "about",
-          "ar": "حول / عن",
-          "kind": "word",
-          "hard": false
+          "ar": "على",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "ذلك",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "guys",
-          "ar": "شباب / رفاق",
-          "kind": "word",
-          "hard": false
+          "ar": "يا شباب",
+          "hard": false,
+          "kind": "slang",
+          "note": "تُستخدم للنداء الودي لمجموعة من الأشخاص."
+        },
+        {
+          "en": "was",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 138.32,
-      "end": 144.88,
+      "start": 130.56,
+      "end": 144.59,
       "en": "Ha, ha, real nice. Now they say they're gonna dock my pay, and if I let you out of here again, I'm gonna be severely punished.",
       "ar": "ها ها، رائع جدًا. الآن يقولون إنهم سيخصمون من راتبي، وإذا أخرجتك من هنا مرة أخرى فسأُعاقَب بشدة.",
-      "note": "gonna = going to (تُنطق: غونا)",
+      "note": "gonna = going to (تُنطق: گونا)",
       "words": [
-        {
-          "en": "real nice",
-          "ar": "رائع جدًا",
-          "hard": false,
-          "kind": "slang"
-        },
         {
           "en": "dock my pay",
           "ar": "يخصم من راتبي",
           "hard": true,
           "kind": "slang",
-          "arMatch": "سيخصمون من راتبي"
+          "arMatch": "سيخصمون من راتبي",
+          "note": "تعبير يعني يقتطع جزءًا من الراتب كعقوبة."
         },
         {
           "en": "severely",
           "ar": "بشدة",
           "hard": true,
           "kind": "word",
-          "arMatch": "بشدة"
+          "arMatch": "بشدة",
+          "note": "ظرف يعني بشدة أو بصرامة."
+        },
+        {
+          "en": "real nice",
+          "ar": "رائع جدًا",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير ساخر يُقال عند الانزعاج من تصرف ما."
+        },
+        {
+          "en": "let you out",
+          "ar": "أخرجتك",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني أُخرجك من المكان أو أُطلق سراحك."
+        },
+        {
+          "en": "Ha",
+          "ar": "ها",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they",
+          "ar": "هم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "say",
+          "ar": "يقولون",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they're",
+          "ar": "إنهم",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار they are."
+        },
+        {
+          "en": "gonna",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة going to للدلالة على المستقبل."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "again",
+          "ar": "مرة أخرى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار I am."
+        },
+        {
+          "en": "be",
+          "ar": "أكون",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "punished",
           "ar": "أُعاقَب",
           "hard": false,
           "kind": "word"
-        },
-        {
-          "en": "real",
-          "ar": "حقيقي",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "nice",
-          "ar": "لطيف / جميل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "say",
-          "ar": "لنفترض",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "gonna",
-          "ar": "سوف (عامية)",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "let",
-          "ar": "يدع / يسمح",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "again",
-          "ar": "مرة أخرى",
-          "kind": "word",
-          "hard": false
         }
       ]
     },
     {
-      "start": 145.52,
+      "start": 146.98,
       "end": 151.52,
       "en": "I'm actually surprised they haven't already thrown you in here with me.",
       "ar": "في الواقع أنا مندهش أنهم لم يرموك هنا معي بالفعل.",
       "note": "",
       "words": [
+        {
+          "en": "in here",
+          "ar": "هنا بالداخل",
+          "hard": false,
+          "kind": "word",
+          "note": "تشير إلى داخل الزنزانة أو المكان المغلق."
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار I am."
+        },
+        {
+          "en": "actually",
+          "ar": "في الواقع",
+          "hard": false,
+          "kind": "word"
+        },
         {
           "en": "surprised",
           "ar": "مندهش",
@@ -599,32 +1127,84 @@
           "kind": "word"
         },
         {
-          "en": "thrown",
-          "ar": "رمى",
+          "en": "they",
+          "ar": "هم",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "actually",
-          "ar": "فعلًا",
+          "en": "haven't",
+          "ar": "لم",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار have not."
         },
         {
           "en": "already",
           "ar": "بالفعل",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "thrown",
+          "ar": "يرموا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "ك (إياك)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ي (معي)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 151.84,
-      "end": 155.64,
+      "start": 151.52,
+      "end": 156.25,
       "en": "No, prison is for bad guys. You're, you're a bad guy, and I'm a good guy.",
       "ar": "لا، السجن للأشرار. أنت شرير وأنا رجل طيب.",
       "note": "",
       "words": [
+        {
+          "en": "bad guys",
+          "ar": "الأشرار",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تعني الأشرار أو المجرمين."
+        },
+        {
+          "en": "bad guy",
+          "ar": "شرير",
+          "hard": false,
+          "kind": "word",
+          "note": "المفرد من bad guys ويعني شخصًا سيئًا أو مجرمًا."
+        },
+        {
+          "en": "good guy",
+          "ar": "رجل طيب",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تعني شخصًا صالحًا أو طيب القلب."
+        },
+        {
+          "en": "No",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        },
         {
           "en": "prison",
           "ar": "السجن",
@@ -632,46 +1212,49 @@
           "kind": "word"
         },
         {
-          "en": "bad guys",
-          "ar": "الأشرار",
+          "en": "is",
+          "ar": "هو",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "good guy",
-          "ar": "رجل طيب",
+          "en": "for",
+          "ar": "لأجل (مخصص ل)",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "bad",
-          "ar": "سيئ",
+          "en": "You're",
+          "ar": "أنت",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار you are."
         },
         {
-          "en": "guys",
-          "ar": "شباب / رفاق",
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "أداة تنكير تسبق الاسم المفرد المعدود."
         },
         {
-          "en": "guy",
-          "ar": "شخص / رجل",
-          "kind": "word",
-          "hard": false
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "good",
-          "ar": "جيد",
+          "en": "I'm",
+          "ar": "أنا",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار I am."
         }
       ]
     },
     {
-      "start": 156.54,
-      "end": 160.1,
+      "start": 156.25,
+      "end": 161.23,
       "en": "Yeah, but you can see how, from my perspective, I'm a good guy.",
       "ar": "نعم، لكن يمكنك أن ترى كيف أنني، من وجهة نظري، رجل طيب.",
       "note": "",
@@ -681,31 +1264,83 @@
           "ar": "وجهة نظري",
           "hard": true,
           "kind": "word",
-          "arMatch": "وجهة نظري"
+          "arMatch": "وجهة نظري",
+          "note": "تعني منظور أو وجهة نظر."
+        },
+        {
+          "en": "good guy",
+          "ar": "رجل طيب",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة تعني شخصًا صالحًا أو على حق."
+        },
+        {
+          "en": "Yeah",
+          "ar": "نعم",
+          "hard": false,
+          "kind": "slang",
+          "note": "صيغة غير رسمية لكلمة yes."
+        },
+        {
+          "en": "but",
+          "ar": "لكن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "can",
+          "ar": "تستطيع",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "see",
-          "ar": "يرى",
-          "kind": "word",
-          "hard": false
+          "ar": "ترى",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "good",
-          "ar": "جيد",
-          "kind": "word",
-          "hard": false
+          "en": "how",
+          "ar": "كيف",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "guy",
-          "ar": "شخص / رجل",
+          "en": "from",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "my",
+          "ar": "ي (الخاص بي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I'm",
+          "ar": "أنني",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار I am."
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 161.38,
-      "end": 163.32,
+      "start": 161.23,
+      "end": 163.53,
       "en": "Wait, you're a good guy? Oh my god.",
       "ar": "مهلًا، أنت رجل طيب؟ يا إلهي.",
       "note": "",
@@ -714,44 +1349,73 @@
           "en": "good guy",
           "ar": "رجل طيب",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "عبارة تعني شخصًا صالحًا أو طيبًا."
+        },
+        {
+          "en": "Oh my god",
+          "ar": "يا إلهي",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير تعجب شائع يُقال عند الدهشة أو الصدمة."
         },
         {
           "en": "Wait",
-          "ar": "ينتظر",
-          "kind": "word",
-          "hard": false
+          "ar": "مهلًا",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "good",
-          "ar": "جيد",
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار you are."
         },
         {
-          "en": "guy",
-          "ar": "شخص / رجل",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "god",
-          "ar": "يا إلهي / الله",
-          "kind": "word",
-          "hard": false
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 168.81,
-      "end": 172.65,
+      "start": 163.53,
+      "end": 172.62,
       "en": "Okay. It doesn't seem like you understand what your job is.",
       "ar": "حسنًا. لا يبدو أنك تفهم ما هي وظيفتك.",
       "note": "",
       "words": [
         {
-          "en": "seem",
-          "ar": "يبدو",
+          "en": "seem like",
+          "ar": "يبدو أن",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تعني يبدو وكأن أو يظهر أن."
+        },
+        {
+          "en": "Okay",
+          "ar": "حسنًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "It",
+          "ar": "هو (ضمير غير عاقل)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "doesn't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار does not."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
           "hard": false,
           "kind": "word"
         },
@@ -762,178 +1426,332 @@
           "kind": "word"
         },
         {
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "your",
+          "ar": "ك (الخاص بك)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "job",
           "ar": "وظيفتك",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "like",
-          "ar": "مثل / يحب",
-          "kind": "word",
-          "hard": false
+          "en": "is",
+          "ar": "هي",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 175.19,
-      "end": 177.99,
+      "start": 174.64,
+      "end": 178.38,
       "en": "Oh, okay. I see what you're doing.",
       "ar": "آه، حسنًا. أرى ما تفعله.",
       "note": "",
       "words": [
         {
+          "en": "Oh",
+          "ar": "آه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "okay",
+          "ar": "حسنًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "see",
-          "ar": "يرى",
+          "ar": "أرى / أفهم",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار you are."
         },
         {
           "en": "doing",
-          "ar": "يفعل / الفعل",
-          "kind": "word",
-          "hard": false
+          "ar": "تفعله",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 178.43,
-      "end": 182.11,
+      "start": 178.38,
+      "end": 182.46,
       "en": "You're trying to, you're trying to manipulate me with reverse psychology. Well, it's not gonna work.",
       "ar": "أنت تحاول التلاعب بي بعلم النفس العكسي. حسنًا، هذا لن ينجح.",
-      "note": "gonna = going to (تُنطق: غونا)",
+      "note": "gonna = going to (تُنطق: گونا)",
       "words": [
         {
           "en": "manipulate",
           "ar": "التلاعب بي",
           "hard": true,
           "kind": "word",
-          "arMatch": "التلاعب بي"
+          "arMatch": "التلاعب بي",
+          "note": "يتلاعب بشخص نفسيًا لتحقيق مصلحته."
         },
         {
           "en": "reverse psychology",
           "ar": "علم النفس العكسي",
           "hard": true,
           "kind": "word",
-          "arMatch": "علم النفس العكسي"
+          "arMatch": "علم النفس العكسي",
+          "note": "أسلوب إقناع يعتمد على دفع الشخص لفعل عكس ما يُطلب منه."
+        },
+        {
+          "en": "You're",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار you are."
         },
         {
           "en": "trying",
-          "ar": "يحاول",
+          "ar": "تحاول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (بي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Well",
+          "ar": "حسنًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it's",
+          "ar": "هذا",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار it is."
+        },
+        {
+          "en": "not",
+          "ar": "لن",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "gonna",
-          "ar": "سوف (عامية)",
-          "kind": "word",
-          "hard": false
+          "ar": "سوف",
+          "hard": false,
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة going to."
         },
         {
           "en": "work",
           "ar": "ينجح",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "تأتي هنا بمعنى ينجح أو يُجدي نفعًا."
         }
       ]
     },
     {
-      "start": 185.95,
-      "end": 188.25,
+      "start": 186.78,
+      "end": 188.39,
       "en": "It's not even worth going out there again.",
       "ar": "ليس من المجدي حتى أن أخرج إلى هناك مرة أخرى.",
       "note": "",
       "words": [
         {
-          "en": "worth",
-          "ar": "المجدي",
+          "en": "going out",
+          "ar": "الخروج",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة فعلية تعني الخروج إلى الخارج."
+        },
+        {
+          "en": "It's",
+          "ar": "إنه",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار it is."
+        },
+        {
+          "en": "not",
+          "ar": "ليس",
           "hard": false,
           "kind": "word"
         },
         {
           "en": "even",
           "ar": "حتى",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "going",
-          "ar": "ذاهب / سوف",
-          "kind": "word",
-          "hard": false
+          "en": "worth",
+          "ar": "مجديًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "there",
+          "ar": "هناك",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "again",
           "ar": "مرة أخرى",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 188.57,
-      "end": 195.03,
+      "start": 188.39,
+      "end": 195.91,
       "en": "Look, they're just gonna get me and bring me back in here, just like they always do.",
       "ar": "انظر، سيمسكون بي ويعيدونني إلى هنا، تمامًا كما يفعلون دائمًا.",
-      "note": "gonna = going to (تُنطق: غونا)",
+      "note": "gonna = going to (تُنطق: گونا)",
       "words": [
         {
           "en": "bring me back",
           "ar": "يعيدونني",
           "hard": false,
-          "kind": "word"
+          "kind": "word",
+          "note": "عبارة فعلية تعني يُرجعونني إلى المكان نفسه."
+        },
+        {
+          "en": "in here",
+          "ar": "إلى هنا",
+          "hard": false,
+          "kind": "word",
+          "note": "تشير إلى داخل المكان المغلق أو السجن."
+        },
+        {
+          "en": "just like",
+          "ar": "تمامًا كما",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير للمقارنة يعني تمامًا مثل أو كما."
         },
         {
           "en": "Look",
-          "ar": "ينظر / يبدو",
+          "ar": "انظر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "they're",
+          "ar": "هم",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار they are."
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "gonna",
-          "ar": "سوف (عامية)",
-          "kind": "word",
-          "hard": false
+          "ar": "سوف",
+          "hard": false,
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة going to."
         },
         {
           "en": "get",
-          "ar": "يحصل على / يصبح",
+          "ar": "يمسكون",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "تأتي هنا بمعنى يقبضون على أو يمسكون."
         },
         {
-          "en": "bring",
-          "ar": "يجلب",
-          "kind": "word",
-          "hard": false
+          "en": "me",
+          "ar": "بي (إياي)",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "back",
-          "ar": "للخلف / مجدداً",
-          "kind": "word",
-          "hard": false
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "like",
-          "ar": "مثل / يحب",
-          "kind": "word",
-          "hard": false
+          "en": "they",
+          "ar": "هم",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "always",
           "ar": "دائمًا",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "do",
+          "ar": "يفعلون",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 198.05,
-      "end": 203.19,
+      "start": 197.66,
+      "end": 202.12,
       "en": "Unless. What? No, I'm, forget it.",
       "ar": "إلا إذا... ماذا؟ لا، أنا... انسَ الأمر.",
       "note": "",
       "words": [
+        {
+          "en": "forget it",
+          "ar": "انسَ الأمر",
+          "hard": false,
+          "kind": "slang",
+          "note": "عبارة شائعة تعني دعك من الأمر أو انسَ الموضوع."
+        },
         {
           "en": "Unless",
           "ar": "إلا إذا",
@@ -941,22 +1759,29 @@
           "kind": "word"
         },
         {
-          "en": "forget it",
-          "ar": "انسَ الأمر",
+          "en": "What",
+          "ar": "ماذا",
           "hard": false,
-          "kind": "slang"
+          "kind": "word"
         },
         {
-          "en": "forget",
-          "ar": "ينسى",
+          "en": "No",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار I am."
         }
       ]
     },
     {
-      "start": 203.25,
-      "end": 205.87,
+      "start": 202.12,
+      "end": 206.74,
       "en": "I don't want to take advantage of you anymore. Look, hey, listen.",
       "ar": "لا أريد استغلالك بعد الآن. اسمع، يا هذا، انتبه.",
       "note": "",
@@ -966,59 +1791,106 @@
           "ar": "استغلالك",
           "hard": true,
           "kind": "word",
-          "arMatch": "استغلالك"
+          "arMatch": "استغلالك",
+          "note": "عبارة تعني استغلال شخص أو الاستفادة منه بطريقة غير عادلة."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "don't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار do not."
         },
         {
           "en": "want",
-          "ar": "يريد",
-          "kind": "word",
-          "hard": false
+          "ar": "أريد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "ك (إياك)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "anymore",
           "ar": "بعد الآن",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "Look",
-          "ar": "ينظر / يبدو",
-          "kind": "word",
-          "hard": false
+          "ar": "اسمع",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hey",
+          "ar": "يا هذا",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "listen",
-          "ar": "يستمع",
-          "kind": "word",
-          "hard": false
+          "ar": "انتبه",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 206.95,
-      "end": 208.63,
+      "start": 206.74,
+      "end": 208.81,
       "en": "I'm not gonna fall for it.",
       "ar": "لن أنخدع بذلك.",
-      "note": "gonna = going to (تُنطق: غونا)",
+      "note": "gonna = going to (تُنطق: گونا)",
       "words": [
         {
           "en": "fall for it",
           "ar": "أنخدع بذلك",
           "hard": true,
           "kind": "slang",
-          "arMatch": "أنخدع بذلك"
+          "arMatch": "أنخدع بذلك",
+          "note": "عبارة اصطلاحية تعني يقع في الفخ أو ينخدع بالحيلة."
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار I am."
+        },
+        {
+          "en": "not",
+          "ar": "لن",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "gonna",
-          "ar": "سوف (عامية)",
-          "kind": "word",
-          "hard": false
+          "ar": "سوف",
+          "hard": false,
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة going to."
         }
       ]
     },
     {
-      "start": 208.95,
-      "end": 212.25,
+      "start": 208.81,
+      "end": 213.04,
       "en": "Whatever it is, you may as well just tell me.",
       "ar": "مهما كان الأمر، من الأفضل أن تخبرني فحسب.",
       "note": "",
@@ -1028,35 +1900,167 @@
           "ar": "من الأفضل أن",
           "hard": true,
           "kind": "slang",
-          "arMatch": "من الأفضل أن"
+          "arMatch": "من الأفضل أن",
+          "note": "تعبير يعني لا مانع من فعل ذلك أو من الأفضل أن."
         },
         {
           "en": "Whatever",
-          "ar": "مهما كان",
-          "kind": "word",
-          "hard": false
+          "ar": "مهما",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "هو",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "is",
+          "ar": "كان",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "فحسب",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "tell",
-          "ar": "يخبر",
-          "kind": "word",
-          "hard": false
+          "ar": "تخبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (إياي)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 213.55,
-      "end": 221.97,
+      "start": 213.04,
+      "end": 221.72,
       "en": "I was just gonna say that, like, if you were to help me. Uh-huh. Get past the guards. All the way out.",
       "ar": "كنت سأقول فقط إنه إذا ساعدتني... أها... في تجاوز الحراس... حتى الخارج تمامًا.",
-      "note": "gonna = going to (تُنطق: غونا)",
+      "note": "gonna = going to (تُنطق: گونا)",
       "words": [
         {
           "en": "Get past",
           "ar": "تجاوز",
           "hard": true,
           "kind": "word",
-          "arMatch": "تجاوز"
+          "arMatch": "تجاوز",
+          "note": "عبارة فعلية تعني يتخطى أو يمر عبر حاجز أو حراس."
+        },
+        {
+          "en": "All the way",
+          "ar": "حتى ... تمامًا",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير يعني طوال الطريق أو حتى النهاية تمامًا."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "just",
+          "ar": "فقط",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "gonna",
+          "ar": "سوف",
+          "hard": false,
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة going to."
+        },
+        {
+          "en": "say",
+          "ar": "أقول",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "that",
+          "ar": "إن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "like",
+          "ar": "يعني",
+          "hard": false,
+          "kind": "slang",
+          "note": "كلمة حشو شائعة في الكلام العفوي دون معنى حرفي."
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "were",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "help",
+          "ar": "تساعد",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ني (إياي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Uh-huh",
+          "ar": "أها (نعم)",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير صوتي غير رسمي يعني نعم أو أستمع إليك."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "guards",
@@ -1065,67 +2069,68 @@
           "kind": "word"
         },
         {
-          "en": "gonna",
-          "ar": "سوف (عامية)",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "say",
-          "ar": "لنفترض",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "like",
-          "ar": "مثل / يحب",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "help",
-          "ar": "يساعد",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "All",
-          "ar": "كل / جميع",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "way",
-          "ar": "طريقة / طريق",
-          "kind": "word",
-          "hard": false
+          "en": "out",
+          "ar": "الخارج",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 222.41,
-      "end": 224.67,
+      "start": 221.72,
+      "end": 225.62,
       "en": "Okay. I really, no, I have to tell you.",
       "ar": "حسنًا. أنا فعلًا... لا، يجب أن أخبرك.",
       "note": "",
       "words": [
         {
+          "en": "have to",
+          "ar": "يجب أن",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة إلزامية تعني يجب أن أو مضطر إلى."
+        },
+        {
+          "en": "Okay",
+          "ar": "حسنًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "really",
           "ar": "فعلًا",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "tell",
-          "ar": "يخبر",
-          "kind": "word",
-          "hard": false
+          "ar": "أخبر",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "ك (إياك)",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 225.47,
-      "end": 228.59,
+      "start": 225.62,
+      "end": 229.33,
       "en": "You need to think about this long and hard.",
       "ar": "عليك أن تفكر في هذا طويلًا وبعمق.",
       "note": "",
@@ -1135,31 +2140,45 @@
           "ar": "طويلًا وبعمق",
           "hard": true,
           "kind": "slang",
-          "arMatch": "طويلًا وبعمق"
+          "arMatch": "طويلًا وبعمق",
+          "note": "تعبير يعني بتأنٍّ وتفكير عميق وطويل."
+        },
+        {
+          "en": "think about",
+          "ar": "تفكر في",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر بمعنى يتأمل أو يفكر في أمر ما."
+        },
+        {
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "need",
-          "ar": "يحتاج",
-          "kind": "word",
-          "hard": false
+          "ar": "عليك (تحتاج)",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "think",
-          "ar": "يفكّر",
-          "kind": "word",
-          "hard": false
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "about",
-          "ar": "حول / عن",
-          "kind": "word",
-          "hard": false
+          "en": "this",
+          "ar": "هذا",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 229.49,
-      "end": 234.17,
+      "start": 229.33,
+      "end": 234.0,
       "en": "Weigh your options and consider the ramifications of those options.",
       "ar": "قارن بين خياراتك وفكّر في عواقب تلك الخيارات.",
       "note": "",
@@ -1169,48 +2188,82 @@
           "ar": "قارن بين خياراتك",
           "hard": true,
           "kind": "word",
-          "arMatch": "قارن بين خياراتك"
+          "arMatch": "قارن بين خياراتك",
+          "note": "تعبير يعني وازِن بين الخيارات المتاحة قبل اتخاذ القرار."
         },
         {
           "en": "ramifications",
           "ar": "عواقب",
           "hard": true,
           "kind": "word",
-          "arMatch": "عواقب"
+          "arMatch": "عواقب",
+          "note": "كلمة رسمية تعني التداعيات أو العواقب المترتبة."
+        },
+        {
+          "en": "and",
+          "ar": "و",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "consider",
-          "ar": "يعتبر / يفكّر في",
-          "kind": "word",
-          "hard": false
+          "ar": "فكّر في",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "those",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "options",
+          "ar": "الخيارات",
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 234.45,
-      "end": 237.35,
+      "start": 234.0,
+      "end": 237.3,
       "en": "Like heck, I will. Let's go.",
-      "ar": "بالطبع سأفعل! هيا بنا.",
+      "ar": "لا وألف لا! هيا بنا.",
       "note": "",
       "words": [
         {
           "en": "Like heck, I will",
-          "ar": "بالطبع سأفعل",
+          "ar": "لا وألف لا",
           "hard": true,
           "kind": "slang",
-          "arMatch": "بالطبع سأفعل"
+          "arMatch": "لا وألف لا",
+          "note": "تعبير عامي قوي للرفض القاطع بمعنى مستحيل أو لن أفعل ذلك أبدًا."
         },
         {
-          "en": "heck",
-          "ar": "بحق السماء (تعجب خفيف)",
+          "en": "Let's go",
+          "ar": "هيا بنا",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "عبارة شائعة تعني هيا ننطلق أو لنذهب."
         }
       ]
     },
     {
-      "start": 237.97,
-      "end": 243.19,
+      "start": 237.8,
+      "end": 243.52,
       "en": "I'm busting you out of here! Don't yell, man. You might as well ring the alarm. Good idea, yeah.",
       "ar": "سأهرّبك من هنا! لا تصرخ يا رجل. من الأفضل أن تدقّ جرس الإنذار. فكرة جيدة، نعم.",
       "note": "",
@@ -1220,7 +2273,49 @@
           "ar": "سأهرّبك",
           "hard": true,
           "kind": "slang",
-          "arMatch": "سأهرّبك"
+          "arMatch": "سأهرّبك",
+          "note": "عبارة عامية تعني يُهرّب شخصًا من السجن أو يحتال لإخراجه."
+        },
+        {
+          "en": "might as well",
+          "ar": "من الأفضل أن",
+          "hard": true,
+          "kind": "slang",
+          "arMatch": "من الأفضل أن",
+          "note": "تعبير يعني من الأفضل أن أو قد يكون من الأنسب أن."
+        },
+        {
+          "en": "Good idea",
+          "ar": "فكرة جيدة",
+          "hard": false,
+          "kind": "word",
+          "note": "تعبير شائع يعني فكرة موفقة."
+        },
+        {
+          "en": "I'm",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار I am."
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Don't",
+          "ar": "لا",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار do not."
         },
         {
           "en": "yell",
@@ -1229,68 +2324,112 @@
           "kind": "word"
         },
         {
-          "en": "might as well",
-          "ar": "من الأفضل أن",
-          "hard": true,
-          "kind": "slang",
-          "arMatch": "من الأفضل أن"
-        },
-        {
-          "en": "alarm",
-          "ar": "الإنذار",
+          "en": "man",
+          "ar": "يا رجل",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "man",
-          "ar": "رجل",
-          "kind": "word",
-          "hard": false
+          "en": "You",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "ring",
-          "ar": "خاتم / يرنّ",
-          "kind": "word",
-          "hard": false
+          "ar": "تدقّ",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "Good",
-          "ar": "جيد",
-          "kind": "word",
-          "hard": false
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "idea",
-          "ar": "فكرة",
-          "kind": "word",
-          "hard": false
+          "en": "alarm",
+          "ar": "جرس الإنذار",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "yeah",
+          "ar": "نعم",
+          "hard": false,
+          "kind": "slang"
         }
       ]
     },
     {
-      "start": 245.93,
-      "end": 253.05,
+      "start": 247.01,
+      "end": 253.0,
       "en": "Oh, hi, Tom. Oh, boy. I did it again, didn't I?",
       "ar": "أوه، مرحبًا يا توم. يا إلهي. لقد فعلتها مرة أخرى، أليس كذلك؟",
       "note": "",
       "words": [
         {
-          "en": "boy",
-          "ar": "فتى / ولد",
+          "en": "Oh, boy",
+          "ar": "يا إلهي",
+          "hard": false,
+          "kind": "slang",
+          "note": "تعبير تعجب شائع يُقال عند الشعور بالإحباط أو التورط في مشكلة."
+        },
+        {
+          "en": "didn't I",
+          "ar": "أليس كذلك",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "سؤال ذيلي لتأكيد الكلام بمعنى أليس كذلك؟"
+        },
+        {
+          "en": "Oh",
+          "ar": "أوه",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "hi",
+          "ar": "مرحبًا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "Tom",
+          "ar": "توم",
+          "hard": false,
+          "kind": "word",
+          "note": "اسم علم (اسم الحارس الآخر)."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "did",
+          "ar": "فعلتُ",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "it",
+          "ar": "ها (ذلك)",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "again",
           "ar": "مرة أخرى",
-          "kind": "word",
-          "hard": false
+          "hard": false,
+          "kind": "word"
         }
       ]
     },
     {
-      "start": 254.81,
-      "end": 260.4,
+      "start": 257.55,
+      "end": 260.01,
       "en": "I was a prison guard. I wasn't allowed to talk to the prisoners. That was the thing.",
       "ar": "كنت حارس سجن. لم يكن مسموحًا لي بالتحدث مع السجناء. كانت تلك هي المشكلة.",
       "note": "",
@@ -1299,7 +2438,40 @@
           "en": "prison guard",
           "ar": "حارس سجن",
           "hard": false,
+          "kind": "word",
+          "note": "اسم مركب يعني حارس السجن."
+        },
+        {
+          "en": "talk to",
+          "ar": "أتحدث مع",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر بمعنى يتحدث مع شخص."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "hard": false,
           "kind": "word"
+        },
+        {
+          "en": "was",
+          "ar": "كنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "a",
+          "ar": "أداة نكرة",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "wasn't",
+          "ar": "لم أكن",
+          "hard": false,
+          "kind": "word",
+          "note": "اختصار was not."
         },
         {
           "en": "allowed",
@@ -1308,85 +2480,120 @@
           "kind": "word"
         },
         {
+          "en": "to",
+          "ar": "أن",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "hard": false,
+          "kind": "word"
+        },
+        {
           "en": "prisoners",
           "ar": "السجناء",
           "hard": false,
           "kind": "word"
         },
         {
-          "en": "prison",
-          "ar": "السجن",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "guard",
-          "ar": "حارس",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "talk",
-          "ar": "نتحدث",
-          "kind": "word",
-          "hard": false
+          "en": "That",
+          "ar": "تلك",
+          "hard": false,
+          "kind": "word"
         },
         {
           "en": "thing",
-          "ar": "شيء",
+          "ar": "المشكلة",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "تُستخدم هنا للإشارة إلى المشكلة أو الشرط الأساسي."
         }
       ]
     },
     {
-      "start": 260.44,
-      "end": 262.66,
+      "start": 260.01,
+      "end": 262.77,
       "en": "They said to me, if you talk to those prisoners, you're gonna get in trouble.",
       "ar": "قالوا لي: إذا تحدثت مع هؤلاء السجناء، فستقع في مشكلة.",
-      "note": "gonna = going to (تُنطق: غونا)",
+      "note": "gonna = going to (تُنطق: گونا)",
       "words": [
-        {
-          "en": "prisoners",
-          "ar": "السجناء",
-          "hard": false,
-          "kind": "word"
-        },
         {
           "en": "get in trouble",
           "ar": "تقع في مشكلة",
+          "hard": false,
+          "kind": "word",
+          "note": "عبارة شائعة تعني يقع في مأزق أو يتعرض للعقاب."
+        },
+        {
+          "en": "talk to",
+          "ar": "تتحدث مع",
+          "hard": false,
+          "kind": "word",
+          "note": "فعل وحرف جر بمعنى يتحدث مع شخص."
+        },
+        {
+          "en": "They",
+          "ar": "هم",
           "hard": false,
           "kind": "word"
         },
         {
           "en": "said",
-          "ar": "قال",
-          "kind": "word",
-          "hard": false
+          "ar": "قالوا",
+          "hard": false,
+          "kind": "word"
         },
         {
-          "en": "talk",
-          "ar": "نتحدث",
+          "en": "to",
+          "ar": "إلى",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "me",
+          "ar": "ي (لي)",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "if",
+          "ar": "إذا",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "those",
+          "ar": "هؤلاء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "prisoners",
+          "ar": "السجناء",
+          "hard": false,
+          "kind": "word"
+        },
+        {
+          "en": "you're",
+          "ar": "أنت",
+          "hard": false,
           "kind": "word",
-          "hard": false
+          "note": "اختصار you are."
         },
         {
           "en": "gonna",
-          "ar": "سوف (عامية)",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "get",
-          "ar": "يحصل على / يصبح",
-          "kind": "word",
-          "hard": false
-        },
-        {
-          "en": "trouble",
-          "ar": "مشكلة / متاعب",
-          "kind": "word",
-          "hard": false
+          "ar": "سوف",
+          "hard": false,
+          "kind": "slang",
+          "note": "اختصار عامي لعبارة going to."
         }
       ]
     }

@@ -6,7 +6,7 @@
   "title": "Stand By Me",
   "titleAr": "قف إلى جانبي",
   "artist": "Ben E. King",
-  "genre": "Soul",
+  "genre": "Soul & R&B",
   "credit": "Ben E. King",
   "license": "All rights reserved by the owner. Played with the official YouTube player; not hosted by this site.",
   "summaryAr": "واحدة من أشهر كلاسيكيات السول في العالم، بإيقاع بطيء ومخارج حروف واضحة جداً، مثالية لتعلّم تعبيرات المساندة والوفاء.",
@@ -26,7 +26,7 @@
     },
     {
       "en": "tumble and fall",
-      "ar": "يتدحرج ويسقط"
+      "ar": "يتهاوى ويسقط"
     },
     {
       "en": "shed a tear",
@@ -39,8 +39,8 @@
   ],
   "connected": [
     {
-      "en": "darling → darlin'",
-      "ar": "حذف صوت g في النهاية لأسلوب غنائي دافئ"
+      "en": "stand by me → stan' by me",
+      "ar": "تخفيف صوت d في stand قبل b في by عند الوصل السريع"
     },
     {
       "en": "won't you → woncha",
@@ -60,24 +60,32 @@
   ],
   "lines": [
     {
-      "start": 16.0,
-      "end": 24.0,
+      "start": 15.92,
+      "end": 23.71,
       "en": "When the night has come, and the land is dark",
       "ar": "عندما يحلّ الليل، وتُظلم الأرض",
+      "note": "تعبير the night has come أسلوب شاعري أنيق يعني «عندما يحلّ الليل».",
       "words": [
         {
-          "en": "land",
-          "ar": "الأرض",
+          "en": "has come",
+          "ar": "يحلّ / قد حلّ",
           "kind": "word",
-          "hard": true,
-          "arMatch": "الأرض"
+          "hard": false,
+          "note": "تعبير شاعري في المضارع التام يدل على حلول الليل وهدوئه."
         },
         {
-          "en": "dark",
-          "ar": "مظلم",
+          "en": "When",
+          "ar": "عندما",
           "kind": "word",
-          "hard": true,
-          "arMatch": "وتُظلم"
+          "hard": false,
+          "note": "أداة ربط زمنية تفتتح بها الأغنية المشهد الليلي."
+        },
+        {
+          "en": "the",
+          "ar": "ال التعريف",
+          "kind": "word",
+          "hard": false,
+          "note": "أداة التعريف في الإنجليزية وتقابل «ال» التعريف في العربية."
         },
         {
           "en": "night",
@@ -86,20 +94,51 @@
           "hard": false
         },
         {
-          "en": "come",
-          "ar": "تأتي",
+          "en": "and",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "land",
+          "ar": "الأرض",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "is",
+          "ar": "تكون / تصبح",
+          "kind": "word",
+          "hard": false,
+          "note": "فعل الكينونة للمفرد ويربط هنا بين «الأرض» وصفتها «مظلمة»."
+        },
+        {
+          "en": "dark",
+          "ar": "مظلمة",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 24.1,
-      "end": 31.9,
+      "start": 23.93,
+      "end": 31.67,
       "en": "And the moon is the only light we'll see",
       "ar": "ويكون القمر هو الضوء الوحيد الذي سنراه",
+      "note": "",
       "words": [
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال التعريف",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "moon",
           "ar": "القمر",
@@ -107,8 +146,14 @@
           "hard": false
         },
         {
+          "en": "is",
+          "ar": "يكون / هو",
+          "kind": "word",
+          "hard": false
+        },
+        {
           "en": "only",
-          "ar": "فقط / إلا",
+          "ar": "الوحيد",
           "kind": "word",
           "hard": false
         },
@@ -119,65 +164,97 @@
           "hard": false
         },
         {
+          "en": "we'll",
+          "ar": "سوف (نحن)",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار شائع لعبارة we will للتعبير عن المستقبل بسلاسة."
+        },
+        {
           "en": "see",
-          "ar": "ترى",
+          "ar": "نراه / نرى",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 32.0,
-      "end": 39.9,
+      "start": 31.89,
+      "end": 39.48,
       "en": "No, I won't be afraid, oh, I won't be afraid",
-      "ar": "لا، لن أكون خائفاً، آه لن أكون خائفاً",
+      "ar": "لا، لن أخاف، آه لن أكون خائفاً",
+      "note": "تُخفف won't be في الغناء بسلاسة كبيرة.",
       "words": [
         {
-          "en": "afraid",
-          "ar": "خائف",
+          "en": "won't be",
+          "ar": "لن أكون",
           "kind": "word",
-          "hard": true,
-          "arMatch": "لا، لن أكون خائفاً"
+          "hard": false,
+          "note": "اختصار will not be ويُخفف نطقه بسلاسة في الغناء للتعبير عن الثبات وعدم الخوف."
+        },
+        {
+          "en": "No",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "afraid",
+          "ar": "خائفاً",
+          "kind": "word",
+          "hard": false,
+          "note": "صفة تعني خائف، وتُستخدم دائماً بعد فعل الكينونة be."
+        },
+        {
+          "en": "oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false,
+          "note": "نداء عاطفي خفيف يُضفي دفئاً وإحساساً غنائياً على الجملة."
         }
-      ],
-      "note": "تُخفف won't be في الغناء بسلاسة كبيرة."
+      ]
     },
     {
-      "start": 40.0,
-      "end": 47.9,
+      "start": 39.7,
+      "end": 46.2,
       "en": "Just as long as you stand, stand by me",
-      "ar": "طالما أنك تقف وتُساندني إلى جانبي",
+      "ar": "طالما أنك تقف، تقف إلى جانبي",
+      "note": "stand by someone تعني الوقوف بجانبه ودعمه في الشدائد.",
       "words": [
         {
           "en": "as long as",
           "ar": "طالما أن",
           "kind": "word",
           "hard": true,
-          "arMatch": "طالما أنك"
+          "arMatch": "طالما أنك",
+          "note": "تركيب شرطي سلس يعني «طالما أن» ويُربط عادةً بنغمة واحدة متصلة."
         },
         {
           "en": "stand by me",
           "ar": "تقف إلى جانبي / تساندني",
           "kind": "slang",
           "hard": true,
-          "arMatch": "وتُساندني إلى جانبي"
-        }
-      ],
-      "note": "stand by someone تعني الوقوف بجانبه ودعمه في الشدائد."
-    },
-    {
-      "start": 48.0,
-      "end": 56.0,
-      "en": "So darlin', darlin', stand by me, oh, stand by me",
-      "ar": "لذا يا حبيبي، يا حبيبي، قف إلى جانبي، آه قف إلى جانبي",
-      "words": [
+          "arMatch": "تقف إلى جانبي",
+          "note": "فعل مركب شهير يعني المساندة والوفاء بالوقوف بجانب شخص في الشدائد."
+        },
         {
-          "en": "darlin'",
-          "ar": "حبيبي / عزيزي",
-          "kind": "slang",
-          "hard": true,
-          "arMatch": "لذا يا حبيبي"
+          "en": "Just",
+          "ar": "فقط / ما دمتَ",
+          "kind": "word",
+          "hard": false,
+          "note": "تأتي قبل as long as لتأكيد الشرط وإضفاء نبرة حميمية عليه."
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "stand",
@@ -185,48 +262,144 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": "حذف حرف g في آخر darling شائع جداً في الغناء والمحادثة."
+      ]
     },
     {
-      "start": 56.1,
-      "end": 64.1,
+      "start": 46.42,
+      "end": 55.51,
+      "en": "So darlin', darlin', stand by me, oh, stand by me",
+      "ar": "لذا يا حبيبي، يا حبيبي، قف إلى جانبي، آه قف إلى جانبي",
+      "note": "حذف حرف g في آخر darling شائع جداً في الغناء والمحادثة.",
+      "words": [
+        {
+          "en": "darlin'",
+          "ar": "حبيبي / عزيزي",
+          "kind": "slang",
+          "hard": true,
+          "arMatch": "لذا يا حبيبي",
+          "note": "صيغة غنائية ومحادثاتية لكلمة darling بحذف حرف g في آخرها."
+        },
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي / ساندني",
+          "kind": "slang",
+          "hard": false,
+          "note": "فعل مركب يعني المساندة والوقوف بجانب شخص تحبه في كل الظروف."
+        },
+        {
+          "en": "So",
+          "ar": "لذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 55.73,
+      "end": 64.2,
       "en": "Oh, stand, stand by me, stand by me",
       "ar": "آه قف، قف إلى جانبي، قف إلى جانبي",
+      "note": "",
       "words": [
         {
           "en": "stand by me",
           "ar": "قف إلى جانبي",
           "kind": "slang",
           "hard": true,
-          "arMatch": "آه قف، قف إلى جانبي"
+          "arMatch": "آه قف، قف إلى جانبي",
+          "note": "فعل مركب يعني الوقوف بجانب شخص ومساندته بوفاء."
+        },
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي / ساندني",
+          "kind": "slang",
+          "hard": false,
+          "note": "تكرار الفعل المركب للتأكيد العاطفي على طلب المساندة."
+        },
+        {
+          "en": "Oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stand",
+          "ar": "قف",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 64.2,
-      "end": 72.3,
+      "start": 64.42,
+      "end": 72.03,
       "en": "If the sky that we look upon should tumble and fall",
-      "ar": "وإن كانت السماء التي ننظر إليها ستتهاوى وتسقط",
+      "ar": "وإن تهاوت السماء التي ننظر إليها وسقطت",
+      "note": "look upon أسلوب أدبي شاعري بمعنى «ينظر إلى».",
       "words": [
         {
           "en": "look upon",
           "ar": "ننظر إليها",
           "kind": "word",
           "hard": true,
-          "arMatch": "ننظر إليها"
+          "arMatch": "ننظر إليها",
+          "note": "فعل مركب أدبي شاعري يعني «ينظر إلى» أو «يتأمل في»."
         },
         {
           "en": "tumble",
           "ar": "تتهاوى / تتدحرج",
           "kind": "word",
           "hard": true,
-          "arMatch": "ستتهاوى"
+          "arMatch": "تهاوت",
+          "note": "فعل تصويري يصف التهاوي والسقوط المتدحرج بعنف."
+        },
+        {
+          "en": "If",
+          "ar": "إن / إذا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال التعريف",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "sky",
           "ar": "السماء",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "note": "اسم موصول يربط كلمة «السماء» بعبارة «ننظر إليها»."
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "should",
+          "ar": "لو / قد (للفرضية)",
+          "kind": "word",
+          "hard": false,
+          "note": "تُستخدم بعد If بأسلوب أدبي لطرح احتمال بعيد أو شاعري."
+        },
+        {
+          "en": "and",
+          "ar": "و",
           "kind": "word",
           "hard": false
         },
@@ -236,21 +409,34 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": "look upon أسلوب أدبي شاعري بمعنى «ينظر إلى»."
+      ]
     },
     {
-      "start": 72.4,
-      "end": 80.5,
+      "start": 72.25,
+      "end": 80.01,
       "en": "Or the mountain should crumble to the sea",
-      "ar": "أو لو تفتّت الجبل وانهار نحو البحر",
+      "ar": "أو تفتّت الجبل وانهار في البحر",
+      "note": "crumble تُستخدم لوصف تفتّت الصخر أو الجدار أو حتى الأحلام.",
       "words": [
         {
           "en": "crumble",
           "ar": "يتفتت / ينهار",
           "kind": "word",
           "hard": true,
-          "arMatch": "تفتّت"
+          "arMatch": "تفتّت",
+          "note": "فعل معبّر يصف تفتّت الصخور أو الجبال وانهيارها تدريجياً."
+        },
+        {
+          "en": "Or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "the",
+          "ar": "ال التعريف",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "mountain",
@@ -259,48 +445,103 @@
           "hard": false
         },
         {
+          "en": "should",
+          "ar": "لو / قد (للفرضية)",
+          "kind": "word",
+          "hard": false,
+          "note": "تستكمل الصورة الشرطية الأدبية للبيت السابق بمعنى احتمال بعيد."
+        },
+        {
+          "en": "to",
+          "ar": "إلى / في",
+          "kind": "word",
+          "hard": false,
+          "note": "حرف جر يحدد اتجاه انهيار الجبل نحو البحر."
+        },
+        {
           "en": "sea",
           "ar": "البحر",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": "crumble تُستخدم لوصف تفتّت الصخر أو الجدار أو حتى الأحلام."
+      ]
     },
     {
-      "start": 80.6,
-      "end": 88.6,
+      "start": 80.23,
+      "end": 88.26,
       "en": "I won't cry, I won't cry, no, I won't shed a tear",
       "ar": "لن أبكي، لن أبكي، لا لن أذرف دمعة واحدة",
+      "note": "shed a tear تعبير كلاسيكي أنيق بمعنى «يذرف دمعة».",
       "words": [
         {
           "en": "shed a tear",
           "ar": "أذرف دمعة",
           "kind": "slang",
           "hard": true,
-          "arMatch": "أذرف دمعة"
+          "arMatch": "أذرف دمعة",
+          "note": "تعبير كلاسيكي شاعري يعني «يذرف دمعة» ويُستخدم للتعبير عن الصمود العاطفي."
+        },
+        {
+          "en": "I",
+          "ar": "أنا",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "won't",
+          "ar": "لن",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار will not للنفي في المستقبل."
         },
         {
           "en": "cry",
           "ar": "أبكي",
           "kind": "word",
           "hard": false
+        },
+        {
+          "en": "no",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": "shed a tear تعبير كلاسيكي أنيق بمعنى «يذرف دمعة»."
+      ]
     },
     {
-      "start": 88.7,
-      "end": 96.6,
+      "start": 88.48,
+      "end": 94.81,
       "en": "Just as long as you stand, stand by me",
-      "ar": "طالما أنك تقف إلى جانبي وتُساندني",
+      "ar": "طالما أنك تقف، تقف إلى جانبي",
+      "note": "",
       "words": [
         {
           "en": "as long as",
           "ar": "طالما أن",
           "kind": "word",
           "hard": true,
-          "arMatch": "طالما أنك"
+          "arMatch": "طالما أنك",
+          "note": "تركيب شرطي سلس يعني «طالما أن»."
+        },
+        {
+          "en": "stand by me",
+          "ar": "تقف إلى جانبي / تساندني",
+          "kind": "slang",
+          "hard": true,
+          "arMatch": "تقف إلى جانبي",
+          "note": "فعل مركب يعني المساندة والوفاء بالوقوف بجانب شخص."
+        },
+        {
+          "en": "Just",
+          "ar": "فقط / ما دمتَ",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false
         },
         {
           "en": "stand",
@@ -308,116 +549,251 @@
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 96.7,
-      "end": 104.7,
+      "start": 95.03,
+      "end": 104.13,
       "en": "And darlin', darlin', stand by me, oh, stand by me",
       "ar": "ويا حبيبي، يا حبيبي، قف إلى جانبي، آه قف إلى جانبي",
+      "note": "",
       "words": [
         {
           "en": "stand by me",
           "ar": "قف إلى جانبي",
           "kind": "slang",
           "hard": true,
-          "arMatch": "آه قف إلى جانبي"
+          "arMatch": "آه قف إلى جانبي",
+          "note": "فعل مركب يعني الوقوف بجانب شخص ومساندته في الشدائد."
+        },
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي / ساندني",
+          "kind": "slang",
+          "hard": false,
+          "note": "تكرار الفعل المركب للتأكيد الدافئ على طلب المساندة."
+        },
+        {
+          "en": "And",
+          "ar": "و",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "darlin'",
+          "ar": "حبيبي / عزيزي",
+          "kind": "slang",
+          "hard": false,
+          "note": "صيغة غنائية ومحادثاتية لكلمة darling بحذف حرف g في النهاية."
+        },
+        {
+          "en": "oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 104.8,
-      "end": 113.0,
+      "start": 104.35,
+      "end": 112.93,
       "en": "Oh, stand now, stand by me, stand by me",
       "ar": "آه قف الآن، قف إلى جانبي، قف إلى جانبي",
+      "note": "",
       "words": [
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي / ساندني",
+          "kind": "slang",
+          "hard": false,
+          "note": "فعل مركب يعني المساندة والوقوف بجانب شخص في كل الأوقات."
+        },
+        {
+          "en": "Oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "stand",
+          "ar": "قف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 143.95,
+      "end": 153.11,
+      "en": "Darlin', darlin', stand by me, oh, stand by me",
+      "ar": "يا حبيبي، يا حبيبي، قف إلى جانبي، آه قف إلى جانبي",
+      "note": "",
+      "words": [
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي",
+          "kind": "slang",
+          "hard": true,
+          "arMatch": "آه قف إلى جانبي",
+          "note": "فعل مركب يعني المساندة والوقوف بجانب شخص بوفاء."
+        },
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي / ساندني",
+          "kind": "slang",
+          "hard": false,
+          "note": "تكرار الفعل المركب لتعزيز نبرة الرجاء والوفاء."
+        },
+        {
+          "en": "Darlin'",
+          "ar": "حبيبي / عزيزي",
+          "kind": "slang",
+          "hard": false,
+          "note": "صيغة غنائية لكلمة darling بحذف حرف g في آخر الكلمة."
+        },
+        {
+          "en": "oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
+        }
+      ]
+    },
+    {
+      "start": 153.33,
+      "end": 159.7,
+      "en": "Oh, stand, stand by me, stand by me",
+      "ar": "آه قف، قف إلى جانبي، قف إلى جانبي",
+      "note": "",
+      "words": [
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي",
+          "kind": "slang",
+          "hard": true,
+          "arMatch": "آه قف، قف إلى جانبي",
+          "note": "فعل مركب يعني الوقوف بجانب شخص ومساندته."
+        },
+        {
+          "en": "stand by me",
+          "ar": "قف إلى جانبي / ساندني",
+          "kind": "slang",
+          "hard": false,
+          "note": "تكرار الفعل المركب للتأكيد العاطفي على طلب المساندة."
+        },
+        {
+          "en": "Oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
+        },
         {
           "en": "stand",
           "ar": "قف",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 145.0,
-      "end": 152.9,
-      "en": "Darlin', darlin', stand by me, oh, stand by me",
-      "ar": "يا حبيبي، يا حبيبي، قف إلى جانبي، آه قف إلى جانبي",
-      "words": [
-        {
-          "en": "stand by me",
-          "ar": "قف إلى جانبي",
-          "kind": "slang",
-          "hard": true,
-          "arMatch": "آه قف إلى جانبي"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "start": 153.0,
-      "end": 160.8,
-      "en": "Oh, stand, stand by me, stand by me",
-      "ar": "آه قف، قف إلى جانبي، قف إلى جانبي",
-      "words": [
-        {
-          "en": "stand by me",
-          "ar": "قف إلى جانبي",
-          "kind": "slang",
-          "hard": true,
-          "arMatch": "آه قف، قف إلى جانبي"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "start": 160.9,
-      "end": 169.5,
+      "start": 159.92,
+      "end": 168.93,
       "en": "Whenever you're in trouble, won't you stand by me? Oh, stand by me",
       "ar": "كلما وقعتَ في مأزق، ألا تقف إلى جانبي؟ آه قف إلى جانبي",
+      "note": "تُدمج won't you في الغناء والمحادثة السريعة إلى «وونتشا» (woncha)، وتعبير in trouble يعني في مأزق.",
       "words": [
         {
           "en": "Whenever",
           "ar": "كلما / في أي وقت",
           "kind": "word",
           "hard": true,
-          "arMatch": "كلما"
+          "arMatch": "كلما",
+          "note": "أداة ربط زمنية تعني «كلما» أو «متى ما»."
         },
         {
           "en": "in trouble",
           "ar": "في مأزق",
           "kind": "word",
           "hard": true,
-          "arMatch": "في مأزق"
+          "arMatch": "في مأزق",
+          "note": "تعبير شائع يعني الوقوع في ورطة أو مأزق يحتاج إلى مساعدة."
         },
         {
-          "en": "stand",
-          "ar": "تقف",
+          "en": "won't you",
+          "ar": "ألا... (طلب لطيف)",
+          "kind": "word",
+          "hard": false,
+          "note": "صيغة دعوة أو التماس رقيقة وتُدمج في الغناء إلى «وونتشا» (woncha)."
+        },
+        {
+          "en": "stand by me",
+          "ar": "تقف إلى جانبي / ساندني",
+          "kind": "slang",
+          "hard": false,
+          "note": "فعل مركب يعني المساندة والوقوف بجانب شخص في وقت الشدة."
+        },
+        {
+          "en": "you're",
+          "ar": "أنت (تكون)",
+          "kind": "word",
+          "hard": false,
+          "note": "اختصار you are ويُستخدم هنا للدلالة على الوقوع في مأزق."
+        },
+        {
+          "en": "Oh",
+          "ar": "آه",
           "kind": "word",
           "hard": false
         }
-      ],
-      "note": ""
+      ]
     },
     {
-      "start": 169.6,
-      "end": 176.5,
+      "start": 169.15,
+      "end": 175.93,
       "en": "Won't you stand now? Oh, stand, stand by me",
       "ar": "ألا تقف الآن؟ آه قف، قف إلى جانبي",
+      "note": "",
       "words": [
         {
           "en": "stand by me",
           "ar": "قف إلى جانبي",
           "kind": "slang",
           "hard": true,
-          "arMatch": "قف إلى جانبي"
+          "arMatch": "قف إلى جانبي",
+          "note": "فعل مركب يعني الوقوف بجانب شخص ومساندته بوفاء."
+        },
+        {
+          "en": "Won't you",
+          "ar": "ألا... (طلب لطيف)",
+          "kind": "word",
+          "hard": false,
+          "note": "صيغة التماس رقيقة تُدمج في الغناء والمحادثة السريعة إلى «وونتشا» (woncha)."
+        },
+        {
+          "en": "stand",
+          "ar": "تقف / قف",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false
+        },
+        {
+          "en": "Oh",
+          "ar": "آه",
+          "kind": "word",
+          "hard": false
         }
-      ],
-      "note": ""
+      ]
     }
   ]
 }

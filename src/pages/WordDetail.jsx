@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { VOCAB_WORDS, findWordBySlug, topicLabel, speakWord } from '../data/vocabulary.js'
 import './Vocabulary.css'
 
@@ -8,6 +8,8 @@ const FAVS_KEY = 'sayit-vocab-favs'
 const SENT_KEY = 'sayit-vocab-user-sentences'
 const DECK_KEY = 'sayit-vocab-study-set'
 const STUDIED_KEY = 'sayit-vocab-studied'
+const MY_WORDS_KEY = 'sayit-my-words'
+const MIN_STUDY = 5
 const MAX_STUDY = 10
 
 function loadList(key) {
@@ -67,14 +69,19 @@ function HighlightWord({ text, forms }) {
 
 export default function WordDetail() {
   const { slug } = useParams()
+  const location = useLocation()
   const navigate = useNavigate()
+  const backTo = location.state?.backSearch ? `/vocabulary?${location.state.backSearch}` : '/vocabulary'
   const entry = findWordBySlug(slug)
   const [known, setKnown] = useState(() => loadList(KNOWN_KEY))
   const [favs, setFavs] = useState(() => loadList(FAVS_KEY))
   const [studied, setStudied] = useState(() => loadList(STUDIED_KEY))
   const [selected, setSelected] = useState(() => loadList(DECK_KEY).slice(0, MAX_STUDY))
   const [allSent, setAllSent] = useState(() => loadObj(SENT_KEY))
-  const [draftSent, setDraftSent] = useState('')
+  const [myWords, setMyWords] = useState(() => loadList(MY_WORDS_KEY))
+  const [draftMap, setDraftMap] = useState({})
+  const draftSent = draftMap[slug] || ''
+  const setDraftSent = (val) => setDraftMap((prev) => ({ ...prev, [slug]: val }))
 
   useEffect(() => {
     const refresh = () => {
@@ -83,22 +90,37 @@ export default function WordDetail() {
       setStudied(loadList(STUDIED_KEY))
       setSelected(loadList(DECK_KEY).slice(0, MAX_STUDY))
       setAllSent(loadObj(SENT_KEY))
+      setMyWords(loadList(MY_WORDS_KEY))
     }
+    const refreshWords = () => setMyWords(loadList(MY_WORDS_KEY))
     window.addEventListener('sayit:synced', refresh)
-    return () => window.removeEventListener('sayit:synced', refresh)
+    window.addEventListener('sayit:words', refreshWords)
+    return () => {
+      window.removeEventListener('sayit:synced', refresh)
+      window.removeEventListener('sayit:words', refreshWords)
+    }
   }, [])
+
+  useEffect(() => {
+    return () => {
+      try {
+        window.speechSynthesis?.cancel()
+      } catch {
+        /* ignore */
+      }
+    }
+  }, [slug])
 
   useEffect(() => saveList(FAVS_KEY, favs), [favs])
   useEffect(() => saveList(STUDIED_KEY, studied), [studied])
   useEffect(() => saveList(DECK_KEY, selected), [selected])
   useEffect(() => saveList(SENT_KEY, allSent), [allSent])
-  useEffect(() => setDraftSent(''), [slug])
 
   if (!entry) {
     return (
       <main className="page grid-bg vb-page">
         <div className="vb-detail-wrap">
-          <Link className="vb-back" to="/vocabulary">← Back to Vocabulary</Link>
+          <Link className="vb-back" to={backTo}>← Back to Vocabulary</Link>
           <section className="vb-not-found">
             <h1>Word not found</h1>
             <p dir="rtl">لم نجد هذه الكلمة في بنك المفردات حالياً.</p>
@@ -129,9 +151,37 @@ export default function WordDetail() {
     })
   }
 
+  const isSavedInMyWords = myWords.some(
+    (item) => String(item.en || '').trim().toLowerCase() === entry.word.trim().toLowerCase(),
+  )
+
+  const saveWordToMyWords = () => {
+    const lw = entry.word.trim().toLowerCase()
+    setMyWords((prev) => {
+      if (prev.some((item) => String(item.en || '').trim().toLowerCase() === lw)) {
+        return prev
+      }
+      const nextItem = {
+        id: `vocabulary:${entry.slug}`,
+        en: entry.word,
+        ar: entry.ar || '',
+        source: 'vocabulary',
+        ...(entry.examples?.[0]?.en ? { sentence: entry.examples[0].en } : {}),
+        ...(entry.examples?.[0]?.ar ? { sentenceAr: entry.examples[0].ar } : {}),
+        videoTitle: `Vocabulary · ${entry.level}`,
+        at: Date.now(),
+      }
+      const next = [nextItem, ...prev]
+      saveList(MY_WORDS_KEY, next)
+      window.dispatchEvent(new Event('sayit:words'))
+      return next
+    })
+  }
+
   const remainingUnstudiedAfterThis = selected.filter((s) => s !== entry.slug && !studied.includes(s))
   const nextUnstudiedSlug = remainingUnstudiedAfterThis[0] || null
   const studiedInSetCount = selected.filter((s) => studied.includes(s)).length
+  const hasMinStudySet = selected.length >= MIN_STUDY
 
   const finishStudyingWord = () => {
     if (!studied.includes(entry.slug)) {
@@ -139,9 +189,11 @@ export default function WordDetail() {
     }
     if (inStudySet) {
       if (nextUnstudiedSlug) {
-        navigate(`/vocabulary/${nextUnstudiedSlug}`)
-      } else {
+        navigate(`/vocabulary/${nextUnstudiedSlug}`, { state: location.state })
+      } else if (hasMinStudySet) {
         navigate('/vocabulary?tab=flashcards')
+      } else {
+        navigate(backTo)
       }
     }
   }
@@ -168,7 +220,7 @@ export default function WordDetail() {
     <main className="page grid-bg vb-page">
       <div className="vb-detail-wrap">
         <div className="vb-detail-nav">
-          <Link className="vb-back" to="/vocabulary">← Back to Vocabulary</Link>
+          <Link className="vb-back" to={backTo}>← Back to Vocabulary</Link>
           <span className="vb-pos-counter">{idx + 1} / {VOCAB_WORDS.length}</span>
         </div>
 
@@ -182,7 +234,9 @@ export default function WordDetail() {
             <button type="button" className="vb-fc-btn pink small" onClick={finishStudyingWord}>
               {nextUnstudiedSlug
                 ? '✓ Studied — Next word →'
-                : '✓ Studied — Go to Flashcards →'}
+                : hasMinStudySet
+                  ? '✓ Studied — Go to Flashcards →'
+                  : `✓ Studied — Pick ${MIN_STUDY - selected.length} more →`}
             </button>
           </div>
         )}
@@ -208,6 +262,13 @@ export default function WordDetail() {
                 onClick={toggleInSet}
               >
                 {inStudySet ? '✓ In Study Set' : selected.length >= MAX_STUDY ? 'Set full (10)' : '+ Add to Study'}
+              </button>
+              <button
+                type="button"
+                className={`vb-save-mw ${isSavedInMyWords ? 'saved' : ''}`}
+                onClick={saveWordToMyWords}
+              >
+                {isSavedInMyWords ? '✓ In My Words' : '+ My Words'}
               </button>
               <button
                 type="button"
@@ -302,17 +363,17 @@ export default function WordDetail() {
         {/* Synonyms & Antonyms */}
         <section className="vb-panel">
           <div className="vb-panel-head">
-            <h2>Synonyms &amp; Antonyms</h2>
-            <span dir="rtl">المرادفات والأضداد</span>
+            <h2>{entry.antonyms.length > 0 ? 'Synonyms & Antonyms' : 'Synonyms'}</h2>
+            <span dir="rtl">{entry.antonyms.length > 0 ? 'المرادفات والأضداد' : 'المرادفات القريبة في المعنى'}</span>
           </div>
-          <div className="vb-syn-grid">
+          <div className={`vb-syn-grid ${entry.antonyms.length === 0 ? 'single' : ''}`}>
             <div className="vb-syn-col">
               <span className="vb-sec-kicker">Synonyms (المرادفات)</span>
               <div className="vb-syn-chips">
                 {entry.synonyms.map((s) => {
                   const linked = findWordBySlug(s)
                   return linked ? (
-                    <Link key={s} className="vb-syn-chip linked" to={`/vocabulary/${linked.slug}`}>
+                    <Link key={s} className="vb-syn-chip linked" to={`/vocabulary/${linked.slug}`} state={location.state}>
                       {s} ↗
                     </Link>
                   ) : (
@@ -323,16 +384,25 @@ export default function WordDetail() {
                 })}
               </div>
             </div>
-            <div className="vb-syn-col">
-              <span className="vb-sec-kicker ant">Antonyms (الأضداد)</span>
-              <div className="vb-syn-chips">
-                {entry.antonyms.map((a) => (
-                  <button key={a} type="button" className="vb-syn-chip ant" onClick={() => speakWord(a)}>
-                    {a}
-                  </button>
-                ))}
+            {entry.antonyms.length > 0 && (
+              <div className="vb-syn-col">
+                <span className="vb-sec-kicker ant">Antonyms (الأضداد)</span>
+                <div className="vb-syn-chips">
+                  {entry.antonyms.map((a) => {
+                    const linked = findWordBySlug(a)
+                    return linked ? (
+                      <Link key={a} className="vb-syn-chip ant linked" to={`/vocabulary/${linked.slug}`} state={location.state}>
+                        {a} ↗
+                      </Link>
+                    ) : (
+                      <button key={a} type="button" className="vb-syn-chip ant" onClick={() => speakWord(a)}>
+                        {a}
+                      </button>
+                    )
+                  })}
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </section>
 
@@ -405,7 +475,9 @@ export default function WordDetail() {
             {inStudySet
               ? nextUnstudiedSlug
                 ? '✓ Finished studying — Next word in set →'
-                : '✓ Finished studying — Start Flashcards →'
+                : hasMinStudySet
+                  ? '✓ Finished studying — Start Flashcards →'
+                  : `✓ Finished studying — Pick ${MIN_STUDY - selected.length} more words →`
               : isStudied
                 ? '✓ Marked as studied'
                 : '✓ Mark this word as studied'}
@@ -415,13 +487,13 @@ export default function WordDetail() {
         {/* Prev / Next word footer */}
         <nav className="vb-pager" aria-label="Word navigation">
           {prevWord ? (
-            <Link className="vb-pager-btn" to={`/vocabulary/${prevWord.slug}`}>
+            <Link className="vb-pager-btn" to={`/vocabulary/${prevWord.slug}`} state={location.state}>
               <small>← Previous word</small>
               <b>{prevWord.word}</b>
             </Link>
           ) : <span />}
           {nextWord ? (
-            <Link className="vb-pager-btn next" to={`/vocabulary/${nextWord.slug}`}>
+            <Link className="vb-pager-btn next" to={`/vocabulary/${nextWord.slug}`} state={location.state}>
               <small>Next word →</small>
               <b>{nextWord.word}</b>
             </Link>

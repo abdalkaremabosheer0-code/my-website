@@ -1,0 +1,3646 @@
+{
+  "id": "sql-explained-in-100-seconds",
+  "order": 410,
+  "ytId": "zsjvFFKOm3c",
+  "title": "SQL Explained in 100 Seconds",
+  "titleAr": "شرح «SQL» في 100 ثانية",
+  "channel": "Fireship",
+  "credit": "Fireship",
+  "category": "technology",
+  "level": "مبتدئ",
+  "difficulty": "سهل",
+  "duration": "2:13",
+  "durationSec": 133,
+  "description": "يشرح هذا الدرس السريع من قناة «Fireship» لغة الاستعلامات البنيوية «SQL» وكيفية تنظيم البيانات في جداول مرتبطة بالمفاتيح الأساسية والأجنبية، مع توضيح أوامر «SELECT» و«WHERE» و«JOIN».",
+  "summaryAr": "يقدّم الدرس نظرة مركّزة على تاريخ لغة «SQL» وبنية قواعد البيانات العلائقية، شارحاً دور الجداول والصفوف والأعمدة والمفاتيح الأساسية والأجنبية وبناء عبارات الاستعلام.",
+  "thumbnail": "https://i.ytimg.com/vi/zsjvFFKOm3c/hqdefault.jpg",
+  "license": "YouTube Standard License",
+  "learnAr": [
+    "إتقان مصطلحات قواعد البيانات العلائقية مثل «primary key» و«foreign key» و«normal form»",
+    "فهم بنية عبارات «SQL» ودور الكلمات المفتاحية «SELECT» و«WHERE» و«JOIN»",
+    "تمييز الفرق بين الجداول والصفوف والأعمدة والمعرّفات في قواعد البيانات",
+    "استخدام تعابير الشرح التقني الطبيعية مثل «gold standard» و«for short» و«zoom all the way out»",
+    "متابعة الشرح التقني السريع باللغة الإنجليزية مع نطق واضح لأسماء أنظمة قواعد البيانات"
+  ],
+  "keyPhrases": [
+    {
+      "en": "Structured Query Language",
+      "ar": "لغة الاستعلامات البنيوية",
+      "note": "الاسم الكامل للغة «SQL» القياسية المستخدمة في إدارة قواعد البيانات العلائقية."
+    },
+    {
+      "en": "relational database",
+      "ar": "قاعدة بيانات علائقية",
+      "note": "نظام ينظّم البيانات في جداول مترابطة عبر علاقات واضحة بين الصفوف."
+    },
+    {
+      "en": "primary key",
+      "ar": "مفتاح أساسي",
+      "note": "معرّف فريد يميّز كل صف داخل الجدول ولا يتكرر فيه."
+    },
+    {
+      "en": "foreign key",
+      "ar": "مفتاح أجنبي",
+      "note": "عمود يربط صفاً في جدول معيّن بالمفتاح الأساسي في جدول آخر."
+    },
+    {
+      "en": "data structure",
+      "ar": "بنية البيانات",
+      "note": "الطريقة المنظّمة التي تُخزَّن بها البيانات وتُربط داخل النظام."
+    },
+    {
+      "en": "normal form",
+      "ar": "صيغة طبيعية",
+      "note": "معيار لتنظيم الجداول يهدف إلى إزالة التكرار وضمان اتساق البيانات."
+    },
+    {
+      "en": "gold standard",
+      "ar": "المعيار الذهبي",
+      "note": "تعبير مجازي يدلّ على أفضل مرجع أو معيار معتمد في مجال ما."
+    },
+    {
+      "en": "make up",
+      "ar": "تشكّل",
+      "note": "فعل مركّب شائع يعني تكوين كلّ متكامل من عدة أجزاء."
+    }
+  ],
+  "connected": [
+    {
+      "written": "for short",
+      "spoken": "fər short",
+      "ar": "تخفيف «for» إلى مقطع سريع متّصل بكلمة «short».",
+      "phonetic": "فَر شورت"
+    },
+    {
+      "written": "kind of like",
+      "spoken": "kain-dəv laik",
+      "ar": "دمج «kind» و«of» بسلاسة في الكلام السريع لتبدو ككلمة واحدة.",
+      "phonetic": "كايندَڤ لايك"
+    },
+    {
+      "written": "known as a",
+      "spoken": "noh-nə-zə",
+      "ar": "وصل صوت «n» في نهاية «known» مع «as» و«a» دون توقّف.",
+      "phonetic": "نونَزَ"
+    },
+    {
+      "written": "all the way out",
+      "spoken": "awl thə way aut",
+      "ar": "تخفيف «the» ووصل الكلمات الأربع بانسيابية في النطق المتصل.",
+      "phonetic": "أول ذَ وَي آوت"
+    },
+    {
+      "written": "make up a",
+      "spoken": "may-kə-pə",
+      "ar": "وصل «make» و«up» و«a» كمقطع نطقي واحد سلس.",
+      "phonetic": "مَيكَبَ"
+    }
+  ],
+  "tags": [
+    "sql",
+    "databases",
+    "relational-database",
+    "backend",
+    "technology",
+    "fireship"
+  ],
+  "lines": [
+    {
+      "en": "Structured Query Language, SQL or sequel for short,",
+      "ar": "لغة الاستعلامات البنيوية، «SQL» أو «sequel» اختصاراً،",
+      "note": "«for short» تُستخدم لتقديم الاختصار الشائع لاسم طويل.",
+      "start": 0.32,
+      "end": 3.84,
+      "words": [
+        {
+          "en": "Structured Query Language",
+          "ar": "لغة الاستعلامات البنيوية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "سترَكتشَرد كويري لَنگوِج",
+          "note": "الاسم الكامل للغة «SQL» المعتمدة للاستعلام عن قواعد البيانات.",
+          "arMatch": "لغة الاستعلامات البنيوية"
+        },
+        {
+          "en": "SQL",
+          "ar": "إس كيو إل (SQL)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِس كيو إِل",
+          "note": "اختصار لغة الاستعلام الهيكلية (Structured Query Language) المستخدمة لإدارة واستعلام قواعد البيانات العلائقية."
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "sequel",
+          "ar": "سيكول (sequel)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سيكوَل",
+          "note": "النطق الشائع باللغة الإنجليزية لاختصار لغة قواعد البيانات SQL، وهو مأخوذ من اسم نموذجها الأولي القديم."
+        },
+        {
+          "en": "for short",
+          "ar": "اختصاراً",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "فور شورت",
+          "note": "تعبير شائع يُضاف بعد الاختصار للدلالة على الصيغة المختصرة للاسم."
+        }
+      ]
+    },
+    {
+      "en": "is the gold standard language for communicating",
+      "ar": "هي لغة المعيار الذهبي للتواصل",
+      "note": "«gold standard» تعبير مجازي يعني المعيار الأعلى والأكثر اعتماداً.",
+      "start": 3.84,
+      "end": 6.24,
+      "words": [
+        {
+          "en": "is",
+          "ar": "هي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "gold standard",
+          "ar": "المعيار الذهبي",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "گولد ستَندَرد",
+          "note": "تعبير مجازي يُطلق على أفضل معيار أو مرجع معتمد في مجال معيّن.",
+          "arMatch": "المعيار الذهبي"
+        },
+        {
+          "en": "language",
+          "ar": "لغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لَنگوِج",
+          "note": ""
+        },
+        {
+          "en": "for",
+          "ar": "لأجل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "communicating",
+          "ar": "التواصل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَميونِكَيتِنگ",
+          "note": "اسم مصدر يعني التفاعل وتبادل الأوامر والبيانات مع النظام.",
+          "arMatch": "للتواصل"
+        }
+      ]
+    },
+    {
+      "en": "with relational database management systems.",
+      "ar": "مع أنظمة إدارة قواعد البيانات العلائقية.",
+      "note": "",
+      "start": 6.24,
+      "end": 8.48,
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "relational database management systems",
+          "ar": "أنظمة إدارة قواعد البيانات العلائقية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِلَيشِنَل دَيتَبَيس مَانِجمِنت سِستَمز",
+          "note": "برمجيات متخصّصة في إنشاء وإدارة قواعد البيانات القائمة على الجداول المترابطة.",
+          "arMatch": "أنظمة إدارة قواعد البيانات العلائقية"
+        }
+      ]
+    },
+    {
+      "en": "You've likely heard of databases like MySQL, Postgres,",
+      "ar": "ربما سمعت عن قواعد بيانات مثل «MySQL» و«Postgres»،",
+      "note": "",
+      "start": 8.48,
+      "end": 12.08,
+      "words": [
+        {
+          "en": "You've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوڤ",
+          "note": ""
+        },
+        {
+          "en": "likely",
+          "ar": "على الأرجح",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايكلي",
+          "note": ""
+        },
+        {
+          "en": "heard of",
+          "ar": "سمعت عن",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "هَيرد أَڤ",
+          "note": "عبارة فعلية تعني معرفة وجود شيء أو السماع عنه مسبقاً."
+        },
+        {
+          "en": "databases",
+          "ar": "قواعد بيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيسِز",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "MySQL",
+          "ar": "ماي إس كيو إل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ماي إِس كيو إِل",
+          "note": "نظام إدارة قواعد بيانات علائقية مفتوح المصدر وشائع لتطبيقات الويب."
+        },
+        {
+          "en": "Postgres",
+          "ar": "بوستغرس",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوستگرِس",
+          "note": "اسم مختصر شائع لنظام إدارة قواعد البيانات العلائقية مفتوح المصدر بوستغري إس كيو إل (PostgreSQL)."
+        }
+      ]
+    },
+    {
+      "en": "Microsoft SQL Server, and Oracle,",
+      "ar": "و«Microsoft SQL Server» و«Oracle»،",
+      "note": "",
+      "start": 12.08,
+      "end": 14.24,
+      "words": [
+        {
+          "en": "Microsoft SQL Server",
+          "ar": "«Microsoft SQL Server»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "مايكروسوفت إِس كيو إِل سَيرڤَر",
+          "note": "نظام إدارة قواعد بيانات علائقية طوّرته شركة «Microsoft»."
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "Oracle",
+          "ar": "أوراكل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورَكَل",
+          "note": "شركة تقنية أمريكية كبرى ونظام إدارة قواعد بيانات علائقية تجاري واسع الاستخدام في المؤسسات."
+        }
+      ]
+    },
+    {
+      "en": "all of which are based on SQL with their own little variations.",
+      "ar": "وكلها مبنية على «SQL» مع اختلافاتها الطفيفة الخاصة.",
+      "note": "«based on» تعني مبنية أو قائمة على أساس تقني مشترك.",
+      "start": 14.24,
+      "end": 17.36,
+      "words": [
+        {
+          "en": "all of which",
+          "ar": "وكلها",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "أول أَڤ وِتش",
+          "note": "عبارة وصل رسمية تعود على جميع العناصر المذكورة سابقاً."
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "based on",
+          "ar": "مبنية على",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَيسد أون",
+          "note": "عبارة شائعة تدلّ على الاعتماد على أساس أو معيار محدد."
+        },
+        {
+          "en": "SQL",
+          "ar": "إس كيو إل (SQL)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِس كيو إِل",
+          "note": "اختصار لغة الاستعلام الهيكلية (Structured Query Language) المستخدمة لإدارة واستعلام قواعد البيانات العلائقية."
+        },
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "their",
+          "ar": "الخاصة بها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَير",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "الخاصة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "little",
+          "ar": "الطفيفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لِتَل",
+          "note": ""
+        },
+        {
+          "en": "variations",
+          "ar": "اختلافاتها",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ڤَيريَيشِنز",
+          "note": "اسم يعني تعديلات أو تنويعات فرعية مشتقّة من أصل واحد.",
+          "arMatch": "اختلافاتها"
+        }
+      ]
+    },
+    {
+      "en": "It was initially developed in the early 70s",
+      "ar": "طُوّرت في البداية في أوائل السبعينيات",
+      "note": "",
+      "start": 17.36,
+      "end": 19.68,
+      "words": [
+        {
+          "en": "It",
+          "ar": "ضمير يعود على اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "كانت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "initially",
+          "ar": "في البداية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنِشَلي",
+          "note": "ظرف رسمي يعني في المرحلة الأولى أو عند الانطلاق.",
+          "arMatch": "في البداية"
+        },
+        {
+          "en": "developed",
+          "ar": "طُوّرت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِڤَيلَبت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "early",
+          "ar": "أوائل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيرلي",
+          "note": ""
+        },
+        {
+          "en": "70s",
+          "ar": "السبعينيات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَڤَنتيز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to mutate and retrieve data from IBM's System R database.",
+      "ar": "لتعديل البيانات واسترجاعها من قاعدة بيانات «IBM's System R».",
+      "note": "«mutate» و«retrieve» فعلان تقنيان لتعديل البيانات واسترجاعها.",
+      "start": 19.68,
+      "end": 23.52,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "mutate",
+          "ar": "تعديل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ميوتَيت",
+          "note": "فعل برمجي يعني تغيير أو تعديل قيمة البيانات المخزّنة.",
+          "arMatch": "لتعديل"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "retrieve",
+          "ar": "استرجاع",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِتريڤ",
+          "note": "فعل تقني يعني جلب البيانات المخزّنة من قاعدة البيانات.",
+          "arMatch": "استرجاع"
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "IBM's System R",
+          "ar": "«IBM's System R»",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "آي بي إِمز سِستَم آر",
+          "note": "نظام قواعد بيانات بحثي طوّرته «IBM» وكان مهد لغة «SQL»."
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة بيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "By 1986, it was standardized into the syntax",
+      "ar": "وبحلول عام 1986، أصبحت قياسية في صياغة نحوية",
+      "note": "",
+      "start": 23.52,
+      "end": 26.8,
+      "words": [
+        {
+          "en": "By",
+          "ar": "بحلول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "1986",
+          "ar": "1986",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناينتين أَيتي سِكس",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير يعود على اللغة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "was",
+          "ar": "أصبحت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَز",
+          "note": ""
+        },
+        {
+          "en": "standardized",
+          "ar": "قياسية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستَندَردايزد",
+          "note": "فعل يعني توحيد قواعد اللغة وفق معيار رسمي معتمد.",
+          "arMatch": "قياسية"
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "syntax",
+          "ar": "صياغة نحوية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سِنتَكس",
+          "note": "مصطلح برمجي يشير إلى القواعد اللغوية لكتابة الأوامر والشيفرة.",
+          "arMatch": "صياغة نحوية"
+        }
+      ]
+    },
+    {
+      "en": "that remains extremely popular in technical applications today.",
+      "ar": "لا تزال شائعة للغاية في التطبيقات التقنية اليوم.",
+      "note": "",
+      "start": 26.8,
+      "end": 29.92,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "remains",
+          "ar": "لا تزال",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِمَينز",
+          "note": ""
+        },
+        {
+          "en": "extremely",
+          "ar": "للغاية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِكستريملي",
+          "note": ""
+        },
+        {
+          "en": "popular",
+          "ar": "شائعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بوبْيولَر",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "technical",
+          "ar": "التقنية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَكنِكَل",
+          "note": ""
+        },
+        {
+          "en": "applications",
+          "ar": "التطبيقات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَبلِكَيشِنز",
+          "note": "البرمجيات والأنظمة التي تُبنى لأداء مهام تقنية وعملية محددة.",
+          "arMatch": "التطبيقات"
+        },
+        {
+          "en": "today",
+          "ar": "اليوم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تودَي",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "A relational database organizes data into tables,",
+      "ar": "تنظّم قاعدة البيانات العلائقية البيانات في جداول،",
+      "note": "",
+      "start": 29.92,
+      "end": 33.12,
+      "words": [
+        {
+          "en": "A",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "relational database",
+          "ar": "قاعدة البيانات العلائقية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "رِلَيشِنَل دَيتَبَيس",
+          "note": "قاعدة بيانات تخزّن المعلومات في جداول مترابطة عبر علاقات منطقية.",
+          "arMatch": "قاعدة البيانات العلائقية"
+        },
+        {
+          "en": "organizes",
+          "ar": "تنظّم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أورگَنايزِز",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "into",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنتو",
+          "note": ""
+        },
+        {
+          "en": "tables",
+          "ar": "جداول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَلز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "kind of like an Excel spreadsheet,",
+      "ar": "تشبه إلى حد ما جدول بيانات «Excel»،",
+      "note": "«kind of like» عبارة محكيّة لتقريب مفهوم تقني بمثال مألوف.",
+      "start": 33.12,
+      "end": 34.72,
+      "words": [
+        {
+          "en": "kind of like",
+          "ar": "تشبه إلى حد ما",
+          "kind": "expression",
+          "hard": false,
+          "phonetic": "كايند أَڤ لايك",
+          "note": "تعبير محكي شائع يُستخدم لتقريب فكرة جديدة بتشبيهها بشيء مألوف."
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "Excel spreadsheet",
+          "ar": "جدول بيانات «Excel»",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِكسَل سبرَيدشيت",
+          "note": "ملف جداول إلكترونية منظّم في صفوف وأعمدة من برنامج «Excel».",
+          "arMatch": "جدول بيانات «Excel»"
+        }
+      ]
+    },
+    {
+      "en": "where columns contain attributes or types of data,",
+      "ar": "حيث تحتوي الأعمدة على سمات أو أنواع من البيانات،",
+      "note": "",
+      "start": 34.72,
+      "end": 37.44,
+      "words": [
+        {
+          "en": "where",
+          "ar": "حيث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَير",
+          "note": ""
+        },
+        {
+          "en": "columns",
+          "ar": "الأعمدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولَمز",
+          "note": ""
+        },
+        {
+          "en": "contain",
+          "ar": "تحتوي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنتَين",
+          "note": ""
+        },
+        {
+          "en": "attributes",
+          "ar": "سمات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "أَترِبيوتس",
+          "note": "مصطلح قواعد بيانات يشير إلى الخصائص التي تصف كل سجل في الجدول.",
+          "arMatch": "سمات"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "types",
+          "ar": "أنواع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تايبس",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "while each row represents an individual record or data point,",
+      "ar": "بينما يمثّل كل صف سجلاً فردياً أو نقطة بيانات،",
+      "note": "",
+      "start": 37.44,
+      "end": 40.64,
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "each",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إيتش",
+          "note": ""
+        },
+        {
+          "en": "row",
+          "ar": "صف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رو",
+          "note": ""
+        },
+        {
+          "en": "represents",
+          "ar": "يمثّل",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رَبرِزَنتس",
+          "note": "فعل رسمي يعني التعبير عن كيان أو عنصر محدد داخل الجدول.",
+          "arMatch": "يمثّل"
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "individual",
+          "ar": "فردياً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِندِڤِجوَل",
+          "note": ""
+        },
+        {
+          "en": "record",
+          "ar": "سجلاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رَيكورد",
+          "note": "صف كامل في جدول قاعدة البيانات يضم معلومات عنصر واحد.",
+          "arMatch": "سجلاً"
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "data point",
+          "ar": "نقطة بيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دَيتا بوينت",
+          "note": "وحدة معلومات واحدة ومستقلة داخل مجموعة بيانات."
+        }
+      ]
+    },
+    {
+      "en": "with its own unique ID known as a primary key.",
+      "ar": "وله معرّفه الفريد الخاص المعروف باسم المفتاح الأساسي.",
+      "note": "«primary key» هو المعرّف الفريد الذي لا يتكرر داخل الجدول.",
+      "start": 40.64,
+      "end": 43.36,
+      "words": [
+        {
+          "en": "with",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "الخاص به",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "own",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "unique",
+          "ar": "الفريد",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "يونيك",
+          "note": "صفة تعني وحيداً وغير مكرّر لتمييز كل صف عن غيره.",
+          "arMatch": "الفريد"
+        },
+        {
+          "en": "ID",
+          "ar": "معرّفه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي دي",
+          "note": ""
+        },
+        {
+          "en": "known as",
+          "ar": "المعروف باسم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نون أَز",
+          "note": "عبارة شائعة تُستخدم للتعريف بالاسم التقني لمفهوم معيّن."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "primary key",
+          "ar": "المفتاح الأساسي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "برايمَري كي",
+          "note": "معرّف فريد يميّز كل صف داخل الجدول ولا يُسمح بتكراره.",
+          "arMatch": "المفتاح الأساسي"
+        }
+      ]
+    },
+    {
+      "en": "We can establish relationships between data points",
+      "ar": "يمكننا إنشاء علاقات بين نقاط البيانات",
+      "note": "",
+      "start": 43.36,
+      "end": 46.24,
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "establish",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِستَبلِش",
+          "note": "فعل رسمي يعني تأسيس أو إقامة رابط ثابت بين عنصرين.",
+          "arMatch": "إنشاء"
+        },
+        {
+          "en": "relationships",
+          "ar": "علاقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلَيشِنشِبس",
+          "note": ""
+        },
+        {
+          "en": "between",
+          "ar": "بين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بِتوين",
+          "note": ""
+        },
+        {
+          "en": "data points",
+          "ar": "نقاط البيانات",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "دَيتا بوينتس",
+          "note": "مجموعة من السجلات أو القيم الفردية المخزّنة في الجداول."
+        }
+      ]
+    },
+    {
+      "en": "by taking the unique ID from one row",
+      "ar": "عن طريق أخذ المعرّف الفريد من صف واحد",
+      "note": "",
+      "start": 46.24,
+      "end": 48.16,
+      "words": [
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "taking",
+          "ar": "أخذ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيكِنگ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "unique",
+          "ar": "الفريد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يونيك",
+          "note": ""
+        },
+        {
+          "en": "ID",
+          "ar": "المعرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي دي",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "row",
+          "ar": "صف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and storing it on a different row in a different table,",
+      "ar": "وتخزينه في صف مختلف داخل جدول مختلف،",
+      "note": "",
+      "start": 48.16,
+      "end": 50.96,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "storing",
+          "ar": "تخزين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستورِنگ",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير يعود على المعرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "row",
+          "ar": "صف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رو",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "مختلف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "جدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "in a special column known as a foreign key.",
+      "ar": "في عمود خاص يُعرف باسم المفتاح الأجنبي.",
+      "note": "«foreign key» يربط جدولاً بآخر عبر الإشارة إلى مفتاحه الأساسي.",
+      "start": 50.96,
+      "end": 53.44,
+      "words": [
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "special",
+          "ar": "خاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سبَشَل",
+          "note": ""
+        },
+        {
+          "en": "column",
+          "ar": "عمود",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولَم",
+          "note": ""
+        },
+        {
+          "en": "known as",
+          "ar": "يُعرف باسم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نون أَز",
+          "note": "عبارة تعريفية تُستخدم لتقديم المصطلح المتعارف عليه."
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "foreign key",
+          "ar": "المفتاح الأجنبي",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "فورِن كي",
+          "note": "عمود يحتوي على المفتاح الأساسي لجدول آخر لإنشاء علاقة بين الجدولين.",
+          "arMatch": "المفتاح الأجنبي"
+        }
+      ]
+    },
+    {
+      "en": "In the teams table, the team ID is the primary key,",
+      "ar": "في جدول الفرق، يُعدّ معرّف الفريق هو المفتاح الأساسي،",
+      "note": "",
+      "start": 53.44,
+      "end": 56.4,
+      "words": [
+        {
+          "en": "In",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "teams",
+          "ar": "الفرق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيمز",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "جدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "team",
+          "ar": "الفريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيم",
+          "note": ""
+        },
+        {
+          "en": "ID",
+          "ar": "معرّف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آي دي",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "يُعدّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "primary key",
+          "ar": "المفتاح الأساسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برايمَري كي",
+          "note": "المعرّف الفريد الذي يحدّد كل فريق في جدول الفرق."
+        }
+      ]
+    },
+    {
+      "en": "but in the players table, it's the foreign key.",
+      "ar": "ولكن في جدول اللاعبين، يكون هو المفتاح الأجنبي.",
+      "note": "",
+      "start": 56.4,
+      "end": 58.8,
+      "words": [
+        {
+          "en": "but",
+          "ar": "ولكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "players",
+          "ar": "اللاعبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَييَرز",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "جدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        },
+        {
+          "en": "it's",
+          "ar": "يكون هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "foreign key",
+          "ar": "المفتاح الأجنبي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فورِن كي",
+          "note": "المرجع الذي يربط كل لاعب بالفريق الذي ينتمي إليه."
+        }
+      ]
+    },
+    {
+      "en": "And what that data structure tells us",
+      "ar": "وما تخبرنا به بنية البيانات هذه",
+      "note": "",
+      "start": 58.8,
+      "end": 60.56,
+      "words": [
+        {
+          "en": "And",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "what",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "data structure",
+          "ar": "بنية البيانات",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "دَيتا سترَكتشَر",
+          "note": "تصميم منظّم يحدّد كيفية تخزين البيانات وربطها ببعضها.",
+          "arMatch": "بنية البيانات"
+        },
+        {
+          "en": "tells",
+          "ar": "تخبر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَلز",
+          "note": ""
+        },
+        {
+          "en": "us",
+          "ar": "إيانا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "is that a player belongs to one team,",
+      "ar": "هو أن اللاعب ينتمي إلى فريق واحد،",
+      "note": "",
+      "start": 60.56,
+      "end": 62.96,
+      "words": [
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "أن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "player",
+          "ar": "اللاعب",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَييَر",
+          "note": ""
+        },
+        {
+          "en": "belongs to",
+          "ar": "ينتمي إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بِلونگز تو",
+          "note": "عبارة فعلية تعني الانتماء أو التبعية لمجموعة واحدة."
+        },
+        {
+          "en": "one",
+          "ar": "واحد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَن",
+          "note": ""
+        },
+        {
+          "en": "team",
+          "ar": "فريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيم",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "while a team can have many players.",
+      "ar": "بينما يمكن للفريق أن يضمّ لاعبين كثيرين.",
+      "note": "هذه العلاقة تُعرف في قواعد البيانات بعلاقة واحد إلى متعدد.",
+      "start": 62.96,
+      "end": 65.28,
+      "words": [
+        {
+          "en": "while",
+          "ar": "بينما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وايل",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "team",
+          "ar": "الفريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تيم",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "يضمّ",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاڤ",
+          "note": ""
+        },
+        {
+          "en": "many",
+          "ar": "كثيرين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَني",
+          "note": ""
+        },
+        {
+          "en": "players",
+          "ar": "لاعبين",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بلَييَرز",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "What we've done here is structured our data in its smallest normal form",
+      "ar": "ما فعلناه هنا هو هيكلة بياناتنا في أصغر صيغة طبيعية لها",
+      "note": "«normal form» مبدأ لتنظيم الجداول وتقليل التكرار في البيانات.",
+      "start": 65.28,
+      "end": 69.04,
+      "words": [
+        {
+          "en": "What",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "done",
+          "ar": "فعلناه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَن",
+          "note": ""
+        },
+        {
+          "en": "here",
+          "ar": "هنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هير",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "structured",
+          "ar": "هيكلة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "سترَكتشَرد",
+          "note": "فعل تقني يعني تنظيم البيانات وفق بنية منطقية واضحة.",
+          "arMatch": "هيكلة"
+        },
+        {
+          "en": "our",
+          "ar": "الخاصة بنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آوَر",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "بياناتنا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "its",
+          "ar": "لها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "smallest",
+          "ar": "أصغر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سمولِست",
+          "note": ""
+        },
+        {
+          "en": "normal form",
+          "ar": "صيغة طبيعية",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "نورمَل فورم",
+          "note": "مستوى تنظيمي في تصميم قواعد البيانات يمنع تكرار المعلومات.",
+          "arMatch": "صيغة طبيعية"
+        }
+      ]
+    },
+    {
+      "en": "to eliminate duplication and redundancy.",
+      "ar": "للقضاء على التكرار والازدواجية.",
+      "note": "«duplication» و«redundancy» تصفان تكرار البيانات غير الضروري.",
+      "start": 69.04,
+      "end": 71.52,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "eliminate",
+          "ar": "القضاء على",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِلِمِنَيت",
+          "note": "فعل رسمي يعني الإزالة التامة لمشكلة أو عنصر غير مرغوب.",
+          "arMatch": "للقضاء على"
+        },
+        {
+          "en": "duplication",
+          "ar": "التكرار",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ديوبلِكَيشِن",
+          "note": "اسم تقني يعني وجود نسخ متطابقة وغير لازمة من البيانات نفسها.",
+          "arMatch": "التكرار"
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "redundancy",
+          "ar": "الازدواجية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "رِدَندَنسي",
+          "note": "مصطلح تقني يشير إلى تخزين المعلومة نفسها في أكثر من موضع.",
+          "arMatch": "الازدواجية"
+        }
+      ]
+    },
+    {
+      "en": "Now, the role of SQL is not only",
+      "ar": "الآن، لا يقتصر دور «SQL» فقط",
+      "note": "",
+      "start": 71.52,
+      "end": 73.84,
+      "words": [
+        {
+          "en": "Now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "role",
+          "ar": "دور",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رول",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "الخاص",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "SQL",
+          "ar": "إس كيو إل (SQL)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِس كيو إِل",
+          "note": "اختصار لغة الاستعلام الهيكلية (Structured Query Language) المستخدمة لإدارة واستعلام قواعد البيانات العلائقية."
+        },
+        {
+          "en": "is",
+          "ar": "يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "not only",
+          "ar": "لا يقتصر فقط",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نوت أونلي",
+          "note": "عبارة ربط تمهّد لإضافة وظيفة ثانية عبر «but also»."
+        }
+      ]
+    },
+    {
+      "en": "to read, create, update, and delete data,",
+      "ar": "على قراءة البيانات وإنشائها وتحديثها وحذفها،",
+      "note": "هذه العمليات الأربع تُعرف في البرمجة باختصار «CRUD».",
+      "start": 73.84,
+      "end": 76.56,
+      "words": [
+        {
+          "en": "to",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "read",
+          "ar": "قراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريد",
+          "note": ""
+        },
+        {
+          "en": "create",
+          "ar": "إنشاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيت",
+          "note": ""
+        },
+        {
+          "en": "update",
+          "ar": "تحديث",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَبدَيت",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "delete",
+          "ar": "حذف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِليت",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "but also to join data together based on the relationships embedded within it.",
+      "ar": "بل أيضاً دمج البيانات معاً استناداً إلى العلاقات المدمجة بداخلها.",
+      "note": "",
+      "start": 76.56,
+      "end": 80.96,
+      "words": [
+        {
+          "en": "but also",
+          "ar": "بل أيضاً",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَت أولسو",
+          "note": "عبارة ربط تكمل تركيب «not only» و«but also» لإبراز ميزة إضافية."
+        },
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "join",
+          "ar": "دمج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوين",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "together",
+          "ar": "معاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "توگَذَر",
+          "note": ""
+        },
+        {
+          "en": "based on",
+          "ar": "استناداً إلى",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بَيسد أون",
+          "note": "عبارة تعني الاعتماد على معيار أو قاعدة محددة."
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "relationships",
+          "ar": "العلاقات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِلَيشِنشِبس",
+          "note": ""
+        },
+        {
+          "en": "embedded",
+          "ar": "المدمجة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِمبَيدِد",
+          "note": "صفة تقنية تعني المغروسة أو المتضمَّنة داخل البنية نفسها.",
+          "arMatch": "المدمجة"
+        },
+        {
+          "en": "within",
+          "ar": "بداخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذِن",
+          "note": ""
+        },
+        {
+          "en": "it",
+          "ar": "ضمير يعود على البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The syntax is comprised of several key parts.",
+      "ar": "الصياغة النحوية تتألف من عدة أجزاء رئيسية.",
+      "note": "«comprised of» تعبير رسمي يعني يتكوّن أو يتألف من.",
+      "start": 80.96,
+      "end": 83.92,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "syntax",
+          "ar": "الصياغة النحوية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِنتَكس",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "comprised of",
+          "ar": "تتألف من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "كَمبرايزد أَڤ",
+          "note": "عبارة رسمية تعني أن الشيء مكوّن من مجموعة أجزاء.",
+          "arMatch": "تتألف من"
+        },
+        {
+          "en": "several",
+          "ar": "عدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَڤرَل",
+          "note": ""
+        },
+        {
+          "en": "key",
+          "ar": "رئيسية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كي",
+          "note": ""
+        },
+        {
+          "en": "parts",
+          "ar": "أجزاء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بارتس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "If we zoom all the way out, we have a statement,",
+      "ar": "إذا ابتعدنا بالصورة الكاملة، فلدينا عبارة برمجية،",
+      "note": "«zoom all the way out» تعني النظر إلى الصورة الشاملة من الأعلى.",
+      "start": 83.92,
+      "end": 86.48,
+      "words": [
+        {
+          "en": "If",
+          "ar": "إذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِف",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "zoom all the way out",
+          "ar": "ابتعدنا بالصورة الكاملة",
+          "kind": "expression",
+          "hard": true,
+          "phonetic": "زوم أول ذَ وَي آوت",
+          "note": "تعبير مجازي يعني الابتعاد لرؤية البنية الشاملة من منظور واسع.",
+          "arMatch": "ابتعدنا بالصورة الكاملة"
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاڤ",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "statement",
+          "ar": "عبارة برمجية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ستَيتْمِنت",
+          "note": "أمر كامل ومستقل يُنفَّذ في لغة «SQL» لأداء عملية محددة.",
+          "arMatch": "عبارة برمجية"
+        }
+      ]
+    },
+    {
+      "en": "or a piece of code that does something",
+      "ar": "أو جزء من الشيفرة يؤدي شيئاً ما",
+      "note": "",
+      "start": 86.48,
+      "end": 88.4,
+      "words": [
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "piece of code",
+          "ar": "جزء من الشيفرة",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "بيس أَڤ كود",
+          "note": "عبارة برمجية شائعة تصف مقطعاً محدداً من الأوامر البرمجية."
+        },
+        {
+          "en": "that",
+          "ar": "الذي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "does",
+          "ar": "يؤدي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَز",
+          "note": ""
+        },
+        {
+          "en": "something",
+          "ar": "شيئاً ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَمثِنگ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "like reads or writes to the database.",
+      "ar": "مثل القراءة من قاعدة البيانات أو الكتابة فيها.",
+      "note": "",
+      "start": 88.4,
+      "end": 90.4,
+      "words": [
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "reads",
+          "ar": "القراءة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ريدز",
+          "note": ""
+        },
+        {
+          "en": "or",
+          "ar": "أو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أور",
+          "note": ""
+        },
+        {
+          "en": "writes",
+          "ar": "الكتابة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رايتس",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Within a statement, we have a variety of keywords",
+      "ar": "داخل العبارة البرمجية، لدينا مجموعة متنوعة من الكلمات المفتاحية",
+      "note": "",
+      "start": 90.4,
+      "end": 92.88,
+      "words": [
+        {
+          "en": "Within",
+          "ar": "داخل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذِن",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "statement",
+          "ar": "العبارة البرمجية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستَيتْمِنت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "have",
+          "ar": "لدينا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَاڤ",
+          "note": ""
+        },
+        {
+          "en": "a variety of",
+          "ar": "مجموعة متنوعة من",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "أَ ڤَرايَتي أَڤ",
+          "note": "عبارة شائعة تعني وجود عدة أنواع أو خيارات مختلفة.",
+          "arMatch": "مجموعة متنوعة من"
+        },
+        {
+          "en": "keywords",
+          "ar": "الكلمات المفتاحية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كيوَيردز",
+          "note": "كلمات محجوزة في لغة «SQL» تؤدي وظائف وأوامر محددة.",
+          "arMatch": "الكلمات المفتاحية"
+        }
+      ]
+    },
+    {
+      "en": "that can manipulate the database.",
+      "ar": "التي يمكنها معالجة قاعدة البيانات.",
+      "note": "«manipulate» تعني التعامل مع البيانات أو تعديلها برمجياً.",
+      "start": 92.88,
+      "end": 94.64,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكنها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "manipulate",
+          "ar": "معالجة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَنِبيولَيت",
+          "note": "فعل تقني يعني التحكم في البيانات أو تعديلها بطريقة منظّمة.",
+          "arMatch": "معالجة"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "database",
+          "ar": "قاعدة البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيس",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "SELECT can be used to make a query",
+      "ar": "يمكن استخدام «SELECT» لإجراء استعلام",
+      "note": "«SELECT» هي الكلمة المفتاحية الأساسية لاسترجاع البيانات.",
+      "start": 94.64,
+      "end": 96.72,
+      "words": [
+        {
+          "en": "SELECT",
+          "ar": "كلمة SELECT",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سِلَكت",
+          "note": "أمر أساسي في لغة SQL يُستخدم لاختيار واسترجاع أعمدة وبيانات محددة من الجداول."
+        },
+        {
+          "en": "can",
+          "ar": "يمكن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "be",
+          "ar": "أن يكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بي",
+          "note": ""
+        },
+        {
+          "en": "used",
+          "ar": "استخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوزد",
+          "note": ""
+        },
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "make a query",
+          "ar": "إجراء استعلام",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مَيك أَ كويري",
+          "note": "عبارة تقنية تعني إرسال طلب إلى قاعدة البيانات لجلب بيانات محددة.",
+          "arMatch": "إجراء استعلام"
+        }
+      ]
+    },
+    {
+      "en": "for the columns that you want from a table.",
+      "ar": "عن الأعمدة التي تريدها من جدول معيّن.",
+      "note": "",
+      "start": 96.72,
+      "end": 99.44,
+      "words": [
+        {
+          "en": "for",
+          "ar": "عن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فور",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "columns",
+          "ar": "الأعمدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولَمز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "you",
+          "ar": "أنت",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يو",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "تريدها",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "جدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "The column and table names are known as identifiers,",
+      "ar": "تُعرف أسماء الأعمدة والجداول باسم المعرّفات،",
+      "note": "",
+      "start": 99.44,
+      "end": 102.8,
+      "words": [
+        {
+          "en": "The",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "column",
+          "ar": "الأعمدة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كولَم",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "الجداول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        },
+        {
+          "en": "names",
+          "ar": "أسماء",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نَيمز",
+          "note": ""
+        },
+        {
+          "en": "are",
+          "ar": "تكون",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "آر",
+          "note": ""
+        },
+        {
+          "en": "known as",
+          "ar": "تُعرف باسم",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "نون أَز",
+          "note": "عبارة تُستخدم لتقديم التسمية التقنية المعتمدة لشيء ما."
+        },
+        {
+          "en": "identifiers",
+          "ar": "المعرّفات",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "آيدَنتِفايَرز",
+          "note": "الأسماء التي تحدّد الجداول والأعمدة داخل عبارة «SQL».",
+          "arMatch": "المعرّفات"
+        }
+      ]
+    },
+    {
+      "en": "but we may not want every row in the table.",
+      "ar": "لكننا قد لا نريد كل صف في الجدول.",
+      "note": "",
+      "start": 102.8,
+      "end": 104.72,
+      "words": [
+        {
+          "en": "but",
+          "ar": "لكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "بَت",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "may",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مَي",
+          "note": ""
+        },
+        {
+          "en": "not",
+          "ar": "لا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "نوت",
+          "note": ""
+        },
+        {
+          "en": "want",
+          "ar": "نريد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وونت",
+          "note": ""
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "row",
+          "ar": "صف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رو",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "الجدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "So we filter the results with the WHERE keyword",
+      "ar": "لذلك نرشّح النتائج باستخدام الكلمة المفتاحية «WHERE»",
+      "note": "«WHERE» تُستخدم لتصفية الصفوف وفق شرط محدد.",
+      "start": 104.72,
+      "end": 106.8,
+      "words": [
+        {
+          "en": "So",
+          "ar": "لذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سو",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "filter",
+          "ar": "نرشّح",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "فِلتَر",
+          "note": "فعل تقني يعني تصفية النتائج للإبقاء على المطابق للشرط فقط.",
+          "arMatch": "نرشّح"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "results",
+          "ar": "النتائج",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِزَلتس",
+          "note": ""
+        },
+        {
+          "en": "with",
+          "ar": "باستخدام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وِذ",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "WHERE",
+          "ar": "كلمة WHERE",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَير",
+          "note": "كلمة مفتاحية في لغة SQL تُستخدم لتصفية نتائج الاستعلام وفق شروط محددة."
+        },
+        {
+          "en": "keyword",
+          "ar": "الكلمة المفتاحية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوَيرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to only include records that meet a certain condition.",
+      "ar": "لتشمل فقط السجلات التي تستوفي شرطاً معيناً.",
+      "note": "",
+      "start": 106.8,
+      "end": 109.44,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "include",
+          "ar": "تشمل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِنكلود",
+          "note": ""
+        },
+        {
+          "en": "records",
+          "ar": "السجلات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رَيكوردز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "meet",
+          "ar": "تستوفي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "ميت",
+          "note": "فعل يأتي مع الشروط والمعايير بمعنى التحقّق والاستيفاء.",
+          "arMatch": "تستوفي"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "certain",
+          "ar": "معيناً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَيرتِن",
+          "note": ""
+        },
+        {
+          "en": "condition",
+          "ar": "شرطاً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كَندِشِن",
+          "note": "قاعدة أو معيار منطقي يجب تحقّقه لقبول السجل في النتائج.",
+          "arMatch": "شرطاً"
+        }
+      ]
+    },
+    {
+      "en": "It's like looping over every row in the table",
+      "ar": "يشبه الأمر المرور بحلقة على كل صف في الجدول",
+      "note": "«looping over» مصطلح برمجي يعني التكرار على كل عنصر بالترتيب.",
+      "start": 109.44,
+      "end": 111.52,
+      "words": [
+        {
+          "en": "It's",
+          "ar": "يشبه الأمر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِتس",
+          "note": ""
+        },
+        {
+          "en": "like",
+          "ar": "مثل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "لايك",
+          "note": ""
+        },
+        {
+          "en": "looping over",
+          "ar": "المرور بحلقة على",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "لوبِنگ أوڤَر",
+          "note": "عبارة برمجية تعني فحص كل عنصر في مجموعة واحداً تلو الآخر.",
+          "arMatch": "المرور بحلقة على"
+        },
+        {
+          "en": "every",
+          "ar": "كل",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِڤري",
+          "note": ""
+        },
+        {
+          "en": "row",
+          "ar": "صف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رو",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "الجدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "and only returning rows in the query where the predicate evaluates to true.",
+      "ar": "وإرجاع الصفوف في الاستعلام فقط عندما تُقيَّم قيمة الشرط المنطقي بأنها صحيحة.",
+      "note": "«predicate» هو التعبير الشرطي الذي تُقيَّم صحته لكل صف.",
+      "start": 111.52,
+      "end": 115.12,
+      "words": [
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "only",
+          "ar": "فقط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أونلي",
+          "note": ""
+        },
+        {
+          "en": "returning",
+          "ar": "إرجاع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "رِتَيرنِنگ",
+          "note": ""
+        },
+        {
+          "en": "rows",
+          "ar": "الصفوف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "روز",
+          "note": ""
+        },
+        {
+          "en": "in",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِن",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "query",
+          "ar": "الاستعلام",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كويري",
+          "note": ""
+        },
+        {
+          "en": "where",
+          "ar": "عندما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَير",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "predicate",
+          "ar": "الشرط المنطقي",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "برَيدِكَيت",
+          "note": "تعبير منطقي في الاستعلام يُنتج قيمة صواب أو خطأ لكل صف.",
+          "arMatch": "الشرط المنطقي"
+        },
+        {
+          "en": "evaluates to",
+          "ar": "يتحقق بوصفه",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "إِڤَاليوَيتس تو",
+          "note": "عبارة برمجية تعني أن التعبير يُحسَب ليُعطي نتيجة منطقية محددة.",
+          "arMatch": "تُقيَّم"
+        },
+        {
+          "en": "true",
+          "ar": "صحيحاً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ترو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "Then we might use the JOIN keyword",
+      "ar": "بعد ذلك قد نستخدم الكلمة المفتاحية «JOIN»",
+      "note": "",
+      "start": 115.12,
+      "end": 116.88,
+      "words": [
+        {
+          "en": "Then",
+          "ar": "بعد ذلك",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَن",
+          "note": ""
+        },
+        {
+          "en": "we",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "might",
+          "ar": "قد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "مايت",
+          "note": ""
+        },
+        {
+          "en": "use",
+          "ar": "نستخدم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "يوز",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "JOIN",
+          "ar": "كلمة JOIN",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "جوين",
+          "note": "كلمة مفتاحية في لغة SQL تُستخدم لربط ودمج الصفوف من جدولين أو أكثر بناءً على عمود مشترك."
+        },
+        {
+          "en": "keyword",
+          "ar": "الكلمة المفتاحية",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كيوَيرد",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to connect data from an entirely different table,",
+      "ar": "لربط البيانات من جدول مختلف تماماً،",
+      "note": "",
+      "start": 116.88,
+      "end": 119.36,
+      "words": [
+        {
+          "en": "to",
+          "ar": "لغرض",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "connect",
+          "ar": "ربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَنَكت",
+          "note": ""
+        },
+        {
+          "en": "data",
+          "ar": "البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتا",
+          "note": ""
+        },
+        {
+          "en": "from",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فرَم",
+          "note": ""
+        },
+        {
+          "en": "an",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَن",
+          "note": ""
+        },
+        {
+          "en": "entirely",
+          "ar": "تماماً",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِنتايَرلي",
+          "note": "ظرف رسمي يعني بشكل كامل أو كلياً دون استثناء.",
+          "arMatch": "تماماً"
+        },
+        {
+          "en": "different",
+          "ar": "مختلف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "جدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "by matching the primary key on this table",
+      "ar": "عن طريق مطابقة المفتاح الأساسي في هذا الجدول",
+      "note": "",
+      "start": 119.36,
+      "end": 121.52,
+      "words": [
+        {
+          "en": "by",
+          "ar": "عن طريق",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "باي",
+          "note": ""
+        },
+        {
+          "en": "matching",
+          "ar": "مطابقة",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "مَاتشِنگ",
+          "note": "اسم مصدر تقني يعني مقارنة قيمتين للتحقّق من تطابقهما عند الربط.",
+          "arMatch": "مطابقة"
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "primary key",
+          "ar": "المفتاح الأساسي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "برايمَري كي",
+          "note": "المعرّف الفريد للصف في الجدول الأول عند عملية الربط."
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "this",
+          "ar": "هذا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "الجدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "to the foreign key on another table.",
+      "ar": "مع المفتاح الأجنبي في جدول آخر.",
+      "note": "",
+      "start": 121.52,
+      "end": 123.6,
+      "words": [
+        {
+          "en": "to",
+          "ar": "مع",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تو",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "foreign key",
+          "ar": "المفتاح الأجنبي",
+          "kind": "phrase",
+          "hard": false,
+          "phonetic": "فورِن كي",
+          "note": "المفتاح المقابل في الجدول الثاني لإتمام عملية الدمج."
+        },
+        {
+          "en": "on",
+          "ar": "في",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "another",
+          "ar": "آخر",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَنَذَر",
+          "note": ""
+        },
+        {
+          "en": "table",
+          "ar": "جدول",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "تَيبَل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "What we've created is a collection of clauses",
+      "ar": "ما أنشأناه هو مجموعة من البنود البرمجية",
+      "note": "«clauses» هي أجزاء العبارة مثل «SELECT» و«WHERE» و«JOIN».",
+      "start": 123.6,
+      "end": 126.24,
+      "words": [
+        {
+          "en": "What",
+          "ar": "ما",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وَت",
+          "note": ""
+        },
+        {
+          "en": "we've",
+          "ar": "لقد",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ويڤ",
+          "note": ""
+        },
+        {
+          "en": "created",
+          "ar": "أنشأناه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كريَيتِد",
+          "note": ""
+        },
+        {
+          "en": "is",
+          "ar": "هو",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِز",
+          "note": ""
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "collection",
+          "ar": "مجموعة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَلَكشِن",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "clauses",
+          "ar": "البنود البرمجية",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "كلوزِز",
+          "note": "الأجزاء التركيبية الفرعية التي تشكّل معاً عبارة «SQL» كاملة.",
+          "arMatch": "البنود البرمجية"
+        }
+      ]
+    },
+    {
+      "en": "that make up a full SQL statement.",
+      "ar": "التي تشكّل عبارة «SQL» كاملة.",
+      "note": "",
+      "start": 126.24,
+      "end": 128.48,
+      "words": [
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "make up",
+          "ar": "تشكّل",
+          "kind": "phrase",
+          "hard": true,
+          "phonetic": "مَيك أَب",
+          "note": "فعل مركّب يعني تكوين كلّ متكامل من أجزاء متعددة.",
+          "arMatch": "تشكّل"
+        },
+        {
+          "en": "a",
+          "ar": "أداة تنكير",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَ",
+          "note": ""
+        },
+        {
+          "en": "full",
+          "ar": "كاملة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "فول",
+          "note": ""
+        },
+        {
+          "en": "SQL",
+          "ar": "إس كيو إل (SQL)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِس كيو إِل",
+          "note": "اختصار لغة الاستعلام الهيكلية (Structured Query Language) المستخدمة لإدارة واستعلام قواعد البيانات العلائقية."
+        },
+        {
+          "en": "statement",
+          "ar": "عبارة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ستَيتْمِنت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "We can now go and execute this code",
+      "ar": "يمكننا الآن المضي قدماً وتنفيذ هذه الشيفرة",
+      "note": "«execute» فعل تقني أساسي يعني تشغيل أو تنفيذ الشيفرة.",
+      "start": 128.48,
+      "end": 130.16,
+      "words": [
+        {
+          "en": "We",
+          "ar": "نحن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "وي",
+          "note": ""
+        },
+        {
+          "en": "can",
+          "ar": "يمكننا",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كَان",
+          "note": ""
+        },
+        {
+          "en": "now",
+          "ar": "الآن",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ناو",
+          "note": ""
+        },
+        {
+          "en": "go",
+          "ar": "المضي قدماً",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "گو",
+          "note": ""
+        },
+        {
+          "en": "and",
+          "ar": "عطف وربط",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَند",
+          "note": ""
+        },
+        {
+          "en": "execute",
+          "ar": "تنفيذ",
+          "kind": "word",
+          "hard": true,
+          "phonetic": "إِكسِكيوت",
+          "note": "فعل برمجي يعني تشغيل الأمر أو الشيفرة على النظام.",
+          "arMatch": "تنفيذ"
+        },
+        {
+          "en": "this",
+          "ar": "هذه",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذِس",
+          "note": ""
+        },
+        {
+          "en": "code",
+          "ar": "الشيفرة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "كود",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "en": "on the hundreds of different databases that support SQL.",
+      "ar": "على مئات قواعد البيانات المختلفة التي تدعم «SQL».",
+      "note": "",
+      "start": 130.16,
+      "end": 133,
+      "words": [
+        {
+          "en": "on",
+          "ar": "على",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أون",
+          "note": ""
+        },
+        {
+          "en": "the",
+          "ar": "أداة تعريف",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَ",
+          "note": ""
+        },
+        {
+          "en": "hundreds",
+          "ar": "مئات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "هَندرِدز",
+          "note": ""
+        },
+        {
+          "en": "of",
+          "ar": "من",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "أَڤ",
+          "note": ""
+        },
+        {
+          "en": "different",
+          "ar": "المختلفة",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دِفرَنت",
+          "note": ""
+        },
+        {
+          "en": "databases",
+          "ar": "قواعد البيانات",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "دَيتَبَيسِز",
+          "note": ""
+        },
+        {
+          "en": "that",
+          "ar": "التي",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "ذَات",
+          "note": ""
+        },
+        {
+          "en": "support",
+          "ar": "تدعم",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "سَبورت",
+          "note": ""
+        },
+        {
+          "en": "SQL",
+          "ar": "إس كيو إل (SQL)",
+          "kind": "word",
+          "hard": false,
+          "phonetic": "إِس كيو إِل",
+          "note": "اختصار لغة الاستعلام الهيكلية (Structured Query Language) المستخدمة لإدارة واستعلام قواعد البيانات العلائقية."
+        }
+      ]
+    }
+  ]
+}
